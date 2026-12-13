@@ -1,0 +1,40 @@
+{
+ "title": "Santo à La Havane : vagabondages cinématographiques d’un héros mexicain",
+ "author": "Emmanuel Vincenot",
+ "year": 2013,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "L’Âge d’or. Images dans le monde ibérique et ibéroaméricain — L’Âge d’or, 6 | 2013  Images dans le monde ibérique et ibéro-américain",
+ "source": "https://journals.openedition.org/agedor/1102",
+ "doi": "https://doi.org/10.4000/agedor.1102",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "L’une des formules génériques les plus durables du cinéma mexicain éclot au milieu des années 1950, alors que l’âge d’or des studios touche à sa fin ; elle met en scène les héros de la lucha libre, ce sport-spectacle qui rassemble alors des millions de fidèles chaque semaine. Après avoir contextualisé l’émergence du cine de luchadores, l’article retrace la trajectoire cinématographique de Santo, la plus grande vedette du genre, et se concentre sur les deux premiers opus de sa filmographie : Santo contra cerebro del mal [Joselito Rodríguez, 1961] et Santo contra hombres infernales [Joselito Rodríguez, 1961]. Ces deux longs métrages tournés à La Havane sont particulièrement représentatifs du cinéma dit de mexploitation et se caractérisent par une désinvolture formelle qui atteint une dimension quasiment expérimentale, mettant à nu les ressorts mêmes du langage cinématographique.",
+ "keywords": "Mexique; cinéma; Santo; catch; mexploitation; recyclage; Cuba; México; cine; lucha libre; reciclaje",
+ "id": "vincenot-2013-santo-a-la-havane-vagabondages-cinematographiq",
+ "cover": "covers/vincenot-2013-santo-a-la-havane-vagabondages-cinematographiq.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Santo à La Havane : vagabondages cinématographiques d’un héros mexicain",
+   "file": "001.html",
+   "words": 6560
+  }
+ ],
+ "wordCount": 6560,
+ "fingerprint": "santo-a-la-havane-vagabondages-cinematographiques-dun-heros-mexicain|emmanuel-vincenot",
+ "contentHash": "758398ed2565221d506eadae6bd92d36e3b914ce",
+ "qa": {
+  "sourceWords": 6560,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

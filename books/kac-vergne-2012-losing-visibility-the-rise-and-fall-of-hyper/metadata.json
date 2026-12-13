@@ -1,0 +1,40 @@
+{
+ "title": "Losing Visibility? The Rise and Fall of Hypermasculinity in Science Fiction Films",
+ "author": "Marianne Kac-Vergne",
+ "year": 2012,
+ "lang": "en",
+ "type": "article",
+ "publisher": "InMedia. The French Journal of Media Studies — InMedia, 2 | 2012  Performing/Representing Male Bonds",
+ "source": "https://journals.openedition.org/inmedia/491",
+ "doi": "https://doi.org/10.4000/inmedia.491",
+ "license": "CC BY-NC 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Science fiction films of the 1980s, including The Terminator and RoboCop, seem to foreground hypermasculinity as a new ideal of masculinity, relying on the display and promotion of muscular white male bodies. However, the films also highlight the negative aspects of hypermasculinity, embodied especially by the Terminator, the terrifying antagonist of the first film of the franchise. Already in the 1980s, hypermasculinity was indeed associated with a loss of humanity, so that it became incompatible with the cultural prominence of the sensitive and nurturing ‘New Man’ of the 1990s. Hypermasculinity was thus revised in Terminator 2 to present the formerly fearsome Terminator as a protective father undergoing a process of humanization, paving the way for new representations of masculinity and more equal gender relations in The Matrix, which plays on traditional gender roles by matching a beautiful passive hero and an athletic action heroine. The evolution of science fiction films in the 1980s and 1990s thus underlines a striking change in the representation of masculinity, from very visible and differential hypermasculinity to gender-blending androgyneity.",
+ "keywords": "United States; science fiction; masculinity; hypermasculinity; RoboCop; The Terminator; Terminator 2; The Matrix",
+ "id": "kac-vergne-2012-losing-visibility-the-rise-and-fall-of-hyper",
+ "cover": "covers/kac-vergne-2012-losing-visibility-the-rise-and-fall-of-hyper.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Losing Visibility? The Rise and Fall of Hypermasculinity in Science Fiction Films",
+   "file": "001.html",
+   "words": 8354
+  }
+ ],
+ "wordCount": 8354,
+ "fingerprint": "losing-visibility-the-rise-and-fall-of-hypermasculinity-in-science-fiction-films|marianne-kac-vergne",
+ "contentHash": "a9d7541d49f6192142e545916609b4f58fb63ff5",
+ "qa": {
+  "sourceWords": 8354,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

@@ -1,0 +1,40 @@
+{
+ "title": "Morgan Lefeuvre, Les Manufactures de nos rêves. Les studios de cinéma français des années 1930. Rennes, Presses Universitaires de Rennes, « PUR-Cinéma », 2021, 513 p.",
+ "author": "Nedjma Moussaoui",
+ "year": 2022,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 98 | 2022  Histoire et critique – Kracauer – Oldrini – Barbaro – Qualité française – Néo-réalisme",
+ "source": "https://journals.openedition.org/1895/9433",
+ "doi": "https://doi.org/10.4000/13955",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "L’ouvrage de Morgan Lefeuvre constitue d’ores et déjà un outil de référence pour les historiens du cinéma français. Il vient renouveler les connaissances et fournir des apports utiles à divers types de recherches en comblant une faille historiographique dans les études sur le cinéma français des années 1930. Malgré le caractère fondateur de cette décennie sur le plan technique, mais aussi social et culturel, et alors que le caractère déterminant du studio dans la fabrique du film ne fait aucu...",
+ "keywords": "",
+ "id": "moussaoui-2022-morgan-lefeuvre-les-manufactures-de-nos-reves",
+ "cover": "covers/moussaoui-2022-morgan-lefeuvre-les-manufactures-de-nos-reves.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Morgan Lefeuvre, Les Manufactures de nos rêves. Les studios de cinéma français des années 1930. Rennes, Presses Universitaires de Rennes, « PUR-Cinéma », 2021, 513 p.",
+   "file": "001.html",
+   "words": 3096
+  }
+ ],
+ "wordCount": 3096,
+ "fingerprint": "morgan-lefeuvre-les-manufactures-de-nos-reves-les-studios-de-cinema-francais-des-annees-1930-rennes-presses-universitaires-de-rennes-pur-cinema-2021-513-p|nedjma-moussaoui",
+ "contentHash": "c23d39b38c51b5b3f9cb1398414c62708d0eef35",
+ "qa": {
+  "sourceWords": 3096,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

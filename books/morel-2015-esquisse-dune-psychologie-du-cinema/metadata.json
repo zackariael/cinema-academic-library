@@ -1,0 +1,46 @@
+{
+ "title": "Esquisse d’une psychologie du cinéma",
+ "author": "François Albera; Jean-Paul Morel",
+ "year": 2015,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 76 | 2015  Varia",
+ "source": "https://journals.openedition.org/1895/5020",
+ "doi": "https://doi.org/10.4000/1895.5020",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "« Esquisse d’une psychologie du cinéma » qu’André Malraux écrit en 1939 et publie dans Verve en 1940, a connu plusieurs réécritures et un grand nombre d’éditions, complètes ou partielles, de 1946 à nos jours. L’auteur, consentant après la guerre à rééditer ce texte à l’intention des « bibliophiles » et se promettant de ne plus le réimprimer, trouve le terme même d’« esquisse » « bien ambitieux » pour des « notes » écrites sept ans plus tôt et nées de l’expérience du tournage de son film Sierr...",
+ "keywords": "",
+ "id": "morel-2015-esquisse-dune-psychologie-du-cinema",
+ "cover": "covers/morel-2015-esquisse-dune-psychologie-du-cinema.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Esquisse d’une psychologie du cinéma (1/2)",
+   "file": "001.html",
+   "words": 8994
+  },
+  {
+   "n": 2,
+   "title": "Esquisse d’une psychologie du cinéma (2/2)",
+   "file": "002.html",
+   "words": 1056
+  }
+ ],
+ "wordCount": 10050,
+ "fingerprint": "esquisse-dune-psychologie-du-cinema|francois-albera-jean-paul-morel",
+ "contentHash": "6b0b4720e8d42c1c1767787e81babd7398ba5819",
+ "qa": {
+  "sourceWords": 10050,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

@@ -1,0 +1,40 @@
+{
+ "title": "Madame B. : L’analyse cinématographique d’un roman",
+ "author": "Mieke Bal",
+ "year": 2012,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Flaubert. Revue critique et génétique — Flaubert, Traductions - Adaptations",
+ "source": "https://journals.openedition.org/flaubert/1837",
+ "doi": "https://doi.org/10.4000/flaubert.1837",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Théorie / analyse filmique"
+ ],
+ "relevance": 30,
+ "summary": "L’analyse cinématographique d’un roman Comme le titre l’indique, cet article explore comment l’acte de création peut constituer une méthode d’analyse. Faire du cinéma nécessite une lecture autre. Le projet Madame B., où Mieke Bal et Michelle Williams Gamaker font une série de pièces d’installation vidéo basées sur Madame Bovary est, entre autres choses, une méthode pour comprendre le roman dans son audio-visualité, en dehors de la narration. L’actualité des dommages faits par l’enchevêtrement du capitalisme et de l’amour romantique, qui échangent leurs caractéristiques principales, est le thème de fond politique. L’article élabore, à titre d’exemples, la scène de la mort d’Emma, dont il examine les liens entre les décisions cinématographiques et la problématique éthique.",
+ "keywords": "",
+ "id": "bal-2012-madame-b-lanalyse-cinematographique-dun-roman",
+ "cover": "covers/bal-2012-madame-b-lanalyse-cinematographique-dun-roman.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Madame B. : L’analyse cinématographique d’un roman",
+   "file": "001.html",
+   "words": 7355
+  }
+ ],
+ "wordCount": 7355,
+ "fingerprint": "madame-b-lanalyse-cinematographique-dun-roman|mieke-bal",
+ "contentHash": "4a1cb619bb65d4aa9a80d6c5d0854f1fdf0975ef",
+ "qa": {
+  "sourceWords": 7355,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

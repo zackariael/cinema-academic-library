@@ -1,0 +1,46 @@
+{
+ "title": "Documenter les entretiens déambulés. Interactions filmées et interactivité filmique",
+ "author": "Julien Thiburce; Nicolas Guichon; Justine Lascar",
+ "year": 2021,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Revue française des méthodes visuelles — Revue française des méthodes visuelles, 5 | 2021  Images interactives et nouvelles écritures",
+ "source": "https://journals.openedition.org/rfmv/559",
+ "doi": "https://doi.org/10.4000/12mpn",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Dans une étude exploratoire visant à comprendre l’inscription spatiale, langagière et culturelle des étudiants internationaux dans une ville hôte, nous nous appuyons sur la méthodologie de l’entretien déambulé filmé développée par l’ethnographe Sarah Pink (2008) : une captation vidéo documente une interaction qui se noue entre chercheurs et participants alors qu’ils marchent dans la ville. Pour cette étude, nous utilisons une caméra 360°, postulant qu’elle pourrait fournir des perspectives inédites sur le regard porté par ces étudiants traversant l’environnement urbain avec les chercheurs. L’article s’attache d’une part à décrire la constitution de données audiovisuelles de l’entretien combinant une caméra standard et une caméra à 360°, et propose d’autre part une réflexion sémiotique qui interroge les pratiques de constitution et de visualisation des données, entre documentation d’une situation et écriture de la recherche.",
+ "keywords": "paysage urbain; migration; Walking interview; caméra 360°; interaction; cityscape; 360° camera",
+ "id": "lascar-2021-documenter-les-entretiens-deambules-interactions",
+ "cover": "covers/lascar-2021-documenter-les-entretiens-deambules-interactions.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Documenter les entretiens déambulés. Interactions filmées et interactivité filmique (1/2)",
+   "file": "001.html",
+   "words": 8948
+  },
+  {
+   "n": 2,
+   "title": "Documenter les entretiens déambulés. Interactions filmées et interactivité filmique (2/2)",
+   "file": "002.html",
+   "words": 416
+  }
+ ],
+ "wordCount": 9364,
+ "fingerprint": "documenter-les-entretiens-deambules-interactions-filmees-et-interactivite-filmique|julien-thiburce-nicolas-guichon-justine-lascar",
+ "contentHash": "d8fc3e8351c4bfc85c929c6f7d3c0da3cf8fc8ac",
+ "qa": {
+  "sourceWords": 9364,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

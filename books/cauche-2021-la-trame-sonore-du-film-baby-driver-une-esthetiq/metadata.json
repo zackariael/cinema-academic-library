@@ -1,0 +1,40 @@
+{
+ "title": "La trame sonore du film Baby Driver : une esthétique de musicalisation intensifiée",
+ "author": "Robin Cauche",
+ "year": 2021,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Volume !. Recherches sur les musiques populaires — Volume !, 18 : 1 | 2021  Back to work !",
+ "source": "https://journals.openedition.org/volume/9086",
+ "doi": "https://doi.org/10.4000/volume.9086",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Théorie / analyse filmique"
+ ],
+ "relevance": 30,
+ "summary": "L’emploi de morceaux musicaux préexistants est une pratique cinématographique courante. Eu égard à l’évolution des modes de diffusion et de consommation de la musique en régime numérique, il semble intéressant d’étudier l’usage des musiques populaires dans le cinéma contemporain. Pour cela, cet article prend appui sur l’analyse du film Baby Driver (Edgar Wright, 2017). J’explore d’abord plusieurs propositions théoriques qui cherchent à penser le cinéma contemporain par le prisme de la musique. Grâce aux outils développés par les études cinématographiques, et en particulier à certains concepts forgés par Michel Chion pour étudier les sons, j’analyse ensuite la configuration audiovisuelle spécifique du film. Je termine en évoquant l’intérêt du film à documenter des usages et des pratiques médiatiques musicales contemporaines.",
+ "keywords": "musicalisation; cinéma; mobilité; supports d’écoute; numérique; diffusion / circulation / transferts; clips vidéo; musicalization; cinema / film industry; videos (music) / clips; media; mobility; digitality; dissemination / circulation / transfers; États-Unis / USA; 2010-2019; pop music; musique de film / film music; Wright (Edgar)",
+ "id": "cauche-2021-la-trame-sonore-du-film-baby-driver-une-esthetiq",
+ "cover": "covers/cauche-2021-la-trame-sonore-du-film-baby-driver-une-esthetiq.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "La trame sonore du film Baby Driver : une esthétique de musicalisation intensifiée",
+   "file": "001.html",
+   "words": 6574
+  }
+ ],
+ "wordCount": 6574,
+ "fingerprint": "la-trame-sonore-du-film-baby-driver-une-esthetique-de-musicalisation-intensifiee|robin-cauche",
+ "contentHash": "e667d38186952423252fe53ae9af24b2f22d37ea",
+ "qa": {
+  "sourceWords": 6574,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

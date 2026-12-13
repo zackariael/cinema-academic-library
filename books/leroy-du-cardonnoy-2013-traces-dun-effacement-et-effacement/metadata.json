@@ -1,0 +1,37 @@
+{
+ "title": "Traces d’un effacement et effacement des traces : La Tour, du roman au film",
+ "author": "Éric Leroy du Cardonnoy",
+ "year": 2013,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Germanica — Germanica, 53 | 2013  Littérature et cinéma dans l'espace germanophone contemporain : jeux intermédiaux, modes de transfert, adaptations",
+ "source": "https://journals.openedition.org/germanica/2291",
+ "doi": "https://doi.org/10.4000/germanica.2291",
+ "license": "All rights reserved",
+ "licenseUrl": "",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Le roman d’Uwe Tellkamp, La Tour, paru en 2008 a été immédiatement un grand succès de librairie. Forte de cette constatation, la première chaîne de télévision allemande a confié au réalisateur Christian Schwochow et au scénariste Thomas Kirchner le soin de l’adapter pour une diffusion à l’occasion de la fête nationale, le 3 octobre 2012. Cette situation de production et de réception a déterminé des choix bien précis dans l’adaptation réalisée : supprimer le journal tenu par Meno Rohde et qui structure le roman, un découpage chronologique précis, le recentrage sur la relation père-fils entre Richard et Christian Hoffmann. Le téléfilm, par conséquent, s’inscrit dans une démarche d’interprétation purement dénotative qui fait de La Tour un film sur les dernières années de la RDA, comme une partie de la critique a aussi voulu lire le roman éponyme.",
+ "keywords": "cinéma; film; adaptation cinématographique; thriller",
+ "id": "leroy-du-cardonnoy-2013-traces-dun-effacement-et-effacement",
+ "mode": "live",
+ "cover": "covers/leroy-du-cardonnoy-2013-traces-dun-effacement-et-effacement.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Traces d’un effacement et effacement des traces : La Tour, du roman au film",
+   "url": "https://journals.openedition.org/germanica/2291",
+   "words": 5535
+  }
+ ],
+ "wordCount": 5535,
+ "fingerprint": "traces-dun-effacement-et-effacement-des-traces-la-tour-du-roman-au-film|eric-leroy-du-cardonnoy",
+ "qa": {
+  "verified": "2026-12-13",
+  "chaptersWithText": 1,
+  "log": []
+ }
+}

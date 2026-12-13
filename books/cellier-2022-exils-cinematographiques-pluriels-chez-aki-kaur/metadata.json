@@ -1,0 +1,40 @@
+{
+ "title": "Exils cinématographiques pluriels chez Aki Kaurismäki",
+ "author": "Camille Cellier",
+ "year": 2022,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Double jeu. Théâtre / Cinéma — Double jeu, 19 | 2022  Exils",
+ "source": "https://journals.openedition.org/doublejeu/3034",
+ "doi": "https://doi.org/10.4000/doublejeu.3034",
+ "license": "CC BY 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "subjects": [
+  "Transnational / migrations"
+ ],
+ "relevance": 30,
+ "summary": "Aki Kaurismäki transcrit son fort sentiment de marginalité dans un cinéma décalé de l’errance, dans Le Havre (2011) et L’autre côté de l’espoir (2017), deux films qui s’inscrivent dans la décennie 2010 des crises migratoires. Toutefois, ces opus se lisent aussi sur un niveau intime, celui d’antihéros vagabonds. Comment l’écran devient-il lieu multiple d’exils ? Entre fiction et réalité, comment les personnages sont-ils hébergés dans l’espace ? Quelle portée morale pour ce cinéma humaniste ?",
+ "keywords": "",
+ "id": "cellier-2022-exils-cinematographiques-pluriels-chez-aki-kaur",
+ "cover": "covers/cellier-2022-exils-cinematographiques-pluriels-chez-aki-kaur.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Exils cinématographiques pluriels chez Aki Kaurismäki",
+   "file": "001.html",
+   "words": 4505
+  }
+ ],
+ "wordCount": 4505,
+ "fingerprint": "exils-cinematographiques-pluriels-chez-aki-kaurismaki|camille-cellier",
+ "contentHash": "fa8f0a555b41ce50bb0b5ad1acdc54a614ccf0c0",
+ "qa": {
+  "sourceWords": 4505,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

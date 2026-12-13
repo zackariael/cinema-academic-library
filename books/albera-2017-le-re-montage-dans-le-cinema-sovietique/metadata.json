@@ -1,0 +1,40 @@
+{
+ "title": "Le re-montage dans le cinéma soviétique",
+ "author": "François Albera",
+ "year": 2017,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Décadrages. Cinéma, à travers champs — Décadrages, 34-36 | 2017  Cinéma de re-montage",
+ "source": "https://journals.openedition.org/decadrages/1021",
+ "doi": "https://doi.org/10.4000/decadrages.1021",
+ "license": "CC BY-NC-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "La pratique du « film de montage », si l’on exclut sa version « naturelle » résultant de l’assemblage des vues dans un programme telle que l’inaugurent les premières séances Lumière, Edison, Skladanowsky, etc. selon une thématique (ferroviaire, géographique, historique, religieuse, etc.) et qui se poursuit dans les années 1910 et 1920 et au-delà, a une origine marquée dans l’URSS des années 1920 avec des cinéastes comme Koulechov, Vertov, Choub notamment qui lui donnent une dimension discursi...",
+ "keywords": "",
+ "id": "albera-2017-le-re-montage-dans-le-cinema-sovietique",
+ "cover": "covers/albera-2017-le-re-montage-dans-le-cinema-sovietique.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Le re-montage dans le cinéma soviétique",
+   "file": "001.html",
+   "words": 5742
+  }
+ ],
+ "wordCount": 5742,
+ "fingerprint": "le-re-montage-dans-le-cinema-sovietique|francois-albera",
+ "contentHash": "4f4176474be2a51a2d4ce8c832d6829574d80d78",
+ "qa": {
+  "sourceWords": 5742,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

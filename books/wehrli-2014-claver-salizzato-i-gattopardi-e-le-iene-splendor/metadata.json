@@ -1,0 +1,40 @@
+{
+ "title": "Claver Salizzato, I Gattopardi e le iene. Splendori (pochi) e miserie (tante) del cinema italiano oggi. Alessandria, Falsopiano, 2012, 190 p.",
+ "author": "Delphine Wehrli",
+ "year": 2014,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 73 | 2014  Varia",
+ "source": "https://journals.openedition.org/1895/4863",
+ "doi": "https://doi.org/10.4000/1895.4863",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "L’auteur de ce pamphlet dont le titre ne laisse place à aucune ambiguïté, les Guépards et les hyènes. Splendeurs (peu) et misères (beaucoup) du cinéma italien aujourd’hui, synthétise de façon cynique et irrévérencieuse les principales causes du déclin du cinéma italien d’aujourd’hui. Critique cinématographique, passé par le scénario puis derrière la caméra, Claver Salizzato entre souvent en polémique avec l’industrie cinématographique de la Péninsule qu’il compare à un Titanic qui coule. Para...",
+ "keywords": "",
+ "id": "wehrli-2014-claver-salizzato-i-gattopardi-e-le-iene-splendor",
+ "cover": "covers/wehrli-2014-claver-salizzato-i-gattopardi-e-le-iene-splendor.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Claver Salizzato, I Gattopardi e le iene. Splendori (pochi) e miserie (tante) del cinema italiano oggi. Alessandria, Falsopiano, 2012, 190 p.",
+   "file": "001.html",
+   "words": 1159
+  }
+ ],
+ "wordCount": 1159,
+ "fingerprint": "claver-salizzato-i-gattopardi-e-le-iene-splendori-pochi-e-miserie-tante-del-cinema-italiano-oggi-alessandria-falsopiano-2012-190-p|delphine-wehrli",
+ "contentHash": "2734e4df925a69204e1c5c44c28337aa3a71e3f4",
+ "qa": {
+  "sourceWords": 1159,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

@@ -1,0 +1,40 @@
+{
+ "title": "L’avant-garde dans les études filmiques",
+ "author": "François Bovier",
+ "year": 2008,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 55 | 2008  Varia",
+ "source": "https://journals.openedition.org/1895/4120",
+ "doi": "https://doi.org/10.4000/1895.4120",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "L’analyse des interactions entre le cinéma et les « avant-gardes historiques – catégorie désignant un ensemble de mouvements, actifs entre les années 1910 et 1930 –, tout comme la définition d’un cinéma « d’avant-garde » font l’objet d’un débat historiographique. En témoigne la publication récente d’essais et d’ouvrages didactiques à ce sujet – dont certains proposent d’ailleurs eux-mêmes un tel bilan historiographique. Mais les conceptions divergent selon les auteurs : le corpus et la périod...",
+ "keywords": "",
+ "id": "bovier-2008-lavant-garde-dans-les-etudes-filmiques",
+ "cover": "covers/bovier-2008-lavant-garde-dans-les-etudes-filmiques.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "L’avant-garde dans les études filmiques",
+   "file": "001.html",
+   "words": 5758
+  }
+ ],
+ "wordCount": 5758,
+ "fingerprint": "lavant-garde-dans-les-etudes-filmiques|francois-bovier",
+ "contentHash": "1ebb14c0f9a5072d43056c89a8b4d48ac58ca88a",
+ "qa": {
+  "sourceWords": 5758,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

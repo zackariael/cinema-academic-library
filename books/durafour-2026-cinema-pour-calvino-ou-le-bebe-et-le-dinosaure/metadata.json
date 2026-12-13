@@ -1,0 +1,46 @@
+{
+ "title": "Cinéma pour Calvino, ou : le bébé et le dinosaure",
+ "author": "Jean-Michel Durafour",
+ "year": 2026,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Italies. Littérature - Civilisation - Société — Italies, 30 | 2026  Télescopages",
+ "source": "https://journals.openedition.org/italies/16804",
+ "doi": "https://doi.org/10.4000/17986",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Le texte analyse la place du cinéma chez Italo Calvino en montrant qu’elle est plus complexe qu’il n’y paraît et qu’on la souvent traitée. Bien que le cinéma soit peu présent comme thème explicite dans le corpus calvinien, il joue un rôle décisif plus en profondeur. L’enjeu principal de ce texte est de dépasser le cinéma comme simple sujet de la fiction pour l’envisager comme un mode de pensée innervant l’écriture. Pour ce faire, il met en perspective la manière dont la pensée calvinienne croise les idées de trois figures majeures de la théorie du cinéma : André Bazin, Jean Epstein et Jean Louis Schefer.",
+ "keywords": "cinéma; Calvino (Italo); intermédialité; Schefer (Jean-Louis); théorie des images filmiques; Italie; XXe siècle; intermedialità; teoria delle immagini filmiche",
+ "id": "durafour-2026-cinema-pour-calvino-ou-le-bebe-et-le-dinosaure",
+ "cover": "covers/durafour-2026-cinema-pour-calvino-ou-le-bebe-et-le-dinosaure.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Cinéma pour Calvino, ou : le bébé et le dinosaure (1/2)",
+   "file": "001.html",
+   "words": 8960
+  },
+  {
+   "n": 2,
+   "title": "Cinéma pour Calvino, ou : le bébé et le dinosaure (2/2)",
+   "file": "002.html",
+   "words": 417
+  }
+ ],
+ "wordCount": 9377,
+ "fingerprint": "cinema-pour-calvino-ou-le-bebe-et-le-dinosaure|jean-michel-durafour",
+ "contentHash": "f44a1a0df790e65f959ccca1f787288e5d49d43d",
+ "qa": {
+  "sourceWords": 9377,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

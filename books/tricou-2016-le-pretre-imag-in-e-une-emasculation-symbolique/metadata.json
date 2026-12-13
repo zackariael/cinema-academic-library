@@ -1,0 +1,46 @@
+{
+ "title": "Le prêtre imag(in)é, une émasculation symbolique du clergé catholique dans le cinéma français ?",
+ "author": "Josselin Tricou",
+ "year": 2016,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Genre en séries. Cinéma, télévision, médias — Genre en séries, 4 | 2016  Masculinités imag(in)ées 1",
+ "source": "https://journals.openedition.org/ges/2413",
+ "doi": "https://doi.org/10.4000/ges.2413",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Il semble qu’on assiste depuis un demi-siècle à une émasculation symbolique progressive et tendancielle du clergé catholique dans les représentations sociales, en tout cas dans le cinéma. On entend par là une subalternisation du masculin clérical au sein de l’ordre de genre tel qu’il est représenté. C’est ce que cet article cherchera à montrer en explorant la manière dont le cinéma français a thématisé la masculinité du prêtre depuis l’après-guerre. Pour ce faire, on s’appuiera sur l’analyse des caractéristiques formelles d’un corpus de 119 films comportant tous parmi leurs personnages principaux, secondaires ou faisant partie du « décor », au moins un prêtre catholique.",
+ "keywords": "stéréotype; genre; cinéma; masculinités; études culturelles; prêtre; catholique; gender; masculinities; cultural studies; priest; catholic",
+ "id": "tricou-2016-le-pretre-imag-in-e-une-emasculation-symbolique",
+ "cover": "covers/tricou-2016-le-pretre-imag-in-e-une-emasculation-symbolique.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Le prêtre imag(in)é, une émasculation symbolique du clergé catholique dans le cinéma français ? (1/2)",
+   "file": "001.html",
+   "words": 8963
+  },
+  {
+   "n": 2,
+   "title": "Le prêtre imag(in)é, une émasculation symbolique du clergé catholique dans le cinéma français ? (2/2)",
+   "file": "002.html",
+   "words": 405
+  }
+ ],
+ "wordCount": 9368,
+ "fingerprint": "le-pretre-imag-in-e-une-emasculation-symbolique-du-clerge-catholique-dans-le-cinema-francais|josselin-tricou",
+ "contentHash": "ecaec896056418c27fcab4a56c96488d64bf2eb0",
+ "qa": {
+  "sourceWords": 9368,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

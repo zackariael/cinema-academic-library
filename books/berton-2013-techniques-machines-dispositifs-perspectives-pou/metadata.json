@@ -1,0 +1,40 @@
+{
+ "title": "Techniques, machines, dispositifs : perspectives pour une nouvelle histoire technologique du cinéma, Colloque international, Université de Lausanne, Section d’histoire et esthétique du cinéma, 22-24 novembre 2012",
+ "author": "Mireille Berton",
+ "year": 2013,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 69 | 2013  Varia",
+ "source": "https://journals.openedition.org/1895/4623",
+ "doi": "https://doi.org/10.4000/1895.4623",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Théorie / analyse filmique"
+ ],
+ "relevance": 30,
+ "summary": "La Cinémathèque suisse a accueilli fin 2012 un colloque international destiné à ouvrir des « perspectives pour une nouvelle histoire technologique du cinéma ». Parente pauvre des études cinématographiques, la technique au / du cinéma a trop rarement été saisie sous l’angle d’une histoire épistémologique qui la restitue au sein d’un faisceau complexe de déterminants économiques, sociaux et culturels. C’est précisément ce défi que les organisateurs du colloque, Benoît Turquety et Selim Krichane...",
+ "keywords": "",
+ "id": "berton-2013-techniques-machines-dispositifs-perspectives-pou",
+ "cover": "covers/berton-2013-techniques-machines-dispositifs-perspectives-pou.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Techniques, machines, dispositifs : perspectives pour une nouvelle histoire technologique du cinéma, Colloque international, Université de Lausanne, Section d’histoire et esthétique du cinéma, 22-24 n",
+   "file": "001.html",
+   "words": 1373
+  }
+ ],
+ "wordCount": 1373,
+ "fingerprint": "techniques-machines-dispositifs-perspectives-pour-une-nouvelle-histoire-technologique-du-cinema-colloque-international-universite-de-lausanne-section-dhistoire-et-esthetique-du-cinema-22-24-novembre-2|mireille-berton",
+ "contentHash": "53d506acdc753e5dcb0e13d922145fca929c7119",
+ "qa": {
+  "sourceWords": 1373,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

@@ -1,0 +1,46 @@
+{
+ "title": "Usage et expérience du film",
+ "author": "Éric Dufour",
+ "year": 2016,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Mise au point. Cahiers de l’association française des enseignants et chercheurs en cinéma et audiovisuel — Mise au point, 8 | 2016  Chapelles et querelles des théories du cinéma",
+ "source": "https://journals.openedition.org/map/2104",
+ "doi": "https://doi.org/10.4000/map.2104",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Ce travail exhibe les origines de la théorie de la réception dans la philosophie allemande du XIXe siècle, il analyse ses développements et explique comment son sens cohérent se trouve dans une redéfinition de l’usage, illustrée par l’exemple de la réception, dans les banlieues, du film de B. de Palma, Scarface.",
+ "keywords": "cinema; usage; reception; théorie de la reception; Kant; Nietzsche; Jauss; philosophie allemande; Scarface; experience; theory of reception; german philosophy; cinema usage",
+ "id": "dufour-2016-usage-et-experience-du-film",
+ "cover": "covers/dufour-2016-usage-et-experience-du-film.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Usage et expérience du film (1/2)",
+   "file": "001.html",
+   "words": 8850
+  },
+  {
+   "n": 2,
+   "title": "Usage et expérience du film (2/2)",
+   "file": "002.html",
+   "words": 1568
+  }
+ ],
+ "wordCount": 10418,
+ "fingerprint": "usage-et-experience-du-film|eric-dufour",
+ "contentHash": "fc69ca1cf4c2dae0b738c99b72af3cc041b3a550",
+ "qa": {
+  "sourceWords": 10418,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

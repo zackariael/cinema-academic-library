@@ -1,0 +1,40 @@
+{
+ "title": "L’image est-elle un produit dérivé ?. Film Catastrophe, la théorie du cinéma et la crise financière de 2008",
+ "author": "Calum Watt",
+ "year": 2022,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Théorème — Théorème, 34 | 2022  Crise, quelle crise ?",
+ "source": "https://journals.openedition.org/theoreme/640",
+ "doi": "https://doi.org/10.4000/11t0p",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Théorie / analyse filmique"
+ ],
+ "relevance": 30,
+ "summary": "Cet article a pour objectif d’esquisser certaines des implications liées à deux analyses novatrices – celles de Jonathan Beller et de Peter Szendy – dans la théorie du cinéma concernant l’économie, la finance et les produits dérivés financiers. La première partie de l’article conjugue certaines idées de Beller et de Szendy (notamment « la machine à dérivés » et « l’iconomie ») qui, en partie provoquées par la crise financière mondiale de 2008, nous permettent de repenser les films et les images numériques dans le cadre d’une théorie financière de l’image. Dans la deuxième partie, je considère ces motifs à travers l’analyse d’une séquence de Film Catastrophe (2018) de Paul Grivas.",
+ "keywords": "",
+ "id": "watt-2022-limage-est-elle-un-produit-derive-film-catastrophe",
+ "cover": "covers/watt-2022-limage-est-elle-un-produit-derive-film-catastrophe.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "L’image est-elle un produit dérivé ?. Film Catastrophe, la théorie du cinéma et la crise financière de 2008",
+   "file": "001.html",
+   "words": 6267
+  }
+ ],
+ "wordCount": 6267,
+ "fingerprint": "limage-est-elle-un-produit-derive-film-catastrophe-la-theorie-du-cinema-et-la-crise-financiere-de-2008|calum-watt",
+ "contentHash": "399e8ef87b0c22ad4c152e9857aeda18caddf871",
+ "qa": {
+  "sourceWords": 6267,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

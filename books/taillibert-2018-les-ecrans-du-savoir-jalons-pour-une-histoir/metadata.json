@@ -1,0 +1,40 @@
+{
+ "title": "Les écrans du savoir. Jalons pour une histoire du cinéma éducatif et didactique en Italie",
+ "author": "Christel Taillibert",
+ "year": 2018,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Italies. Littérature - Civilisation - Société — Italies, 22 | 2018  Enfances italiennes 2",
+ "source": "https://journals.openedition.org/italies/6341",
+ "doi": "https://doi.org/10.4000/italies.6341",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Au cours de la première moitié du XXe siècle se développe en Italie un vaste mouvement en faveur de l’usage didactique du cinéma, en tant que nouvel auxiliaire pédagogique mis au service de « l’éducation par l’aspect ». C’est à cette histoire, partagée entre une première période marquée par l’investissement des milieux socialistes et de l’éducation populaire, et une seconde période caractérisée par l’avènement du régime fasciste, qu’entend se consacrer le présent article.",
+ "keywords": "cinéma; éducation; pédagogie; enfance; fascisme; Italie; XXe; infanzia; educazione; pedagogia; fascismo",
+ "id": "taillibert-2018-les-ecrans-du-savoir-jalons-pour-une-histoir",
+ "cover": "covers/taillibert-2018-les-ecrans-du-savoir-jalons-pour-une-histoir.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Les écrans du savoir. Jalons pour une histoire du cinéma éducatif et didactique en Italie",
+   "file": "001.html",
+   "words": 7687
+  }
+ ],
+ "wordCount": 7687,
+ "fingerprint": "les-ecrans-du-savoir-jalons-pour-une-histoire-du-cinema-educatif-et-didactique-en-italie|christel-taillibert",
+ "contentHash": "9350e2f8cbdeb103286f07fb77c110d482d10439",
+ "qa": {
+  "sourceWords": 7687,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

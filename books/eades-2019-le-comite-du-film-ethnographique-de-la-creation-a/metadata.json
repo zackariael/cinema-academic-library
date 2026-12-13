@@ -1,0 +1,46 @@
+{
+ "title": "Le Comité du film ethnographique : de la création au bilan",
+ "author": "Caroline Eades",
+ "year": 2019,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Décadrages. Cinéma, à travers champs — Décadrages, 40-42 | 2019  Cinéma ethnographique",
+ "source": "https://journals.openedition.org/decadrages/1400",
+ "doi": "https://doi.org/10.4000/decadrages.1400",
+ "license": "CC BY-NC-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Pour attester la pérennité, spécificité et légitimité des actions du Comité du film ethnographique (CFE) créé en 1952, il suffit d’évoquer la célébration en 2011 des « 30 ans du Bilan du film ethnographique » en hommage au festival créé par Jean Rouch en 1982, et devenu depuis 2008 le Festival international Jean Rouch. Si aujourd’hui les milieux de l’ethnologie et de la critique cinématographique reconnaissent la pertinence de ce projet mis en place il y a soixante-cinq ans, l’étude du contex...",
+ "keywords": "",
+ "id": "eades-2019-le-comite-du-film-ethnographique-de-la-creation-a",
+ "cover": "covers/eades-2019-le-comite-du-film-ethnographique-de-la-creation-a.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Le Comité du film ethnographique : de la création au bilan (1/2)",
+   "file": "001.html",
+   "words": 8959
+  },
+  {
+   "n": 2,
+   "title": "Le Comité du film ethnographique : de la création au bilan (2/2)",
+   "file": "002.html",
+   "words": 4077
+  }
+ ],
+ "wordCount": 13036,
+ "fingerprint": "le-comite-du-film-ethnographique-de-la-creation-au-bilan|caroline-eades",
+ "contentHash": "40135747ff8de1de01dc533aa4d42726d0382ddd",
+ "qa": {
+  "sourceWords": 13036,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

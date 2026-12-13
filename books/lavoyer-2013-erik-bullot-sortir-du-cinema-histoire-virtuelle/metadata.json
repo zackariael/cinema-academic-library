@@ -1,0 +1,40 @@
+{
+ "title": "Erik Bullot, Sortir du cinéma. Histoire virtuelle des relations de l’art et du cinéma. Genève, Mamco, 2013, 272 pages",
+ "author": "Tristan Lavoyer",
+ "year": 2013,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Décadrages. Cinéma, à travers champs — Décadrages, 25 | 2013  Werner Herzog",
+ "source": "https://journals.openedition.org/decadrages/731",
+ "doi": "https://doi.org/10.4000/decadrages.731",
+ "license": "CC BY-NC-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Les éditions du Musée d’art moderne et contemporain de Genève (MAMCO) ont publié en janvier 2013 un ouvrage signé par Erik Bullot, Sortir du cinéma. Histoire virtuelle des relations de l’art et du cinéma. Cette publication s’inscrit dans la politique d’édition du musée dont l’ambition n’est pas tant une large diffusion que la constitution d’une collection dont l’approche est transdisciplinaire (entre pratiques artistiques, théoriques et historiques). L’essai d’Erik Bullot répond aux choix qu’...",
+ "keywords": "",
+ "id": "lavoyer-2013-erik-bullot-sortir-du-cinema-histoire-virtuelle",
+ "cover": "covers/lavoyer-2013-erik-bullot-sortir-du-cinema-histoire-virtuelle.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Erik Bullot, Sortir du cinéma. Histoire virtuelle des relations de l’art et du cinéma. Genève, Mamco, 2013, 272 pages",
+   "file": "001.html",
+   "words": 4317
+  }
+ ],
+ "wordCount": 4317,
+ "fingerprint": "erik-bullot-sortir-du-cinema-histoire-virtuelle-des-relations-de-lart-et-du-cinema-geneve-mamco-2013-272-pages|tristan-lavoyer",
+ "contentHash": "6f6ed276e475ee25edcab364188810bccd41e497",
+ "qa": {
+  "sourceWords": 4317,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

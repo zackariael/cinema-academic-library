@@ -1,0 +1,40 @@
+{
+ "title": "“Researching the Influence of Feminist Film Theory on 21st Century Films and TV Series” (Université Toulouse - Jean Jaurès, Toulouse, France, November 18-19 2021). Conference Report",
+ "author": "Eléa Brossier; Mikaël Toulza",
+ "year": 2022,
+ "lang": "en",
+ "type": "article",
+ "publisher": "Miranda. Revue pluridisciplinaire du monde anglophone / Multidisciplinary peer-reviewed journal on the English-speaking world — Miranda, 25 | 2022  Camera Memoria: Photographic Memory from the Margins",
+ "source": "https://journals.openedition.org/miranda/46584",
+ "doi": "https://doi.org/10.4000/miranda.46584",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Théorie / analyse filmique"
+ ],
+ "relevance": 30,
+ "summary": "The two-day conference “Researching the Influence of Feminist Film Theory on 21st Century Films and TV Series” was organized by Hélène Charlery (Université Toulouse 2 Jean Jaurès), Emilie Cheyroux (Institut National Universitaire Champollion, Albi) and Cristelle Maury (Université Toulouse 2 Jean Jaurès) at Université Toulouse 2 Jean Jaurès on November 18-19, 2021. It followed a symposium organized by Zachary Baqué, Cristelle Maury and David Roche in Toulouse on October 13-14, 2016, entitled “...",
+ "keywords": "narration; esthétique; récit; cinéma; fiction; Hollywood; performance; forme; télévision; spectateurs; cinéma indépendant; sérialité; feuilleton; intersectionnalité; #MeToo; théorie féministe; série; narrative; media; aesthetic; form; seriality; serial; series; TV; spectatorship; independent cinema; intersectionality; feminist theory; feminist film theory; film theory; Film",
+ "id": "toulza-2022-researching-the-influence-of-feminist-film-theor",
+ "cover": "covers/toulza-2022-researching-the-influence-of-feminist-film-theor.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "“Researching the Influence of Feminist Film Theory on 21st Century Films and TV Series” (Université Toulouse - Jean Jaurès, Toulouse, France, November 18-19 2021). Conference Report",
+   "file": "001.html",
+   "words": 3097
+  }
+ ],
+ "wordCount": 3097,
+ "fingerprint": "researching-the-influence-of-feminist-film-theory-on-21st-century-films-and-tv-series-universite-toulouse-jean-jaures-toulouse-france-november-18-19-2021-conference-report|elea-brossier-mikael-toulza",
+ "contentHash": "922f61e4509ecffdad7f8c148f15e5aae4a16b77",
+ "qa": {
+  "sourceWords": 3097,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

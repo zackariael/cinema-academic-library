@@ -1,0 +1,40 @@
+{
+ "title": "Unheard Possibilities: Reappraising Classical Film Music Scoring and Analysis. An Introduction",
+ "author": "Céline Murillo; David Roche",
+ "year": 2021,
+ "lang": "en",
+ "type": "article",
+ "publisher": "Miranda. Revue pluridisciplinaire du monde anglophone / Multidisciplinary peer-reviewed journal on the English-speaking world — Miranda, 22 | 2021  Unheard Possibilities: Reappraising Classical Film Music Scoring and Analysis",
+ "source": "https://journals.openedition.org/miranda/39864",
+ "doi": "https://doi.org/10.4000/miranda.39864",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Comprised of eight articles that focus on mainstream and even independent cinema from the silent era to the 21st century, this issue explores the creative possibilities of music in US-American cinema and aims to contribute to a renewal of methodological perspectives. In a day and age when film music and sound studies are increasingly paying attention to the history, technique and technology of sound film and sound design, the articles refocus attention on music itself in order to assess the continued relevance of the analytical tools developed in the classical studies of film music, in particular those developed by the Michel Chion-Claudia Gorbman-Karthyn Kalinak trio. The articles demonstrate the continued applicability of their tools, notably when it comes to analyzing a score’s structure or the relationship between music and image. But taken as a whole, they also single out areas that require more critical attention, including the praxis of creating film music itself and its central role in the filmmaking process, as well as the central role of silence in a film music score. The authors also emphasize that music is steeped in ideology and that its non-verbal quality endows it with political power. As a whole, the issue suggests that music in US-American cinema remains constantly open to invention and experimentation; classical Hollywood music refers more to a period than to an actual style or set of conventions.",
+ "keywords": "Hollywood; classicisme; cinéma américain; composition; bande son; musique de cinéma; analyse de films; American cinema; soundtrack; scoring; film music; classical Hollywood; film analysis",
+ "id": "roche-2021-unheard-possibilities-reappraising-classical-film",
+ "cover": "covers/roche-2021-unheard-possibilities-reappraising-classical-film.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Unheard Possibilities: Reappraising Classical Film Music Scoring and Analysis. An Introduction",
+   "file": "001.html",
+   "words": 5012
+  }
+ ],
+ "wordCount": 5012,
+ "fingerprint": "unheard-possibilities-reappraising-classical-film-music-scoring-and-analysis-an-introduction|celine-murillo-david-roche",
+ "contentHash": "2b74af627342f0287c564562980bf11eb7ee461a",
+ "qa": {
+  "sourceWords": 5012,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

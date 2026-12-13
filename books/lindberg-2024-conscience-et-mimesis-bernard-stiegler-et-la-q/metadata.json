@@ -1,0 +1,40 @@
+{
+ "title": "Conscience et mimésis. Bernard Stiegler et la question du cinéma",
+ "author": "Susanna Lindberg",
+ "year": 2024,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Le Portique. Revue de philosophie et de sciences humaines — Le Portique, 48-49 | 2024  Bernard Stiegler",
+ "source": "https://journals.openedition.org/leportique/4862",
+ "doi": "https://doi.org/10.4000/1302i",
+ "license": "CC BY-NC-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "La théorie de la conscience développée par Bernard Stiegler est fondée sur une idée originale : la conscience est cinéma, et les inventions des dispositifs technologiques de la photographie, de la phonographie et surtout du cinéma ont rendu visible cette structure. Cet article examine la théorie stieglérienne de la conscience en tant que pouvoir non conscient de rêver, qui n’est pas fondé sur l’imagination cachée dans les profondeurs de l’inconscient (comme chez Freud), mais dans des images-objets techniques analysées comme « rétentions tertiaires ». L’article présente aussi une théorie de la mimésis que la théorie stieglérienne de la conscience présupposerait sans pourtant s’en rendre compte.",
+ "keywords": "",
+ "id": "lindberg-2024-conscience-et-mimesis-bernard-stiegler-et-la-q",
+ "cover": "covers/lindberg-2024-conscience-et-mimesis-bernard-stiegler-et-la-q.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Conscience et mimésis. Bernard Stiegler et la question du cinéma",
+   "file": "001.html",
+   "words": 7521
+  }
+ ],
+ "wordCount": 7521,
+ "fingerprint": "conscience-et-mimesis-bernard-stiegler-et-la-question-du-cinema|susanna-lindberg",
+ "contentHash": "2d06ab4eb1d8207fbaf7a99dc891ef9569527450",
+ "qa": {
+  "sourceWords": 7521,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

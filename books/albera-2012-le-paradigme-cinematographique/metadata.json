@@ -1,0 +1,46 @@
+{
+ "title": "Le paradigme cinématographique",
+ "author": "François Albera",
+ "year": 2012,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 66 | 2012  Varia",
+ "source": "https://journals.openedition.org/1895/4455",
+ "doi": "https://doi.org/10.4000/1895.4455",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Les discours accueillant l’émergence du cinéma dessinent une configuration inédite de savoir. Non que le nouveau medium paraisse aux commentateurs surgir du néant, bien au contraire : ils retracent tous les filiations qui l’amènent au jour, ils s’attachent tous à sa généalogie. Mais ce nouveau média noue de nouvelles articulations entre les différentes régions de la vie sociale, de la connaissance, de l’art et de la communication. Il restructure bel et bien le champ du savoir en condensant un ensemble de paramètres caractéristiques de la modernité (c’est-à-dire de la société industrielle) et en offrant un modèle pour en penser la logique et les effets. En analysant selon un large spectre les « premiers discours » sur le film on fait ici l’hypothèse de l’émergence d’un paradigme cinématographique construit sur l’articulation du machinique (l’appareil) et du psychique (le « cerveau moderne » soumis aux bouleversements de la vie urbaine, industrielle, les reformulations scientifiques de la perception, l’intellection, les affects). Cette approche ne se fonde pas sur l’idée d’un média débiteur de ses prédécesseurs et qui naîtrait « pour de bon » dix ans plus tard, au sein de séries culturelles existantes, dès lors qu’il acquerrait un statut artistique. Le cinématographe s’institue d’emblée. Encore faut-il l’appréhender dans sa dimension de média et non de forme d’art, vision restrictive.",
+ "keywords": "",
+ "id": "albera-2012-le-paradigme-cinematographique",
+ "cover": "covers/albera-2012-le-paradigme-cinematographique.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Le paradigme cinématographique (1/2)",
+   "file": "001.html",
+   "words": 8988
+  },
+  {
+   "n": 2,
+   "title": "Le paradigme cinématographique (2/2)",
+   "file": "002.html",
+   "words": 1665
+  }
+ ],
+ "wordCount": 10653,
+ "fingerprint": "le-paradigme-cinematographique|francois-albera",
+ "contentHash": "912ff3803ae84d67f7a0c558fc116e3d6cb129f2",
+ "qa": {
+  "sourceWords": 10653,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

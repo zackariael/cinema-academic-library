@@ -1,0 +1,40 @@
+{
+ "title": "Une géographie musicale et cinématographique de Madagascar : regards géographiques sur le film Mahaleo",
+ "author": "Catherine Fournet-Guérin",
+ "year": 2006,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Les Cahiers d’Outre-Mer. Revue de géographie de Bordeaux — Les Cahiers d’Outre-Mer, 233 | 2006  Varia",
+ "source": "https://journals.openedition.org/com/195",
+ "doi": "https://doi.org/10.4000/com.195",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "À travers la vie quotidienne de sept membres d’un groupe musical engagé dans la vie politique malgache depuis 1972, le film Mahaleo (du nom du groupe) sorti en 2005 dans les salles françaises, a pour but de présenter un tableau économique et social de la situation actuelle de l’un des pays les plus pauvres du monde, Madagascar. Ce film développe une approche très réaliste et sans complaisance du pays, aussi bien de son contexte général de paupérisation, que de la vie dans la capitale, présentée de manière très vivante et appréhendée à travers les pratiques des citadins. C’est en cela qu’il offre un regard novateur sur ce pays qui a si souvent suscité des visions idéalisées et caricaturales. Toutefois, il n’échappe pas à un certain conservatisme social, et de nombreux non-dits sur la société demeurent.",
+ "keywords": "cinéma du Sud; citadinité; pauvreté; pays les moins avancés; Antananarivo; film; movie; Third World cinema; urban identity; poverty; less advanced countries; Madagascar",
+ "id": "fournet-guerin-2006-une-geographie-musicale-et-cinematograph",
+ "cover": "covers/fournet-guerin-2006-une-geographie-musicale-et-cinematograph.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Une géographie musicale et cinématographique de Madagascar : regards géographiques sur le film Mahaleo",
+   "file": "001.html",
+   "words": 7249
+  }
+ ],
+ "wordCount": 7249,
+ "fingerprint": "une-geographie-musicale-et-cinematographique-de-madagascar-regards-geographiques-sur-le-film-mahaleo|catherine-fournet-guerin",
+ "contentHash": "faaf50a90b47776864a4f60b652c8c234d095d9d",
+ "qa": {
+  "sourceWords": 7249,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

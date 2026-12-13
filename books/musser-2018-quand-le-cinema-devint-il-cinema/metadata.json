@@ -1,0 +1,40 @@
+{
+ "title": "Quand le cinéma devint-il cinéma ?",
+ "author": "Charles Musser",
+ "year": 2018,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 86 | 2018  Varia",
+ "source": "https://journals.openedition.org/1895/6992",
+ "doi": "https://doi.org/10.4000/1895.6992",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Cet article réinterroge la question de l’émergence du cinéma, et les conditions dans lesquelles il a pu, à un certain moment, être considéré comme une forme médiatique, dotée de stabilité et de cohérence. Discutant les approches qui postulent une « naissance » de l’institution « Cinéma » autour de 1910, et donc l’existence de deux formes radicalement distinctes de cinéma, l’auteur propose cinq hypothèses de périodisation : 1908 ; 1906 ; 1903 ; 1897 ; finalement 1895. Chacune correspond à une série de ruptures historiques majeures dans l’industrie, la technique, et la culture des images animées. Chacune pourrait être défendue comme constituant ou impliquant une forme de média définie.",
+ "keywords": "",
+ "id": "musser-2018-quand-le-cinema-devint-il-cinema",
+ "cover": "covers/musser-2018-quand-le-cinema-devint-il-cinema.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Quand le cinéma devint-il cinéma ?",
+   "file": "001.html",
+   "words": 7246
+  }
+ ],
+ "wordCount": 7246,
+ "fingerprint": "quand-le-cinema-devint-il-cinema|charles-musser",
+ "contentHash": "07c02f11690adcc066baf5e45deffdb050d73028",
+ "qa": {
+  "sourceWords": 7246,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

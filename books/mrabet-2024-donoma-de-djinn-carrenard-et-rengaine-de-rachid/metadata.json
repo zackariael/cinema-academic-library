@@ -1,0 +1,40 @@
+{
+ "title": "Donoma de Djinn Carrénard et Rengaine de Rachid Djaïdani : pour une « nouvelle donne » du cinéma français ?",
+ "author": "Emna Mrabet",
+ "year": 2024,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Théorème — Théorème, 37 | 2024  Le film guérilla : au-delà de l’indépendance",
+ "source": "https://journals.openedition.org/theoreme/4072",
+ "doi": "https://doi.org/10.4000/1659w",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Désigné par le cinéaste lui-même comme un film guérilla, Donoma (2011) de Djinn Carrénard, pourrait être vu comme un prototype de cette tendance cinématographique. Cet article vise à analyser de quelle manière Donoma ainsi que Rengaine (2012) de Rachid Djaïdani, opèrent une rupture avec les normes formelles et narratives. Il s’agit également d’opérer une mise en contexte de ces films dans la lignée du cinéma franco-maghrébin afin de les resituer dans un mouvement cinématographique qui offre un visage nouveau et multiethnique de la société française.",
+ "keywords": "guérilla; Donoma; Rengaine; multiethnicité; guerrilla; multi-ethnic",
+ "id": "mrabet-2024-donoma-de-djinn-carrenard-et-rengaine-de-rachid",
+ "cover": "covers/mrabet-2024-donoma-de-djinn-carrenard-et-rengaine-de-rachid.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Donoma de Djinn Carrénard et Rengaine de Rachid Djaïdani : pour une « nouvelle donne » du cinéma français ?",
+   "file": "001.html",
+   "words": 5615
+  }
+ ],
+ "wordCount": 5615,
+ "fingerprint": "donoma-de-djinn-carrenard-et-rengaine-de-rachid-djaidani-pour-une-nouvelle-donne-du-cinema-francais|emna-mrabet",
+ "contentHash": "90f0cab2f47c0f673c2a4791c5ef48cacbe8d65f",
+ "qa": {
+  "sourceWords": 5615,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

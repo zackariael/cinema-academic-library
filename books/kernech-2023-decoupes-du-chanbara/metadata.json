@@ -1,0 +1,218 @@
+{
+ "title": "Découpes du chanbara",
+ "author": "Morgan Bréhinier; Simon Daniellou; Yannick Kernec’h",
+ "year": 2023,
+ "lang": "fr",
+ "type": "book",
+ "publisher": "Presses universitaires de Strasbourg",
+ "source": "https://books.openedition.org/pus/33450",
+ "doi": "10.4000/books.pus.33450",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "access": "accès ouvert freemium",
+ "subjects": [
+  "Genre / femmes",
+  "Sociologie"
+ ],
+ "keywords": "Japon ; cinéma asiatique ; genre cinématographique, ; chanbara ; samouraï; Sociologie de la culture ; Histoire de l'Art ; Japon; Japan ; Asian cinema ; movie genre ; chanbara ; samourai",
+ "relevance": 24,
+ "summary": "Chanbara : voilà un mot plein de promesses pour l’amateur de cinéma japonais que la silhouette d’un Sanjūrō fascine par l’impression de puissance calme qui s’en dégage. Et pourtant, les cinéphiles de tout âge n’attendent qu’un moment : celui où ce samouraï dégainera le sabre, et où le sang de ses adversaires éclaboussera le papier lacéré des shōji ! Entre catharsis et joie maligne, le spectateur de films de sabre japonais se réjouit de voir ainsi bousculés les intérieurs traditionnels, comme les convenances et les normes sociales. C’est toute cette gamme, complexe, de sentiments mêlés que le chanbara suscite et explore en déployant pour cela les richesses les plus subtiles d’une culture, ainsi que toutes les ressources du septième art... Réunissant des contributeurs de divers horizons, mais qui partagent une même fascination pour le film de sabre, cet ouvrage collectif porte un regard neuf, à la fois analytique et passionné, sur un cinéma lui-même exigeant et populaire.",
+ "isbn": "979-10-344-0354-7",
+ "id": "kernech-2023-decoupes-du-chanbara",
+ "cover": "covers/kernech-2023-decoupes-du-chanbara.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Remerciements",
+   "file": "001.html",
+   "words": 137
+  },
+  {
+   "n": 2,
+   "title": "Avis au lecteur",
+   "file": "002.html",
+   "words": 129
+  },
+  {
+   "n": 3,
+   "title": "Hommage à Christophe Champclaux (1960-2020)",
+   "file": "003.html",
+   "words": 408
+  },
+  {
+   "n": 4,
+   "title": "Introduction (1/2)",
+   "file": "004.html",
+   "words": 8764
+  },
+  {
+   "n": 5,
+   "title": "Introduction (2/2)",
+   "file": "005.html",
+   "words": 1727
+  },
+  {
+   "n": 6,
+   "title": "Chapitre 1. Faits et gestes lame à la main : photogénie du détail chez Kurosawa",
+   "file": "006.html",
+   "words": 8950
+  },
+  {
+   "n": 7,
+   "title": "Chapitre 1. Faits et gestes lame à la main : photogénie du détail chez Kurosawa",
+   "file": "007.html",
+   "words": 8950
+  },
+  {
+   "n": 8,
+   "title": "Chapitre 2. Le visage comme attraction : le regard de Tatsuya Nakadai dans les scènes d’affrontement",
+   "file": "008.html",
+   "words": 6653
+  },
+  {
+   "n": 9,
+   "title": "Chapitre 3. « Chan-chan bara-bara » : épuration et exagération sonore dans les films de sabre",
+   "file": "009.html",
+   "words": 6106
+  },
+  {
+   "n": 10,
+   "title": "Chapitre 4. La silhouette insaisissable du tateshi",
+   "file": "010.html",
+   "words": 4451
+  },
+  {
+   "n": 11,
+   "title": "Chapitre 5. Chanbara et jeu vidéo : le film de sabre comme objet de différenciation générique",
+   "file": "011.html",
+   "words": 8176
+  },
+  {
+   "n": 12,
+   "title": "Interlude. Découpage des duels dans les adaptations audiovisuelles de Kozure Ōkami",
+   "file": "012.html",
+   "words": 5321
+  },
+  {
+   "n": 13,
+   "title": "Chapitre 6. Les Sept Samouraïs, une palette de guerriers d’une richesse insoupçonnée",
+   "file": "013.html",
+   "words": 4782
+  },
+  {
+   "n": 14,
+   "title": "Chapitre 6. Les Sept Samouraïs, une palette de guerriers d’une richesse insoupçonnée",
+   "file": "014.html",
+   "words": 4782
+  },
+  {
+   "n": 15,
+   "title": "Chapitre 7. Musashi Miyamoto, une figure ambivalente du film de sabre",
+   "file": "015.html",
+   "words": 7035
+  },
+  {
+   "n": 16,
+   "title": "Chapitre 8. Sazen Tange et le Sabreur manchot : les faux jumeaux",
+   "file": "016.html",
+   "words": 8264
+  },
+  {
+   "n": 17,
+   "title": "Chapitre 9. Zatōichi, une figure d’inversion au cœur du chanbara",
+   "file": "017.html",
+   "words": 6795
+  },
+  {
+   "n": 18,
+   "title": "Chapitre 10. Entre giri et ninjō, le cheminement d’un 48e rōnin dans Yotsuya Kaidan",
+   "file": "018.html",
+   "words": 4803
+  },
+  {
+   "n": 19,
+   "title": "Chapitre 11. Le samouraï selon Hideo Gosha, recto-verso",
+   "file": "019.html",
+   "words": 5693
+  },
+  {
+   "n": 20,
+   "title": "Chapitre 12. Vers une autre modernité : rébellion et mémoire dans les premiers ken-geki de Daisuke Itō",
+   "file": "020.html",
+   "words": 7853
+  },
+  {
+   "n": 21,
+   "title": "Chapitre 12. Vers une autre modernité : rébellion et mémoire dans les premiers ken-geki de Daisuke Itō",
+   "file": "021.html",
+   "words": 7853
+  },
+  {
+   "n": 22,
+   "title": "Chapitre 13. Éthique du samouraï en chanbara : l’héroïsme paradoxal des guerriers du Shinsengumi selon Kenji Misumi",
+   "file": "022.html",
+   "words": 6229
+  },
+  {
+   "n": 23,
+   "title": "Chapitre 14. Le vide : analyse comparée du Hara-kiri de Masaki Kobayashi et de son remake par Takashi Miike",
+   "file": "023.html",
+   "words": 7491
+  },
+  {
+   "n": 24,
+   "title": "Chapitre 15. Sur la figure anachronique du seppuku : autour d’une interprétation pasolinienne de la mort selon Mishima",
+   "file": "024.html",
+   "words": 5775
+  },
+  {
+   "n": 25,
+   "title": "Chapitre 16. Quand le film de sabre laisse parler la poudre : présence et enjeux des armes à feu dans quelques affrontements de chanbara",
+   "file": "025.html",
+   "words": 7315
+  },
+  {
+   "n": 26,
+   "title": "Chapitre 17. Le chanbara corrompu",
+   "file": "026.html",
+   "words": 7188
+  },
+  {
+   "n": 27,
+   "title": "Conclusion",
+   "file": "027.html",
+   "words": 2657
+  },
+  {
+   "n": 28,
+   "title": "Bibliographie thématique indicative",
+   "file": "028.html",
+   "words": 4055
+  },
+  {
+   "n": 29,
+   "title": "Les auteurs",
+   "file": "029.html",
+   "words": 1500
+  },
+  {
+   "n": 30,
+   "title": "Crédits",
+   "file": "030.html",
+   "words": 675
+  }
+ ],
+ "wordCount": 160517,
+ "fingerprint": "decoupes-du-chanbara|morgan-brehinier-simon-daniellou-yannick-kernech",
+ "contentHash": "d84a3e1560d77fa471d88b792394c3e48c61c596",
+ "qa": {
+  "sourceWords": 160517,
+  "keptRatio": 1.0,
+  "log": [
+   "Cover download failed (HTTP Error 404: Not Found); using extracted cover.",
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

@@ -1,0 +1,40 @@
+{
+ "title": "Olivier Poupion, Histoire du cinéma à Rouen. Les origines 1892-1919 / Odile Gozillon-Fronsacq, Cinéma et Alsace. Stratégies cinématographiques (1896-1939). Rouen, édition à compte d’auteur, 2002, 3 vol., 342 p., 362 p., 304 p. / Paris, AFRHC, 2003, 448 p.",
+ "author": "Jean Antoine Gili",
+ "year": 2004,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 43 | 2004  Varia",
+ "source": "https://journals.openedition.org/1895/1692",
+ "doi": "https://doi.org/10.4000/1895.1692",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "En septembre 1998, j’avais fait le point dans le n° 451 de Positif sur les recherches consacrées à l’histoire du spectacle cinématographique et des films tournés dans les diverses régions françaises. Deux ouvrages récents, dont l’un édité par notre association, permettent de revenir sur la question. Le livre d’Olivier Poupion est une entreprise étonnante à plus d’un titre. L’auteur, se définit comme rouennais, cinéphile et modestement chroniqueur. Ses recherches, commencées il y a une vingtai...",
+ "keywords": "",
+ "id": "gili-2004-olivier-poupion-histoire-du-cinema-a-rouen-les-ori",
+ "cover": "covers/gili-2004-olivier-poupion-histoire-du-cinema-a-rouen-les-ori.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Olivier Poupion, Histoire du cinéma à Rouen. Les origines 1892-1919 / Odile Gozillon-Fronsacq, Cinéma et Alsace. Stratégies cinématographiques (1896-1939). Rouen, édition à compte d’auteur, 2002, 3 vo",
+   "file": "001.html",
+   "words": 1471
+  }
+ ],
+ "wordCount": 1471,
+ "fingerprint": "olivier-poupion-histoire-du-cinema-a-rouen-les-origines-1892-1919-odile-gozillon-fronsacq-cinema-et-alsace-strategies-cinematographiques-1896-1939-rouen-edition-a-compte-dauteur-2002-3-vol-342-p-362-p|jean-antoine-gili",
+ "contentHash": "fed1a02ccae09713727424b112bb83cecc91fdf2",
+ "qa": {
+  "sourceWords": 1471,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

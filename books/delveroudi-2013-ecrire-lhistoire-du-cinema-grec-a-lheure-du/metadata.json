@@ -1,0 +1,40 @@
+{
+ "title": "Écrire l’histoire du cinéma grec à l’heure du troisième mémorandum",
+ "author": "Eliza Anna Delveroudi",
+ "year": 2013,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 69 | 2013  Varia",
+ "source": "https://journals.openedition.org/1895/4616",
+ "doi": "https://doi.org/10.4000/1895.4616",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Faiblesse des recherches Le nombre de chercheurs intéressés par l’histoire du cinéma grec de la période du muet est minime et les publications sur le sujet sont très réduites, ce qui incombe plus globalement au faible nombre de spécialistes du cinéma grec, toutes périodes confondues. La recherche en histoire du cinéma manque de visibilité en Grèce et n’est pas en mesure d’affirmer ses besoins scientifiques à l’échelle nationale, comme le montrent les évaluations des projets de recherche et l’...",
+ "keywords": "",
+ "id": "delveroudi-2013-ecrire-lhistoire-du-cinema-grec-a-lheure-du",
+ "cover": "covers/delveroudi-2013-ecrire-lhistoire-du-cinema-grec-a-lheure-du.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Écrire l’histoire du cinéma grec à l’heure du troisième mémorandum",
+   "file": "001.html",
+   "words": 1886
+  }
+ ],
+ "wordCount": 1886,
+ "fingerprint": "ecrire-lhistoire-du-cinema-grec-a-lheure-du-troisieme-memorandum|eliza-anna-delveroudi",
+ "contentHash": "413666f32cf583955cbcd8b5d8c844075a7cf59a",
+ "qa": {
+  "sourceWords": 1886,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

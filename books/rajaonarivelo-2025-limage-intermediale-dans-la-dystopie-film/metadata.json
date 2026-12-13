@@ -1,0 +1,40 @@
+{
+ "title": "L’image intermédiale dans la dystopie filmique Corazón azul. Une esthétique de la manipulation",
+ "author": "Nelly Rajaonarivelo",
+ "year": 2025,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Cahiers d’études romanes. Revue du CAER — Cahiers d’études romanes, 51 | 2025  L’image réinterprétée",
+ "source": "https://journals.openedition.org/etudesromanes/21848",
+ "doi": "https://doi.org/10.4000/162ei",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Théorie / analyse filmique"
+ ],
+ "relevance": 30,
+ "summary": "Dans Corazón azul (2021), film dystopique de Miguel Coyula, la critique radicale du totalitarisme cubain et de la dégénérescence du projet révolutionnaire passe par une expérimentation formelle qui mêle science-fiction, montage ciselé et intermédialité foisonnante. Situé dans un futur cauchemardesque où le régime a conçu des humains génétiquement modifiés et dangereux pour le corps social, le film figure la perte de sens et la fragmentation identitaire à travers une esthétique de la manipulation généralisée : celle de la génétique et autres expérimentations échouées de la Révolution, mais aussi celle des images, des médias, et même des propres codes cinématographiques, dans une réflexion métafilmique assez vertigineuse. Cette étude explore les différents phénomènes intermédiaux tels que la vraie ou fausse citation audiovisuelle multiforme (publicité, informations de presse, télévisuelles ou internet, archives…), la reconfiguration du réel par l’image ou la mise en abyme filmique, et leurs usages comme questionnement de l’histoire, de la mémoire, des médias globalisés, des frontières de l’humain, mais aussi comme forte revendication libertaire.",
+ "keywords": "cinéma cubain; dystopie; Corazón azul; Miguel Coyula; intermédialité; distopía; cine cubano; intermedialidad; Cuba; XXIe",
+ "id": "rajaonarivelo-2025-limage-intermediale-dans-la-dystopie-film",
+ "cover": "covers/rajaonarivelo-2025-limage-intermediale-dans-la-dystopie-film.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "L’image intermédiale dans la dystopie filmique Corazón azul. Une esthétique de la manipulation",
+   "file": "001.html",
+   "words": 8441
+  }
+ ],
+ "wordCount": 8441,
+ "fingerprint": "limage-intermediale-dans-la-dystopie-filmique-corazon-azul-une-esthetique-de-la-manipulation|nelly-rajaonarivelo",
+ "contentHash": "cb87a305e4b94018faac72e92562c801f56f60a0",
+ "qa": {
+  "sourceWords": 8441,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

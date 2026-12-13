@@ -1,0 +1,211 @@
+{
+ "title": "Silence(s) dans le cinéma contemporain",
+ "author": "Louis Daubresse; Theo Angelopoulos; Sharunas Bartas; Robert Bresson et al.",
+ "year": 2024,
+ "lang": "fr",
+ "type": "book",
+ "publisher": "Presses universitaires du Septentrion",
+ "source": "https://books.openedition.org/septentrion/180526",
+ "doi": "10.4000/121ds",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "access": "accès ouvert freemium",
+ "subjects": [
+  "Théorie / analyse filmique"
+ ],
+ "keywords": "analyse de films ; esthétique du cinéma ; théorie de l’audio-vision ; mutisme ; surdité; Études visuelles; Theo Angelopoulos ; Sharunas Bartas ; Robert Bresson ; Pedro Costa ; Marguerite Duras ; Andreï Tarkovski ; Béla Tarr ; Tsaï Ming-liang",
+ "relevance": 36,
+ "summary": "Comment le silence agit-il au cinéma ? Qu’est-ce qui permet d’identifier ce phénomène ? Implique-t-il la disparition intégrale de la matière sonore ou seulement sa minimalisation à l’intérieur d’un film ? Son intervention, ponctuelle ou durable, tend à engager une raréfaction, voire une suppression, des paroles et de la musique, mais pas forcément de tout bruit. Des lieux particulièrement silencieux, ainsi que le mutisme ou la surdité d’un personnage, sont également propices à l’instauration de telles situations audiovisuelles.À travers une approche généalogique et herméneutique, l’ouvrage analyse la présence du silence dans le cinéma contemporain sur le double principe d’héritages figuratifs et de ruptures discursives. Il s’appuie sur un corpus de films réalisés entre autres par Robert Bresson, Marguerite Duras, Andrei Tarkovski, Theo Angelopoulos, Tsaï Ming-liang, Béla Tarr, Pedro Costa ou Sharunas Bartas. Au-delà des considérations esthétiques, le livre interroge aussi les valeurs anthropologiques, morales, sociales et/ou politiques qui se glissent derrière ces manifestations concrètes du silence. Celui-ci nous invite, tant sur le plan éthique que sensible, à repenser notre rapport fondamental au monde.",
+ "isbn": "978-2-7574-3977-7",
+ "id": "al-2024-silence-s-dans-le-cinema-contemporain",
+ "cover": "covers/al-2024-silence-s-dans-le-cinema-contemporain.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Remerciements",
+   "file": "001.html",
+   "words": 398
+  },
+  {
+   "n": 2,
+   "title": "Avant-propos",
+   "file": "002.html",
+   "words": 952
+  },
+  {
+   "n": 3,
+   "title": "Épigraphes",
+   "file": "003.html",
+   "words": 163
+  },
+  {
+   "n": 4,
+   "title": "Introduction générale (1/2)",
+   "file": "004.html",
+   "words": 8870
+  },
+  {
+   "n": 5,
+   "title": "Introduction générale (2/2)",
+   "file": "005.html",
+   "words": 3121
+  },
+  {
+   "n": 6,
+   "title": "Introduction : Des formes classiques au cinéma de la modernité",
+   "file": "006.html",
+   "words": 876
+  },
+  {
+   "n": 7,
+   "title": "Introduction : Des formes classiques au cinéma de la modernité",
+   "file": "007.html",
+   "words": 876
+  },
+  {
+   "n": 8,
+   "title": "Chapitre 1. La fonction narrative du silence dans le cinéma de genre (1/2)",
+   "file": "008.html",
+   "words": 8943
+  },
+  {
+   "n": 9,
+   "title": "Chapitre 1. La fonction narrative du silence dans le cinéma de genre (2/2)",
+   "file": "009.html",
+   "words": 7196
+  },
+  {
+   "n": 10,
+   "title": "Chapitre 2. Subjectivité du silence. Expérience partagée avec les personnages (1/3)",
+   "file": "010.html",
+   "words": 8748
+  },
+  {
+   "n": 11,
+   "title": "Chapitre 2. Subjectivité du silence. Expérience partagée avec les personnages (2/3)",
+   "file": "011.html",
+   "words": 8926
+  },
+  {
+   "n": 12,
+   "title": "Chapitre 2. Subjectivité du silence. Expérience partagée avec les personnages (3/3)",
+   "file": "012.html",
+   "words": 372
+  },
+  {
+   "n": 13,
+   "title": "Chapitre 3. La modernité cinématographique à l’épreuve du silence (1/4)",
+   "file": "013.html",
+   "words": 8933
+  },
+  {
+   "n": 14,
+   "title": "Chapitre 3. La modernité cinématographique à l’épreuve du silence (2/4)",
+   "file": "014.html",
+   "words": 8924
+  },
+  {
+   "n": 15,
+   "title": "Chapitre 3. La modernité cinématographique à l’épreuve du silence (3/4)",
+   "file": "015.html",
+   "words": 8978
+  },
+  {
+   "n": 16,
+   "title": "Chapitre 3. La modernité cinématographique à l’épreuve du silence (4/4)",
+   "file": "016.html",
+   "words": 4858
+  },
+  {
+   "n": 17,
+   "title": "Introduction : Une poétique de la raréfaction",
+   "file": "017.html",
+   "words": 3473
+  },
+  {
+   "n": 18,
+   "title": "Introduction : Une poétique de la raréfaction",
+   "file": "018.html",
+   "words": 3473
+  },
+  {
+   "n": 19,
+   "title": "Chapitre 4. L’(im)puissance muette (1/3)",
+   "file": "019.html",
+   "words": 8918
+  },
+  {
+   "n": 20,
+   "title": "Chapitre 4. L’(im)puissance muette (2/3)",
+   "file": "020.html",
+   "words": 8965
+  },
+  {
+   "n": 21,
+   "title": "Chapitre 4. L’(im)puissance muette (3/3)",
+   "file": "021.html",
+   "words": 5061
+  },
+  {
+   "n": 22,
+   "title": "Chapitre 5. Les silences du dedans et du dehors (1/3)",
+   "file": "022.html",
+   "words": 8583
+  },
+  {
+   "n": 23,
+   "title": "Chapitre 5. Les silences du dedans et du dehors (2/3)",
+   "file": "023.html",
+   "words": 8939
+  },
+  {
+   "n": 24,
+   "title": "Chapitre 5. Les silences du dedans et du dehors (3/3)",
+   "file": "024.html",
+   "words": 2516
+  },
+  {
+   "n": 25,
+   "title": "Chapitre 6. Du rituel au gestuel silencieux (1/3)",
+   "file": "025.html",
+   "words": 8997
+  },
+  {
+   "n": 26,
+   "title": "Chapitre 6. Du rituel au gestuel silencieux (2/3)",
+   "file": "026.html",
+   "words": 8979
+  },
+  {
+   "n": 27,
+   "title": "Chapitre 6. Du rituel au gestuel silencieux (3/3)",
+   "file": "027.html",
+   "words": 1839
+  },
+  {
+   "n": 28,
+   "title": "Conclusion générale",
+   "file": "028.html",
+   "words": 5745
+  },
+  {
+   "n": 29,
+   "title": "Bibliographie",
+   "file": "029.html",
+   "words": 6448
+  }
+ ],
+ "wordCount": 163070,
+ "fingerprint": "silence-s-dans-le-cinema-contemporain|louis-daubresse-theo-angelopoulos-sharunas-bartas-robert-bresson-et-al",
+ "contentHash": "b6b15c535d90f91f04c12866ab3069598b4625c7",
+ "qa": {
+  "sourceWords": 163070,
+  "keptRatio": 1.0,
+  "log": [
+   "Cover download failed (HTTP Error 404: Not Found); using extracted cover.",
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

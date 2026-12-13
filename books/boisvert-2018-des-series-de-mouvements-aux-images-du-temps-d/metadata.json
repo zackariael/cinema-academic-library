@@ -1,0 +1,46 @@
+{
+ "title": "Des séries de mouvements aux images du temps dans les séries, ou l’art d’analyser les fictions audiovisuelles. Entretien avec Jean-Pierre Esquenazi, réalisé par Stéfany Boisvert",
+ "author": "Jean-Pierre Esquenazi; Stéfany Boisvert",
+ "year": 2018,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Communiquer. Revue de communication sociale et publique — Communiquer, 23 | 2018  Varia",
+ "source": "https://journals.openedition.org/communiquer/3278",
+ "doi": "https://doi.org/10.4000/communiquer.3278",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Théorie / analyse filmique"
+ ],
+ "relevance": 30,
+ "summary": "Cet entretien réalisé avec Jean-Pierre Esquenazi (Université Lyon 3) propose un retour sur son importante contribution à l’analyse des médias audiovisuels (films, séries télévisées) et de la culture populaire. Il y est question de l’approche sociosémiotique des médias défendue par ce chercheur et qui permet la prise en compte de l’activité interprétative des publics. L’entretien se concentre également sur la méthode d’analyse des mouvements et des images du temps qu’il a récemment développée pour l’étude des films et des séries et qui est directement inspirée des travaux de Deleuze. En discutant des séries télévisées en tant qu’ « art du temps », l’entretien mène par ailleurs vers une réflexion concernant l’utilité d’adopter une approche normative des séries et de les valoriser en tant qu’œuvres, dans un contexte où la légitimité des études sur la télé est encore souvent débattue au sein des institutions universitaires.",
+ "keywords": "cinéma; sociosémiotique; Jean-Pierre Esquenazi; séries [télé]; Deleuze; [TV] series; film; social semiotics",
+ "id": "boisvert-2018-des-series-de-mouvements-aux-images-du-temps-d",
+ "cover": "covers/boisvert-2018-des-series-de-mouvements-aux-images-du-temps-d.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Des séries de mouvements aux images du temps dans les séries, ou l’art d’analyser les fictions audiovisuelles. Entretien avec Jean-Pierre Esquenazi, réalisé par Stéfany Boisvert (1/2)",
+   "file": "001.html",
+   "words": 8986
+  },
+  {
+   "n": 2,
+   "title": "Des séries de mouvements aux images du temps dans les séries, ou l’art d’analyser les fictions audiovisuelles. Entretien avec Jean-Pierre Esquenazi, réalisé par Stéfany Boisvert (2/2)",
+   "file": "002.html",
+   "words": 730
+  }
+ ],
+ "wordCount": 9716,
+ "fingerprint": "des-series-de-mouvements-aux-images-du-temps-dans-les-series-ou-lart-danalyser-les-fictions-audiovisuelles-entretien-avec-jean-pierre-esquenazi-realise-par-stefany-boisvert|jean-pierre-esquenazi-stefany-boisvert",
+ "contentHash": "0c3af98cfc0b715d42340f5962bb9b3b1cebef91",
+ "qa": {
+  "sourceWords": 9716,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

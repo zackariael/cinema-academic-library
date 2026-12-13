@@ -1,0 +1,40 @@
+{
+ "title": "De l’énonciation à la réflexivité : quand la télévision se prend pour objet",
+ "author": "Virginie Spies",
+ "year": 2008,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Semen. Revue de sémio-linguistique des textes et discours — Semen, 26 | 2008  Médiaculture et médiacritique",
+ "source": "https://journals.openedition.org/semen/8458",
+ "doi": "https://doi.org/10.4000/semen.8458",
+ "license": "CC BY 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "L’une des façons de penser la télévision consiste à en étudier l’énonciation pour mieux comprendre son discours. L’article adopte à cet effet une perspective sémiologique et historique. Issue de la linguistique, la problématique de l’énonciation a été pensée par la théorie du cinéma avant d’être réinvestie par les études sur la télévision. Trois grands enjeux se dégagent : la responsabilité énonciative, la relation énonciative et les genres. Si on retrace l’histoire des émissions réflexives à la télévision française, de 1947 à nos jours, ces émissions révèlent de multiples tendances et en particulier une transformation progressive de l’objet réfléchi : on parle d’abord de télévision, puis de vedettes, de missions, de la place du téléspectateur et du processus interprétatif et enfin de chaînes. Cette observation permet de saisir les évolutions du discours réflexif, et de conceptualiser la réflexivité à la télévision. L’étude montre combien les programmes réflexifs sont révélateurs de l’identité des chaînes qui les produisent.",
+ "keywords": "Enonciation; Réflexivité; Télévision; Sémiologie; Téléspectateur.",
+ "id": "spies-2008-de-lenonciation-a-la-reflexivite-quand-la-televis",
+ "cover": "covers/spies-2008-de-lenonciation-a-la-reflexivite-quand-la-televis.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "De l’énonciation à la réflexivité : quand la télévision se prend pour objet",
+   "file": "001.html",
+   "words": 6242
+  }
+ ],
+ "wordCount": 6242,
+ "fingerprint": "de-lenonciation-a-la-reflexivite-quand-la-television-se-prend-pour-objet|virginie-spies",
+ "contentHash": "d5df66e147bb2cbb266feb106609eb8095d49ee3",
+ "qa": {
+  "sourceWords": 6242,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

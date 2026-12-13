@@ -1,0 +1,40 @@
+{
+ "title": "Un cinéma affranchi du contrôle de l’État. Le documentaire syrien d’après 2011 ou la construction d’un récit national fragmenté",
+ "author": "Nicolas Appelt",
+ "year": 2018,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Revue des mondes musulmans et de la Méditerranée — Revue des mondes musulmans et de la Méditerranée, 143 | 2018  La Horde d'Or et l'islamisation des steppes eurasiatiques",
+ "source": "https://journals.openedition.org/remmm/9752",
+ "doi": "https://doi.org/10.4000/remmm.9752",
+ "license": "CC BY-NC-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Résumé. Le conflit syrien se traduit également par un déferlement d’images : propagande de la part du régime ou de l’Organisation de l’État islamique (OEI) ainsi que témoignages d’activistes ou de citoyens reporters. En parallèle à ces vidéos diffusées par les chaînes de télévision ou postées sur les réseaux sociaux, une création cinématographique syrienne, essentiellement constituée de documentaires, se poursuit malgré les difficultés hors des circuits de production officiels du régime et, dans des formats variés et divers, apporte un éclairage singulier qui contraste avec les images habituellement véhiculées sur la Syrie. Davantage qu’un simple témoignage, les réalisateurs et réalisatrices syriens, quel que soit leur parcours, livrent également leur tentative de compréhension de l’évolution de la situation, une réflexion sur le cinéma et, en raison de la diversité des approches, façonnent, dans un certain sens, un récit national fragmenté.",
+ "keywords": "Syrie; images; création cinématographique; mars 2011; révolte; Syria; film creation; March 2011; revolt",
+ "id": "appelt-2018-un-cinema-affranchi-du-controle-de-letat-le-docu",
+ "cover": "covers/appelt-2018-un-cinema-affranchi-du-controle-de-letat-le-docu.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Un cinéma affranchi du contrôle de l’État. Le documentaire syrien d’après 2011 ou la construction d’un récit national fragmenté",
+   "file": "001.html",
+   "words": 7521
+  }
+ ],
+ "wordCount": 7521,
+ "fingerprint": "un-cinema-affranchi-du-controle-de-letat-le-documentaire-syrien-dapres-2011-ou-la-construction-dun-recit-national-fragmente|nicolas-appelt",
+ "contentHash": "f780bc170b8bd3728a906ae32845a27bf613a3a7",
+ "qa": {
+  "sourceWords": 7521,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

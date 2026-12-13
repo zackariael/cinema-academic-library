@@ -1,0 +1,40 @@
+{
+ "title": "Sozialistischer Realismus und narrative Suspension . Jürgen Böttchers Jahrgang 45 (1966/1990) und die filmische Moderne",
+ "author": "Verena Richter",
+ "year": 2022,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Trajectoires. Revue de la jeune recherche franco-allemande — Trajectoires, 15 | 2022  Les rapports de pouvoir en littérature",
+ "source": "https://journals.openedition.org/trajectoires/8151",
+ "doi": "https://doi.org/10.4000/trajectoires.8151",
+ "license": "CC BY-NC-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Sur le plan esthétique, Jahrgang 45 de Jürgen Böttcher (1966/1990) est sans aucun doute l'un des films les plus radicaux de la DEFA. Non seulement il se caractérise par un recours extrêmement prononcé aux prémisses esthétiques du cinéma européen de l'après-guerre, mais il génère en même temps un moment profondément subversif. Ainsi, à travers sa dimension documentaire, il oppose, d’une part, une autre conception de réalisme à la doctrine esthétique du réalisme socialiste. D’autre part, il défie l’idée d’une progression continuelle du socialisme par des moments de suspension de la narration.",
+ "keywords": "cinéma; RDA; DEFA; Nouvelle Vague; BÖTTCHER Jürgen; jeunesse; France; Italie; Berlin-Ouest; 20e siècle; guerre froide; Film; Kino; DDR; Jugend",
+ "id": "richter-2022-sozialistischer-realismus-und-narrative-suspens",
+ "cover": "covers/richter-2022-sozialistischer-realismus-und-narrative-suspens.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Sozialistischer Realismus und narrative Suspension . Jürgen Böttchers Jahrgang 45 (1966/1990) und die filmische Moderne",
+   "file": "001.html",
+   "words": 4744
+  }
+ ],
+ "wordCount": 4744,
+ "fingerprint": "sozialistischer-realismus-und-narrative-suspension-jurgen-bottchers-jahrgang-45-1966-1990-und-die-filmische-moderne|verena-richter",
+ "contentHash": "a1f95f6226f119dd9fb1c5b56a83eb896b0bef54",
+ "qa": {
+  "sourceWords": 4744,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

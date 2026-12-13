@@ -1,0 +1,40 @@
+{
+ "title": "Les fonctions sociales du cinéma selon Emmanuel Bove",
+ "author": "Christophe Trebuil",
+ "year": 2012,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Conserveries mémorielles. Revue transdisciplinaire — Conserveries mémorielles, # 12 | 2012  Publics de cinéma. Pour une histoire des pratiques sociales",
+ "source": "https://journals.openedition.org/cm/1200",
+ "doi": "",
+ "license": "CC BY-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Durant l’entre-deux-guerres, Emmanuel Bove écrit des romans dans lesquels le cinéma est présent sous de multiples formes. De la salle de cinéma de quartier aux portraits d’acteurs épinglés aux murs, l’univers cinématographique s’inscrit dans des lieux et des communautés : comme le café ou la rue, la salle de cinéma est associée à des activités périodiques ; les différentes représentations des interprètes envahissent autant l’espace urbain que l’intimité de chacun. Loin d’être un artefact plaqué sur la fiction, le cinéma est, pour Bove, inséparable de la vie telle qu’il la conçoit dans ses romans.",
+ "keywords": "cinéma; littérature; histoire sociale; literature; social history; France; Entre-deux-guerres",
+ "id": "trebuil-2012-les-fonctions-sociales-du-cinema-selon-emmanuel",
+ "cover": "covers/trebuil-2012-les-fonctions-sociales-du-cinema-selon-emmanuel.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Les fonctions sociales du cinéma selon Emmanuel Bove",
+   "file": "001.html",
+   "words": 8995
+  }
+ ],
+ "wordCount": 8995,
+ "fingerprint": "les-fonctions-sociales-du-cinema-selon-emmanuel-bove|christophe-trebuil",
+ "contentHash": "482d71ec39c44d1ed4ade5c83accfab4f0ea1fcd",
+ "qa": {
+  "sourceWords": 8995,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

@@ -1,0 +1,40 @@
+{
+ "title": "1978-1985 : L’échec d’un projet collectif d’« Histoire du cinéma »",
+ "author": "Román Gubern",
+ "year": 2016,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 80 | 2016  Varia",
+ "source": "https://journals.openedition.org/1895/5247",
+ "doi": "https://doi.org/10.4000/1895.5247",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Entre 1978 et 1985 à l'initiative de la Cinémathèque de Sofia en Bulgarie et sous la direction de Guido Aristarco, le projet d'une histoire internationale du cinéma collective en 20 volumes et en 3 langues voit le jour avec l'appui de l'Unesco. Les rencontres préparatoires se multiplient et des équipes nationales se constituent, des principes méthodologiques sont discutés. Pourtant après quelques années le projet se délite à la fois parce qu'aucune équipe nationale n'a avancé significativement et que la maison d'édition bulgare hésite à s'engager dans une entreprise d'une telle envergure. Avec le retrait de l'aide de l'Unesco, le projet est abandonné. Roman Gubern qui faisait partie du comité de direction de ce projet en évoque les étapes, en pointe les faiblesses et porte à la connaissance des lecteurs des pièces d'archives.",
+ "keywords": "",
+ "id": "gubern-2016-1978-1985-lechec-dun-projet-collectif-d-histoire",
+ "cover": "covers/gubern-2016-1978-1985-lechec-dun-projet-collectif-d-histoire.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "1978-1985 : L’échec d’un projet collectif d’« Histoire du cinéma »",
+   "file": "001.html",
+   "words": 4639
+  }
+ ],
+ "wordCount": 4639,
+ "fingerprint": "1978-1985-lechec-dun-projet-collectif-d-histoire-du-cinema|roman-gubern",
+ "contentHash": "93783757b7c639d0efb8caf94ef4205eb2d866ac",
+ "qa": {
+  "sourceWords": 4639,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

@@ -1,0 +1,40 @@
+{
+ "title": "Le commerce international des films en Grèce (1939-1954). Relations marchandes et modes de fréquentation",
+ "author": "Eirini Sifaki",
+ "year": 2005,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Questions de communication — Questions de communication, 8 | 2005  Mondes arabophones et médias",
+ "source": "https://journals.openedition.org/questionsdecommunication/5700",
+ "doi": "https://doi.org/10.4000/questionsdecommunication.5700",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Le cinéma et son commerce international constituent un domaine de recherche particulièrement propice pour étudier l’internationalisation de la communication, dans la mesure où il s’agit d’un médium dont le contenu est intégralement exploité à l’échelle mondiale. Ainsi mènerons-nous une micro-étude dans un espace géopolitique précis : la Grèce. L’objectif est d’examiner le paysage cinématographique grec des années 1940-55 en mettant l’accent sur le système de distribution par rapport au régime politique, et sur la consommation cinématographique. Nous centrerons notre attention sur la nationalité et la provenance des films diffusés en salles, et, plus précisément, ceux qui ont remporté le plus grand succès auprès du public. En outre, nous examinerons en quoi les modèles de fréquentation au sein de la population se modifient dans le temps.",
+ "keywords": "public; cinéma; Grèce; box-office; pratiques cinématographiques; commerce international; audience; Greece; cinema practices; international trade",
+ "id": "sifaki-2005-le-commerce-international-des-films-en-grece-193",
+ "cover": "covers/sifaki-2005-le-commerce-international-des-films-en-grece-193.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Le commerce international des films en Grèce (1939-1954). Relations marchandes et modes de fréquentation",
+   "file": "001.html",
+   "words": 7755
+  }
+ ],
+ "wordCount": 7755,
+ "fingerprint": "le-commerce-international-des-films-en-grece-1939-1954-relations-marchandes-et-modes-de-frequentation|eirini-sifaki",
+ "contentHash": "9d06ef7543fbaa993cec8d39e20858d8ab79e5b9",
+ "qa": {
+  "sourceWords": 7755,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

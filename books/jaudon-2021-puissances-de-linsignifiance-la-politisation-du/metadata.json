@@ -1,0 +1,40 @@
+{
+ "title": "Puissances de l’insignifiance. La politisation du quotidien au cinéma",
+ "author": "Raphaël Jaudon",
+ "year": 2021,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Mise au point. Cahiers de l’association française des enseignants et chercheurs en cinéma et audiovisuel — Mise au point, 14 | 2021  Images au quotidien, images du quotidien",
+ "source": "https://journals.openedition.org/map/5208",
+ "doi": "https://doi.org/10.4000/map.5208",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Cet article aimerait examiner trois grandes manières de penser politiquement le quotidien au cinéma : la poétique de l’instant prégnant, le renversement de la logique de l’événementialité et la recherche d’une puissance propre de l’insignifiance. Chacune de ces propositions sera d’abord discutée sur le plan théorique, puis illustrée et prolongée par des analyses de séquences. L’enjeu est de montrer comment un régime d’expérience habituellement considéré comme insignifiant peut devenir le lieu d’une contestation politique, qui prend forme par les moyens du cinéma.",
+ "keywords": "cinéma politique; quotidien; insignifiance; Roland Barthes; Jacques Rancière; political cinema; everyday life; insignificance; Jacques Rancières",
+ "id": "jaudon-2021-puissances-de-linsignifiance-la-politisation-du",
+ "cover": "covers/jaudon-2021-puissances-de-linsignifiance-la-politisation-du.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Puissances de l’insignifiance. La politisation du quotidien au cinéma",
+   "file": "001.html",
+   "words": 7577
+  }
+ ],
+ "wordCount": 7577,
+ "fingerprint": "puissances-de-linsignifiance-la-politisation-du-quotidien-au-cinema|raphael-jaudon",
+ "contentHash": "94240755391a7438169f3e216b6283cf5ad5affc",
+ "qa": {
+  "sourceWords": 7577,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

@@ -1,0 +1,40 @@
+{
+ "title": "L’édification du gratte-ciel, motif du cinéma d’avant-garde américain",
+ "author": "Barbara Turquier",
+ "year": 2010,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Transatlantica. Revue d’études américaines. American Studies Journal — Transatlantica, 2 | 2011  The Businessman as Artist / New American Voices",
+ "source": "https://journals.openedition.org/transatlantica/5058",
+ "doi": "https://doi.org/10.4000/transatlantica.5058",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Le gratte-ciel et le cinéma se sont développés en même temps, deux fruits de la modernité urbaine. De cette proximité naît peut être le fait que le cinéma américain, d’avant-garde en particulier, s’est amplement emparé de ce bâtiment. A travers une étude esthétique de films américains des années 1900 et 1920, puis des années 1950 et 1960, mis au regard des autres arts modernistes américains, on voit comment sont mises en scène ou critiquées les connotations qui sont attachées au gratte-ciel dès sa conception — emblème de la puissance financière privée, ou récit héroïque d’une élévation, toujours hanté par une possible destruction. Les images du gratte-ciel dans ces films traduisent aussi la naissance d’un paysage urbain typiquement américain.",
+ "keywords": "Gratte-ciel; cinéma expérimental; avant-garde; architecture; ville; Warhol; modernisme.; Trans’Arts",
+ "id": "turquier-2010-ledification-du-gratte-ciel-motif-du-cinema-da",
+ "cover": "covers/turquier-2010-ledification-du-gratte-ciel-motif-du-cinema-da.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "L’édification du gratte-ciel, motif du cinéma d’avant-garde américain",
+   "file": "001.html",
+   "words": 7666
+  }
+ ],
+ "wordCount": 7666,
+ "fingerprint": "ledification-du-gratte-ciel-motif-du-cinema-davant-garde-americain|barbara-turquier",
+ "contentHash": "06647c3e08e8f2ba8bd731450a98ec59cffc3651",
+ "qa": {
+  "sourceWords": 7666,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

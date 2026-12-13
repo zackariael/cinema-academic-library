@@ -1,0 +1,135 @@
+{
+ "title": "Sociologie des changements de pratiques en agriculture",
+ "author": "Claude Compagnone",
+ "year": 2019,
+ "lang": "fr",
+ "type": "book",
+ "publisher": "Éditions Quæ",
+ "source": "https://books.openedition.org/quae/29860",
+ "doi": "https://doi.org/10.35690/978-2-7592-3075-4",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "access": "accès ouvert",
+ "subjects": [
+  "Sociologie"
+ ],
+ "keywords": "agriculteur ; agriculture ; développement rural ; élevage ; environnement ; production végétale ; sociologie; Sociologie ; Économie ; Époque contemporaine ; France",
+ "relevance": 36,
+ "summary": "Cet ouvrage rend compte de la façon dont les dynamiques de changements de pratiques des agriculteurs sont liées à la structure des réseaux de dialogues professionnels dans lesquels ils sont insérés. Développant une analyse des réseaux sociaux, il montre comment, du fait de certaines caractéristiques de ces réseaux, les agriculteurs se trouvent socialement plus ou moins bien armés pour mettre en œuvre de nouvelles pratiques plus respectueuses de l’environnement. Dans son argumentation, l’ouvrage s’appuie sur la présentation de quatre études de cas. Ces études ont été choisies car : 1) elles permettent d’appréhender les réseaux de dialogues des agriculteurs à des échelles spatiales différentes (la commune, le bassin versant, un canton ou un espace non prédéfini) ; 2) elles s’intéressent à des types de production variés (vigne, culture de banane, céréaliculture ou élevage) ; 3) elles se centrent sur l’étude de réseaux complets ou personnels. En prenant appui sur ces études de cas, la littérature sur la question de la diffusion des innovations et des changements de pratiques en agriculture est discutée ; les dispositifs d’enquête mis en œuvre et les analyses des réseaux effectuées sont présentés ; les grands enseignements, théoriques, méthodologiques et pratiques, tirés de ces travaux sont exposés.",
+ "isbn": "978-2-7592-3144-7",
+ "id": "compagnone-2019-sociologie-des-changements-de-pratiques-en-a",
+ "cover": "covers/compagnone-2019-sociologie-des-changements-de-pratiques-en-a.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Introduction",
+   "file": "001.html",
+   "words": 4698
+  },
+  {
+   "n": 2,
+   "title": "Introduction à la partie I",
+   "file": "002.html",
+   "words": 116
+  },
+  {
+   "n": 3,
+   "title": "Introduction à la partie I",
+   "file": "003.html",
+   "words": 116
+  },
+  {
+   "n": 4,
+   "title": "Chapitre 1 - Orientation théorique, critères d’analyse et choix méthodologiques",
+   "file": "004.html",
+   "words": 1859
+  },
+  {
+   "n": 5,
+   "title": "Chapitre 2 - Les réseaux communaux viticoles en Bourgogne (1/3)",
+   "file": "005.html",
+   "words": 8847
+  },
+  {
+   "n": 6,
+   "title": "Chapitre 2 - Les réseaux communaux viticoles en Bourgogne (2/3)",
+   "file": "006.html",
+   "words": 8999
+  },
+  {
+   "n": 7,
+   "title": "Chapitre 2 - Les réseaux communaux viticoles en Bourgogne (3/3)",
+   "file": "007.html",
+   "words": 3076
+  },
+  {
+   "n": 8,
+   "title": "Chapitre 3 - Un réseau sur un bassin versant en Guadeloupe",
+   "file": "008.html",
+   "words": 5662
+  },
+  {
+   "n": 9,
+   "title": "Chapitre 4 - Conclusion sur l’étude des dynamiques de changements à partir des réseaux complets",
+   "file": "009.html",
+   "words": 540
+  },
+  {
+   "n": 10,
+   "title": "Introduction à la partie II",
+   "file": "010.html",
+   "words": 423
+  },
+  {
+   "n": 11,
+   "title": "Introduction à la partie II",
+   "file": "011.html",
+   "words": 423
+  },
+  {
+   "n": 12,
+   "title": "Chapitre 5 - Des réseaux construits à partir d’innovateurs (1/2)",
+   "file": "012.html",
+   "words": 9000
+  },
+  {
+   "n": 13,
+   "title": "Chapitre 5 - Des réseaux construits à partir d’innovateurs (2/2)",
+   "file": "013.html",
+   "words": 2588
+  },
+  {
+   "n": 14,
+   "title": "Chapitre 6 - Les réseaux personnels d’éleveurs charolais à l’échelle d’un canton",
+   "file": "014.html",
+   "words": 3911
+  },
+  {
+   "n": 15,
+   "title": "Conclusion",
+   "file": "015.html",
+   "words": 7629
+  },
+  {
+   "n": 16,
+   "title": "Références bibliographiques",
+   "file": "016.html",
+   "words": 8881
+  }
+ ],
+ "wordCount": 66768,
+ "fingerprint": "sociologie-des-changements-de-pratiques-en-agriculture|claude-compagnone",
+ "contentHash": "17baa275236e667a33a60ad26c36a416109caa4d",
+ "qa": {
+  "sourceWords": 66768,
+  "keptRatio": 1.0,
+  "log": [
+   "Cover download failed (HTTP Error 404: Not Found); using extracted cover.",
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted",
+ "excluded": true,
+ "excludedReason": "off-topic for the thesis"
+}

@@ -1,0 +1,40 @@
+{
+ "title": "Corruption and dreams of racing against time: Stanley Kubrick’s heist film The Killing (1956)",
+ "author": "Raphaëlle Costa de Beauregard",
+ "year": 2024,
+ "lang": "en",
+ "type": "article",
+ "publisher": "Film journal — Film journal, 10 | 2024  Corruption and Cinema",
+ "source": "https://journals.openedition.org/filmj/1022",
+ "doi": "https://doi.org/10.4000/130u9",
+ "license": "CC BY-NC 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "This paper is a study of corruption in Stanley Kubrick’s heist film noir The Killing (1956). It discusses the main theme of the plot: the perversion of legal gambling by a gangster in order to steal the money from the race-track at the right moment, and run. Other members of his team are tempted by their own secret plot, which causes many deaths among them. An ironical twist in the gangster’s last attempt at escape shows his major error has been to believe he could corrupt the laws of universal Time.",
+ "keywords": "film noir; Stanley Kubrick; gambling; race-track; Time",
+ "id": "beauregard-2024-corruption-and-dreams-of-racing-against-time",
+ "cover": "covers/beauregard-2024-corruption-and-dreams-of-racing-against-time.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Corruption and dreams of racing against time: Stanley Kubrick’s heist film The Killing (1956)",
+   "file": "001.html",
+   "words": 7838
+  }
+ ],
+ "wordCount": 7838,
+ "fingerprint": "corruption-and-dreams-of-racing-against-time-stanley-kubricks-heist-film-the-killing-1956|raphaelle-costa-de-beauregard",
+ "contentHash": "0ba85d26cbf80950c09540dc6230cf51c8e52bff",
+ "qa": {
+  "sourceWords": 7838,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

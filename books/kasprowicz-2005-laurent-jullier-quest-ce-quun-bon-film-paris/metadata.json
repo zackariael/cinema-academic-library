@@ -1,0 +1,40 @@
+{
+ "title": "Laurent Jullier, Qu’est-ce qu’un bon film ?. Paris Éd. La Dispute, 2002, 151 p.",
+ "author": "Laurent Kasprowicz",
+ "year": 2005,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Questions de communication — Questions de communication, 8 | 2005  Mondes arabophones et médias",
+ "source": "https://journals.openedition.org/questionsdecommunication/5714",
+ "doi": "https://doi.org/10.4000/questionsdecommunication.5714",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Dans cet essai, Laurent Jullier met à jour les critères les plus récurrents mobilisés par les critiques aussi bien que par les profanes lorsqu’il s’agit d’évaluer la qualité des films. Fort justement, l’auteur met en garde contre les biais affectifs ou sociaux qui compliquent la réponse à une question aussi simple : « Qu’est-ce qu’un bon film ? ». Enjeux que résume l’heureuse formule de Pierre Bourdieu (La distinction, Paris, Éd. de Minuit, 1977) : « Classer classe ». Selon Laurent Jullier, d...",
+ "keywords": "",
+ "id": "kasprowicz-2005-laurent-jullier-quest-ce-quun-bon-film-paris",
+ "cover": "covers/kasprowicz-2005-laurent-jullier-quest-ce-quun-bon-film-paris.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Laurent Jullier, Qu’est-ce qu’un bon film ?. Paris Éd. La Dispute, 2002, 151 p.",
+   "file": "001.html",
+   "words": 3184
+  }
+ ],
+ "wordCount": 3184,
+ "fingerprint": "laurent-jullier-quest-ce-quun-bon-film-paris-ed-la-dispute-2002-151-p|laurent-kasprowicz",
+ "contentHash": "46f4580420c1eb496ec4867d4c6e4936a0cb7aab",
+ "qa": {
+  "sourceWords": 3184,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

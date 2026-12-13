@@ -1,0 +1,40 @@
+{
+ "title": "Nathalie Heinich, La Sociologie à l’épreuve de l’art. Entretiens avec Julien Ténédos. Bruxelles, Éd. Les Impressions nouvelles, coll. Réflexions faites, 2015, 222 pages",
+ "author": "Christian Gerini",
+ "year": 2016,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Questions de communication — Questions de communication, 29 | 2016  L'antibiorésistance, un problème en quête de publics",
+ "source": "https://journals.openedition.org/questionsdecommunication/10565",
+ "doi": "https://doi.org/10.4000/questionsdecommunication.10565",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Sociologie"
+ ],
+ "relevance": 30,
+ "summary": "L’ouvrage de Nathalie Heinich est une compilation actualisée de deux courts livres parus en 2006 et 2007 dans une petite maison d’édition aujourd’hui disparue et dont le créateur, Julien Tédénos, s’est prêté au jeu de cette actualisation. En fait, le rôle de ce dernier est assez secondaire dans l’ouvrage, ses questions semblant n’être là que pour introduire les moments du récit d’une vie comme d’une œuvre et les développements théoriques de la sociologue de l’art reconnue et en même temps aty...",
+ "keywords": "",
+ "id": "gerini-2016-nathalie-heinich-la-sociologie-a-lepreuve-de-lar",
+ "cover": "covers/gerini-2016-nathalie-heinich-la-sociologie-a-lepreuve-de-lar.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Nathalie Heinich, La Sociologie à l’épreuve de l’art. Entretiens avec Julien Ténédos. Bruxelles, Éd. Les Impressions nouvelles, coll. Réflexions faites, 2015, 222 pages",
+   "file": "001.html",
+   "words": 1760
+  }
+ ],
+ "wordCount": 1760,
+ "fingerprint": "nathalie-heinich-la-sociologie-a-lepreuve-de-lart-entretiens-avec-julien-tenedos-bruxelles-ed-les-impressions-nouvelles-coll-reflexions-faites-2015-222-pages|christian-gerini",
+ "contentHash": "c0cb4b7a9b816e233415edb6eaa791e786b729e9",
+ "qa": {
+  "sourceWords": 1760,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

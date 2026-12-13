@@ -1,0 +1,46 @@
+{
+ "title": "Retour sur les films de gangsters hollywoodiens des années 1930 : codage et décodage de masculinités marginalisées",
+ "author": "Jules Sandeau",
+ "year": 2015,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Genre en séries. Cinéma, télévision, médias — Genre en séries, 1 | 2015  Les séries euro-méditérranéennes à l'épreuve du genre",
+ "source": "https://journals.openedition.org/ges/1478",
+ "doi": "https://doi.org/10.4000/ges.1478",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Cet article porte un regard nouveau sur les trois plus gros succès du film de gangsters hollywoodien du début des années 1930 : Little Caesar (M. LeRoy, 1931), The Public Enemy (W. Wellman, 1931) et Scarface (H. Hawks, 1932). Nous reviendrons sur la vision ambivalente qu’ils proposent de la masculinité dans le contexte de la Grande Dépression, avant d’examiner à nouveaux frais les réceptions dont ils ont fait l’objet aux États-Unis au moment de leur sortie en articulant logiques de genre, de classe et d’ethnicité.",
+ "keywords": "réception; masculinité; films de gangster; Hollywood; années 1930; masculinity; gangster films; 1930s",
+ "id": "sandeau-2015-retour-sur-les-films-de-gangsters-hollywoodiens",
+ "cover": "covers/sandeau-2015-retour-sur-les-films-de-gangsters-hollywoodiens.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Retour sur les films de gangsters hollywoodiens des années 1930 : codage et décodage de masculinités marginalisées (1/2)",
+   "file": "001.html",
+   "words": 8977
+  },
+  {
+   "n": 2,
+   "title": "Retour sur les films de gangsters hollywoodiens des années 1930 : codage et décodage de masculinités marginalisées (2/2)",
+   "file": "002.html",
+   "words": 727
+  }
+ ],
+ "wordCount": 9704,
+ "fingerprint": "retour-sur-les-films-de-gangsters-hollywoodiens-des-annees-1930-codage-et-decodage-de-masculinites-marginalisees|jules-sandeau",
+ "contentHash": "517ec7c76132bc4dc7bbc94e9575a1073e34f4b2",
+ "qa": {
+  "sourceWords": 9704,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

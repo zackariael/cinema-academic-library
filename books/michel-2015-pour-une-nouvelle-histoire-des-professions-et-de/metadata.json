@@ -1,0 +1,40 @@
+{
+ "title": "Pour une nouvelle histoire des professions et des techniques du cinéma. Histoire des métiers du cinéma en France avant 1945 | Les producteurs : enjeux créatifs, enjeux financiers | L’auteur de cinéma. Histoire, généalogie, archéologie",
+ "author": "Alain P. Michel",
+ "year": 2015,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Artefact. Techniques, histoire et sciences humaines — Artefact, HS 01 | 2015  Histoire des mobilités électriques (XIXe-XXIe siècles)",
+ "source": "https://journals.openedition.org/artefact/7300",
+ "doi": "https://doi.org/10.4000/artefact.7300",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Aujourd’hui, une partie significative du public reste à la fin du film pour regarder le générique alors qu’il ne se passe souvent rien d’autre qu’une présentation de plus en plus longue de noms de personnes et d’institutions. On est passé du « carton » au « déroulant ». Les films des premiers temps se contentaient d’un titre et éventuellement du sigle de la maison de production. Le film Les Temps modernes de Charlie Chaplin (1936) s’ouvrait sur cinquante secondes de credits (générique en ...",
+ "keywords": "",
+ "id": "michel-2015-pour-une-nouvelle-histoire-des-professions-et-de",
+ "cover": "covers/michel-2015-pour-une-nouvelle-histoire-des-professions-et-de.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Pour une nouvelle histoire des professions et des techniques du cinéma. Histoire des métiers du cinéma en France avant 1945 | Les producteurs : enjeux créatifs, enjeux financiers | L’auteur de cinéma.",
+   "file": "001.html",
+   "words": 1310
+  }
+ ],
+ "wordCount": 1310,
+ "fingerprint": "pour-une-nouvelle-histoire-des-professions-et-des-techniques-du-cinema-histoire-des-metiers-du-cinema-en-france-avant-1945-les-producteurs-enjeux-creatifs-enjeux-financiers-lauteur-de-cinema-histoire|alain-p-michel",
+ "contentHash": "9e7145f61593450fa4fbb861fb729a19aaa860ca",
+ "qa": {
+  "sourceWords": 1310,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

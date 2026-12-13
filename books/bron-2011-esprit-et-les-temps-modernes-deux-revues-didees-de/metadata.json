@@ -1,0 +1,40 @@
+{
+ "title": "Esprit et Les Temps modernes : deux revues d’idées devant le cinéma, 1950-1962 : des postures dogmatiques aux fractures poétiques",
+ "author": "Jean-Albert Bron",
+ "year": 2011,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Mise au point. Cahiers de l’association française des enseignants et chercheurs en cinéma et audiovisuel — Mise au point, 3 | 2011  Sérialité : densités et singularités",
+ "source": "https://journals.openedition.org/map/917",
+ "doi": "https://doi.org/10.4000/map.917",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Entre 1950 et 1962, les revues Esprit et Les temps modernes consacrent un important espace rédactionnel au cinéma. Cet ensemble de textes définit un espace d’existence sociologique pour le cinéma. On s’attache à montrer comment s’y révèlent les attentes idéologiques, éthiques et esthétiques des intellectuels face aux œuvres filmiques. On relève les difficultés de réception des films qui marquent alors une rupture avec le cinéma que Bazin définissait comme « classique », et viennent malmener les outils théoriques de l’analyse des films.",
+ "keywords": "réception; modernités; sociologie; esthétique; modernity; sociology; aesthetics",
+ "id": "bron-2011-esprit-et-les-temps-modernes-deux-revues-didees-de",
+ "cover": "covers/bron-2011-esprit-et-les-temps-modernes-deux-revues-didees-de.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Esprit et Les Temps modernes : deux revues d’idées devant le cinéma, 1950-1962 : des postures dogmatiques aux fractures poétiques",
+   "file": "001.html",
+   "words": 8055
+  }
+ ],
+ "wordCount": 8055,
+ "fingerprint": "esprit-et-les-temps-modernes-deux-revues-didees-devant-le-cinema-1950-1962-des-postures-dogmatiques-aux-fractures-poetiques|jean-albert-bron",
+ "contentHash": "ca5ccd8438102ccb0c3bd357ae19a8155d09a719",
+ "qa": {
+  "sourceWords": 8055,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

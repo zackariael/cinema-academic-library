@@ -1,0 +1,40 @@
+{
+ "title": "Mira FALARDEAU, Histoire du cinéma d’animation au Québec",
+ "author": "Anna Kurtycz; Ruud van der Helm",
+ "year": 2007,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Communication. Information médias théories pratiques — Communication, Vol. 25/2 | 2007",
+ "source": "https://journals.openedition.org/communication/377",
+ "doi": "https://doi.org/10.4000/communication.377",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Le cinéma d’animation est passionnant grâce à l’éventail des possibilités créatrices qu’il offre aux artistes venus d’univers différents. C’est pour cela qu’il est facile de partager l’enthousiasme que l’auteure, Mira Falardeau, spécialiste en humour visuel, évoque pour cet art dans son ouvrage. Un enthousiasme auquel s’ajoute chez elle la fierté d’être québécoise, en soulignant des aspects comme la langue et l’origine, même dans un art qui a bien moins de frontières géographiques et linguist...",
+ "keywords": "",
+ "id": "van-der-helm-2007-mira-falardeau-histoire-du-cinema-danimati",
+ "cover": "covers/van-der-helm-2007-mira-falardeau-histoire-du-cinema-danimati.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Mira FALARDEAU, Histoire du cinéma d’animation au Québec",
+   "file": "001.html",
+   "words": 917
+  }
+ ],
+ "wordCount": 917,
+ "fingerprint": "mira-falardeau-histoire-du-cinema-danimation-au-quebec|anna-kurtycz-ruud-van-der-helm",
+ "contentHash": "aa0433d19413298b1717f5b471f097c4ee874a7f",
+ "qa": {
+  "sourceWords": 917,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

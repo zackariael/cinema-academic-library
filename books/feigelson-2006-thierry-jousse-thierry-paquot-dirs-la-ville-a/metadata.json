@@ -1,0 +1,40 @@
+{
+ "title": "Thierry Jousse, Thierry Paquot, dirs, La ville au cinéma. Paris, Éd. Cahiers du cinéma, 2005, 894 p.",
+ "author": "Kristian Feigelson",
+ "year": 2006,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Questions de communication — Questions de communication, 9 | 2006  Rôles et identités dans les interactions conflictuelles",
+ "source": "https://journals.openedition.org/questionsdecommunication/7956",
+ "doi": "https://doi.org/10.4000/questionsdecommunication.7956",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Au-delà d’une typologie des villes à l’écran, ce volumineux ouvrage collectif se donne pour objectif d’interroger l’exploration d’un monde urbain contemporain par le prisme du cinéma. Dès sa naissance, le cinématographe cadre la ville dans une perspective documentariste. En 1920/1930, les essais précurseurs sur les Cités-cinés de Siegfried Kracauer, influencés par la sociologie urbaine de Georg Simmel, avaient questionné les valeurs de la nouvelle modernité urbaine. Ces valeurs sont revisitée...",
+ "keywords": "",
+ "id": "feigelson-2006-thierry-jousse-thierry-paquot-dirs-la-ville-a",
+ "cover": "covers/feigelson-2006-thierry-jousse-thierry-paquot-dirs-la-ville-a.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Thierry Jousse, Thierry Paquot, dirs, La ville au cinéma. Paris, Éd. Cahiers du cinéma, 2005, 894 p.",
+   "file": "001.html",
+   "words": 1241
+  }
+ ],
+ "wordCount": 1241,
+ "fingerprint": "thierry-jousse-thierry-paquot-dirs-la-ville-au-cinema-paris-ed-cahiers-du-cinema-2005-894-p|kristian-feigelson",
+ "contentHash": "2b6bf70053bd979c8d6813fed88bf58b3895c10b",
+ "qa": {
+  "sourceWords": 1241,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

@@ -1,0 +1,40 @@
+{
+ "title": "Stéphan Etcharry et Jérôme Rossi (dirs), Du concert à l’écran. La musique classique au cinéma. Rennes, Presses universitaires de Rennes, coll. PUR-Cinéma, 2019, 462 pages",
+ "author": "Frédérique Brisset",
+ "year": 2021,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Questions de communication — Questions de communication, 39 | 2021  Mise en (in)visibilité des groupes professionnels",
+ "source": "https://journals.openedition.org/questionsdecommunication/26027",
+ "doi": "https://doi.org/10.4000/questionsdecommunication.26027",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Le beau volume soigneusement illustré que proposent les Presses universitaires de Rennes s’attache à une question tout à fait captivante, les emplois cinématographiques de la musique classique, et ce bien au-delà du strict cadre du concert annoncé en titre. On le sait, au cinéma opère « une perception spécifique, l’audio-vision, qui fonctionne essentiellement par projection et contamination réciproques de l’entendu sur le vu » (Michel Chion, L’Audio-vision. Son et image au cinéma, Paris, A. C...",
+ "keywords": "",
+ "id": "brisset-2021-stephan-etcharry-et-jerome-rossi-dirs-du-concer",
+ "cover": "covers/brisset-2021-stephan-etcharry-et-jerome-rossi-dirs-du-concer.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Stéphan Etcharry et Jérôme Rossi (dirs), Du concert à l’écran. La musique classique au cinéma. Rennes, Presses universitaires de Rennes, coll. PUR-Cinéma, 2019, 462 pages",
+   "file": "001.html",
+   "words": 2696
+  }
+ ],
+ "wordCount": 2696,
+ "fingerprint": "stephan-etcharry-et-jerome-rossi-dirs-du-concert-a-lecran-la-musique-classique-au-cinema-rennes-presses-universitaires-de-rennes-coll-pur-cinema-2019-462-pages|frederique-brisset",
+ "contentHash": "a5ca3a80e1137ecdf0ad1cc8660bf04613016e5f",
+ "qa": {
+  "sourceWords": 2696,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

@@ -1,0 +1,46 @@
+{
+ "title": "Le Tour d’honneur. Gestualité rituelle du Tour de France cycliste, des actualités cinématographiques à la télévision",
+ "author": "Adrien Barbé",
+ "year": 2019,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Images Re-vues. Histoire, anthropologie et théorie de l'art — Images Re-vues, 16 | 2019  Gestualité du rituel",
+ "source": "https://journals.openedition.org/imagesrevues/7235",
+ "doi": "https://doi.org/10.4000/imagesrevues.7235",
+ "license": "CC BY-NC 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Le Tour de France, épreuve cycliste la plus prestigieuse au monde, franchit très tôt les frontières de la compétition sportive pour s’affirmer comme un pan des mythologies de son époque, tel que l’a décrit Roland Barthes. Dans la mémoire collective, on ne retient pas tant des gestes exceptionnels, qu’un univers visuel familier qui se fonde sur la répétition d’une gestuelle consacrée. Un certain nombre d’images viennent à l’esprit : le glorieux champion endosse le maillot jaune sur le podium ; le coureur précautionneux glisse sous son maillot un journal tendu par un spectateur au sommet d’un col, pour se protéger du froid ; le public suppliant tend la main pour attraper au vol l’un des échantillons publicitaires de la caravane du Tour. Pour reprendre l’expression du sociologue Pierre Sansot, le Tour de France est « une forme de liturgie nationale », qui s’incarne dans des gestes cérémoniels et techniques mais aussi par les gestes du public. Dans les premières décennies d’après-guerre, les médias audiovisuels viennent fixer sur l’écran les images de cette gestualité. Si le rôle de la télévision, alors à ces débuts, semble évident dans ce processus, il nous faut aussi prendre en compte l’importance des actualités filmées dans la construction du récit du Tour de France : cette source d’information, incontournable jusqu’à la fin des années 1950, est depuis trop souvent oubliée. Il s’agira ici, par un travail mêlant histoire des médias et anthropologie du geste, d’étudier comment l’image animée à la fois témoigne et participe de l’élaboration de séquences gestuelles ritualisées.",
+ "keywords": "histoire; anthropologie; Tour de France; actualités cinématographiques; télévision; sport; History; Cultural Anthropology; Newsreel",
+ "id": "barbe-2019-le-tour-dhonneur-gestualite-rituelle-du-tour-de-f",
+ "cover": "covers/barbe-2019-le-tour-dhonneur-gestualite-rituelle-du-tour-de-f.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Le Tour d’honneur. Gestualité rituelle du Tour de France cycliste, des actualités cinématographiques à la télévision (1/2)",
+   "file": "001.html",
+   "words": 8980
+  },
+  {
+   "n": 2,
+   "title": "Le Tour d’honneur. Gestualité rituelle du Tour de France cycliste, des actualités cinématographiques à la télévision (2/2)",
+   "file": "002.html",
+   "words": 42
+  }
+ ],
+ "wordCount": 9022,
+ "fingerprint": "le-tour-dhonneur-gestualite-rituelle-du-tour-de-france-cycliste-des-actualites-cinematographiques-a-la-television|adrien-barbe",
+ "contentHash": "0a3c7f65f385cf156287cbe6f1bf48abceeec20a",
+ "qa": {
+  "sourceWords": 9022,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

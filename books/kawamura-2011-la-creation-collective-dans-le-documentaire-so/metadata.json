@@ -1,0 +1,40 @@
+{
+ "title": "La création collective dans le documentaire soviétique : photographie, cinéma et « correspondants-ouvriers »",
+ "author": "Aya Kawamura",
+ "year": 2011,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 63 | 2011  Varia",
+ "source": "https://journals.openedition.org/1895/4323",
+ "doi": "https://doi.org/10.4000/1895.4323",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "On a parlé d’un « moment documentaire » soviétique dans les années 1920, où les artistes rassemblent et organisent des « faits » – matériaux tirés de la vie réelle – collectés au niveau des masses, et essayent de représenter comment la société soviétique peut être édifiée à travers des textes et des médias visuels. Cette création collective – assemblage de documents provenant de plusieurs auteurs et leur organisation – s’est développée en photographie, dans la littérature de non-fiction ainsi que dans le cinéma documentaire jusqu’au début des années 1930. Cet article se propose d’analyser plusieurs pratiques de création collective destinée à représenter la nouvelle vie et les réalisations soviétiques dans les domaines cités à travers les travaux et les textes de Rodtchenko, Vertov, Trétiakov. L’hypothèse soutenue est que le mouvement des « correspondants-ouvriers et paysans » forme l’arrière-fond de ce mouvement documentaire soviétique, reformulant à nouveaux frais les questions de l’amateur, du professionnalisme et de l’auteur.",
+ "keywords": "",
+ "id": "kawamura-2011-la-creation-collective-dans-le-documentaire-so",
+ "cover": "covers/kawamura-2011-la-creation-collective-dans-le-documentaire-so.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "La création collective dans le documentaire soviétique : photographie, cinéma et « correspondants-ouvriers »",
+   "file": "001.html",
+   "words": 8906
+  }
+ ],
+ "wordCount": 8906,
+ "fingerprint": "la-creation-collective-dans-le-documentaire-sovietique-photographie-cinema-et-correspondants-ouvriers|aya-kawamura",
+ "contentHash": "d7d20e4fb345ed833aa18bb0ae67f6fc8de6bf29",
+ "qa": {
+  "sourceWords": 8906,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

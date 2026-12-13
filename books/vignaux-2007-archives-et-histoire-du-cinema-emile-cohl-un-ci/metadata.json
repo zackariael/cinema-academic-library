@@ -1,0 +1,40 @@
+{
+ "title": "Archives et histoire du cinéma : Émile Cohl, un cinéaste hors cadre ou de l’indépendance élevée au rang des beaux-arts",
+ "author": "Valérie Vignaux",
+ "year": 2007,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 53 | 2007  Emile Cohl",
+ "source": "https://journals.openedition.org/1895/2263",
+ "doi": "https://doi.org/10.4000/1895.2263",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Émile Cohl (1857-1938) « pionnier » du cinéma, proclamé « inventeur » du dessin animé, réalisateur de près de 300 films, ne bénéficie en général que de quelques lignes – le plus souvent élogieuses – dans les premières histoires françaises du cinéma. Les hommages ponctuels, les travaux de Raymond Maillet ou la monographie essentielle rédigée par Donald Crafton n’ont pas radicalement modifié cet état de fait. Les événements prévus pour accompagner le centenaire de Fantasmagorie (1908), comme la...",
+ "keywords": "",
+ "id": "vignaux-2007-archives-et-histoire-du-cinema-emile-cohl-un-ci",
+ "cover": "covers/vignaux-2007-archives-et-histoire-du-cinema-emile-cohl-un-ci.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Archives et histoire du cinéma : Émile Cohl, un cinéaste hors cadre ou de l’indépendance élevée au rang des beaux-arts",
+   "file": "001.html",
+   "words": 2415
+  }
+ ],
+ "wordCount": 2415,
+ "fingerprint": "archives-et-histoire-du-cinema-emile-cohl-un-cineaste-hors-cadre-ou-de-lindependance-elevee-au-rang-des-beaux-arts|valerie-vignaux",
+ "contentHash": "b0840a868be29aafc885baa44a550dcfa1b3539c",
+ "qa": {
+  "sourceWords": 2415,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

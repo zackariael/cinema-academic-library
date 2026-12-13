@@ -1,0 +1,40 @@
+{
+ "title": "Pierre Rodrigo, Les Montages du sens. Philosophie, cinéma et arts plastiques",
+ "author": "Stefan Kristensen",
+ "year": 2018,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 85 | 2018  Varia",
+ "source": "https://journals.openedition.org/1895/6659",
+ "doi": "https://doi.org/10.4000/1895.6659",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Sur les entrelacs entre philosophie et cinéma, un épisode significatif a eu lieu. Pierre Rodrigo, spécialiste éminent d’Aristote, de Marx, de Husserl, de Merleau-Ponty, de Patocka, voix incontournable dans le domaine de l’esthétique phénoménologique, a publié un ouvrage sur le cinéma, les Montages du sens. Ce livre peut être lu comme une monographie sur Eisenstein, comme une réflexion sur l’approche merleau-pontienne du cinéma, comme un essai sur la théorie du montage, comme une critique de l...",
+ "keywords": "",
+ "id": "kristensen-2018-pierre-rodrigo-les-montages-du-sens-philosop",
+ "cover": "covers/kristensen-2018-pierre-rodrigo-les-montages-du-sens-philosop.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Pierre Rodrigo, Les Montages du sens. Philosophie, cinéma et arts plastiques",
+   "file": "001.html",
+   "words": 1959
+  }
+ ],
+ "wordCount": 1959,
+ "fingerprint": "pierre-rodrigo-les-montages-du-sens-philosophie-cinema-et-arts-plastiques|stefan-kristensen",
+ "contentHash": "d03b37f8b263f1d020a9e89e18dcb951c793fa61",
+ "qa": {
+  "sourceWords": 1959,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

@@ -1,0 +1,40 @@
+{
+ "title": "La filmologie et l’émergence des études cinématographiques francophones",
+ "author": "Alain Boillat",
+ "year": 2026,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Études de lettres — Études de lettres, 328 | 2026  Mémoire des savoirs",
+ "source": "https://journals.openedition.org/edl/10413",
+ "doi": "https://doi.org/10.4000/167i1",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Articles de référence: François Albera, «Que faut-il entendre par histoire et esthétique du cinéma?», Études de Lettres, 235 (1993/2), Histoire et esthétique du cinéma: à travers champ, p. 3-16. En ligne: <https://doi.org/10.5169/seals-870496>.André Chaperon, «L’Institut de filmologie, une tentative d’interdisciplinarité», Études de Lettres, 235 (1993/2), Histoire et esthétique du cinéma: à travers champ, p. 125-137. En ligne: <https://doi.org/10.5169/seals-870503>. L’article que nous avons c...",
+ "keywords": "",
+ "id": "boillat-2026-la-filmologie-et-lemergence-des-etudes-cinemato",
+ "cover": "covers/boillat-2026-la-filmologie-et-lemergence-des-etudes-cinemato.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "La filmologie et l’émergence des études cinématographiques francophones",
+   "file": "001.html",
+   "words": 4925
+  }
+ ],
+ "wordCount": 4925,
+ "fingerprint": "la-filmologie-et-lemergence-des-etudes-cinematographiques-francophones|alain-boillat",
+ "contentHash": "4c0645711eee6f672abe416c929b6d7f5bee9e25",
+ "qa": {
+  "sourceWords": 4925,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

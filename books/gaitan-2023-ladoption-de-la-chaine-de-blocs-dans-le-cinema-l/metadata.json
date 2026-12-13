@@ -1,0 +1,37 @@
+{
+ "title": "L’adoption de la chaîne de blocs dans le cinéma . Le chaînon manquant de la chaîne de valeur du cinéma indépendant ?",
+ "author": "Katia Andrea Morales Gaitán",
+ "year": 2023,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Terminal. Technologie de l'information, culture & société — Terminal, 136 | 2023  Blockchains, quels enjeux ?",
+ "source": "https://journals.openedition.org/terminal/9201",
+ "doi": "https://doi.org/10.4000/terminal.9201",
+ "license": "All rights reserved",
+ "licenseUrl": "",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "La technologie chaîne de blocs et ses applications, telles que les contrats intelligents (smart contracts), l’organisation décentralisée autonome (OAD) et les jetons non fongibles (NFTs) font partie des technologies de l’avenir pour le financement du cinéma indépendant. D’un côté, ces innovations favorisent la chaîne de valeur du secteur grâce à la transparence et à la traçabilité des financements octroyés aux films. De l’autre, les cinéastes indépendants rencontrent beaucoup de difficultés à boucler leurs budgets et ces plateformes représentent de nouvelles dépenses, ainsi qu’une courbe d’apprentissage longue et coûteuse.",
+ "keywords": "plateforme; blockchain; chaîne de blocs; cinéma; contrats intelligents; organisation décentralisée autonome; platform; smart contracts; decentralized autonomous organization",
+ "id": "gaitan-2023-ladoption-de-la-chaine-de-blocs-dans-le-cinema-l",
+ "mode": "live",
+ "cover": "covers/gaitan-2023-ladoption-de-la-chaine-de-blocs-dans-le-cinema-l.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "L’adoption de la chaîne de blocs dans le cinéma . Le chaînon manquant de la chaîne de valeur du cinéma indépendant ?",
+   "url": "https://journals.openedition.org/terminal/9201",
+   "words": 7311
+  }
+ ],
+ "wordCount": 7311,
+ "fingerprint": "ladoption-de-la-chaine-de-blocs-dans-le-cinema-le-chainon-manquant-de-la-chaine-de-valeur-du-cinema-independant|katia-andrea-morales-gaitan",
+ "qa": {
+  "verified": "2026-12-13",
+  "chaptersWithText": 1,
+  "log": []
+ }
+}

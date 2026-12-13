@@ -1,0 +1,40 @@
+{
+ "title": "Jean-Pierre Esquenazi, L’Analyse de film avec Deleuze. Paris, CNRS Éd., coll. Cinéma & audiovisuel, 2017, 208 pages",
+ "author": "Frédérique Brisset",
+ "year": 2018,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Questions de communication — Questions de communication, 34 | 2018  Territoires numériques de marques",
+ "source": "https://journals.openedition.org/questionsdecommunication/16282",
+ "doi": "https://doi.org/10.4000/questionsdecommunication.16282",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Théorie / analyse filmique"
+ ],
+ "relevance": 30,
+ "summary": "L’ouvrage de Jean-Pierre Esquenazi présenté ici a pour objectif de mettre à l’épreuve de l’analyse de cas une réflexion philosophique par essence théorique, pour en démontrer la validité. En effet, si Gilles Deleuze a écrit sur le cinéma (Cinéma 1. L’image-mouvement, Paris, Éd. Le Seuil, 1983 et Cinéma 2. L’image-temps, Paris, Éd. Le Seuil, 1985), ses travaux relèvent plus du champ de la philosophie que de celui des études filmiques, comme le rappelle Pierre Montebello dans sa préface (p. 7),...",
+ "keywords": "",
+ "id": "brisset-2018-jean-pierre-esquenazi-lanalyse-de-film-avec-del",
+ "cover": "covers/brisset-2018-jean-pierre-esquenazi-lanalyse-de-film-avec-del.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Jean-Pierre Esquenazi, L’Analyse de film avec Deleuze. Paris, CNRS Éd., coll. Cinéma & audiovisuel, 2017, 208 pages",
+   "file": "001.html",
+   "words": 1400
+  }
+ ],
+ "wordCount": 1400,
+ "fingerprint": "jean-pierre-esquenazi-lanalyse-de-film-avec-deleuze-paris-cnrs-ed-coll-cinema-audiovisuel-2017-208-pages|frederique-brisset",
+ "contentHash": "cfe235da9d9af0e6f7540fdf9e326f3be2cf3678",
+ "qa": {
+  "sourceWords": 1400,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

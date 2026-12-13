@@ -1,0 +1,40 @@
+{
+ "title": "L’Histoire d’Une histoire du cinéma",
+ "author": "Léa Jusseau",
+ "year": 2026,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Critique d’art. Actualité internationale de la littérature critique sur l’art contemporain — Critique d’art, Toutes les notes de lecture en ligne",
+ "source": "https://journals.openedition.org/critiquedart/127996",
+ "doi": "https://doi.org/10.4000/15h8m",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Commençons par la fin de cet ouvrage : le fac-similé d’une exposition organisée par le Centre Pompidou en 1976, confiée à Peter Kubelka. Son titre est éloquent. Une Histoire du cinéma ne fait pas l’histoire de l’industrie cinématographique ; elle ne dit rien d’Hollywood, de ses décors ou de ses acteurs. Son recueil de photogrammes tisse une autre trame, une autre « histoire ». L’exposition fait rimer les images surréalistes de Germaine Dulac avec les jeux de surimpression de Sergueï Eisenstei...",
+ "keywords": "",
+ "id": "jusseau-2026-lhistoire-dune-histoire-du-cinema",
+ "cover": "covers/jusseau-2026-lhistoire-dune-histoire-du-cinema.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "L’Histoire d’Une histoire du cinéma",
+   "file": "001.html",
+   "words": 423
+  }
+ ],
+ "wordCount": 423,
+ "fingerprint": "lhistoire-dune-histoire-du-cinema|lea-jusseau",
+ "contentHash": "ae626980a2069a962377cf4f6a233bb991696b5e",
+ "qa": {
+  "sourceWords": 423,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

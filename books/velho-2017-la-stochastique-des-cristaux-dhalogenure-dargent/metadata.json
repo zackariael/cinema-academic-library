@@ -1,0 +1,40 @@
+{
+ "title": "La stochastique des cristaux d’halogénure d’argent : l’histoire mouvementée des procédés cinématographiques de restitution du mouvement",
+ "author": "André Gaudreault; Solène Secq de Campos Velho",
+ "year": 2017,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 82 | 2017  Varia",
+ "source": "https://journals.openedition.org/1895/5358",
+ "doi": "https://doi.org/10.4000/1895.5358",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "L'avènement du numérique a déclenché un mouvement de retour sur la « matérialité » du cinéma. Cet article s'attache à la question du mouvement restitué ou reconstitué par l'appareil de cinéma en s'intéressant aux mécanismes et aux caractéristiques physiques et chimiques qui le permettent à partir d'une distinction de base concernant le caractère continu ou intermittent du défilement des images (fixes) mises en mouvement : l'obturateur et ses équivalents dans le zootrope, le phénakistiscope et le praxinoscope de Reynaud, le kinétoscope d'Edison – qui tous se fondent sur un défilement continu, puis chez Lumière qui instaure la prééminence du défilement intermittent ; le miroir du Théâtre optique qui se retrouve dans les projecteurs numériques et supplantant le système intermittent réinstaure le défilement continu ; le grain de l'émulsion argentique qui crée du mouvement même dans la fixité de l'action par la seule succession des photogrammes, en raison de leur disposition aléatoire au sein de la couche sensible, suscitant un effet de « fourmillement » inexistant dans l'image numérique (dont les pixels sont ordonnés mathématiquement). Un fourmillement que Roger Leenhardt déplorait (il parlait d'épileptisme) en lui opposant l'image du Théâtre optique. Ainsi les dispositifs de Reynaud comme le projecteur numérique donnent à voir des images animées, alors que le Cinématographe Lumière donnait à voir des images en mouvement, où tout est en mouvement.",
+ "keywords": "",
+ "id": "velho-2017-la-stochastique-des-cristaux-dhalogenure-dargent",
+ "cover": "covers/velho-2017-la-stochastique-des-cristaux-dhalogenure-dargent.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "La stochastique des cristaux d’halogénure d’argent : l’histoire mouvementée des procédés cinématographiques de restitution du mouvement",
+   "file": "001.html",
+   "words": 6975
+  }
+ ],
+ "wordCount": 6975,
+ "fingerprint": "la-stochastique-des-cristaux-dhalogenure-dargent-lhistoire-mouvementee-des-procedes-cinematographiques-de-restitution-du-mouvement|andre-gaudreault-solene-secq-de-campos-velho",
+ "contentHash": "62fef535e179974d5b24ea37f1b6339df154d4ac",
+ "qa": {
+  "sourceWords": 6975,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

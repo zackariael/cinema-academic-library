@@ -1,0 +1,46 @@
+{
+ "title": "Éclairage sur l’année 1896. Éléments chronologiques relatifs à l’introduction du spectacle cinématographique sur les champs de foire français",
+ "author": "Jean-Baptiste Hennion",
+ "year": 2008,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 54 | 2008  Varia",
+ "source": "https://journals.openedition.org/1895/2732",
+ "doi": "https://doi.org/10.4000/1895.2732",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "L’année 1896 est l’année révélatrice du nouveau spectacle cinématographique. Annoncé par les livres d’histoire du cinéma sur les foires françaises fin août ou début septembre 1896, le cinématographe intègre pourtant les métiers forains quelques mois plus tôt. Il y trouve son réel terrain d’envol. De nombreux montreurs forains, indépendants et possesseurs d’appareils analogues à celui des Lumière décident de présenter cette curiosité scientifique dans leurs baraques. Cette étude inventorie les séances précédant celles relevées par Jacques Deslandes et Jacques Richard en 1968 et propose l’établissement d’une nouvelle chronologie concernant l’adoption du jeune cinématographe par la corporation foraine.",
+ "keywords": "",
+ "id": "hennion-2008-eclairage-sur-lannee-1896-elements-chronologiqu",
+ "cover": "covers/hennion-2008-eclairage-sur-lannee-1896-elements-chronologiqu.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Éclairage sur l’année 1896. Éléments chronologiques relatifs à l’introduction du spectacle cinématographique sur les champs de foire français (1/2)",
+   "file": "001.html",
+   "words": 8982
+  },
+  {
+   "n": 2,
+   "title": "Éclairage sur l’année 1896. Éléments chronologiques relatifs à l’introduction du spectacle cinématographique sur les champs de foire français (2/2)",
+   "file": "002.html",
+   "words": 781
+  }
+ ],
+ "wordCount": 9763,
+ "fingerprint": "eclairage-sur-lannee-1896-elements-chronologiques-relatifs-a-lintroduction-du-spectacle-cinematographique-sur-les-champs-de-foire-francais|jean-baptiste-hennion",
+ "contentHash": "1e5efb65b087b5f5e22528f4e8fdbe70d516d286",
+ "qa": {
+  "sourceWords": 9763,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

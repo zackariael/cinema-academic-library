@@ -1,0 +1,145 @@
+{
+ "title": "Le réel comme excès",
+ "author": "Eugénie Zvonkine",
+ "year": 2026,
+ "lang": "fr",
+ "type": "book",
+ "publisher": "Presses universitaires du Septentrion",
+ "source": "https://books.openedition.org/septentrion/197993",
+ "doi": "10.4000/15vs3",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "access": "accès limité",
+ "subjects": [
+  "Cinéma"
+ ],
+ "keywords": "histoire soviétique ; Requiem pour un massacre ; Guerman (Alexeï) ; Tarkovski (Andreï) ; Klimov (Elem) ; réalisme ; réalisme fantastique ; cinéma russe ; cinéma soviétique ; Khroustaliov, ma voiture !; Histoire ; Représentations ; Histoire de l'Art ; XXe siècle ; Mondes russes et soviétiques",
+ "relevance": 24,
+ "summary": "D’Andreï Tarkovski à Ilya Khrzhanovsky, en passant par Guerman, Klimov, Kanevski, Rogojkine et d’autres, cette recherche explore une lignée singulière de cinéastes. Tous partagent le même souci du détail réaliste et la volonté d’atteindre une authenticité extrême dans leurs reconstitutions du passé historique. Le résultat : des films qui ressemblent à de véritables cauchemars éveillés, saturant la perception du spectateur et débordant les sens autant que l’intelligence des personnages. Ces œuvres ne s’inscrivent ni dans la fiction historique traditionnelle, qui vise à rendre l’Histoire plus lisible, ni dans le registre documentaire. L’ouvrage en propose une analyse approfondie : il dévoile leurs méthodes, leur esthétique, leurs influences croisées, ainsi que le terreau littéraire et artistique qui a nourri leur émergence. Ces films donnent à voir, et à ressentir, le rapport à l’Histoire en Russie, hantée par la mémoire traumatique des guerres et des répressions.",
+ "isbn": "978-2-7574-4633-1",
+ "id": "zvonkine-2026-le-reel-comme-exces",
+ "cover": "covers/zvonkine-2026-le-reel-comme-exces.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Remerciements",
+   "file": "001.html",
+   "words": 170
+  },
+  {
+   "n": 2,
+   "title": "Introduction",
+   "file": "002.html",
+   "words": 194
+  },
+  {
+   "n": 3,
+   "title": "Chapitre 1. Andreï Tarkovski, entre cruauté et réalisme émotionnel",
+   "file": "003.html",
+   "words": 177
+  },
+  {
+   "n": 4,
+   "title": "Chapitre 1. Andreï Tarkovski, entre cruauté et réalisme émotionnel",
+   "file": "004.html",
+   "words": 177
+  },
+  {
+   "n": 5,
+   "title": "Chapitre 2. Alexeï Guerman ou quand le réel détrousse la fiction",
+   "file": "005.html",
+   "words": 179
+  },
+  {
+   "n": 6,
+   "title": "Chapitre 3. Un cinéma en dialogue avec son époque",
+   "file": "006.html",
+   "words": 174
+  },
+  {
+   "n": 7,
+   "title": "Chapitre 4. Le réalisme émotionnel de Guerman",
+   "file": "007.html",
+   "words": 183
+  },
+  {
+   "n": 8,
+   "title": "Chapitre 5. Requiem pour un massacre, vers un réel halluciné",
+   "file": "008.html",
+   "words": 196
+  },
+  {
+   "n": 9,
+   "title": "Chapitre 6. En guise de conclusion : une méthode de travail comme produit de son époque",
+   "file": "009.html",
+   "words": 185
+  },
+  {
+   "n": 10,
+   "title": "Chapitre 1. Les excès de la pérestroïka",
+   "file": "010.html",
+   "words": 222
+  },
+  {
+   "n": 11,
+   "title": "Chapitre 1. Les excès de la pérestroïka",
+   "file": "011.html",
+   "words": 222
+  },
+  {
+   "n": 12,
+   "title": "Chapitre 2. Khroustaliov, ma voiture !, la fin du stalinisme comme excès cauchemardesque",
+   "file": "012.html",
+   "words": 179
+  },
+  {
+   "n": 13,
+   "title": "Chapitre 3. Il est difficile d’être un dieu, inventer un monde et s’y plonger",
+   "file": "013.html",
+   "words": 216
+  },
+  {
+   "n": 14,
+   "title": "Chapitre 4. Des compagnons de route plus ou moins proches",
+   "file": "014.html",
+   "words": 186
+  },
+  {
+   "n": 15,
+   "title": "Chapitre 5. Ilya Khrzhanovsky, l’héritier des excès soviétiques",
+   "file": "015.html",
+   "words": 184
+  },
+  {
+   "n": 16,
+   "title": "Chapitre 6. Les grimaces des corps contraints",
+   "file": "016.html",
+   "words": 180
+  },
+  {
+   "n": 17,
+   "title": "Conclusion",
+   "file": "017.html",
+   "words": 166
+  },
+  {
+   "n": 18,
+   "title": "Bibliographie",
+   "file": "018.html",
+   "words": 150
+  }
+ ],
+ "wordCount": 3340,
+ "fingerprint": "le-reel-comme-exces|eugenie-zvonkine",
+ "contentHash": "b66abff9530c802bfe7443d61fb1eb1fa54408e8",
+ "qa": {
+  "sourceWords": 3340,
+  "keptRatio": 1.0,
+  "log": [
+   "Cover download failed (HTTP Error 404: Not Found); using extracted cover.",
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

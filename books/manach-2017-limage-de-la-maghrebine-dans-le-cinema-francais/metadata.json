@@ -1,0 +1,40 @@
+{
+ "title": "L’image de « la Maghrébine » dans le cinéma français (1970-2007)",
+ "author": "Tiphaine Manac’h",
+ "year": 2017,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Genre & Histoire — Genre & Histoire, 20 | 2017  Manières d’apprendre (XVIIIe-XXe siècles) : quand le genre s’en mêle",
+ "source": "https://journals.openedition.org/genrehistoire/2925",
+ "doi": "https://doi.org/10.4000/genrehistoire.2925",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "De 1970 à 2007, cent-trente-quatre longs métrages français représentent un personnage féminin d’origine maghrébine, que celle-ci soit supposée ou précisée. L’exemple de trois de ces films, réalisés et sortis dans des contextes de production et de réception sociopolitiques particuliers, montre que l’image de « la Maghrébine » est de plus en plus prégnante mais demeure déformée par rapport à la réalité.",
+ "keywords": "genre; femmes; histoire; immigration; cinéma; gender; women; history",
+ "id": "manach-2017-limage-de-la-maghrebine-dans-le-cinema-francais",
+ "cover": "covers/manach-2017-limage-de-la-maghrebine-dans-le-cinema-francais.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "L’image de « la Maghrébine » dans le cinéma français (1970-2007)",
+   "file": "001.html",
+   "words": 6744
+  }
+ ],
+ "wordCount": 6744,
+ "fingerprint": "limage-de-la-maghrebine-dans-le-cinema-francais-1970-2007|tiphaine-manach",
+ "contentHash": "e958edc3538b37d82622e8d5304e2e6a71fe73c9",
+ "qa": {
+  "sourceWords": 6744,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

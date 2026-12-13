@@ -1,0 +1,40 @@
+{
+ "title": "Le patrimoine chilien contemporain à la croisée des réseaux transnationaux des années 70. Quelques trajectoires de l’héritage filmique du passé récent",
+ "author": "Marcy Campos Pérez",
+ "year": 2023,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Caravelle. Cahiers du monde hispanique et luso-brésilien — Caravelle, 120 | 2023  L’histoire du temps présent en Amérique latine",
+ "source": "https://journals.openedition.org/caravelle/14054",
+ "doi": "https://doi.org/10.4000/caravelle.14054",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Transnational / migrations"
+ ],
+ "relevance": 30,
+ "summary": "À partir du recueil actuel de matériaux filmiques du passé récent chilien géré par des institutions à caractère patrimonial (telle que la Cineteca nacional), cet article analyse les mutations du discours associé à leur conservation, à l’égard des réseaux et des initiatives à dimension transnationale qui ont assuré leur sauvetage dans les années 70. À partir de certains exemples, nous observerons les différents positionnements politiques mobilisant la protection de ce patrimoine, aujourd’hui traversée par le présentisme et l’inflation du patrimoine.",
+ "keywords": "Patrimoine; Fonds filmiques; Cinémathèque; Perspective transnationale; Passé récent chilien; Film archives; Patrimony; Transnational perspective; Recent Chilean past; Patrimonio; Fondos fílmicos; Cineteca-cinemateca; Perspectiva transnacional; Pasado reciente chileno",
+ "id": "campos-perez-2023-le-patrimoine-chilien-contemporain-a-la-cr",
+ "cover": "covers/campos-perez-2023-le-patrimoine-chilien-contemporain-a-la-cr.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Le patrimoine chilien contemporain à la croisée des réseaux transnationaux des années 70. Quelques trajectoires de l’héritage filmique du passé récent",
+   "file": "001.html",
+   "words": 7052
+  }
+ ],
+ "wordCount": 7052,
+ "fingerprint": "le-patrimoine-chilien-contemporain-a-la-croisee-des-reseaux-transnationaux-des-annees-70-quelques-trajectoires-de-lheritage-filmique-du-passe-recent|marcy-campos-perez",
+ "contentHash": "c2967ec5f9daf0c29cc4a005620e92395492f163",
+ "qa": {
+  "sourceWords": 7052,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

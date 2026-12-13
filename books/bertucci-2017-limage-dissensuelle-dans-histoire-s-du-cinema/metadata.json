@@ -1,0 +1,46 @@
+{
+ "title": "L’image « dissensuelle » dans Histoire(s) du cinéma de Jean-Luc Godard",
+ "author": "Sonja Bertucci",
+ "year": 2017,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Décadrages. Cinéma, à travers champs — Décadrages, 34-36 | 2017  Cinéma de re-montage",
+ "source": "https://journals.openedition.org/decadrages/1130",
+ "doi": "https://doi.org/10.4000/decadrages.1130",
+ "license": "CC BY-NC-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Dans « Montage, mon beau souci », Godard définit sa conception du cinéma en faisant porter l’accent sur le montage. Loin de réduire le montage au simple « raccord » des images garantissant la continuité du récit filmique, Godard l’appréhende comme une opération complexe d’agencement, un « art de la composition », qui renouvelle les possibilités de l’écriture cinématographique. Le principe du montage, explique Godard, « c’est de mettre en rapport les choses […]. Ce que j’appelle montage est si...",
+ "keywords": "",
+ "id": "bertucci-2017-limage-dissensuelle-dans-histoire-s-du-cinema",
+ "cover": "covers/bertucci-2017-limage-dissensuelle-dans-histoire-s-du-cinema.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "L’image « dissensuelle » dans Histoire(s) du cinéma de Jean-Luc Godard (1/2)",
+   "file": "001.html",
+   "words": 8986
+  },
+  {
+   "n": 2,
+   "title": "L’image « dissensuelle » dans Histoire(s) du cinéma de Jean-Luc Godard (2/2)",
+   "file": "002.html",
+   "words": 2616
+  }
+ ],
+ "wordCount": 11602,
+ "fingerprint": "limage-dissensuelle-dans-histoire-s-du-cinema-de-jean-luc-godard|sonja-bertucci",
+ "contentHash": "61dfd0abafcaaf5c06030f158231dddf6d5ea0b1",
+ "qa": {
+  "sourceWords": 11602,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

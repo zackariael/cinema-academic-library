@@ -1,0 +1,37 @@
+{
+ "title": "Présence de la littérature française du Moyen Âge dans le cinéma français",
+ "author": "François Amy de la Bretèque",
+ "year": 1996,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Cahiers de recherches médiévales . Journal of medieval studies — Cahiers de recherches médiévales , 2 | 1996  Regards sur le Moyen Âge",
+ "source": "https://journals.openedition.org/crm/2499",
+ "doi": "https://doi.org/10.4000/crm.2499",
+ "license": "All rights reserved",
+ "licenseUrl": "",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Le Moyen Âge constitue-t-il en France une source d’inspiration nationale ? Plus précisément, la littérature médiévale représente-t-elle chez nous un ensemble intertextuel encore actif dans les créations modernes ? Un examen panoramique de la production cinématographique française au long du premier siècle peut fournir des éléments de réponse à ces questions. Il permettra de réviser certaines idées reçues. On a tendance à penser que le cinéma français s’est assez peu intéressé à cette période ...",
+ "keywords": "",
+ "id": "breteque-1996-presence-de-la-litterature-francaise-du-moyen",
+ "mode": "live",
+ "cover": "covers/breteque-1996-presence-de-la-litterature-francaise-du-moyen.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Présence de la littérature française du Moyen Âge dans le cinéma français",
+   "url": "https://journals.openedition.org/crm/2499",
+   "words": 5917
+  }
+ ],
+ "wordCount": 5917,
+ "fingerprint": "presence-de-la-litterature-francaise-du-moyen-age-dans-le-cinema-francais|francois-amy-de-la-breteque",
+ "qa": {
+  "verified": "2026-12-13",
+  "chaptersWithText": 1,
+  "log": []
+ }
+}

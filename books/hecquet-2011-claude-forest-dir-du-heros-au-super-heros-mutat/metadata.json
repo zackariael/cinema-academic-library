@@ -1,0 +1,40 @@
+{
+ "title": "Claude Forest, dir., « Du héros au super héros. Mutations cinématographiques », Théorème, 13.. Paris, Presses Sorbonne Nouvelle, 2009, 274 p.",
+ "author": "Vincent Hecquet",
+ "year": 2011,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Questions de communication — Questions de communication, 20 | 2011  Évoquer la mort",
+ "source": "https://journals.openedition.org/questionsdecommunication/2228",
+ "doi": "https://doi.org/10.4000/questionsdecommunication.2228",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Cette livraison de la revue Théorème rassemble vingt et une contributions d’universitaires qui explorent diverses figures de l’héroïsme au cinéma. Sont particulièrement analysées les mutations des héros dans les films d’action hollywoodiens depuis les années 50. Le volume présente également une réflexion sur les personnages de super-héros dont la vogue s’est imposée dans les années 2000. Dans les années 50, les héros du cinéma d’action américain présentent une certaine variété de profils. La ...",
+ "keywords": "",
+ "id": "hecquet-2011-claude-forest-dir-du-heros-au-super-heros-mutat",
+ "cover": "covers/hecquet-2011-claude-forest-dir-du-heros-au-super-heros-mutat.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Claude Forest, dir., « Du héros au super héros. Mutations cinématographiques », Théorème, 13.. Paris, Presses Sorbonne Nouvelle, 2009, 274 p.",
+   "file": "001.html",
+   "words": 2342
+  }
+ ],
+ "wordCount": 2342,
+ "fingerprint": "claude-forest-dir-du-heros-au-super-heros-mutations-cinematographiques-theoreme-13-paris-presses-sorbonne-nouvelle-2009-274-p|vincent-hecquet",
+ "contentHash": "8f19a77575a3056111ed93b7b923275c798cfd8a",
+ "qa": {
+  "sourceWords": 2342,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

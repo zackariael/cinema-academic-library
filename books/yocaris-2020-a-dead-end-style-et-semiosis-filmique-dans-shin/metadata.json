@@ -1,0 +1,46 @@
+{
+ "title": "A dead end : style et semiosis filmique dans Shining",
+ "author": "Ilias Yocaris",
+ "year": 2020,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Cahiers de Narratologie. Analyse et théorie narratives — Cahiers de Narratologie, 37 | 2020  Approches transmédiales du récit dans les fictions contemporaines",
+ "source": "https://journals.openedition.org/narratologie/10646",
+ "doi": "https://doi.org/10.4000/narratologie.10646",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Théorie / analyse filmique"
+ ],
+ "relevance": 30,
+ "summary": "Remarques introductives Nous nous proposons d’appliquer au discours filmique une méthode d’analyse mise au point pour décrire les opérations liées à la stylisation de la matière verbale dans les textes littéraires (cf. Yocaris 2009, 2016) et enrichie par certains travaux consacrés spécifiquement à la sémiotique du cinéma (Metz 1971, 2003, Gaudreault & Jost 1990, Martin 1992, Bordwell & Thompson 2000). L’expérience montre que les procédés stylisants reposent très souvent sur des phénomènes de ...",
+ "keywords": "",
+ "id": "yocaris-2020-a-dead-end-style-et-semiosis-filmique-dans-shin",
+ "cover": "covers/yocaris-2020-a-dead-end-style-et-semiosis-filmique-dans-shin.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "A dead end : style et semiosis filmique dans Shining (1/2)",
+   "file": "001.html",
+   "words": 8996
+  },
+  {
+   "n": 2,
+   "title": "A dead end : style et semiosis filmique dans Shining (2/2)",
+   "file": "002.html",
+   "words": 6340
+  }
+ ],
+ "wordCount": 15336,
+ "fingerprint": "a-dead-end-style-et-semiosis-filmique-dans-shining|ilias-yocaris",
+ "contentHash": "f54250c48e4f792cac544c59b614f9ac83244307",
+ "qa": {
+  "sourceWords": 15336,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

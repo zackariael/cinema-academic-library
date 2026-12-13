@@ -1,0 +1,46 @@
+{
+ "title": "Un outil essentiel de la relance de l’industrie cinématographique française. Les assurances de temps de guerre, 1942-1945",
+ "author": "François Garçon",
+ "year": 2002,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 36 | 2002  Varia",
+ "source": "https://journals.openedition.org/1895/163",
+ "doi": "https://doi.org/10.4000/1895.163",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Par contraste avec ses voisins européens, l’État français, traditionnellement, se singularise par un fort interventionnisme dans les domaines culturels. Le cinéma, de ce point de vue, présente un modèle caricatural : l’État s’est immiscé dans tous ses rouages, souvent à la demande de la profession. La période de l’Occupation est une pierre de bornage pour ce qui concerne l’action des pouvoirs publics dans la sphère des assurances cinématographiques. Au lendemain de la débâcle de 1940, la mach...",
+ "keywords": "",
+ "id": "garcon-2002-un-outil-essentiel-de-la-relance-de-lindustrie-c",
+ "cover": "covers/garcon-2002-un-outil-essentiel-de-la-relance-de-lindustrie-c.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Un outil essentiel de la relance de l’industrie cinématographique française. Les assurances de temps de guerre, 1942-1945 (1/2)",
+   "file": "001.html",
+   "words": 8824
+  },
+  {
+   "n": 2,
+   "title": "Un outil essentiel de la relance de l’industrie cinématographique française. Les assurances de temps de guerre, 1942-1945 (2/2)",
+   "file": "002.html",
+   "words": 1259
+  }
+ ],
+ "wordCount": 10083,
+ "fingerprint": "un-outil-essentiel-de-la-relance-de-lindustrie-cinematographique-francaise-les-assurances-de-temps-de-guerre-1942-1945|francois-garcon",
+ "contentHash": "dd2ae78e9497021bfacddc5058b62ecae384d0eb",
+ "qa": {
+  "sourceWords": 10083,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

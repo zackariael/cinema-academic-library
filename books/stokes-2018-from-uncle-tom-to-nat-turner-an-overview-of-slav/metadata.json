@@ -1,0 +1,46 @@
+{
+ "title": "From Uncle Tom to Nat Turner: An Overview of Slavery in American Film, 1903-2016",
+ "author": "Melvyn Stokes",
+ "year": 2018,
+ "lang": "en",
+ "type": "article",
+ "publisher": "Transatlantica. Revue d’études américaines. American Studies Journal — Transatlantica, 1 | 2019  Slavery on Screen / American Women Writers Abroad: 1849-1976",
+ "source": "https://journals.openedition.org/transatlantica/12814",
+ "doi": "https://doi.org/10.4000/transatlantica.12814",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Cet article analyse la représentation de l’esclavage nord-américain au cinéma sur plus d’un siècle. On y montre que la construction cinématographique de l’esclavage a toujours été sujette à controverse. Pendant longtemps, les réalisateurs américains ont minimisé la violence de l’esclavage. Pourtant, des films tels que Naissance d’une nation (1915) et Autant en emporte le vent (1939) contiennent aussi des séquences où cette violence est suggérée. Après la Seconde Guerre mondiale, le cinéma a développé un regard plus critique sur l’esclavage, sans toutefois que le thème ne devienne populaire auprès du public, comme le montre la réception d’Amistad (1997). La situation a évolué depuis : trois films sont sortis coup sur coup dans les années 2010 – Lincoln (2012), Django Unchained (2012) et 12 Years a Slave (2013) – qui présentent le système esclavagiste sous un jour beaucoup plus sombre tout en ayant connu un succès critique et commercial. Cet article évoque les raisons de ce succès – et celles de l’échec de The Birth of a Nation (2016) – en les reliant à des changements de fond dans la société et la culture nord-américaines.",
+ "keywords": "esclavage; représentation; cinéma; questions raciales; public; slavery; race; audience",
+ "id": "stokes-2018-from-uncle-tom-to-nat-turner-an-overview-of-slav",
+ "cover": "covers/stokes-2018-from-uncle-tom-to-nat-turner-an-overview-of-slav.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "From Uncle Tom to Nat Turner: An Overview of Slavery in American Film, 1903-2016 (1/2)",
+   "file": "001.html",
+   "words": 8998
+  },
+  {
+   "n": 2,
+   "title": "From Uncle Tom to Nat Turner: An Overview of Slavery in American Film, 1903-2016 (2/2)",
+   "file": "002.html",
+   "words": 2325
+  }
+ ],
+ "wordCount": 11323,
+ "fingerprint": "from-uncle-tom-to-nat-turner-an-overview-of-slavery-in-american-film-1903-2016|melvyn-stokes",
+ "contentHash": "8d988a69e6f414609da780a5601be3fcec3781ba",
+ "qa": {
+  "sourceWords": 11323,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

@@ -1,0 +1,40 @@
+{
+ "title": "Maciste alpino et la production cinématographique italienne de la Grande Guerre",
+ "author": "Serge Lorenzo Milan",
+ "year": 2018,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Cahiers de la Méditerranée — Cahiers de la Méditerranée, 97/1 | 2018  L'autre front / Il fronte interno. Art, culture et propagande dans les villes italiennes de l'arrière (1915-1918)",
+ "source": "https://journals.openedition.org/cdlm/10300",
+ "doi": "https://doi.org/10.4000/cdlm.10300",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Maciste Alpino (1916) est un film à la fois emblématique et exceptionnel dans la production cinématographique italienne des films de propagande des années de guerre : le plus cher et le plus long d’entre eux, il en reprend les caractéristiques essentielles en termes de patriotisme et d’irredentismo, de conventions dans la représentation des combats et de l’ennemi. Par ailleurs, il propose un protagoniste qui sera appelé à une exceptionnelle fortune populaire filmique et culturelle, et qui présente des caractéristiques en résonance avec une modernité qui va être largement introduite, en Italie, précisément par la Grande Guerre.",
+ "keywords": "propagande; Grande Guerre; Maciste; surhomme; culture populaire; World War I; Italian Home Front; Italian popular culture",
+ "id": "milan-2018-maciste-alpino-et-la-production-cinematographique",
+ "cover": "covers/milan-2018-maciste-alpino-et-la-production-cinematographique.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Maciste alpino et la production cinématographique italienne de la Grande Guerre",
+   "file": "001.html",
+   "words": 7878
+  }
+ ],
+ "wordCount": 7878,
+ "fingerprint": "maciste-alpino-et-la-production-cinematographique-italienne-de-la-grande-guerre|serge-lorenzo-milan",
+ "contentHash": "f219cd23762bc2fcd433538fbe436b9f024b3ae4",
+ "qa": {
+  "sourceWords": 7878,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

@@ -1,0 +1,40 @@
+{
+ "title": "Cinéma(s) d’Égypte et littérature occidentale : un champ à explorer",
+ "author": "Michel Serceau",
+ "year": 2011,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Babel. Littératures plurielles — Babel, 24 | 2011  Littérature et cinéma",
+ "source": "https://journals.openedition.org/babel/179",
+ "doi": "https://doi.org/10.4000/babel.179",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Le cinéma égyptien, très ancien et de très loin le plus important du monde arabe, a produit un nombre important d’adaptations d’œuvres littéraires. Les œuvres de la littérature occidentale ont, qui plus est, précédé celles de la littérature arabe. Reflet de la culture des cinéastes et des scénaristes, mais destinées au public presque exclusivement populaire du cinéma égyptien, et de tous les pays où il s’exportait, ces adaptations ont toutes été des transpositions ; aucune n’a reconstitué le cadre historique des romans. Quelques auteurs, quelques genres (le drame et le mélodrame) et quelques thèmes (la vengeance, la passion amoureuse) ont été privilégiés. On relève entre 2 et 6 adaptations des Misérables, de La Dame aux camélias, d’Anna Karenine, du Comte de Monte-Cristo… Cette focalisation, certainement pas anodine, est une pièce à verser au dossier de la réception de la littérature par le cinéma.",
+ "keywords": "amour; réception; mélodrame; populaire; vengeance; cinéma égyptien; adaptation-cinéma",
+ "id": "serceau-2011-cinema-s-degypte-et-litterature-occidentale-un",
+ "cover": "covers/serceau-2011-cinema-s-degypte-et-litterature-occidentale-un.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Cinéma(s) d’Égypte et littérature occidentale : un champ à explorer",
+   "file": "001.html",
+   "words": 1401
+  }
+ ],
+ "wordCount": 1401,
+ "fingerprint": "cinema-s-degypte-et-litterature-occidentale-un-champ-a-explorer|michel-serceau",
+ "contentHash": "97d0d623c3f027c42bfec6da3b769d5448e8dc2b",
+ "qa": {
+  "sourceWords": 1401,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

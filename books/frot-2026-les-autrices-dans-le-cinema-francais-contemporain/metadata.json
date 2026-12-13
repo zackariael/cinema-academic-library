@@ -1,0 +1,40 @@
+{
+ "title": "Les autrices dans le cinéma français contemporain : démythifier pour mieux s’émanciper",
+ "author": "Ivane Frot",
+ "year": 2026,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Mise au point. Cahiers de l’association française des enseignants et chercheurs en cinéma et audiovisuel — Mise au point, 23 | 2026  Écrits sur l’écran",
+ "source": "https://journals.openedition.org/map/9685",
+ "doi": "https://doi.org/10.4000/176v3",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Le cinéma français pris dans les tourmentes de MeToo laisse entendre depuis quelques années les échos des mouvements féministes quant à la place de la femme créatrice. Cet article se met à l’écoute de films contemporains qui dialoguent autour de la figure de l’écrivaine, instaurant un discours en creux dont les points saillants font apparaître la nécessité de se départir des sentiments d’illégitimité, de se détacher des modèles masculins qui ont précédé, et de déconstruire les mythes qui ont fondé une vision genrée de l’art et souvent participé à la légitimation des violences exercées sur les corps des femmes. Il s’agit de démythifier pour mieux s’émanciper vers une écriture dont les nouvelles modalités restent à inventer.",
+ "keywords": "cinéma français; mythe; autrice; post-MeToo; démythifier; émanciper; féminisme; gender studies; French cinema; women authors; myths; demythologize; emancipate; feminism",
+ "id": "frot-2026-les-autrices-dans-le-cinema-francais-contemporain",
+ "cover": "covers/frot-2026-les-autrices-dans-le-cinema-francais-contemporain.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Les autrices dans le cinéma français contemporain : démythifier pour mieux s’émanciper",
+   "file": "001.html",
+   "words": 5601
+  }
+ ],
+ "wordCount": 5601,
+ "fingerprint": "les-autrices-dans-le-cinema-francais-contemporain-demythifier-pour-mieux-semanciper|ivane-frot",
+ "contentHash": "76b00c2f2e737a4af426f9f0cd9ed4e1d3a70339",
+ "qa": {
+  "sourceWords": 5601,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

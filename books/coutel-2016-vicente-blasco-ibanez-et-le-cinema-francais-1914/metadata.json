@@ -1,0 +1,40 @@
+{
+ "title": "Vicente Blasco Ibáñez et le cinéma français, 1914-1918",
+ "author": "Évelyne Coutel",
+ "year": 2016,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Cahiers de civilisation espagnole contemporaine. De 1808 au temps présent — Cahiers de civilisation espagnole contemporaine, 17 | 2017  automne 2016",
+ "source": "https://journals.openedition.org/ccec/6349",
+ "doi": "https://doi.org/10.4000/ccec.6349",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Les travaux de recherche menés sur Blasco Ibáñez et le cinéma se sont surtout intéressés à l’adaptation cinématographique de ses œuvres mais rarement à la relation particulière qui s’est forgée entre le romancier et le grand écran. C’est là l’apport particulier de cet ouvrage de 243 pages (comportant également seize pages d’illustrations), intitulé Blasco Ibáñez et le cinéma français, 1914-1918, issu du travail de thèse de Cécile Fourrel de Frettes, maître de conférences à l’Université Paris ...",
+ "keywords": "",
+ "id": "coutel-2016-vicente-blasco-ibanez-et-le-cinema-francais-1914",
+ "cover": "covers/coutel-2016-vicente-blasco-ibanez-et-le-cinema-francais-1914.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Vicente Blasco Ibáñez et le cinéma français, 1914-1918",
+   "file": "001.html",
+   "words": 1535
+  }
+ ],
+ "wordCount": 1535,
+ "fingerprint": "vicente-blasco-ibanez-et-le-cinema-francais-1914-1918|evelyne-coutel",
+ "contentHash": "60d56e4948628f1d1be3f8c9bd6342e58c3c7145",
+ "qa": {
+  "sourceWords": 1535,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

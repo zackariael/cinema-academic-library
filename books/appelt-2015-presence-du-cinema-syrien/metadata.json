@@ -1,0 +1,40 @@
+{
+ "title": "Présence du cinéma syrien",
+ "author": "Nicolas Appelt",
+ "year": 2015,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Décadrages. Cinéma, à travers champs — Décadrages, 31 | 2015  Education au cinéma",
+ "source": "https://journals.openedition.org/decadrages/842",
+ "doi": "https://doi.org/10.4000/decadrages.842",
+ "license": "CC BY-NC-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "De façon presque concomitante, le Festival international du film oriental de Genève (FIFOG) et le Festival international du film de Fribourg (FIFF) ont accueilli, à des degrés différents, des films syriens au sein de leur programmation. Ce choix revêtait une importance particulière dans la mesure où, depuis mars 2011, la Syrie s’enfonce toujours plus dans un conflit meurtrier et dévastateur. Préalablement, il est peut-être utile de rappeler qu’avant le début de la révolte, la production ciném...",
+ "keywords": "",
+ "id": "appelt-2015-presence-du-cinema-syrien",
+ "cover": "covers/appelt-2015-presence-du-cinema-syrien.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Présence du cinéma syrien",
+   "file": "001.html",
+   "words": 1628
+  }
+ ],
+ "wordCount": 1628,
+ "fingerprint": "presence-du-cinema-syrien|nicolas-appelt",
+ "contentHash": "9968104f01ac4213f4fd9e5e2677cb224d36dabb",
+ "qa": {
+  "sourceWords": 1628,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

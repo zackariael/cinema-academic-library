@@ -1,0 +1,40 @@
+{
+ "title": "Rétrospective et restauration de l’œuvre cinématographique d’Émile Cohl",
+ "author": "Agnès Bertola; Pierre Courtet-Cohl; Jean-Baptiste Garnero; Isabelle Vanini",
+ "year": 2007,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 53 | 2007  Emile Cohl",
+ "source": "https://journals.openedition.org/1895/2613",
+ "doi": "https://doi.org/10.4000/1895.2613",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Agnès Bertola (Gaumont Pathé Archives), Jean-Baptiste Garnero (Archives françaises du film) et Isabelle Vanini (Forum des images), au cours d’un entretien réalisé par Valérie Vignaux, reviennent sur les principales étapes de la restauration des films conservés d’Émile Cohl, travaux entrepris en vue d’une programmation rétrospective initiée par le Forum des images. Ils exposent quelques-uns des enjeux actuels auxquels sont confrontées les institutions en charge du patrimoine cinématographique.",
+ "keywords": "",
+ "id": "vanini-2007-retrospective-et-restauration-de-luvre-cinematog",
+ "cover": "covers/vanini-2007-retrospective-et-restauration-de-luvre-cinematog.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Rétrospective et restauration de l’œuvre cinématographique d’Émile Cohl",
+   "file": "001.html",
+   "words": 3472
+  }
+ ],
+ "wordCount": 3472,
+ "fingerprint": "retrospective-et-restauration-de-luvre-cinematographique-demile-cohl|agnes-bertola-pierre-courtet-cohl-jean-baptiste-garnero-isabelle-vanini",
+ "contentHash": "1822efc78b8e11c515883e4531cd07b7540b59f4",
+ "qa": {
+  "sourceWords": 3472,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

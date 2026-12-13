@@ -1,0 +1,40 @@
+{
+ "title": "Un cinéma des passages – les fantasmagories du cinéma de Jacques Demy",
+ "author": "Alain Naze",
+ "year": 2013,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Appareil — Appareil, 12 | 2013  Walter Benjamin. Politiques de l'image",
+ "source": "https://journals.openedition.org/appareil/1549",
+ "doi": "https://doi.org/10.4000/appareil.1549",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "À l’origine de ce texte, il y a le constat que les lieux propres au cinéma de Jacques Demy entretiennent une indéniable proximité avec ceux que privilégie le livre inachevé de Walter Benjamin, Paris, capitale du xixe siècle – en l’occurrence, c’est le passage Pommeraye, situé dans la ville de naissance du cinéaste, qui retiendra toute notre attention. À partir de l’idée selon laquelle les passages urbains et le cinéma constituent deux formes spécifiques d’appareillage de notre perception, il s’agit alors d’interroger les rapports, évoluant à travers l’œuvre, qui se développent entre ces deux formes d’appareil, sur le fond de cette communauté perceptive des spectateurs d’architecture et de cinéma, que signalait Benjamin. On verra que les interventions du passage Pommeraye, dans les films de Jacques Demy, se révèlent probablement les plus intéressantes lorsque la caméra, n’en faisant pas un élément de décor, parvient à en révéler toute la matérialité – et ce, d’autant mieux que le cinéaste parviendra, paradoxalement, à mortifier ce lieu. En cela, Demy renouvellerait, sur le plan cinématographique cette fois, la pratique de l’allégoriste, telle que Benjamin l’envisageait, tout en prolongeant les analyses de Kracauer quant aux rapports entre cinéma et matérialité.",
+ "keywords": "cinéma; architecture; perception; remémoration; fantasmagorie; le flâneur; passage Pommeraye; rêve; réveil; matérialité",
+ "id": "naze-2013-un-cinema-des-passages-les-fantasmagories-du-cinem",
+ "cover": "covers/naze-2013-un-cinema-des-passages-les-fantasmagories-du-cinem.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Un cinéma des passages – les fantasmagories du cinéma de Jacques Demy",
+   "file": "001.html",
+   "words": 8774
+  }
+ ],
+ "wordCount": 8774,
+ "fingerprint": "un-cinema-des-passages-les-fantasmagories-du-cinema-de-jacques-demy|alain-naze",
+ "contentHash": "92f5f7ef2c640cb03ee5b731e2a4e576b76f80c8",
+ "qa": {
+  "sourceWords": 8774,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

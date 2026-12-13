@@ -1,0 +1,37 @@
+{
+ "title": "Des films pour analyser le travail et documenter des situations de formation",
+ "author": "Marc Durand; Annie Goudeaux; Germain Poizat; Juana Sarmiento Jaramillo",
+ "year": 2020,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Images du travail, travail des images — Images du travail, travail des images, 8 | 2020  Filmer, travailler, chercher",
+ "source": "https://journals.openedition.org/itti/306",
+ "doi": "https://doi.org/10.4000/itti.306",
+ "license": "All rights reserved",
+ "licenseUrl": "",
+ "subjects": [
+  "Théorie / analyse filmique"
+ ],
+ "relevance": 30,
+ "summary": "Cet article présente des principes de conception de films portant sur le travail à des fins de formation professionnelle, et les illustre par un cas pratique issu d’un partenariat avec les huissiers d’un Office cantonal suisse. Ces principes reposent sur une analyse préalable de leur activité, de ses contraintes et de ses effets à partir de l’observation et du filmage du travail. Le montage secondaire des films s’éloigne de la présentation fidèle du travail pour en restituer les éléments typiques implicites, révélés par l’analyse préalable. Montés sous forme de récits, ils sont censés perturber les visionneurs en provoquant chez eux un engagement mimétique par rapport aux scènes présentées et un re-enactement lors du visionnage, c’est à dire une expérience proche du vécu de travail. Ce visionnage est aussi censé déclencher des dynamiques d’appropriation des composantes typiques du travail, et de leur expropriation et partage avec d’autres professionnels, favorisant la constitution d’une communauté de pratique.",
+ "keywords": "analyse de l’activité; appropriation; communauté de pratique; expérience; expropriation; mimétisme; montage; re-enactment; activity analysis; community of practice; mimesis; movie editing",
+ "id": "sarmiento-jaramillo-2020-des-films-pour-analyser-le-travail",
+ "mode": "live",
+ "cover": "covers/sarmiento-jaramillo-2020-des-films-pour-analyser-le-travail.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Des films pour analyser le travail et documenter des situations de formation",
+   "url": "https://journals.openedition.org/itti/306",
+   "words": 6776
+  }
+ ],
+ "wordCount": 6776,
+ "fingerprint": "des-films-pour-analyser-le-travail-et-documenter-des-situations-de-formation|marc-durand-annie-goudeaux-germain-poizat-juana-sarmiento-jaramillo",
+ "qa": {
+  "verified": "2026-12-13",
+  "chaptersWithText": 1,
+  "log": []
+ }
+}

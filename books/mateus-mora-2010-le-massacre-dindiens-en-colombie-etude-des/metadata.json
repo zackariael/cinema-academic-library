@@ -1,0 +1,40 @@
+{
+ "title": "Le massacre d’Indiens en Colombie : étude des registres filmiques",
+ "author": "Angélica María Mateus Mora",
+ "year": 2010,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "L’Ordinaire des Amériques — L’Ordinaire des Amériques, 213 | 2010  Violence et société dans le cinéma latino-américain contemporain",
+ "source": "https://journals.openedition.org/orda/2414",
+ "doi": "https://doi.org/10.4000/orda.2414",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "A partir de la décennie 1970, certains cinéastes tournent leur regard vers la réalité de la violence qui touche les populations indiennes de la Colombie. La présente étude propose, à travers la présentation de trois films (Planas testimonio de un etnocidio, El pecado de ser indio et Caloto… un año después), une première analyse de la production cinématographique qui a abordé le thème des massacres perpétrés contre les Indiens. En montrant la diversité des langages cinématographiques et des registres de sens qui sont mis en œuvre par les cinéastes pour tenter d’exprimer une souffrance inexprimable, l’étude dégage quatre fonctions sociales de cette production filmique et audiovisuelle : informative, éthique, politique et mémoriale.",
+ "keywords": "cinéma; violence; Colombie; population indienne; vidéo",
+ "id": "mateus-mora-2010-le-massacre-dindiens-en-colombie-etude-des",
+ "cover": "covers/mateus-mora-2010-le-massacre-dindiens-en-colombie-etude-des.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Le massacre d’Indiens en Colombie : étude des registres filmiques",
+   "file": "001.html",
+   "words": 7964
+  }
+ ],
+ "wordCount": 7964,
+ "fingerprint": "le-massacre-dindiens-en-colombie-etude-des-registres-filmiques|angelica-maria-mateus-mora",
+ "contentHash": "3b9ed3c3e60c915a2fdef8f8dbe8fcfffa1e1665",
+ "qa": {
+  "sourceWords": 7964,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

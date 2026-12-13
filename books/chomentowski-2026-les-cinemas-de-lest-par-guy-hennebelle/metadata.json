@@ -1,0 +1,40 @@
+{
+ "title": "Les « cinémas de l’Est » par Guy Hennebelle",
+ "author": "Gabrielle Chomentowski",
+ "year": 2026,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Théorème — Théorème, 40 | 2026  «&nbspLa critique comme un combat&nbsp»",
+ "source": "https://journals.openedition.org/theoreme/4667",
+ "doi": "https://doi.org/10.4000/16i7i",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Connu pour être un critique du cinéma algérien, Guy Hennebelle a également été un cinéphile curieux des productions des pays socialistes d’Europe de l’Est, entendus à la fois dans leur production créatrice et dans leur fonctionnement social, ce dont témoigne le dépouillement des nombreux articles qu’il a signés en Algérie dans la seconde moitié des années 1960, comme par la suite en France. Cette contribution cherche à comprendre le regard que Hennebelle portait sur eux. Admiratif des cinéastes soviétiques de l’avant-garde des années 1920 et du début des années 1930, il n’a pourtant jamais cessé de condamner ceux qui, dans leurs films, ont appliqué à la lettre la doctrine du réalisme socialiste, et a exprimé un enthousiasme sans bornes à l’égard des nouvelles vagues polonaise et tchécoslovaque des années 1950 et 1960.",
+ "keywords": "",
+ "id": "chomentowski-2026-les-cinemas-de-lest-par-guy-hennebelle",
+ "cover": "covers/chomentowski-2026-les-cinemas-de-lest-par-guy-hennebelle.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Les « cinémas de l’Est » par Guy Hennebelle",
+   "file": "001.html",
+   "words": 7747
+  }
+ ],
+ "wordCount": 7747,
+ "fingerprint": "les-cinemas-de-lest-par-guy-hennebelle|gabrielle-chomentowski",
+ "contentHash": "3f1dd087bb70a222fc9385bc9a1114ab75e13a5a",
+ "qa": {
+  "sourceWords": 7747,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

@@ -1,0 +1,40 @@
+{
+ "title": "Organiser une activité multipolaire autour de la valorisation des archives cinématographiques : l’Institut Jean-Vigo de Perpignan",
+ "author": "François Amy de la Bretèque",
+ "year": 2003,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 41 | 2003  Archives",
+ "source": "https://journals.openedition.org/1895/653",
+ "doi": "https://doi.org/10.4000/1895.653",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "L’Institut Jean-Vigo, à la différence d’autres institutions membres de la FCAFF, n’est pas une cinémathèque constituée mais il a, comme elles, la volonté d’organiser une animation qui s’appuie en partie sur sa collection. Au-delà de cette dernière, il construit ses diverses activités sur le principe de la valorisation d’archives, les siennes et celles d’autres institutions. Sur quels principes s’organise cette valorisation ? Quelles formes prend-elle ? C’est à quoi je vais essayer de répondre...",
+ "keywords": "",
+ "id": "breteque-2003-organiser-une-activite-multipolaire-autour-de",
+ "cover": "covers/breteque-2003-organiser-une-activite-multipolaire-autour-de.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Organiser une activité multipolaire autour de la valorisation des archives cinématographiques : l’Institut Jean-Vigo de Perpignan",
+   "file": "001.html",
+   "words": 4830
+  }
+ ],
+ "wordCount": 4830,
+ "fingerprint": "organiser-une-activite-multipolaire-autour-de-la-valorisation-des-archives-cinematographiques-linstitut-jean-vigo-de-perpignan|francois-amy-de-la-breteque",
+ "contentHash": "37e036c8f2f213f89b64cb7cc3908fa89efa9d26",
+ "qa": {
+  "sourceWords": 4830,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

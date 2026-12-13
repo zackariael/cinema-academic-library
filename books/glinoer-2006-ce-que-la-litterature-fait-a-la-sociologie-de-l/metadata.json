@@ -1,0 +1,40 @@
+{
+ "title": "Ce que la littérature fait à la sociologie de l’art. Remarques à propos de L’Élite artiste de Nathalie Heinich. Paris, Gallimard, « Bibliothèque des sciences humaines », 2005, 384 p.",
+ "author": "Anthony Glinoer",
+ "year": 2006,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "COnTEXTES. Revue de sociologie de la littérature — COnTEXTES, Notes de lecture",
+ "source": "https://journals.openedition.org/contextes/174",
+ "doi": "https://doi.org/10.4000/contextes.174",
+ "license": "CC BY-NC-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+ "subjects": [
+  "Sociologie"
+ ],
+ "relevance": 30,
+ "summary": "Une sociologie à partir de l’artL’Élite artiste. Excellence et singularité en régime démocratique (2005) poursuit l’exploration entreprise avec Le triple jeu de l’art contemporain (1998) et Être écrivain. Création et identité (2000). Celle-ci vise à expliciter le statut des créateurs, tant au niveau de « leur situation réelle » que de « leur rôle imaginaire » et de « leur place symbolique ». C’était déjà le programme fixé par Ce que l’art fait à la sociologie (1998) et que Nathalie Heinich su...",
+ "keywords": "",
+ "id": "glinoer-2006-ce-que-la-litterature-fait-a-la-sociologie-de-l",
+ "cover": "covers/glinoer-2006-ce-que-la-litterature-fait-a-la-sociologie-de-l.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Ce que la littérature fait à la sociologie de l’art. Remarques à propos de L’Élite artiste de Nathalie Heinich. Paris, Gallimard, « Bibliothèque des sciences humaines », 2005, 384 p.",
+   "file": "001.html",
+   "words": 7289
+  }
+ ],
+ "wordCount": 7289,
+ "fingerprint": "ce-que-la-litterature-fait-a-la-sociologie-de-lart-remarques-a-propos-de-lelite-artiste-de-nathalie-heinich-paris-gallimard-bibliotheque-des-sciences-humaines-2005-384-p|anthony-glinoer",
+ "contentHash": "c4be5221ce59ba5b45a26cef52788a28ba7ddbcc",
+ "qa": {
+  "sourceWords": 7289,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

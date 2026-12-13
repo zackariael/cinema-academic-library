@@ -1,0 +1,40 @@
+{
+ "title": "An Cailín Ciúin : choix esthétiques et politiques du cinéma en gaélique",
+ "author": "Valentine Lerouge",
+ "year": 2024,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Lengas. Revue de sociolinguistique — Lengas, 96 | 2024  Glossodiversité, regards croisés",
+ "source": "https://journals.openedition.org/lengas/9262",
+ "doi": "https://doi.org/10.4000/12e7y",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Théorie / analyse filmique"
+ ],
+ "relevance": 30,
+ "summary": "Cet article prend comme cas d’étude An Cailín Ciúin (2022), premier long-métrage du réalisateur Colm Bairéad, pour étudier les représentations de l’Irlande ainsi que la place du gaélique, dans un contexte d’accroissement de la production télévisuelle et cinématographique en irlandais. Il montre comment les politiques publiques récentes ont su créer un contexte favorable à l'émergence d'un cinéma en gaélique percutant. En analysant le film à travers le prisme de la nouvelle Foster de Claire Keegan, cet article cherche à faire apparaître les échos entre adaptation et traduction, ainsi que la manière dont l'emploi du gaélique contribue à la signification de l’œuvre. L'article met également en lumière les stratégies esthétiques de Colm Bairéad, qui idéalisent les espaces ruraux de l’île, et proposent au spectateur une mythification conventionnelle de l’Irlande.",
+ "keywords": "identité nationale; langue; cinéma; littérature; adaptation; gaélique; Irlande; language; literature; Gaelic; Ireland; national identity",
+ "id": "lerouge-2024-an-cailin-ciuin-choix-esthetiques-et-politiques",
+ "cover": "covers/lerouge-2024-an-cailin-ciuin-choix-esthetiques-et-politiques.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "An Cailín Ciúin : choix esthétiques et politiques du cinéma en gaélique",
+   "file": "001.html",
+   "words": 5803
+  }
+ ],
+ "wordCount": 5803,
+ "fingerprint": "an-cailin-ciuin-choix-esthetiques-et-politiques-du-cinema-en-gaelique|valentine-lerouge",
+ "contentHash": "46ce57aeb331b9ef7a08f309fec93a33b3c46dc4",
+ "qa": {
+  "sourceWords": 5803,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

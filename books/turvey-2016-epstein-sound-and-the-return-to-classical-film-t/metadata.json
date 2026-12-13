@@ -1,0 +1,40 @@
+{
+ "title": "Epstein, Sound, and the Return to Classical Film Theory",
+ "author": "Malcolm Turvey",
+ "year": 2016,
+ "lang": "en",
+ "type": "article",
+ "publisher": "Mise au point. Cahiers de l’association française des enseignants et chercheurs en cinéma et audiovisuel — Mise au point, 8 | 2016  Chapelles et querelles des théories du cinéma",
+ "source": "https://journals.openedition.org/map/2039",
+ "doi": "https://doi.org/10.4000/map.2039",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Théorie / analyse filmique"
+ ],
+ "relevance": 30,
+ "summary": "Le regain d’intérêt pour la théorie classique du cinéma dans les milieux anglo-américains est une bonne nouvelle. Toutefois, certains chercheurs ont tendance à s’approprier ces théories sans pour autant s’interroger de manière critique sur leurs forces et leurs faiblesses tant au plan logique qu’empirique. C’est le cas notamment des écrits théoriques de Jean Epstein qui sont reprise en ce moment par Christophe Wall-Romona et plusieurs autres. Cet article cherche à clarifier la théorie du son filmique élaborée par Epstein afin de démontrer qu’on y trouve les mêmes écueils qui minent sa théorie du cinéma en général. Bien que les théorisations d’Epstein demeurent importantes au plan historique et bien qu’elles ont joué un rôle considérable dans sa pratique filmique et dans la légitimation du cinéma comme art, elles doivent néanmoins être rejetées sur le plan purement théorique.",
+ "keywords": "Jean Epstein; théories du son au cinéma; théorie classique du cinéma; classical film theory; theories of film sound",
+ "id": "turvey-2016-epstein-sound-and-the-return-to-classical-film-t",
+ "cover": "covers/turvey-2016-epstein-sound-and-the-return-to-classical-film-t.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Epstein, Sound, and the Return to Classical Film Theory",
+   "file": "001.html",
+   "words": 8789
+  }
+ ],
+ "wordCount": 8789,
+ "fingerprint": "epstein-sound-and-the-return-to-classical-film-theory|malcolm-turvey",
+ "contentHash": "c7c28ec73038522ca9de9a8f30e7379a45dd88e6",
+ "qa": {
+  "sourceWords": 8789,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

@@ -1,0 +1,37 @@
+{
+ "title": "Un cinéma de poésie, interrogations premières",
+ "author": "Didier Coureau",
+ "year": 2014,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Recherches & Travaux — Recherches & Travaux, 84 | 2014  Un cinéma de poésie",
+ "source": "https://journals.openedition.org/rechtrav/671",
+ "doi": "https://doi.org/10.4000/recherchestravaux.671",
+ "license": "All rights reserved",
+ "licenseUrl": "",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Sur cet écran, qui semblera la projection du feuillet placé sur le rouleau de la machine à écrire, montera en cinématographie le texte du poème, au fur et à mesure de sa déclamation.Francis Ponge Un cinéma de poésie, le titre donné au présent volume s’annonce comme une affirmation, celle de l’évidente nécessité de penser une mise en relation entre deux formes de création, l’une usant de l’écriture textuelle, l’autre de l’écriture à l’« encre de lumière », selon l’expression de Jean Cocteau, «...",
+ "keywords": "",
+ "id": "coureau-2014-un-cinema-de-poesie-interrogations-premieres",
+ "mode": "live",
+ "cover": "covers/coureau-2014-un-cinema-de-poesie-interrogations-premieres.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Un cinéma de poésie, interrogations premières",
+   "url": "https://journals.openedition.org/rechtrav/671",
+   "words": 2833
+  }
+ ],
+ "wordCount": 2833,
+ "fingerprint": "un-cinema-de-poesie-interrogations-premieres|didier-coureau",
+ "qa": {
+  "verified": "2026-12-13",
+  "chaptersWithText": 1,
+  "log": []
+ }
+}

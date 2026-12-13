@@ -1,0 +1,40 @@
+{
+ "title": "De quel postcolonial parle-t-on ? Intervention divine d’Elia Suleiman",
+ "author": "Fabrice Schurmans",
+ "year": 2014,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "e-cadernos CES — e-cadernos CES, 22 | 2014  Reflexões sobre mulheres palestinianas e cinema",
+ "source": "https://journals.openedition.org/eces/1854",
+ "doi": "https://doi.org/10.4000/eces.1854",
+ "license": "CC BY 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "subjects": [
+  "Postcolonial"
+ ],
+ "relevance": 30,
+ "summary": "Cet article analyse Intervention divine du réalisateur palestinien Elia Suleiman de façon à montrer les implications de l’esthétique choisie, celle du cinéma de l’allusion. Il s’agit dans ce contexte de voir comment la figure de la jeune femme anonyme se transforme en allégorie de la lutte palestinienne pour son émancipation. Nous analyserons également les séquences du checkpoint en nous appuyant sur une série d’observateurs et d’analystes de la situation coloniale de référence. Enfin, nous nous pencherons sur le statut esthétique de ce film afin de voir si l’adjectif postcolonial peut lui être adossé alors que le contexte de production est encore largement déterminé par le colonial.",
+ "keywords": "Divine Intervention; postcolonial theory; film analysis; Suleiman; Intervention divine; théorie postcoloniale; analyse filmique",
+ "id": "schurmans-2014-de-quel-postcolonial-parle-t-on-intervention",
+ "cover": "covers/schurmans-2014-de-quel-postcolonial-parle-t-on-intervention.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "De quel postcolonial parle-t-on ? Intervention divine d’Elia Suleiman",
+   "file": "001.html",
+   "words": 7885
+  }
+ ],
+ "wordCount": 7885,
+ "fingerprint": "de-quel-postcolonial-parle-t-on-intervention-divine-delia-suleiman|fabrice-schurmans",
+ "contentHash": "9337bb0f89930b0ec0738b5eb1aa1ea88f8ef57d",
+ "qa": {
+  "sourceWords": 7885,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

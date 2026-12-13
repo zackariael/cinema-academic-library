@@ -1,0 +1,40 @@
+{
+ "title": "Le cinéma et la photographie face à la violence extrême. Notes à partir de la théorie du film de Kracauer et du documentaire La ciudad de los fotógrafos (2006) de Sebastian Moreno",
+ "author": "Adolfo Vera",
+ "year": 2014,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Appareil — Appareil, 13 | 2014  Trauma et création",
+ "source": "https://journals.openedition.org/appareil/2040",
+ "doi": "https://doi.org/10.4000/appareil.2040",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Théorie / analyse filmique"
+ ],
+ "relevance": 30,
+ "summary": "Siegfried Kracauer est l’un des premiers philosophes (avec Walter Benjamin) à avoir développé les rapports entre les aspects techniques des appareils de reproduction mécanique d’images et les questions politiques qui déchirent la pensée après les grandes catastrophes de la modernité. L’analyse des implications politiques que les moyens techniques de représentation peuvent avoir lorsqu’il s’agit justement de « représenter » ce qui détruit la représentation elle-même devra nécessairement se confronter à la théorie de Kracauer ; théorie selon laquelle l’écran photo-cinématographique peut s’identifier au bouclier poli donné par Athéna à Persée et grâce auquel celui-ci a pu contempler, sans mourir, le visage de la Gorgone. La mise au jour des éléments théoriques indispensables pour la compréhension d’une telle conception sera exemplifiée par le documentaire récent d’un jeune réalisateur chilien : La ciudad de los fotógrafos (Sebastian Moreno, Chili, 2006).",
+ "keywords": "montage; photographie; représentation; image; violence; témoignage; caméra-réalité",
+ "id": "vera-2014-le-cinema-et-la-photographie-face-a-la-violence-ex",
+ "cover": "covers/vera-2014-le-cinema-et-la-photographie-face-a-la-violence-ex.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Le cinéma et la photographie face à la violence extrême. Notes à partir de la théorie du film de Kracauer et du documentaire La ciudad de los fotógrafos (2006) de Sebastian Moreno",
+   "file": "001.html",
+   "words": 5882
+  }
+ ],
+ "wordCount": 5882,
+ "fingerprint": "le-cinema-et-la-photographie-face-a-la-violence-extreme-notes-a-partir-de-la-theorie-du-film-de-kracauer-et-du-documentaire-la-ciudad-de-los-fotografos-2006-de-sebastian-moreno|adolfo-vera",
+ "contentHash": "d73cf2ffcb6a0cea1b8833fbabaca4bf058149ac",
+ "qa": {
+  "sourceWords": 5882,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

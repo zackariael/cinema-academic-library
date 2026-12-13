@@ -1,0 +1,40 @@
+{
+ "title": "Claude Forest, Économies contemporaines du cinéma en Europe. Paris, CNRS Éd., 2001, 374 p.",
+ "author": "Kristian Feigelson",
+ "year": 2003,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Questions de communication — Questions de communication, 3 | 2003  Frontières disciplinaires",
+ "source": "https://journals.openedition.org/questionsdecommunication/7553",
+ "doi": "https://doi.org/10.4000/questionsdecommunication.7553",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Adoptant une perspective comparatiste, après un précédent travail d’histoire économique (Cent ans d’exploitation des salles de cinéma, Paris, CNRS Éd., 1995), Claude Forest analyse l’industrie filmique en Europe. Développant l’idée d’une industrie improbable, l’auteur s’efforce, avant tout, de répertorier les points forts et faibles du cinéma en Europe (les ressources de la filière, l’offre filmique et la programmation en salles, le statut de l’exploitation et l’évolution comparée de la fréqu...",
+ "keywords": "",
+ "id": "feigelson-2003-claude-forest-economies-contemporaines-du-cin",
+ "cover": "covers/feigelson-2003-claude-forest-economies-contemporaines-du-cin.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Claude Forest, Économies contemporaines du cinéma en Europe. Paris, CNRS Éd., 2001, 374 p.",
+   "file": "001.html",
+   "words": 1079
+  }
+ ],
+ "wordCount": 1079,
+ "fingerprint": "claude-forest-economies-contemporaines-du-cinema-en-europe-paris-cnrs-ed-2001-374-p|kristian-feigelson",
+ "contentHash": "60d075df93ebdd6fb4f3c16d462c57db8fdb9656",
+ "qa": {
+  "sourceWords": 1079,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

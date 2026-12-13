@@ -1,0 +1,40 @@
+{
+ "title": "What remains of cinema in TV series?",
+ "author": "François Jost",
+ "year": 2022,
+ "lang": "en",
+ "type": "article",
+ "publisher": "Interfaces. Image Texte Language — Interfaces, 48 | 2022  Confluences between Film and other Media",
+ "source": "https://journals.openedition.org/interfaces/5605",
+ "doi": "https://doi.org/10.4000/interfaces.5605",
+ "license": "CC BY 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "The early semiology of cinema considered that cinema and television obeyed the same codes. Today, TV series lovers refuse such a similarity, and filmmakers, in turn, have a great distrust of TV series, as evidenced by the Film Selector of the Cannes Film Festival who, in 2018, said: “Series are industrial, films are poetry”.The present article aims to examine what remains of cinema in TV series, by answering the following questions: What is to watch a series on television? On DVD, or on a platform? Do we watch a series in the same manner as a movie? The answers follow a pragmatic paradigm that considers the role of programming, the choice of video displays, and transmedia versions. This leads me to distinguish between series as narratives and series as works of art, and to consider these questions: What about film authors and series authors? How to watch a series as a work of art? What are the artistic models mobilized?",
+ "keywords": "cinéma; séries télévisées; auteur; sériephiles; Breaking Bad; TV series; series fans",
+ "id": "jost-2022-what-remains-of-cinema-in-tv-series",
+ "cover": "covers/jost-2022-what-remains-of-cinema-in-tv-series.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "What remains of cinema in TV series?",
+   "file": "001.html",
+   "words": 6408
+  }
+ ],
+ "wordCount": 6408,
+ "fingerprint": "what-remains-of-cinema-in-tv-series|francois-jost",
+ "contentHash": "4df7d5cc9833e0b8f6c3c12b93be54b479e69391",
+ "qa": {
+  "sourceWords": 6408,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

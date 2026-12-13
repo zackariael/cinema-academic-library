@@ -1,0 +1,241 @@
+{
+ "title": "La série B à Hollywood",
+ "author": "Mathias Kusnierz",
+ "year": 2026,
+ "lang": "fr",
+ "type": "book",
+ "publisher": "Presses universitaires de Rennes",
+ "source": "https://books.openedition.org/pur/309307",
+ "doi": "10.4000/165nk",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "access": "accès ouvert freemium",
+ "subjects": [
+  "Théorie / analyse filmique"
+ ],
+ "keywords": "cinéma ; Hollywood ; esthétique ; histoire du cinéma; Études visuelles ; XXe siècle ; États-Unis",
+ "relevance": 36,
+ "summary": "De 1931 à 1956, une production abondante s’épanouit dans les marges d’Hollywood : c’est la « série B », un corpus de films à petit budget tournés par les studios américains dans le but d’affronter la Grande Dépression. Malgré son rôle économique de premier plan et sa popularité auprès du public étasunien, elle demeure peu étudiée dans les études cinématographiques françaises et anglo-saxonnes qui se concentrent sur les longs-métrages de rang A. L’ouvrage répare cet oubli en examinant à nouveaux frais la réception critique de la série B et les catégories esthétiques auxquelles elle a donné naissance, et notamment l’idée que ces films constituent à Hollywood un terrain privilégié d’expérimentations. Il propose une étude approfondie de l’économie, de l’histoire et des styles du B movie classique. Ce faisant, il met en évidence sa dimension contre-culturelle de manière à comprendre pourquoi cette production a tant fasciné des générations entières de cinéphiles et pourquoi elle constitue, encore aujourd’hui, un terreau de promesses esthétiques et politiques pour le cinéma américain.",
+ "isbn": "979-10-413-1167-5",
+ "id": "kusnierz-2026-la-serie-b-a-hollywood",
+ "cover": "covers/kusnierz-2026-la-serie-b-a-hollywood.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Remerciements",
+   "file": "001.html",
+   "words": 109
+  },
+  {
+   "n": 2,
+   "title": "Introduction (1/2)",
+   "file": "002.html",
+   "words": 9000
+  },
+  {
+   "n": 3,
+   "title": "Introduction (2/2)",
+   "file": "003.html",
+   "words": 1122
+  },
+  {
+   "n": 4,
+   "title": "Chapitre I. La « série B » : fortune critique et théorique d’une idée reçue (1/3)",
+   "file": "004.html",
+   "words": 8690
+  },
+  {
+   "n": 5,
+   "title": "Chapitre I. La « série B » : fortune critique et théorique d’une idée reçue (2/3)",
+   "file": "005.html",
+   "words": 8976
+  },
+  {
+   "n": 6,
+   "title": "Chapitre I. La « série B » : fortune critique et théorique d’une idée reçue (3/3)",
+   "file": "006.html",
+   "words": 4921
+  },
+  {
+   "n": 7,
+   "title": "Chapitre I. La « série B » : fortune critique et théorique d’une idée reçue (1/3)",
+   "file": "007.html",
+   "words": 8690
+  },
+  {
+   "n": 8,
+   "title": "Chapitre I. La « série B » : fortune critique et théorique d’une idée reçue (2/3)",
+   "file": "008.html",
+   "words": 8976
+  },
+  {
+   "n": 9,
+   "title": "Chapitre I. La « série B » : fortune critique et théorique d’une idée reçue (3/3)",
+   "file": "009.html",
+   "words": 4921
+  },
+  {
+   "n": 10,
+   "title": "Chapitre II. Économie de la production B (1/2)",
+   "file": "010.html",
+   "words": 8948
+  },
+  {
+   "n": 11,
+   "title": "Chapitre II. Économie de la production B (2/2)",
+   "file": "011.html",
+   "words": 7937
+  },
+  {
+   "n": 12,
+   "title": "Chapitre III. Dans la nébuleuse des films et des studios : le B movie entre pauvreté et hétérodoxie (1/3)",
+   "file": "012.html",
+   "words": 8933
+  },
+  {
+   "n": 13,
+   "title": "Chapitre III. Dans la nébuleuse des films et des studios : le B movie entre pauvreté et hétérodoxie (2/3)",
+   "file": "013.html",
+   "words": 8878
+  },
+  {
+   "n": 14,
+   "title": "Chapitre III. Dans la nébuleuse des films et des studios : le B movie entre pauvreté et hétérodoxie (3/3)",
+   "file": "014.html",
+   "words": 5478
+  },
+  {
+   "n": 15,
+   "title": "Chapitre IV. Les transferts entre la production B et le cinéma d’avant-garde (1/3)",
+   "file": "015.html",
+   "words": 8968
+  },
+  {
+   "n": 16,
+   "title": "Chapitre IV. Les transferts entre la production B et le cinéma d’avant-garde (2/3)",
+   "file": "016.html",
+   "words": 8923
+  },
+  {
+   "n": 17,
+   "title": "Chapitre IV. Les transferts entre la production B et le cinéma d’avant-garde (3/3)",
+   "file": "017.html",
+   "words": 3904
+  },
+  {
+   "n": 18,
+   "title": "Chapitre IV. Les transferts entre la production B et le cinéma d’avant-garde (1/3)",
+   "file": "018.html",
+   "words": 8968
+  },
+  {
+   "n": 19,
+   "title": "Chapitre IV. Les transferts entre la production B et le cinéma d’avant-garde (2/3)",
+   "file": "019.html",
+   "words": 8923
+  },
+  {
+   "n": 20,
+   "title": "Chapitre IV. Les transferts entre la production B et le cinéma d’avant-garde (3/3)",
+   "file": "020.html",
+   "words": 3904
+  },
+  {
+   "n": 21,
+   "title": "Chapitre V. Absorption et transformation des formes d’avant-garde dans le B (1/2)",
+   "file": "021.html",
+   "words": 8909
+  },
+  {
+   "n": 22,
+   "title": "Chapitre V. Absorption et transformation des formes d’avant-garde dans le B (2/2)",
+   "file": "022.html",
+   "words": 3751
+  },
+  {
+   "n": 23,
+   "title": "Chapitre V. Absorption et transformation des formes d’avant-garde dans le B (1/2)",
+   "file": "023.html",
+   "words": 8909
+  },
+  {
+   "n": 24,
+   "title": "Chapitre V. Absorption et transformation des formes d’avant-garde dans le B (2/2)",
+   "file": "024.html",
+   "words": 3751
+  },
+  {
+   "n": 25,
+   "title": "Chapitre VI. Les intermittences de l’expérimentation dans la production B",
+   "file": "025.html",
+   "words": 7434
+  },
+  {
+   "n": 26,
+   "title": "Chapitre VII. Formes et fonctions contre-culturelles de la production B (1/3)",
+   "file": "026.html",
+   "words": 8998
+  },
+  {
+   "n": 27,
+   "title": "Chapitre VII. Formes et fonctions contre-culturelles de la production B (2/3)",
+   "file": "027.html",
+   "words": 8913
+  },
+  {
+   "n": 28,
+   "title": "Chapitre VII. Formes et fonctions contre-culturelles de la production B (3/3)",
+   "file": "028.html",
+   "words": 4052
+  },
+  {
+   "n": 29,
+   "title": "Conclusion",
+   "file": "029.html",
+   "words": 3053
+  },
+  {
+   "n": 30,
+   "title": "Filmographie",
+   "file": "030.html",
+   "words": 3767
+  },
+  {
+   "n": 31,
+   "title": "Bibliographie",
+   "file": "031.html",
+   "words": 5569
+  },
+  {
+   "n": 32,
+   "title": "Index des noms",
+   "file": "032.html",
+   "words": 1949
+  },
+  {
+   "n": 33,
+   "title": "Index des films",
+   "file": "033.html",
+   "words": 1016
+  },
+  {
+   "n": 34,
+   "title": "Cahier d’illustrations",
+   "file": "034.html",
+   "words": 403
+  }
+ ],
+ "wordCount": 209643,
+ "fingerprint": "la-serie-b-a-hollywood|mathias-kusnierz",
+ "contentHash": "af996ff1fdddc1dce0b1fe8c47f09ad56b21bd43",
+ "qa": {
+  "sourceWords": 209643,
+  "keptRatio": 1.0,
+  "log": [
+   "Cover download failed (HTTP Error 404: Not Found); using extracted cover.",
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

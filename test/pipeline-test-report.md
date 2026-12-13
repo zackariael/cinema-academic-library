@@ -1,11 +1,11 @@
 # Test report
 
 Repository: http://127.0.0.1:8787/plugins.min.json
-Date: 2026-12-13T06:47:52.536Z
+Date: 2026-12-13T07:12:49.754Z
 Runtime: Node v22.23.5 emulating LNReader initPlugin/fetchApi
 
-Checks passed: 3392, failed: 0. Requests: 885. Time: 1.8s.
-Books fully OK: 358/358. Chapters tested: 525.
+Checks passed: 5442, failed: 0. Requests: 1411. Time: 3.5s.
+Books fully OK: 594/594. Chapters tested: 815.
 
 | Book | Chapters | Tested (n:chars) | OK |
 |---|---|---|---|
@@ -52,7 +52,6 @@ Books fully OK: 358/358. Chapters tested: 525.
 | Cinéphiles et cinéphilies : « le jugement esthétique ne s’apprend pas ». 8 questions à Laurent Jullier et Jean-Marc Leveratto | 2 | 1:51455, 2:24856 | ✓ |
 | Agentivité sexuelle des femmes dans les films pornographiques critiques réalisés par des femmes | 2 | 1:55349, 2:16581 | ✓ |
 | Trois nouvelles « zones grises » au prisme des évolutions sociotechniques du cinéma : économie de la notoriété, incertitude et phénomènes de traînes. Quelques considérations épistémologiques | 1 | 1:41243 | ✓ |
-| Pour une sociologie critique de la gestion | 2 | 1:57321, 2:2883 | ✓ |
 | Des créateurs et des curateurs aux frontières des arts visuels et du cinéma documentaire. Maroc – Tunisie (2011-2016) | 1 | 1:50055 | ✓ |
 | Non-dits, cicatrices, résistance : la censure cinématographique au Maroc dans les années 1960-1970 | 1 | 1:48042 | ✓ |
 | Formes de l’hybridité et hybridité des formes dans les films des diasporas d’Afrique : L’Afrance (Alain Gomis, 2001) et Juju Factory (Balufu Bakupa-Kanyinda, 2007) | 1 | 1:48741 | ✓ |
@@ -152,7 +151,6 @@ Books fully OK: 358/358. Chapters tested: 525.
 | Les Formats larges dans le cinéma français de fiction (1953-2000) : histoire des techniques, production, exploitation, esthétique | 44 | 1:56448, 23:54315, 44:30234 | ✓ |
 | Le « cinéphile 2.0 » et ses autres : publics et réceptions de Drive sur AlloCiné | 2 | 1:47839, 2:31061 | ✓ |
 | Mireille Berton, Le corps nerveux des spectateurs. Cinéma et sciences du psychisme autour de 1900 | 1 | 1:12804 | ✓ |
-| Politisation et requalification de la « culture religieuse » : une sociologie des controverses pédagogiques sur l’instruction religieuse en Italie (1974-1984) | 1 | 1:57061 | ✓ |
 | Dismédiations cinématographiques : commutations poétiques | 1 | 1:23223 | ✓ |
 | Le plurilinguisme du cinéma algérien contemporain : entre souci de réalisme et revendications politiques | 1 | 1:40134 | ✓ |
 | Deux ou trois choses que nous savons d’eux : publics de cinéma | 1 | 1:46611 | ✓ |
@@ -182,6 +180,7 @@ Books fully OK: 358/358. Chapters tested: 525.
 | W+B Hein, XSCREEN et la réception impossible du cinéma élargi en Allemagne | 2 | 1:48706, 2:10397 | ✓ |
 | Chers amis…, histoire et esthétique du cinéma, de Marcel Broodthaers | 2 | 1:50070, 2:4733 | ✓ |
 | André Bazin et la guerre (1938-1944). Du critique sans cinéma au cinéma avant la critique | 2 | 1:46314, 2:49154 | ✓ |
+| Frédéric Gimello-Mesplomb, Pascal Laborderie, Léo Souillés-Débats, dirs, La Ligue de l’enseignement et le cinéma. Une histoire de l’éducation à l’image (1945-1989). Paris, AFRHC, coll. Histoire culturelle, 2016, 398 pages | 1 | 1:16097 | ✓ |
 | Nos corps sans tombeaux… La spectralisation des migrants au cinéma | 1 | 1:25059 | ✓ |
 | Sheri Chinen Biesen, Film Censorship. Regulating America’s Screen | 1 | 1:16185 | ✓ |
 | Les identités de genre dans le cinéma des premiers temps : problématiques d’une approche | 2 | 1:50174, 2:6778 | ✓ |
@@ -246,12 +245,14 @@ Books fully OK: 358/358. Chapters tested: 525.
 | Filmiriita rajakaupungissa: Viipurin tapaus | 1 | 1:74206 | ✓ |
 | Filmer la rue en contexte autoritaire : la Longue Journée (Maroc, 1969). Reconstitution d’un tournage clandestin | 2 | 1:51226, 2:3519 | ✓ |
 | À quoi servent les labels dans les industries culturelles ?. Les cinémas Art et essai les librairies LIR | 2 | 1:51514, 2:15321 | ✓ |
+| Laurent Garreau, Archives secrètes du cinéma français (1945-1975). Préface de Jacques Rigaud. Paris, Presses Universitaires de France, 2009 (Collection « Perspectives critiques »), 347 p. | 1 | 1:19247 | ✓ |
 | Poulaille compte surtout sur le cinéma pour convertir l’oreille des spectateurs à la musique contemporaine | 1 | 1:10161 | ✓ |
 | « Cinémas arabes » : le xxe siècle est déjà loin ? | 1 | 1:11839 | ✓ |
 | Le public québécois du cinéma, 1989-1999 | 1 | 1:28904 | ✓ |
 | Film adaptations crossing borders: The reception of Spanish literature in the United States through film | 1 | 1:46713 | ✓ |
 | Cinéma et production audiovisuelle : la France dans la mondialisation culturelle | 9 | 1:1173, 5:7617, 9:357 | ✓ |
 | Interventions au Festival International du Nouveau Cinéma de Pesaro, 1965 | 1 | 1:30066 | ✓ |
+| Speculative Revisions of Film History: A Curator’s Notes. (Mapping Subjectivity: Experimentation in Arab Cinema from the 1960s-Now) | 1 | 1:29809 | ✓ |
 | L’étude des publics de télévision en SIC. Quelle évolution conceptuelle ? | 1 | 1:41631 | ✓ |
 | Pierre BEYLOT et Raphaëlle MOINE (dir.) (2009), Fictions patrimoniales sur grand et petit écran. Contours et enjeux d’un genre intermédiatique. Bordeaux, Presses universitaires de Bordeaux, Coll. « Cinéma(s) » | 1 | 1:14426 | ✓ |
 | Corpus-based Cultivation of Critical Language Awareness: A Case Study on English Film Subtitles | 1 | 1:37297 | ✓ |
@@ -273,11 +274,10 @@ Books fully OK: 358/358. Chapters tested: 525.
 | 1992-2022 : Les 30 ans de Cinémas d’Amérique latine, revue unique en son genre. Bref panorama diachronique d’un militantisme solidaire et généreux | 1 | 1:34303 | ✓ |
 | Cinéma du Réel. Festival international de films documentaires (5-17 mars 2009) | 1 | 1:14935 | ✓ |
 | Materialidade e Desejo de Ficção: A Canção em quatro "momentos musicais" do cinema de Miguel Gomes | 2 | 1:56668, 2:3145 | ✓ |
+| Silence(s) dans le cinéma contemporain | 29 | 1:2588, 15:53098, 29:44878 | ✓ |
 | Projet d’une « Histoire du cinéma en France » | 1 | 1:15877 | ✓ |
 | Influence of Music on Perceived Emotions in Film | 14 | 1:4449, 8:2438, 14:3069 | ✓ |
 | Médiation culturelle : patrimoine et éthique muséale | 1 | 1:37039 | ✓ |
-| L’enseignement pour les sourds au Maroc : langue(s), surdité et représentation(s) | 1 | 1:49634 | ✓ |
-| S’inviter dans l’espace public. La participation comme épreuve de venue et de réception | 2 | 1:54083, 2:40969 | ✓ |
 | La réception du fait littéraire par la critique journalistique | 1 | 1:34907 | ✓ |
 | Les publics des musées et institutions culturelles à l’ère du numérique | 1 | 1:32069 | ✓ |
 | Introduction : des films, un monde. Lectures de Star Wars | 3 | 1:48127, 2:52452, 3:3462 | ✓ |
@@ -309,12 +309,14 @@ Books fully OK: 358/358. Chapters tested: 525.
 | Les propriétés des images dans la réception critique de Claude Simon | 2 | 1:49311, 2:56219 | ✓ |
 | Souplesse et permanence de la médiation culturelle. Le cas de la visite découverte du musée du Louvre | 2 | 1:53604, 2:14175 | ✓ |
 | Georges Delerue. Une vie | 8 | 1:51960, 5:51803, 8:42865 | ✓ |
+| Diversité des carrières d’auteur de l’audiovisuel et du spectacle vivant | 2 | 1:50997, 2:15212 | ✓ |
 | « Sans populisme, ni militantisme ». Représentation du migrant dans La Forteresse de Melgar | 1 | 1:29518 | ✓ |
 | D’une sociologie de la médiation à une pragmatique des attachements. Retour sur un parcours sociologique au sein du CSI | 3 | 1:50294, 2:51351, 3:4482 | ✓ |
 | Le problème de la vie dans le cinéma d’Abdellatif Kechiche. Vie, langage, matérialité : les stratégies de civilité du cinéma de Kechiche / Vie et intériorité dans La Vie d’Adèle : le parti pris de l’extériorité. | 2 | 1:47305, 2:28761 | ✓ |
 | « Écologie cinématographique de la “sauvageonne” : décoloniser les rapports environnementaux et genrés dans Lac aux dames (Marc Allégret, 1933-1934) » | 1 | 1:39611 | ✓ |
 | Julia Bonaccorsi, Le devoir de lecture. Médiations d’une pratique culturelle. Paris, Lavoisier-Hermes, coll. Communication, médiation et construits sociaux, 2009, 218 p. | 1 | 1:12673 | ✓ |
 | La haine du renouvellement théorique : enquête sur la querelle théorique de la critique cinéphile et de l’Université française | 2 | 1:48446, 2:39477 | ✓ |
+| La série B à Hollywood | 34 | 1:764, 18:54795, 34:2901 | ✓ |
 | L’enseignement du cinéma dans le Précis d’initiation au cinéma (Agel H. et G., 1956) | 1 | 1:36040 | ✓ |
 | Thomas Elsaesser, Malte Hagener, Le Cinéma et les sens : théorie du film. Rennes, Presses Universitaires de Rennes | 1 | 1:13137 | ✓ |
 | À propos de l’ouvrage de Bernard Lahire, Dans les plis singuliers du social. Individus, institutions, socialisations et d’autres aspects de son œuvre | 1 | 1:38515 | ✓ |
@@ -335,20 +337,18 @@ Books fully OK: 358/358. Chapters tested: 525.
 | Fernand Dumont et la sociologie de la culture. Introduction à l’article « L'idée de développement culturel. Esquisse pour une psychanalyse », par Fernand Dumont, paru dans Sociologie et Sociétés, Vol. XI, n°1, 1979 (avril) | 1 | 1:11280 | ✓ |
 | Jean-Pierre ESQUENAZI, Sociologie des publics. Paris, La Découverte, Coll. « Repères », 2003 | 1 | 1:12535 | ✓ |
 | L’espace : table ronde autour de Jacques Rivette | 2 | 1:46692, 2:16337 | ✓ |
+| Women and Migration | 56 | 1:44694, 29:6944, 56:38864 | ✓ |
 | Spécificité du terrain en sociologie des arts et de la culture | 1 | 1:25492 | ✓ |
 | Les écrits de la réception : pratiques textuelles des publics médiatiques | 1 | 1:41875 | ✓ |
-| Pourquoi n’y a-t-il pas eu de « choc PISA » en France ? Sociologie de la réception d’une enquête internationale (2001-2008) | 1 | 1:42318 | ✓ |
 | What is so (Un)Exceptional About Soviet Cinema? The Pragmatics of Soviet Film Exports to Germany and France in the 1920s | 2 | 1:56494, 2:8483 | ✓ |
 | Bitch et Beurette, quand féminité rime avec liberté. Représentation du corps féminin noir et maghrébin dans la musique rap et le R’n’B | 2 | 1:51191, 2:9241 | ✓ |
 | Nouveaux territoires et nouvelles identités culturelles : revue des études sur la diaspora chinoise a l’ère d’Internet | 1 | 1:39893 | ✓ |
 | Écrits de cinéma et dernières pensées | 13 | 1:52095, 7:52160, 13:46585 | ✓ |
 | Pratiques culturelles et œuvres : objets d’expérience analytiquement dédoublables | 1 | 1:30708 | ✓ |
-| Sergio Miceli et l’élaboration d’un programme de sociologie de la vie intellectuelle et de la culture | 1 | 1:17203 | ✓ |
 | Geste cinématographique et cinéma documentaire | 1 | 1:43762 | ✓ |
 | Le sexe au cinéma comme moyen de transformation sociale | 1 | 1:48548 | ✓ |
 | Du cinéma au baccalauréat ? Définir une « matière cinéma » au lycée (1984-1995) | 1 | 1:53852 | ✓ |
 | Des femmes en représentation. Le politique et le féminin dans la presse | 1 | 1:34176 | ✓ |
-| Sous les catégorisations, de l’allure du nouveau venu à la « culture » de l’étranger. Éléments d’une sociologie pragmatique de la phénoménalité de l’arrivant | 2 | 1:50645, 2:12474 | ✓ |
 | Bibliographie de Thomas Elsaesser : de Walter Scott à la philosophie du cinéma | 1 | 1:25353 | ✓ |
 | Tadeusz Lubelski, Histoire du cinéma polonais | 1 | 1:12704 | ✓ |
 | Le théâtre de l’Afrique francophone noire et la théorie postcoloniale : cas du théâtre camerounais des années soixante aux années quatre-vingt | 1 | 1:25594 | ✓ |
@@ -356,16 +356,252 @@ Books fully OK: 358/358. Chapters tested: 525.
 | Publics, médias de masse et participation culturelle. Trois concepts interdépendants | 1 | 1:49223 | ✓ |
 | Du « national » appliqué au cinéma | 2 | 1:50322, 2:9379 | ✓ |
 | (Dark) Pure War: Virilio, the Cinematic, and the Racial | 1 | 1:36770 | ✓ |
+| Nina Companeez : petit écran et grande histoire | 27 | 1:1026, 14:25349, 27:2594 | ✓ |
 | Poésie pour les temps modernes : Louis Zukofsky & le cinéma | 2 | 1:53846, 2:16928 | ✓ |
 | Charles Cros et le problème « cinéma » : écrire l'histoire avec Bachelard et Simondon | 2 | 1:49257, 2:16056 | ✓ |
 | À la recherche du Hollywood marocain (1920-2025) | 9 | 1:2231, 5:7720, 9:35505 | ✓ |
-| Le sociologue en globe-trotter. Réceptions, apports et difficultés de la sociologie de l’international d’Yves Dezalay | 1 | 1:30345 | ✓ |
 | De la sociologie critique à la sociologie de la critique. Dialogue avec Dominique Bertelli | 1 | 1:30094 | ✓ |
 | « Le Film sur l’art, entre histoire de l’art et documentaire de création ». Colloque international, Université de Lausanne, 14-16 avril 2011 | 1 | 1:26029 | ✓ |
 | Perceiving and understanding cinematic motion or a few destinies of an illusion | 1 | 1:45690 | ✓ |
 | Marion Demonteil, Inspecter la culture. Une sociologie de l’écriture administrative | 1 | 1:10388 | ✓ |
+| Cinéma et peinture, peinture et cinéma | 1 | 1:34937 | ✓ |
+| André S. Labarthe, La saga « Cinéastes de notre temps ». Une histoire du cinéma en 100 films. Paris, Capricci, 2011, 255 p. + dvd | 1 | 1:7218 | ✓ |
+| Puissance du cinéma. Jean Grémillon, le Cinéma ? Plus qu’un art !… Ecrits et propos 1925-1959. Paris, L’Harmattan, 2010 | 1 | 1:12109 | ✓ |
+| Le paradigme cinématographique | 2 | 1:56340, 2:10537 | ✓ |
+| Maurice Merleau-Ponty et le cinéma | 2 | 1:52499, 2:37860 | ✓ |
+| Cloé Drieu, Fictions nationales. Cinéma, empire et nation en Ouzbékistan (1919-1937). Pris, Karthala, 2013, 392 p. | 1 | 1:18666 | ✓ |
+| Eric Bullot, Renversements. Notes sur le cinéma – Sortir du cinéma. Histoire virtuelle des relations de l’art et du cinéma – Raphaël Bassan, Abécédaire de l’expérimental – la Part de l’Œil. Revue de pensée des arts plastiques – Maria Soliña Barreiro González, La mirada obsesiva : imágenes del tiempo en el cine de vanguardia europeo de los años 20 | 1 | 1:13505 | ✓ |
+| Le re-montage dans le cinéma soviétique | 1 | 1:34617 | ✓ |
+| États généraux du film documentaire de Lussas (19-25 août 2018) : DEFA : le cinéma « qui n’existait pas » | 1 | 1:13060 | ✓ |
+| Lussas 2011 : le cinéma documentaire tchéco-slovaque et la parole dans l’histoire | 1 | 1:18239 | ✓ |
+| L’hybridité entre la musique et l’image au cinéma : la question du support | 1 | 1:39147 | ✓ |
+| Présence du cinéma syrien | 1 | 1:9600 | ✓ |
+| Un cinéma affranchi du contrôle de l’État. Le documentaire syrien d’après 2011 ou la construction d’un récit national fragmenté | 1 | 1:45757 | ✓ |
+| Cécile Berger, L’histoire des plus grands succès du cinéma. Paris, Éd. Tana, 2003, 191 p. | 1 | 1:6135 | ✓ |
+| Frédéric Gimello-Mesplomb, dir., Le cinéma des années Reagan. Un modèle hollywoodien ?. Paris, Éd. du Nouveau monde, coll. Histoire et cinéma, 2007,366 p. | 1 | 1:8347 | ✓ |
+| Vincent Lowy, Guère à la guerre ou le pacifisme dans le cinéma français 1936-1940. Paris, Éd. L’Harmattan, coll. Esthétiques, 2006, 227 p. | 1 | 1:6200 | ✓ |
+| Pour une didactique de l’archive filmique | 1 | 1:32018 | ✓ |
+| Le cinéma, outsider de l’histoire ? Propositions en vue d’une histoire en cinéma | 2 | 1:52381, 2:8864 | ✓ |
+| Edgar Morin, le Cinéma, un art de la complexité. Articles et inédits – 1952-1962 | 1 | 1:19049 | ✓ |
+| Le cinéma français des années vingt dans la revue 1895 | 1 | 1:3185 | ✓ |
+| Atelier : La part de fiction dans le cinéma documentaire | 1 | 1:3109 | ✓ |
+| Cadrages médiatiques et logiques commémoratives du discours à propos de sciences. Musées, télévision et radioactivité | 1 | 1:52881 | ✓ |
+| Les formes cinématographiques de l’histoire | 1 | 1:36588 | ✓ |
+| Madame B. : L’analyse cinématographique d’un roman | 1 | 1:43762 | ✓ |
+| Le Tour d’honneur. Gestualité rituelle du Tour de France cycliste, des actualités cinématographiques à la télévision | 2 | 1:53976, 2:550 | ✓ |
+| Kristian Feigelson, La Fabrique filmique. Métiers et professions. Paris, A. Colin, coll. Cinéma/Arts visuels, 2011, 254 pages | 1 | 1:11800 | ✓ |
+| Habiller les personnages, revêtir la chair. La contribution des costumes à la signification filmique | 2 | 1:57380, 2:30138 | ✓ |
+| Christian-Marc Bosséno, Yannick Dehée, dir., Dictionnaire du cinéma populaire français, des origines à nos jours. Paris, Nouveau Monde, 2004, 809 p. | 1 | 1:7813 | ✓ |
+| Corruption and dreams of racing against time: Stanley Kubrick’s heist film The Killing (1956) | 1 | 1:45370 | ✓ |
+| L’accéléré dans la théorie des années 1920 : « Germination du blé... Cristallisation... Films documentaires et, surtout, films d’avant-garde » | 1 | 1:55003 | ✓ |
+| La jungle du cinéma. Animaux documentaires dans les clubs d’avant-garde | 2 | 1:53953, 2:5576 | ✓ |
+| Regards documentaires sur la folie dans le cinéma espagnol, du Franquisme à la Transition démocratique | 1 | 1:12475 | ✓ |
+| Les décorateurs du cinéma muet en France | 1 | 1:50052 | ✓ |
+| Techniques, machines, dispositifs : perspectives pour une nouvelle histoire technologique du cinéma, Colloque international, Université de Lausanne, Section d’histoire et esthétique du cinéma, 22-24 novembre 2012 | 1 | 1:9309 | ✓ |
+| L’image « dissensuelle » dans Histoire(s) du cinéma de Jean-Luc Godard | 2 | 1:54424, 2:15619 | ✓ |
+| L’expérience cinématographique déployée dans l’épistolaire : le courrier des lecteurs de la rubrique d’André Antoine au Journal (1923-1932) | 1 | 1:51668 | ✓ |
+| Paul Henley, l’Aventure du réel. Jean Rouch et la pratique du cinéma ethnographique / Stéphane Pichelin, Robert Flaherty, une mythologie documentaire / Caroline Zéau, le Cinéma direct, un art de la mise en scène | 1 | 1:19909 | ✓ |
+| Le déni de l’écrit à l’écran. L’écrivain, son œuvre et l’univers filmique | 3 | 1:51935, 2:53544, 3:6494 | ✓ |
+| Avant-propos – Le sériel à l’écran : diversité des pratiques, des formes et des supports | 1 | 1:21412 | ✓ |
+| La filmologie et l’émergence des études cinématographiques francophones | 1 | 1:30275 | ✓ |
+| L’équipe à l’épreuve du cinéma fantastique et d’horreur | 1 | 1:34780 | ✓ |
+| Des séries de mouvements aux images du temps dans les séries, ou l’art d’analyser les fictions audiovisuelles. Entretien avec Jean-Pierre Esquenazi, réalisé par Stéfany Boisvert | 2 | 1:50927, 2:4987 | ✓ |
+| Rémi Astruc, Vertiges grotesques. Esthétiques du choc comique, roman, théâtre, cinéma. Paris, Champion, collection « Unichamp-Essentiel », 2012, 212 p. | 1 | 1:7222 | ✓ |
+| Martin Barnier, En route vers le parlant, Histoire d’une évolution technologique, économique et esthétique du cinéma (1926-1934). Éd. Céfal, Liège, 2002, 255 p. | 1 | 1:10142 | ✓ |
+| L’avant-garde dans les études filmiques | 1 | 1:36251 | ✓ |
+| Appréhender, partager et concevoir le paysage en pratique à partir de dispositifs filmiques | 1 | 1:38602 | ✓ |
+| Organiser une activité multipolaire autour de la valorisation des archives cinématographiques : l’Institut Jean-Vigo de Perpignan | 1 | 1:29570 | ✓ |
+| Jean-Pierre Esquenazi, L’Analyse de film avec Deleuze. Paris, CNRS Éd., coll. Cinéma & audiovisuel, 2017, 208 pages | 1 | 1:9080 | ✓ |
+| Stéphan Etcharry et Jérôme Rossi (dirs), Du concert à l’écran. La musique classique au cinéma. Rennes, Presses universitaires de Rennes, coll. PUR-Cinéma, 2019, 462 pages | 1 | 1:17469 | ✓ |
+| Esprit et Les Temps modernes : deux revues d’idées devant le cinéma, 1950-1962 : des postures dogmatiques aux fractures poétiques | 1 | 1:48983 | ✓ |
+| Tongues Untied (Marlon Riggs, 1989) et Paris is Burning (Jennie Livingston, 1990) : les documentaires du New Queer Cinema | 2 | 1:55880, 2:5260 | ✓ |
 | Armando Robles Godoy y los inicios de la crítica cinematográfica moderna en el Perú | 1 | 1:20122 | ✓ |
+| Christophe Gauthier et Natacha Laurent, Raymond Borde. Une autre histoire du cinéma. Paris, Éd. les Arènes, 2022, 255 pages | 1 | 1:21405 | ✓ |
+| Jean Painlevé et le cinéma animalier. Un processus d'hybridation engagé | 2 | 1:54983, 2:10530 | ✓ |
+| Le patrimoine chilien contemporain à la croisée des réseaux transnationaux des années 70. Quelques trajectoires de l’héritage filmique du passé récent | 1 | 1:44233 | ✓ |
+| Les couleurs ornementales du cinéma des premiers temps | 1 | 1:41074 | ✓ |
+| La trame sonore du film Baby Driver : une esthétique de musicalisation intensifiée | 1 | 1:40385 | ✓ |
+| L’exil et le retour dans les journaux filmés de Jonas Mekas et David Perlov | 1 | 1:45470 | ✓ |
+| Le cinéma documentaire de Turquie et les fragments de la mémoire arménienne | 1 | 1:42866 | ✓ |
+| Exils cinématographiques pluriels chez Aki Kaurismäki | 1 | 1:27215 | ✓ |
+| « Vingt ans après le “centenaire” : quelle histoire pour quelles Mémoires du Cinéma ? » | 1 | 1:34083 | ✓ |
+| Malentendus transatlantiques. La tradition de Chicago, Park et la sociologie française | 2 | 1:55609, 2:18712 | ✓ |
+| Jean Pierre ESQUENAZI (1999), Télévision et démocratie. Le politique à la télévision française. 1958-1990. Paris, Presses universitaires de France | 1 | 1:7697 | ✓ |
+| Artistic Symbiosis: Orson Welles’s Othello (1951) as Cinematic Opera | 2 | 1:55307, 2:1870 | ✓ |
+| Les « cinémas de l’Est » par Guy Hennebelle | 1 | 1:47183 | ✓ |
+| Travail partagé et cohérence (inter)disciplinaire autour de la rencontre avec l’œuvre cinématographique | 2 | 1:56925, 2:8935 | ✓ |
+| Tableaux pour une expédition cinématographique au pays du panorama : Captain Deasy’s Daring Drive. (Mutoscope & Biograph Co., Emile Lauste et W. R. Booth, GB, 1903) | 1 | 1:35648 | ✓ |
+| Vicente Blasco Ibáñez et le cinéma français, 1914-1918 | 1 | 1:9565 | ✓ |
+| « Never Meet Your Heroes ». Généalogie cinématographique et matrice science-fictionnelle dans The Boys | 2 | 1:52506, 2:28824 | ✓ |
+| Daisuke Miyao, Japonisme and the Birth of Cinema. Durham, Duke University Press, 2020, 210 p. | 1 | 1:16220 | ✓ |
+| Écrire l’histoire du cinéma grec à l’heure du troisième mémorandum | 1 | 1:11935 | ✓ |
+| Sergueï M. Eisenstein, Notes pour une Histoire générale du cinéma. Paris, AFRHC, 2013, 299 p. | 1 | 1:18170 | ✓ |
+| Le cinéma populaire et le nouvel imaginaire social | 2 | 1:42543, 2:12568 | ✓ |
+| “Introduction à une véritable histoire du cinéma” de Godard : se défaire de la littérature | 1 | 1:37946 | ✓ |
+| Usage et expérience du film | 2 | 1:48936, 2:9180 | ✓ |
+| L’automobile, un motif du cinéma allemand. Thèse de doctorat en études germaniques et en études cinématographiques menée en cotutelle entre l’Université Sorbonne Nouvelle-Paris 3 et la Goethe-Universität zu Frankfurt am Main, soutenue le 13 novembre 2018 sous la direction de Florence Baillet et Vinzenz Hediger | 1 | 1:5642 | ✓ |
+| Cinéma pour Calvino, ou : le bébé et le dinosaure | 2 | 1:53064, 2:2635 | ✓ |
+| Le Comité du film ethnographique : de la création au bilan | 2 | 1:55141, 2:24937 | ✓ |
+| Crise et cinéma, pour quel combat face à l’arrivée des plateformes ? | 1 | 1:53586 | ✓ |
+| Claude Forest, Économies contemporaines du cinéma en Europe. Paris, CNRS Éd., 2001, 374 p. | 1 | 1:7048 | ✓ |
+| Thierry Jousse, Thierry Paquot, dirs, La ville au cinéma. Paris, Éd. Cahiers du cinéma, 2005, 894 p. | 1 | 1:7929 | ✓ |
+| « La Ligue de l’Enseignement et le cinéma : l’éducation cinématographique dans le réseau de l’UFOLEIS (1945-1989) ». Colloque, Institut national d’histoire de l’art, 13-14 novembre 2015 | 1 | 1:6496 | ✓ |
+| Alain Boillat, Du bonimenteur à la voix-over, Voix-attraction et voix-narration au cinéma. Lausanne, Éditions Antipodes, coll. « Médias et histoire », 2007, 539 p. | 1 | 1:16038 | ✓ |
+| Une géographie musicale et cinématographique de Madagascar : regards géographiques sur le film Mahaleo | 1 | 1:43742 | ✓ |
+| Les autrices dans le cinéma français contemporain : démythifier pour mieux s’émanciper | 1 | 1:33172 | ✓ |
+| Histoire de la diffusion du cinéma en Martinique | 1 | 1:16741 | ✓ |
+| Poétique du son dans le cinéma. L’usage artistique et la dimension éthique | 1 | 1:44086 | ✓ |
+| Un outil essentiel de la relance de l’industrie cinématographique française. Les assurances de temps de guerre, 1942-1945 | 2 | 1:52477, 2:7868 | ✓ |
+| Spectres de l’Histoire et de la mémoire. La guérilla antifranquiste dans le cinéma documentaire des années 1990-2010 | 1 | 1:44473 | ✓ |
+| Nathalie Heinich, La Sociologie à l’épreuve de l’art. Entretiens avec Julien Ténédos. Bruxelles, Éd. Les Impressions nouvelles, coll. Réflexions faites, 2015, 222 pages | 1 | 1:10597 | ✓ |
+| Olivier Poupion, Histoire du cinéma à Rouen. Les origines 1892-1919 / Odile Gozillon-Fronsacq, Cinéma et Alsace. Stratégies cinématographiques (1896-1939). Rouen, édition à compte d’auteur, 2002, 3 vol., 342 p., 362 p., 304 p. / Paris, AFRHC, 2003, 448 p. | 1 | 1:9586 | ✓ |
+| Le travail à France Culture comme action située. Sociologie de la production radiophonique | 2 | 1:54239, 2:5640 | ✓ |
+| Ce que la littérature fait à la sociologie de l’art. Remarques à propos de L’Élite artiste de Nathalie Heinich. Paris, Gallimard, « Bibliothèque des sciences humaines », 2005, 384 p. | 1 | 1:43800 | ✓ |
+| Transparences et labyrinthes autour du cinéma mexicain. Instantanés : production, esthétiques et consommation pendant trois décennies (1987-2017) | 1 | 1:26006 | ✓ |
+| Applications pédagogiques de la séquence filmique en classes romandes : histoire et perspectives | 1 | 1:29802 | ✓ |
+| Les coulisses du sublime. Cascades de cinéma, machineries, effets spéciaux | 2 | 1:52105, 2:9846 | ✓ |
+| Mettre en récit, donner à voir et partager les expériences vécues post-amputation. Expérimentation et exploration d’un dispositif filmique ethnographique | 1 | 1:31682 | ✓ |
+| 1978-1985 : L’échec d’un projet collectif d’« Histoire du cinéma » | 1 | 1:29206 | ✓ |
+| Un rythme irrésistible : attraction et mimétisme corporel aux sources du dispositif cinématographique | 2 | 1:56820, 2:15537 | ✓ |
+| Mémoire des luttes contre les dictatures du Cône Sud (Argentine, Chili et Uruguay) dans le cinéma documentaire contemporain | 2 | 1:55123, 2:4216 | ✓ |
+| Cinéma et littérature | 1 | 1:11931 | ✓ |
+| Le cinéma comme institution | 1 | 1:28205 | ✓ |
+| Nathalie Heinich, Jean-Marie Schaeffer, Art, création, fiction. Entre sociologie et philosophie. Nîmes, J. Chambon, coll. Rayon Art, 2004, 217 p. | 1 | 1:22318 | ✓ |
+| Eleftheria Thanouli, Wag the Dog : A Study on Film and Reality in the Digital Age. Londres, Bloomsbury, 2013, 176 pages | 1 | 1:12597 | ✓ |
+| Claude Forest, dir., « Du héros au super héros. Mutations cinématographiques », Théorème, 13.. Paris, Presses Sorbonne Nouvelle, 2009, 274 p. | 1 | 1:14517 | ✓ |
+| Éclairage sur l’année 1896. Éléments chronologiques relatifs à l’introduction du spectacle cinématographique sur les champs de foire français | 2 | 1:54087, 2:5015 | ✓ |
+| Un Centre en périphérie : le Centre méditerranéen de création cinématographique (CMCC) | 1 | 1:24764 | ✓ |
+| La construction identitaire dans le cinéma de Ngozi Onwurah : (re-)stylisation du corps et stratégies de subversion | 2 | 1:52478, 2:18791 | ✓ |
+| Il cinema ritrovato. Bologne 25 juin- 2 juillet 2011 | 2 | 1:53965, 2:4881 | ✓ |
+| Puissances de l’insignifiance. La politisation du quotidien au cinéma | 1 | 1:45800 | ✓ |
+| Laurent Jullier, Guillaume Soulez, Stendhal, le désir de cinéma, suivi des Privilèges du 10 avril 1840 de Stendhal. Paris, Séguier coll. Carré ciné, 2006, 106 p. | 1 | 1:8090 | ✓ |
+| What remains of cinema in TV series? | 1 | 1:37015 | ✓ |
+| L’Histoire d’Une histoire du cinéma | 1 | 1:2725 | ✓ |
+| Losing Visibility? The Rise and Fall of Hypermasculinity in Science Fiction Films | 1 | 1:51788 | ✓ |
+| Hans-Robert Jauss et l’esthétique de la réception. De « L’histoire de la littérature comme provocation pour la science de la littérature » (1967) à « Expérience esthétique et herméneutique littéraire (1982) » | 2 | 1:56477, 2:4119 | ✓ |
+| Laurent Jullier, Qu’est-ce qu’un bon film ?. Paris Éd. La Dispute, 2002, 151 p. | 1 | 1:19229 | ✓ |
+| La création collective dans le documentaire soviétique : photographie, cinéma et « correspondants-ouvriers » | 1 | 1:56344 | ✓ |
+| Migrer sans sa fille. Le cinéma documentaire à l’épreuve de la maternité ouvrière dans le film de María Ruido, La memoria interior… (2002) | 1 | 1:33711 | ✓ |
+| Electronic delivery of alternative contents in cinemas before the digital era: the case of theater television in the US exhibition market in the 1940s and 1950s | 1 | 1:41903 | ✓ |
+| Hollywood mondialise-t-il le regard ?. Lorsque le cinéma américain nous donne à lire l’espace Monde | 1 | 1:34311 | ✓ |
+| Pierre Rodrigo, Les Montages du sens. Philosophie, cinéma et arts plastiques | 1 | 1:11521 | ✓ |
+| L’usure iconique. Circulation et valeur des images dans le cinéma américain contemporain | 2 | 1:54268, 2:11583 | ✓ |
+| Tour Paris 13 : le cinéma documentaire entre mémoire et scénographie de l’éphémère | 1 | 1:20330 | ✓ |
+| Frédéric Gimello-Mesplomb, Pascal Laborderie, Léo Soullies-Debats (éd.), La ligue de l'enseignement et le cinéma. Une histoire de l’éducation à l’image (1945-1989). Association française de recherche sur l’histoire du cinéma, 2016, 398 p. | 1 | 1:9486 | ✓ |
+| Film Studies and the Philosophy of Science: Bordwellian Paradigms and Marxist Quarrels | 1 | 1:53626 | ✓ |
+| Documenter les entretiens déambulés. Interactions filmées et interactivité filmique | 2 | 1:55158, 2:2836 | ✓ |
+| La Cinémathèque de Toulouse : un lieu d’initiation à la recherche en histoire du cinéma | 1 | 1:9609 | ✓ |
+| Erik Bullot, Sortir du cinéma. Histoire virtuelle des relations de l’art et du cinéma. Genève, Mamco, 2013, 272 pages | 1 | 1:26676 | ✓ |
+| Esthétique du kitsch et ruralité dans le cinéma irlandais | 1 | 1:37259 | ✓ |
+| Kristian Feigelson, la Fabrique filmique. Métiers et professions. Paris, Armand Colin, coll. « Cinéma / Arts visuels », 2011, 253 p. | 1 | 1:9949 | ✓ |
+| Une esthétique de « la mort au foyer » dans le système de réaménagement filial du cinéma de Pedro Almodovar | 1 | 1:53783 | ✓ |
+| Le Cinéma par le cinéma (français). Filmographie sélective 1895-1940 Fictions et documentaires | 1 | 1:33444 | ✓ |
+| Le film de Mathieu Kassovitz, L’Ordre et la morale. Quand la fiction se confronte à la réalité | 1 | 1:48982 | ✓ |
+| Les premières années du spectacle cinématographique à Nîmes – 1895-1913 | 2 | 1:54535, 2:17842 | ✓ |
+| De quelques problèmes épistémologiques dans la théorie du cinéma | 2 | 1:54800, 2:893 | ✓ |
+| An Cailín Ciúin : choix esthétiques et politiques du cinéma en gaélique | 1 | 1:34777 | ✓ |
+| Vers un cinéma interactif. Les mutations du documentaire à l'ère informatique | 1 | 1:42152 | ✓ |
+| Propositions pour une « Histoire du cinéma vraiment internationale » | 1 | 1:4616 | ✓ |
+| Conscience et mimésis. Bernard Stiegler et la question du cinéma | 1 | 1:46300 | ✓ |
+| Chiara Tognolotti et Laura Vichi, De la photogénie du réel à la théorie d’un cinéma au-delà du réel : l’archipel Jean Epstein | 1 | 1:11278 | ✓ |
+| Des Archives du film expérimental. Lieux de mémoire | 1 | 1:19408 | ✓ |
+| VIe Jornada brasileira de cinema silencioso (São Paolo, 11-19 août 2012) | 1 | 1:12526 | ✓ |
+| L’image de « la Maghrébine » dans le cinéma français (1970-2007) | 1 | 1:40262 | ✓ |
+| Jean-Pierre Jeancolas, historien du cinéma français (1937-2017) | 1 | 1:26239 | ✓ |
+| Le massacre d’Indiens en Colombie : étude des registres filmiques | 1 | 1:47970 | ✓ |
+| Le Parti du cinéma, film documentaire de Pauline Gallinari et Maxime Grember, 2021, 52 min, diffusé en 2024 sur Arte | 1 | 1:7572 | ✓ |
+| Les géodispositifs cinématographiques : l’espace mis en action | 1 | 1:47132 | ✓ |
+| La passion comme convention de travail : les magazines français consacrés au cinéma fantastique | 2 | 1:56011, 2:8181 | ✓ |
+| Transmettre « l’altérité » dans un cadre « normalisant » : les enseignants impliqués dans le dispositif Collège au cinéma | 1 | 1:52991 | ✓ |
+| Portraits et entretiens (I) : Aux origines des cinémas « Art et Essai » : rencontres avec Angéline Peillon (Studio des Ursulines) 2 et 6 juin 1988 | 1 | 1:28514 | ✓ |
+| Sources orales et histoire du cinéma | 2 | 1:52415, 2:44937 | ✓ |
+| Axel Huyghe et Arnaud Chapuy, le Saint-André-des-Arts. Désirs de cinéma depuis 1971 | 1 | 1:4182 | ✓ |
+| Pour une nouvelle histoire des professions et des techniques du cinéma. Histoire des métiers du cinéma en France avant 1945 / Les producteurs : enjeux créatifs, enjeux financiers / L’auteur de cinéma. Histoire, généalogie, archéologie | 1 | 1:8539 | ✓ |
+| Quand l’ethnographie rencontre le cinéma : l’exemple du documentaire Chez Narcisse | 1 | 1:23896 | ✓ |
+| Maciste alpino et la production cinématographique italienne de la Grande Guerre | 1 | 1:48453 | ✓ |
+| Le détournement cinématographique, du lettrisme au situationnisme | 1 | 1:43024 | ✓ |
+| Jean-Marc Leveratto, La mesure de l’art, sociologie de la qualité artistique. Paris, Éd. La Dispute, 2000 | 1 | 1:6910 | ✓ |
+| Esquisse d’une psychologie du cinéma | 2 | 1:52137, 2:6485 | ✓ |
+| Cinema and History in the Americas | 1 | 1:20427 | ✓ |
+| Cinéma et histoire dans les Amériques | 1 | 1:21001 | ✓ |
+| Jalons pour une anthropologie des savoirs cinématographiques | 1 | 1:47611 | ✓ |
+| Morgan Lefeuvre, Les Manufactures de nos rêves. Les studios de cinéma français des années 1930. Rennes, Presses Universitaires de Rennes, « PUR-Cinéma », 2021, 513 p. | 1 | 1:19694 | ✓ |
+| Donoma de Djinn Carrénard et Rengaine de Rachid Djaïdani : pour une « nouvelle donne » du cinéma français ? | 1 | 1:34279 | ✓ |
+| Quand le cinéma devint-il cinéma ? | 1 | 1:45170 | ✓ |
+| Un cinéma des passages – les fantasmagories du cinéma de Jacques Demy | 1 | 1:51597 | ✓ |
+| La masculinité comme spectacle. Réflexions sur les hommes et le cinéma dominant. Traduction de Neale, Steve (1993 [2005]) « Masculinity as spectacle : Reflections on Men and Mainstream Cinema », dans Cohan & Hark (eds.) Screening The Male : Exploring Masculinity in Hollywood Cinema | 1 | 1:34835 | ✓ |
+| Journée d’études « La Grèce dans la tourmente cinématographique. Quels regards politiques par temps de crise ? » | 1 | 1:11206 | ✓ |
+| « Où en est la sociologie de la musique ? ». Compte-rendu de la journée d’étude du 18 juin 2007 à l’université des Sciences et Technologies de Lille. | 1 | 1:15142 | ✓ |
+| Le concept du « kinoobraz » dans le cinéma et la théorie d’Andrei Tarkovski | 1 | 1:21651 | ✓ |
+| Homo Faber, homo spectans et homo narrans : l’adaptation cinématographique selon Richard Dindo | 1 | 1:31814 | ✓ |
+| Dispositifs de virtualisation dans le cinéma de José Val del Omar | 1 | 1:35504 | ✓ |
+| La sociologie des conventions. La théorie des conventions, élément central des nouvelles sciences sociales françaises | 1 | 1:48129 | ✓ |
+| Matuszewski/Lumière. Pour une nouvelle source des encyclopédies documentaires cinématographiques | 1 | 1:39179 | ✓ |
+| Un cinéma en travail ? À partir du film de Jean Rouch et d’Edgar Morin Chronique d’un été | 1 | 1:44704 | ✓ |
+| Voix trafiquées au cinéma, un rappel aux normes ? Le plug-in TRaX à l’œuvre dans Les Amours d’Astrée et de Céladon (Éric Rohmer, 2007) et Les Garçons sauvages (Bertrand Mandico, 2018) | 1 | 1:48386 | ✓ |
+| Hervé Dumont et Maria Tortajada (dir.), Histoire du cinéma suisse 1966 – 2000. Lausanne / Hauterive, Cinémathèque suisse / éditions Gilles Attinger, 2007, 2 tomes, XLIII + XI + 1540 p., ill. | 1 | 1:14938 | ✓ |
+| « Dans quel ton jouons-nous ? », le métier de musicien d’orchestre de cinéma à Paris au lendemain de la Première Guerre mondiale | 1 | 1:44747 | ✓ |
+| Aleksandr Troshin et alii (dir.), Istorija kino. Hrestomatija [Histoire du Cinéma. Anthologie]. Moscou, Kanon+, 2011 | 1 | 1:7333 | ✓ |
+| Noël Burch, Geneviève Sellier, Le Cinéma au prisme des rapports de sexe.. Paris, Vrin, coll. Philosophie et cinéma, 2009, 128 p. | 1 | 1:6339 | ✓ |
+| Nathalie Heinich, La sociologie de l’art. Paris, Éd. La Découverte, coll. Repères, 2001, 123 p. | 1 | 1:4494 | ✓ |
+| L’image intermédiale dans la dystopie filmique Corazón azul. Une esthétique de la manipulation | 1 | 1:51462 | ✓ |
+| Le film documentaire, une base pour la relance du cinéma malgache : de quelques véhémentes pérégrinations (1980-2000) | 1 | 1:27544 | ✓ |
+| Sozialistischer Realismus und narrative Suspension . Jürgen Böttchers Jahrgang 45 (1966/1990) und die filmische Moderne | 1 | 1:34168 | ✓ |
+| Le scaphandre et le papillon et l’adaptation filmique du « je » littéraire : l’œil qui écrit | 1 | 1:52715 | ✓ |
+| L'œuvre de Gustave Doré au cinéma | 1 | 1:48424 | ✓ |
+| Le cinéma antillais-péyi ou l’île comme clôture | 1 | 1:53032 | ✓ |
+| Unheard Possibilities: Reappraising Classical Film Music Scoring and Analysis. An Introduction | 1 | 1:31493 | ✓ |
+| L’accès aux collections des Archives françaises du film-CNC | 1 | 1:21458 | ✓ |
+| Retour sur les films de gangsters hollywoodiens des années 1930 : codage et décodage de masculinités marginalisées | 2 | 1:54054, 2:4812 | ✓ |
+| Dimitri Vezyroglou, dir., Le cinéma : une affaire d’État 1945-1970. Paris, Documentation française, coll. Travaux et documents, 2014, 280 pages | 1 | 1:12384 | ✓ |
 | Technik und Gender | 14 | 1:18129, 8:49678, 14:18395 | ✓ |
+| De quel postcolonial parle-t-on ? Intervention divine d’Elia Suleiman | 1 | 1:47763 | ✓ |
+| Jalons de la mise en scène documentaire et fictionnelle du football au cinéma | 1 | 1:42936 | ✓ |
+| Images documentaires dans le récit décolonisateur. Le cinéma politique latino-américain des années 60 et 70 | 1 | 1:46886 | ✓ |
+| Cinéma(s) d’Égypte et littérature occidentale : un champ à explorer | 1 | 1:8274 | ✓ |
+| Le commerce international des films en Grèce (1939-1954). Relations marchandes et modes de fréquentation | 1 | 1:48355 | ✓ |
+| Frontiers in Atom Egoyan’s Films: Identity, Imagination, and Crossing through Images | 1 | 1:31039 | ✓ |
+| De l’énonciation à la réflexivité : quand la télévision se prend pour objet | 1 | 1:37834 | ✓ |
+| From Uncle Tom to Nat Turner: An Overview of Slavery in American Film, 1903-2016 | 2 | 1:54024, 2:14610 | ✓ |
+| Les écrans du savoir. Jalons pour une histoire du cinéma éducatif et didactique en Italie | 1 | 1:49015 | ✓ |
+| Fantología cinematográfica de las violencias políticas en tres coproducciones franco-latinoamericanas | 1 | 1:35488 | ✓ |
+| Christa Blümlinger, Cinéma de seconde main – Esthétique du remploi dans l’art du film et des nouveaux médias. Paris, Klincksieck, « Collection d’esthétique », 2013, 389 p. | 1 | 1:23808 | ✓ |
+| L’alcool, le cinéma et le philosophe. L’influence de Friedrich Nietzsche sur la théorie cinématographique de Jean Epstein à travers les notes du fonds Epstein | 1 | 1:38162 | ✓ |
+| Un cinéma sous étiquettes. Enjeux de la catégorisation des films de réalisateurs immigrés et descendants d’immigrés en France et en Allemagne (1980-2018) | 1 | 1:35683 | ✓ |
+| « Être dans la machine », une posture moderne. Dispositifs cinématographiques de Bergson à L’Herbier | 1 | 1:50743 | ✓ |
+| Conference Report: 25th SERCIA Conference: “Trouble on Screen”. Université de Bretagne Occidentale, Brest, France, September 4-6 2019 - Conference organized by Elizabeth Mullen and Nicole Cloarec | 1 | 1:26648 | ✓ |
+| “Researching the Influence of Feminist Film Theory on 21st Century Films and TV Series” (Université Toulouse - Jean Jaurès, Toulouse, France, November 18-19 2021). Conference Report | 1 | 1:20112 | ✓ |
+| Les fonctions sociales du cinéma selon Emmanuel Bove | 1 | 1:53146 | ✓ |
+| Le prêtre imag(in)é, une émasculation symbolique du clergé catholique dans le cinéma français ? | 2 | 1:55006, 2:2915 | ✓ |
+| Radical Film, Art, and Digital Media for Societies in Turmoil | 1 | 1:3414 | ✓ |
+| Le Brésil et la construction problématique d’un cinéma national (1896-1954) | 1 | 1:40587 | ✓ |
+| Cinéma et lien : une enquête intime auprès d'une famille italienne en Lorraine | 1 | 1:49925 | ✓ |
+| Friedrich Kittler, Médias optiques. Cours berlinois 1999 ; Thomas Elsaesser, Film History as Media Archaeology : Tracking Digital Cinema ; Francesco Casetti, The Lumière Galaxy : 7 Key Words for the Cinema to Come | 2 | 1:55763, 2:3277 | ✓ |
+| L’édification du gratte-ciel, motif du cinéma d’avant-garde américain | 1 | 1:46800 | ✓ |
+| Epstein, Sound, and the Return to Classical Film Theory | 1 | 1:52550 | ✓ |
+| Mira FALARDEAU, Histoire du cinéma d’animation au Québec | 1 | 1:5680 | ✓ |
+| Rétrospective et restauration de l’œuvre cinématographique d’Émile Cohl | 1 | 1:21312 | ✓ |
+| La stochastique des cristaux d’halogénure d’argent : l’histoire mouvementée des procédés cinématographiques de restitution du mouvement | 1 | 1:42879 | ✓ |
+| La restauration de films : une histoire (post-)moderne | 1 | 1:30203 | ✓ |
+| Le cinéma et la photographie face à la violence extrême. Notes à partir de la théorie du film de Kracauer et du documentaire La ciudad de los fotógrafos (2006) de Sebastian Moreno | 1 | 1:36397 | ✓ |
+| L’Histoire peut-elle se faire avec des archives filmiques ? | 1 | 1:41472 | ✓ |
+| Archives et Histoire : des archives pour l'histoire - du cinéma ? | 1 | 1:37111 | ✓ |
+| Archives et histoire du cinéma : Émile Cohl, un cinéaste hors cadre ou de l’indépendance élevée au rang des beaux-arts | 1 | 1:15476 | ✓ |
+| Santo à La Havane : vagabondages cinématographiques d’un héros mexicain | 1 | 1:39986 | ✓ |
+| Comment le cinéma sonorise l'Antiquité ? Évolution et statisme de la musique des péplums | 1 | 1:38540 | ✓ |
+| Les scènes du cinéma indépendant dans le Nord-Est parisien | 1 | 1:54733 | ✓ |
+| L’image est-elle un produit dérivé ?. Film Catastrophe, la théorie du cinéma et la crise financière de 2008 | 1 | 1:37294 | ✓ |
+| Claver Salizzato, I Gattopardi e le iene. Splendori (pochi) e miserie (tante) del cinema italiano oggi. Alessandria, Falsopiano, 2012, 190 p. | 1 | 1:7344 | ✓ |
+| Lola Montès et le cinéma des attractions | 1 | 1:27402 | ✓ |
+| Histoire, mémoire et fiction dans le cinéma américain contemporain | 1 | 1:38514 | ✓ |
+| A dead end : style et semiosis filmique dans Shining | 2 | 1:53095, 2:38281 | ✓ |
+| Plateformes de vidéos à la demande : quel rôle dans la production cinématographique contemporaine au Japon ? | 2 | 1:55982, 2:17129 | ✓ |
+| L’espace de la couleur comme espace de jeu dans la littérature enfantine, le cinéma des premiers temps et les fééries | 1 | 1:49331 | ✓ |
+| Le cinéma soviétique, un domaine en partage | 1 | 1:27703 | ✓ |
+| Découpes du chanbara | 30 | 1:1027, 16:49154, 30:4516 | ✓ |
+| Le réel comme excès | 18 | 1:1131, 10:1355, 18:1086 | ✓ |
+| Welcome to Mitchell’s Plain | 12 | 1:3928, 7:39215, 12:40296 | ✓ |
+| Historia del cine de animación en Colombia (1926-2008) | 1 | 1:20913 | ✓ |
 | Mujer y madre en el cine centroamericano actual | 1 | 1:23268 | ✓ |
 
 No failures.

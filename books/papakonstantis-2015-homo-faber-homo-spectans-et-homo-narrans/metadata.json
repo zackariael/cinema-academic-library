@@ -1,0 +1,40 @@
+{
+ "title": "Homo Faber, homo spectans et homo narrans : l’adaptation cinématographique selon Richard Dindo",
+ "author": "Achilleas Papakonstantis",
+ "year": 2015,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Décadrages. Cinéma, à travers champs — Décadrages, 29-30 | 2015  René Vautier",
+ "source": "https://journals.openedition.org/decadrages/814",
+ "doi": "https://doi.org/10.4000/decadrages.814",
+ "license": "CC BY-NC-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Lors de sa présentation en première mondiale dans la sélection Fuori Concorso à Locarno en août 2014 et sa sortie en salles en Suisse romande au début de l’année 2015, le dernier long métrage de Richard Dindo n’a occupé qu’une place marginale dans le paysage médiatique. Cependant, et malgré son caractère clairsemé, la réception critique n’a pas tari d’éloges à son égard. Basé sur le célèbre roman homonyme de Max Frisch, Homo Faber (Trois Femmes) s’impose par l’originalité de sa forme et la ra...",
+ "keywords": "",
+ "id": "papakonstantis-2015-homo-faber-homo-spectans-et-homo-narrans",
+ "cover": "covers/papakonstantis-2015-homo-faber-homo-spectans-et-homo-narrans.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Homo Faber, homo spectans et homo narrans : l’adaptation cinématographique selon Richard Dindo",
+   "file": "001.html",
+   "words": 5260
+  }
+ ],
+ "wordCount": 5260,
+ "fingerprint": "homo-faber-homo-spectans-et-homo-narrans-ladaptation-cinematographique-selon-richard-dindo|achilleas-papakonstantis",
+ "contentHash": "e6a420337659937529d2e3fc4bcedff1a7700d34",
+ "qa": {
+  "sourceWords": 5260,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

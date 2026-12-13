@@ -1,0 +1,40 @@
+{
+ "title": "Quand l’ethnographie rencontre le cinéma : l’exemple du documentaire Chez Narcisse",
+ "author": "Audrey Tuaillon Demésy; Hélène Michel-Béchet",
+ "year": 2024,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Revue française des méthodes visuelles — Revue française des méthodes visuelles, HS1 | 2024  Entre méthodologies audio-visuelles et création filmique",
+ "source": "https://journals.openedition.org/rfmv/788",
+ "doi": "https://doi.org/10.4000/12mpx",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Chez Narcisse est un espace de culture alternative en milieu rural. Située dans les Vosges, cette salle de concert est connue en France pour être un lieu d’expression de la culture punk. S’inscrivant dans la continuité d’une enquête ethnographique, la collaboration entre une sociologue et une documentariste a donné lieu à un court-métrage éponyme. Cette expérience croisée de la mise en images d’un lieu de vie sera questionnée sous l’angle des temporalités qu’elle a fait émerger. En effet, si la temporalité de l’écriture commune est longue, celle du tournage est davantage restreinte et contrainte, notamment par la cyclicité des événements filmés. Enfin, le montage est une manière de déconstruire le temps pour modeler le réel. Il s’agit ainsi de montrer comment, au cours de l’avancement du projet, plusieurs temporalités (celle de la recherche, du documentaire, du quotidien, notamment) s’articulent entre elles, produisant, in fine, une création nouvelle, symbiose de deux points de vue.",
+ "keywords": "débit de boissons; musique; punk; ruralité; temps; pub; music; rurality; time",
+ "id": "michel-bechet-2024-quand-lethnographie-rencontre-le-cinema-l",
+ "cover": "covers/michel-bechet-2024-quand-lethnographie-rencontre-le-cinema-l.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Quand l’ethnographie rencontre le cinéma : l’exemple du documentaire Chez Narcisse",
+   "file": "001.html",
+   "words": 3878
+  }
+ ],
+ "wordCount": 3878,
+ "fingerprint": "quand-lethnographie-rencontre-le-cinema-lexemple-du-documentaire-chez-narcisse|audrey-tuaillon-demesy-helene-michel-bechet",
+ "contentHash": "612b98c0596d95990ea438fffcbf814ed074999d",
+ "qa": {
+  "sourceWords": 3878,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

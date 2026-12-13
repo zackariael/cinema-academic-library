@@ -1,0 +1,261 @@
+{
+ "title": "Le privilège d’une éducation transnationale",
+ "author": "Leonora Dugonjic-Rodwin",
+ "year": 2022,
+ "lang": "fr",
+ "type": "book",
+ "publisher": "Presses universitaires de Rennes",
+ "source": "https://books.openedition.org/pur/160277",
+ "doi": "10.4000/books.pur.160277",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "access": "accès ouvert",
+ "subjects": [
+  "Transnational / migrations"
+ ],
+ "keywords": "éducation ; internationalisme ; baccalauréat; Sciences de l'éducation; education",
+ "relevance": 30,
+ "summary": "Comment intériorise-t-on des normes et des valeurs qui nous sont extérieures ? Comment des processus sociohistoriques sont-ils incarnés par des individus et des institutions ? Posant ces questions fondamentales de la sociologie à un terrain difficile d’accès et des archives inédites, ce livre nous rappelle que l’objet sociologique est conquis plutôt que donné et inséparable de la reconstruction de son histoire. L’auteure y interroge l’internationalisme politique à travers le prisme de l’éducation. Comment le qualificatif « international », qui désignait depuis le milieu du xixe siècle les relations entre des États-nations, est-il venu à désigner dans l’entre-deux guerres une « mentalité » spécifique et l’intériorité même de certains individus ainsi symboliquement séparés de tous les autres ? Comment s’est construite la légitimité des écoles dites internationales ? Comment expliquer leur élitisme ? L’auteure répond à ces questions à partir du cas du baccalauréat international, diplôme privé de fin d’études secondaires chapeauté par une organisation à but non lucratif. C’est en examinant la construction sociohistorique des normes unifiant des lycées à l’échelle intercontinentale, au-delà de la diversité prônée, qu’elle offre des pistes pour expliquer leurs configurations actuelles. Ce livre offre une analyse inédite de ce que veut dire « être international » aujourd’hui.",
+ "isbn": "978-2-7535-8715-1",
+ "id": "dugonjic-rodwin-2022-le-privilege-dune-education-transnation",
+ "cover": "covers/dugonjic-rodwin-2022-le-privilege-dune-education-transnation.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Remerciements",
+   "file": "001.html",
+   "words": 214
+  },
+  {
+   "n": 2,
+   "title": "Sigles",
+   "file": "002.html",
+   "words": 271
+  },
+  {
+   "n": 3,
+   "title": "Préface",
+   "file": "003.html",
+   "words": 1798
+  },
+  {
+   "n": 4,
+   "title": "Préambule",
+   "file": "004.html",
+   "words": 1437
+  },
+  {
+   "n": 5,
+   "title": "Introduction",
+   "file": "005.html",
+   "words": 4628
+  },
+  {
+   "n": 6,
+   "title": "Introduction de la première partie",
+   "file": "006.html",
+   "words": 776
+  },
+  {
+   "n": 7,
+   "title": "Introduction de la première partie",
+   "file": "007.html",
+   "words": 776
+  },
+  {
+   "n": 8,
+   "title": "Chapitre I. Étudier les dominants : la production du savoir en question (1/2)",
+   "file": "008.html",
+   "words": 8998
+  },
+  {
+   "n": 9,
+   "title": "Chapitre I. Étudier les dominants : la production du savoir en question (2/2)",
+   "file": "009.html",
+   "words": 1810
+  },
+  {
+   "n": 10,
+   "title": "Chapitre II. Une sociologie historique de l’éducation internationale",
+   "file": "010.html",
+   "words": 6033
+  },
+  {
+   "n": 11,
+   "title": "Conclusion de la première partie",
+   "file": "011.html",
+   "words": 453
+  },
+  {
+   "n": 12,
+   "title": "Introduction de la deuxième partie",
+   "file": "012.html",
+   "words": 1372
+  },
+  {
+   "n": 13,
+   "title": "Introduction de la deuxième partie",
+   "file": "013.html",
+   "words": 1372
+  },
+  {
+   "n": 14,
+   "title": "Chapitre III. Représenter un État à l’école",
+   "file": "014.html",
+   "words": 8660
+  },
+  {
+   "n": 15,
+   "title": "Chapitre IV. Une école pour la Société des Nations (1/3)",
+   "file": "015.html",
+   "words": 8959
+  },
+  {
+   "n": 16,
+   "title": "Chapitre IV. Une école pour la Société des Nations (2/3)",
+   "file": "016.html",
+   "words": 8992
+  },
+  {
+   "n": 17,
+   "title": "Chapitre IV. Une école pour la Société des Nations (3/3)",
+   "file": "017.html",
+   "words": 1158
+  },
+  {
+   "n": 18,
+   "title": "Chapitre V. Une école des Nations unies (1/2)",
+   "file": "018.html",
+   "words": 8937
+  },
+  {
+   "n": 19,
+   "title": "Chapitre V. Une école des Nations unies (2/2)",
+   "file": "019.html",
+   "words": 2343
+  },
+  {
+   "n": 20,
+   "title": "Conclusion de la deuxième partie",
+   "file": "020.html",
+   "words": 1066
+  },
+  {
+   "n": 21,
+   "title": "Introduction de la troisième partie",
+   "file": "021.html",
+   "words": 1710
+  },
+  {
+   "n": 22,
+   "title": "Introduction de la troisième partie",
+   "file": "022.html",
+   "words": 1710
+  },
+  {
+   "n": 23,
+   "title": "Chapitre VI. Une internationale de réformateurs nationaux (1/2)",
+   "file": "023.html",
+   "words": 8990
+  },
+  {
+   "n": 24,
+   "title": "Chapitre VI. Une internationale de réformateurs nationaux (2/2)",
+   "file": "024.html",
+   "words": 7594
+  },
+  {
+   "n": 25,
+   "title": "Chapitre VII. L’économie symbolique du baccalauréat international (1/2)",
+   "file": "025.html",
+   "words": 8984
+  },
+  {
+   "n": 26,
+   "title": "Chapitre VII. L’économie symbolique du baccalauréat international (2/2)",
+   "file": "026.html",
+   "words": 1926
+  },
+  {
+   "n": 27,
+   "title": "Chapitre VIII. L’ethos international comme stratégie de distinction sociale (1/3)",
+   "file": "027.html",
+   "words": 8972
+  },
+  {
+   "n": 28,
+   "title": "Chapitre VIII. L’ethos international comme stratégie de distinction sociale (2/3)",
+   "file": "028.html",
+   "words": 8978
+  },
+  {
+   "n": 29,
+   "title": "Chapitre VIII. L’ethos international comme stratégie de distinction sociale (3/3)",
+   "file": "029.html",
+   "words": 268
+  },
+  {
+   "n": 30,
+   "title": "Chapitre IX. La force normalisatrice du « mondial » : les curricula de littérature et d’histoire (1/2)",
+   "file": "030.html",
+   "words": 8987
+  },
+  {
+   "n": 31,
+   "title": "Chapitre IX. La force normalisatrice du « mondial » : les curricula de littérature et d’histoire (2/2)",
+   "file": "031.html",
+   "words": 6913
+  },
+  {
+   "n": 32,
+   "title": "Conclusion de la troisième partie",
+   "file": "032.html",
+   "words": 637
+  },
+  {
+   "n": 33,
+   "title": "Conclusion. Ce que la mondialisation fait au lycée",
+   "file": "033.html",
+   "words": 3713
+  },
+  {
+   "n": 34,
+   "title": "Annexe III : les variables de l’analyse géométrique de données",
+   "file": "034.html",
+   "words": 1286
+  },
+  {
+   "n": 35,
+   "title": "Sources et bibliographie",
+   "file": "035.html",
+   "words": 1402
+  },
+  {
+   "n": 36,
+   "title": "Index des noms",
+   "file": "036.html",
+   "words": 258
+  },
+  {
+   "n": 37,
+   "title": "Index des notions",
+   "file": "037.html",
+   "words": 508
+  }
+ ],
+ "wordCount": 142889,
+ "fingerprint": "le-privilege-dune-education-transnationale|leonora-dugonjic-rodwin",
+ "contentHash": "84ab814afeac3612cd6106e5e1c1d7973e39a238",
+ "qa": {
+  "sourceWords": 142889,
+  "keptRatio": 1.0,
+  "log": [
+   "Cover download failed (HTTP Error 404: Not Found); using extracted cover.",
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted",
+ "excluded": true,
+ "excludedReason": "off-topic for the thesis"
+}

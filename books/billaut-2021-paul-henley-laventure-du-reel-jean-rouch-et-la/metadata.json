@@ -1,0 +1,40 @@
+{
+ "title": "Paul Henley, l’Aventure du réel. Jean Rouch et la pratique du cinéma ethnographique | Stéphane Pichelin, Robert Flaherty, une mythologie documentaire | Caroline Zéau, le Cinéma direct, un art de la mise en scène",
+ "author": "Manon Billaut",
+ "year": 2021,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 93 | 2021  Le cinéma du diable : Méliès - L’Herbier - Epstein - Autant-Lara - Batcheff",
+ "source": "https://journals.openedition.org/1895/8482",
+ "doi": "https://doi.org/10.4000/1895.8482",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "L’automne 2020 est marqué par la sortie de trois publications touchant au cinéma direct, l’un de manière frontale avec l’ouvrage de Caroline Zéau, le Cinéma direct, un art de la mise en scène et les deux autres au prisme de deux cinéastes majeurs du courant, Jean Rouch et Robert Flaherty : Paul Henley, l’Aventure du réel. Jean Rouch et la pratique du cinéma ethnographique, Stéphane Pichelin, Robert Flaherty, une mythologie documentaire. Ces trois publications examinent à nouveau des objets co...",
+ "keywords": "",
+ "id": "billaut-2021-paul-henley-laventure-du-reel-jean-rouch-et-la",
+ "cover": "covers/billaut-2021-paul-henley-laventure-du-reel-jean-rouch-et-la.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Paul Henley, l’Aventure du réel. Jean Rouch et la pratique du cinéma ethnographique | Stéphane Pichelin, Robert Flaherty, une mythologie documentaire | Caroline Zéau, le Cinéma direct, un art de la mi",
+   "file": "001.html",
+   "words": 3254
+  }
+ ],
+ "wordCount": 3254,
+ "fingerprint": "paul-henley-laventure-du-reel-jean-rouch-et-la-pratique-du-cinema-ethnographique-stephane-pichelin-robert-flaherty-une-mythologie-documentaire-caroline-zeau-le-cinema-direct-un-art-de-la-mise-en-scene|manon-billaut",
+ "contentHash": "58b83daec6dda1fe0c01fb5a5af8c48d1a7665d9",
+ "qa": {
+  "sourceWords": 3254,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

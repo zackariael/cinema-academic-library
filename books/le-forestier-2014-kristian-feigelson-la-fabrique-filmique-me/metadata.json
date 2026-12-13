@@ -1,0 +1,40 @@
+{
+ "title": "Kristian Feigelson, la Fabrique filmique. Métiers et professions. Paris, Armand Colin, coll. « Cinéma / Arts visuels », 2011, 253 p.",
+ "author": "Laurent Le Forestier",
+ "year": 2014,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 73 | 2014  Varia",
+ "source": "https://journals.openedition.org/1895/4867",
+ "doi": "https://doi.org/10.4000/1895.4867",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "À une époque où la dimension technique connaît un retour en force dans le champ académique de la recherche en cinéma, jusque dans nos colonnes (voir par exemple le Point de vue de Benoît Turquety dans ce numéro), le dernier ouvrage de Kristian Feigelson, consacré au processus de fabrication des films, aux activités liées à la production cinématographique et à la manière dont elles s’organisent, ne peut que susciter notre intérêt. Car à n’en pas douter la question de l’usage (innovant, normé, ...",
+ "keywords": "",
+ "id": "le-forestier-2014-kristian-feigelson-la-fabrique-filmique-me",
+ "cover": "covers/le-forestier-2014-kristian-feigelson-la-fabrique-filmique-me.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Kristian Feigelson, la Fabrique filmique. Métiers et professions. Paris, Armand Colin, coll. « Cinéma / Arts visuels », 2011, 253 p.",
+   "file": "001.html",
+   "words": 1565
+  }
+ ],
+ "wordCount": 1565,
+ "fingerprint": "kristian-feigelson-la-fabrique-filmique-metiers-et-professions-paris-armand-colin-coll-cinema-arts-visuels-2011-253-p|laurent-le-forestier",
+ "contentHash": "491e929cee5d6dd87789ecdde5bceaeadfdd53f1",
+ "qa": {
+  "sourceWords": 1565,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

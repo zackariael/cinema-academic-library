@@ -1,0 +1,46 @@
+{
+ "title": "La jungle du cinéma. Animaux documentaires dans les clubs d’avant-garde",
+ "author": "Maria Ida Bernabei",
+ "year": 2021,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 95 | 2021  Filmer la peinture - la jungle - les luttes - Pasolini - Blok - Biely - Bonnard",
+ "source": "https://journals.openedition.org/1895/8968",
+ "doi": "https://doi.org/10.4000/1895.8968",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Paris, les Années folles : entrer dans le Théâtre du Vieux-Colombier et y découvrir les vies de certains Animaux photogéniques, ou entrer au Studio des Ursulines fraîchement inauguré et se plonger dans les combats à bout de souffle de la Vie au fond de la mer. Encore, assister à la quatrième performance de la London Film Society, où un film radiographique en précède un sur les exploits de l’insecte le plus impitoyable, le Dytique. Par son inclusion systématique au sein de la programmation des salles spécialisées et des ciné-clubs qui poussent nombreux tout au long de la deuxième moitié des années 1920 dans les principales villes d’Europe, le film scientifique se trouve jouer un rôle déterminant dans la construction de l’avant-garde cinématographique, notamment en raison des techniques spécifiques qu’il développe (ralenti, accéléré, microcinématographie). Dans cet article nous analysons la fonction de l’observation scientifique en gros plan de l’animal, et nous montrons comment cela a pu également développer la réflexion sur la spécificité du médium, tout en catalysant la formation de certains concepts clés des théories esthétiques de l’époque : photogénie, cinéma pur, cinéma abstrait, sur la voie du surréalisme.",
+ "keywords": "",
+ "id": "bernabei-2021-la-jungle-du-cinema-animaux-documentaires-dans",
+ "cover": "covers/bernabei-2021-la-jungle-du-cinema-animaux-documentaires-dans.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "La jungle du cinéma. Animaux documentaires dans les clubs d’avant-garde (1/2)",
+   "file": "001.html",
+   "words": 8998
+  },
+  {
+   "n": 2,
+   "title": "La jungle du cinéma. Animaux documentaires dans les clubs d’avant-garde (2/2)",
+   "file": "002.html",
+   "words": 883
+  }
+ ],
+ "wordCount": 9881,
+ "fingerprint": "la-jungle-du-cinema-animaux-documentaires-dans-les-clubs-davant-garde|maria-ida-bernabei",
+ "contentHash": "628e90e6e4ece639a63d094b7951bb9b835ef727",
+ "qa": {
+  "sourceWords": 9881,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

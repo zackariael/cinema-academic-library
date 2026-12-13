@@ -1,0 +1,40 @@
+{
+ "title": "Jalons pour une anthropologie des savoirs cinématographiques",
+ "author": "Baptiste Buob; Damien Mottier",
+ "year": 2021,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Revue d’histoire des sciences humaines — Revue d’histoire des sciences humaines, 39 | 2021  Savant cinéma",
+ "source": "https://journals.openedition.org/rhsh/6278",
+ "doi": "https://doi.org/10.4000/rhsh.6278",
+ "license": "CC BY 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Au lieu de se borner, comme on fait aujourd’hui, à confronter médecins et médecins, industriels et industriels, professeurs et professeurs, on s’apercevrait peut-être qu’il existe des correspondances plus subtiles entre les individus et les rôles. Pendant la Seconde Guerre mondiale et dans les années qui suivent la Libération, émergent en France nombre d’institutions qui sont aujourd’hui encore des piliers de la formation, du financement, de l’industrie et de la diffusion du cinéma. L’après-g...",
+ "keywords": "",
+ "id": "mottier-2021-jalons-pour-une-anthropologie-des-savoirs-cinem",
+ "cover": "covers/mottier-2021-jalons-pour-une-anthropologie-des-savoirs-cinem.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Jalons pour une anthropologie des savoirs cinématographiques",
+   "file": "001.html",
+   "words": 7615
+  }
+ ],
+ "wordCount": 7615,
+ "fingerprint": "jalons-pour-une-anthropologie-des-savoirs-cinematographiques|baptiste-buob-damien-mottier",
+ "contentHash": "d27df3fe59d523ff5413159f8e02646f053e431d",
+ "qa": {
+  "sourceWords": 7615,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

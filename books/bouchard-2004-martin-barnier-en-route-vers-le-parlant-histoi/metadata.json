@@ -1,0 +1,40 @@
+{
+ "title": "Martin Barnier, En route vers le parlant, Histoire d’une évolution technologique, économique et esthétique du cinéma (1926-1934). Éd. Céfal, Liège, 2002, 255 p.",
+ "author": "Vincent Bouchard",
+ "year": 2004,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 42 | 2004  Varia",
+ "source": "https://journals.openedition.org/1895/1422",
+ "doi": "https://doi.org/10.4000/1895.1422",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Théorie / analyse filmique"
+ ],
+ "relevance": 30,
+ "summary": "La transition vers le cinéma sonore synchrone est une période finalement peu étudiée de l’histoire du cinéma. Elle vient se placer entre un cinéma des premiers temps maintenant très exploré et le cinéma classique des années trente aux années soixante, domaine de prédilection des historiens. Une série de clichés sont peut-être à l’origine de cet oubli : les premiers historiens, en présentant cette période de manière simplifiée, ont crée un mythe, un récit, qui est venu occulter la réalité. Cet...",
+ "keywords": "",
+ "id": "bouchard-2004-martin-barnier-en-route-vers-le-parlant-histoi",
+ "cover": "covers/bouchard-2004-martin-barnier-en-route-vers-le-parlant-histoi.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Martin Barnier, En route vers le parlant, Histoire d’une évolution technologique, économique et esthétique du cinéma (1926-1934). Éd. Céfal, Liège, 2002, 255 p.",
+   "file": "001.html",
+   "words": 1626
+  }
+ ],
+ "wordCount": 1626,
+ "fingerprint": "martin-barnier-en-route-vers-le-parlant-histoire-dune-evolution-technologique-economique-et-esthetique-du-cinema-1926-1934-ed-cefal-liege-2002-255-p|vincent-bouchard",
+ "contentHash": "093a654c429b9dbbed0564f417231373841d683c",
+ "qa": {
+  "sourceWords": 1626,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

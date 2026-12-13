@@ -1,0 +1,40 @@
+{
+ "title": "L’exil et le retour dans les journaux filmés de Jonas Mekas et David Perlov",
+ "author": "Jennifer Cazenave",
+ "year": 2016,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "IdeAs. Idées d'Amériques — IdeAs, 7 | 2016  Cinéma et histoire dans les Amériques",
+ "source": "https://journals.openedition.org/ideas/1505",
+ "doi": "https://doi.org/10.4000/ideas.1505",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Transnational / migrations"
+ ],
+ "relevance": 30,
+ "summary": "Cet article se propose de tracer deux trajectoires parallèles du journal filmé à travers l’analyse de Reminiscences of a Journey to Lithuania (Jonas Mekas, 1972) et de Diary (David Perlov, 1973-1983), deux œuvres autobiographiques contemporaines marquées tant par l’expérience de l’exil que par celle du retour au pays natal. À partir des thèses développées par Hamid Naficy dans son étude du cinéma exilique, il s’agira d’entreprendre ici une étude comparative des espaces transnationaux mis en scène par Mekas et Perlov et d’interroger la spécificité du journal filmé comme moyen de représenter l’exil.",
+ "keywords": "Jonas Mekas; David Perlov; journal filmé; exil; mémoire; autobiographie; cinéma transnational; diary film; exile; memory; autobiography; transnational cinema; filme-diário; exílio; memória; autobiografia; cinema transnacional",
+ "id": "cazenave-2016-lexil-et-le-retour-dans-les-journaux-filmes-de",
+ "cover": "covers/cazenave-2016-lexil-et-le-retour-dans-les-journaux-filmes-de.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "L’exil et le retour dans les journaux filmés de Jonas Mekas et David Perlov",
+   "file": "001.html",
+   "words": 7787
+  }
+ ],
+ "wordCount": 7787,
+ "fingerprint": "lexil-et-le-retour-dans-les-journaux-filmes-de-jonas-mekas-et-david-perlov|jennifer-cazenave",
+ "contentHash": "99d9292d73f31e986b7c95647c4addc689de4f00",
+ "qa": {
+  "sourceWords": 7787,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

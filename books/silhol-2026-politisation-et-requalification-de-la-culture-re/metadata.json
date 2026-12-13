@@ -37,5 +37,7 @@
    "No official cover found: generated a typographic cover."
   ]
  },
- "mode": "hosted"
+ "mode": "hosted",
+ "excluded": true,
+ "excludedReason": "off-topic for the thesis"
 }

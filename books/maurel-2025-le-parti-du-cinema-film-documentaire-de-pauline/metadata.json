@@ -1,0 +1,40 @@
+{
+ "title": "Le Parti du cinéma, film documentaire de Pauline Gallinari et Maxime Grember, 2021, 52 min, diffusé en 2024 sur Arte",
+ "author": "Chloé Maurel",
+ "year": 2025,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Cahiers d’histoire. Revue d’histoire critique — Cahiers d’histoire. Revue d’histoire critique, 163 | 2025  Les gauches en Amérique latine",
+ "source": "https://journals.openedition.org/chrhc/26204",
+ "doi": "https://doi.org/10.4000/14jxv",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Ce film documentaire, pédagogique et très bien illustré avec des archives cinématographiques inédites, montre comment, depuis sa création en décembre 1920, le PCF a constamment promu le cinéma, de manière pionnière, comme vecteur de diffusion de ses idéaux et d’encouragement du militantisme. À l’aide d’extraits de films des années 1920 aux années 1980 et d’interviews de militants et de réalisateurs engagés, on y illustre comment, avec souvent de tout petits moyens (utilisation des images des ...",
+ "keywords": "",
+ "id": "maurel-2025-le-parti-du-cinema-film-documentaire-de-pauline",
+ "cover": "covers/maurel-2025-le-parti-du-cinema-film-documentaire-de-pauline.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Le Parti du cinéma, film documentaire de Pauline Gallinari et Maxime Grember, 2021, 52 min, diffusé en 2024 sur Arte",
+   "file": "001.html",
+   "words": 1233
+  }
+ ],
+ "wordCount": 1233,
+ "fingerprint": "le-parti-du-cinema-film-documentaire-de-pauline-gallinari-et-maxime-grember-2021-52-min-diffuse-en-2024-sur-arte|chloe-maurel",
+ "contentHash": "b1376d061ed9729bce9a82f766815912eb4ea044",
+ "qa": {
+  "sourceWords": 1233,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

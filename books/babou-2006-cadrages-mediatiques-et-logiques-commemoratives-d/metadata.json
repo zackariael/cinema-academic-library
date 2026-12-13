@@ -1,0 +1,40 @@
+{
+ "title": "Cadrages médiatiques et logiques commémoratives du discours à propos de sciences. Musées, télévision et radioactivité",
+ "author": "Joëlle Le Marec; Igor Babou",
+ "year": 2006,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Communication. Information médias théories pratiques — Communication, Vol. 24/2 | 2006",
+ "source": "https://journals.openedition.org/communication/3382",
+ "doi": "https://doi.org/10.4000/communication.3382",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Comment deux médias aussi différents que l’exposition et la télévision traitent-ils d’une même thématique scientifique, la radioactivité ? Des effets de cadres (idéologiques, institutionnels, structurels) organisent-ils des représentations différentes de cette thématique ? Pour répondre à ces questions, nous avons mis en œuvre une analyse comparative, en profitant de la conjonction de deux commémorations liées au thème de la radioactivité, avec le dixième anniversaire de la catastrophe de Tchernobyl et le centième anniversaire de la découverte de la radioactivité. Ces deux événements définissent en effet, de 1995 à 1999, le positionnement respectif des deux médias par rapport au thème. Tout se passe comme si, dans les deux cas, le média « utilisait » la commémoration pour faire fonctionner son mode de légitimation privilégié, le mettre à l’épreuve, le rendre visible à tous comme mode d’emploi. Cette analyse montre à quel point le traitement médiatique d’un même thème dépend de conceptions du rapport entre sciences, médias et société qui ne vont pas de soi et qu’il s’agit ici de décrire avec précision et sur des bases empiriques. Les résultats de cette étude, encore partiels, nous engagent sur la piste d’un renouvellement des réflexions sur les méthodologies comparatives ainsi que sur les formes et enjeux du débat public.",
+ "keywords": "télévision; commémorations; exposition muséale; sciences; Tchernobyl; commemoration; museum exhibition; science; Chernobyl; exposición ciencias; conmemoraciones",
+ "id": "babou-2006-cadrages-mediatiques-et-logiques-commemoratives-d",
+ "cover": "covers/babou-2006-cadrages-mediatiques-et-logiques-commemoratives-d.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Cadrages médiatiques et logiques commémoratives du discours à propos de sciences. Musées, télévision et radioactivité",
+   "file": "001.html",
+   "words": 8386
+  }
+ ],
+ "wordCount": 8386,
+ "fingerprint": "cadrages-mediatiques-et-logiques-commemoratives-du-discours-a-propos-de-sciences-musees-television-et-radioactivite|joelle-le-marec-igor-babou",
+ "contentHash": "ca6201be0d4bbca2ddba3a57408a37d36ef74ae1",
+ "qa": {
+  "sourceWords": 8386,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

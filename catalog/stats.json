@@ -1,15 +1,15 @@
 {
-  "total": 358,
+  "total": 594,
   "byType": {
     "thesis": 7,
-    "article": 333,
-    "book": 18
+    "article": 561,
+    "book": 26
   },
   "byLang": {
-    "fr": 317,
+    "fr": 538,
     "ar": 1,
-    "en": 40
+    "en": 55
   },
-  "chapters": 963,
+  "chapters": 1438,
   "problems": []
 }

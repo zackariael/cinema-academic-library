@@ -1,0 +1,40 @@
+{
+ "title": "Archives et Histoire : des archives pour l'histoire - du cinéma ?",
+ "author": "Valérie Vignaux",
+ "year": 2003,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 40 | 2003  Varia",
+ "source": "https://journals.openedition.org/1895/3532",
+ "doi": "https://doi.org/10.4000/1895.3532",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "À la fin du mois de novembre 2002 se sont déroulées presque simultanément deux journées d'études consacrées aux archives cinématographiques en deux lieux géographiques distincts et surtout réunissant de part et d'autre des protagonistes rattachés à des institutions différentes. Les premières, le 28 et le 29 novembre, organisées par l'INHA et consacrées à la « Problématique des sources », se déroulaient à la Maison des Sciences de l'Homme. Le 29 et le 30 novembre, la BNF, la BiFi et l'Associat...",
+ "keywords": "",
+ "id": "vignaux-2003-archives-et-histoire-des-archives-pour-l-histoi",
+ "cover": "covers/vignaux-2003-archives-et-histoire-des-archives-pour-l-histoi.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Archives et Histoire : des archives pour l'histoire - du cinéma ?",
+   "file": "001.html",
+   "words": 5977
+  }
+ ],
+ "wordCount": 5977,
+ "fingerprint": "archives-et-histoire-des-archives-pour-l-histoire-du-cinema|valerie-vignaux",
+ "contentHash": "7bbc3c8cb2d33d32744241b620f1afd4d9e50772",
+ "qa": {
+  "sourceWords": 5977,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

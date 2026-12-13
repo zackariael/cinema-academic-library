@@ -1,0 +1,109 @@
+{
+ "title": "Welcome to Mitchell’s Plain",
+ "author": "Ludmila Ommundsen Pessoa",
+ "year": 2023,
+ "lang": "en",
+ "type": "book",
+ "publisher": "Africae",
+ "source": "https://books.openedition.org/africae/3939",
+ "doi": "10.4000/books.africae.3939",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "access": "accès ouvert",
+ "subjects": [
+  "Cinéma africain"
+ ],
+ "keywords": "Histoire ; Représentations ; XXe siècle ; Afrique australe; film-making ; apartheid ; South Africa ; Cape Town ; township ; documentary film ; Coloureds",
+ "relevance": 18,
+ "summary": "Under the apartheid regime, South Africa’s Mitchell’s Plain, situated close to Cape Town, was devised as a “model township.” A cutting-edge urban planning scheme would provide middle-class Coloured people—evacuated from their homes by racialised rehousing programmes—with exemplary living conditions. This flagship for the regime was inaugurated with fanfare in 1976, and heavily publicised not just within South Africa but also in the international press. Cohorts of political leaders and journalists were invited to admire first-hand how racial segregation could be paired with progressive social planning. A documentary film was commissioned for worldwide distribution: Mitchells Plain (1980). Like other well-laid plans, however, Mitchell’s Plain would foil the designs of its architects. The vaunted utopian township was, for its inhabitants, deeply flawed: essential facilities such as schools and transport were thoroughly inadequate to the population’s needs. These sources of frustration generated a groundswell of civic activism. While the government had banked on separating the Coloured population from the national liberation movement, in 1983, Mitchell’s plain acquired important symbolic status as the birthplace of the United Democratic Front, an umbrella organisation of anti-apartheid associations. This event marked a turning point in the history of South Africa’s struggle for freedom. This study chronicles the fortunes of Mitchell’s Plain: its conception and role as propaganda for the apartheid regime. It draws on official documentary sources, but also on interviews with the various social actors whose life-experience conveys a very different image of the process, to reconstitute from a critical and historical perspective, the ill-fated window-dressing efforts of the National Party government during its declining years.",
+ "isbn": "978-2-493207-03-6",
+ "id": "pessoa-2023-welcome-to-mitchells-plain",
+ "cover": "covers/pessoa-2023-welcome-to-mitchells-plain.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Acknowledgments",
+   "file": "001.html",
+   "words": 613
+  },
+  {
+   "n": 2,
+   "title": "Introduction",
+   "file": "002.html",
+   "words": 3225
+  },
+  {
+   "n": 3,
+   "title": "Mitchell’s Plain and the Branding of Apartheid (1/3)",
+   "file": "003.html",
+   "words": 8929
+  },
+  {
+   "n": 4,
+   "title": "Mitchell’s Plain and the Branding of Apartheid (2/3)",
+   "file": "004.html",
+   "words": 8985
+  },
+  {
+   "n": 5,
+   "title": "Mitchell’s Plain and the Branding of Apartheid (3/3)",
+   "file": "005.html",
+   "words": 7454
+  },
+  {
+   "n": 6,
+   "title": "Mitchell’s Plain as South Africa’s New Civilisation Challenge (1/2)",
+   "file": "006.html",
+   "words": 8730
+  },
+  {
+   "n": 7,
+   "title": "Mitchell’s Plain as South Africa’s New Civilisation Challenge (2/2)",
+   "file": "007.html",
+   "words": 6314
+  },
+  {
+   "n": 8,
+   "title": "The Miracle-like Engineering Adventure",
+   "file": "008.html",
+   "words": 6715
+  },
+  {
+   "n": 9,
+   "title": "The Perfect Place: They Moved to Mitchell’s Plain and Lived Happily Ever After (1/2)",
+   "file": "009.html",
+   "words": 8960
+  },
+  {
+   "n": 10,
+   "title": "The Perfect Place: They Moved to Mitchell’s Plain and Lived Happily Ever After (2/2)",
+   "file": "010.html",
+   "words": 3583
+  },
+  {
+   "n": 11,
+   "title": "Appendix: Transcript",
+   "file": "011.html",
+   "words": 2008
+  },
+  {
+   "n": 12,
+   "title": "References",
+   "file": "012.html",
+   "words": 6075
+  }
+ ],
+ "wordCount": 71591,
+ "fingerprint": "welcome-to-mitchells-plain|ludmila-ommundsen-pessoa",
+ "contentHash": "6bf423d9628098ce74b93d4decf2e4a2713f956e",
+ "qa": {
+  "sourceWords": 71591,
+  "keptRatio": 1.0,
+  "log": [
+   "Cover download failed (HTTP Error 404: Not Found); using extracted cover.",
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

@@ -1,0 +1,40 @@
+{
+ "title": "Regards documentaires sur la folie dans le cinéma espagnol, du Franquisme à la Transition démocratique",
+ "author": "Cristina Bernaldo",
+ "year": 2019,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Cahiers de civilisation espagnole contemporaine. De 1808 au temps présent — Cahiers de civilisation espagnole contemporaine, 23 | 2020  automne 2019",
+ "source": "https://journals.openedition.org/ccec/9019",
+ "doi": "https://doi.org/10.4000/ccec.9019",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Dans les années soixante, on assiste à une évolution du regard porté sur la folie et l'institution psychiatrique qui s’accompagne d’une remise en cause de la situation d’isolement des malades mentaux. Dans ce sens, le travail de Michel Foucault a été fondamental dans cette nouvelle étape de l’histoire de la psychiatrie ; son étude sur l'évolution du concept de folie au cours de l'histoire et les relations entre ce concept et la pensée de chaque époque a permis de construire notre hypothèse de...",
+ "keywords": "",
+ "id": "bernaldo-2019-regards-documentaires-sur-la-folie-dans-le-cin",
+ "cover": "covers/bernaldo-2019-regards-documentaires-sur-la-folie-dans-le-cin.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Regards documentaires sur la folie dans le cinéma espagnol, du Franquisme à la Transition démocratique",
+   "file": "001.html",
+   "words": 1986
+  }
+ ],
+ "wordCount": 1986,
+ "fingerprint": "regards-documentaires-sur-la-folie-dans-le-cinema-espagnol-du-franquisme-a-la-transition-democratique|cristina-bernaldo",
+ "contentHash": "0ba04bd2f681243055e606206fdc6e538c997164",
+ "qa": {
+  "sourceWords": 1986,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

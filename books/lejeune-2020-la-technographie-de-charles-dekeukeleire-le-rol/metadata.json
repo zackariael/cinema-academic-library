@@ -1,0 +1,37 @@
+{
+ "title": "La technographie de Charles Dekeukeleire. Le rôle du cinéma dans la civilisation machinique",
+ "author": "Mathilde Lejeune",
+ "year": 2020,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Images du travail, travail des images — Images du travail, travail des images, 9 | 2020  L’apprentissage et l’enseignement professionnel en images",
+ "source": "https://journals.openedition.org/itti/496",
+ "doi": "https://doi.org/10.4000/itti.496",
+ "license": "All rights reserved",
+ "licenseUrl": "",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Cet article vise à définir et interroger la notion de « technographie » développée par le réalisateur belge Charles Dekeukeleire (1905-1971) pour désigner les films industriels que celui-ci a produits à partir des années 1930-1940. Une analyse des discours théoriques puis des formes filmiques du cinéaste permet de comprendre que le terme dépasse son champ d’origine pour s’échapper dans le domaine, plus conceptuel, de la théorie du cinéma. La technographie se situe à la croisée d’idéologies et de méthodologies diverses entre films sur le travail à l’usine, films anthropologiques et films expérimentaux – assignant un rôle social à l’écriture technique du cinéma.",
+ "keywords": "technographie; film industriel; cinéma belge; théorie du cinéma; machinisme; technography; industrial film; belgian cinema; film theory; industrial civilisation",
+ "id": "lejeune-2020-la-technographie-de-charles-dekeukeleire-le-rol",
+ "mode": "live",
+ "cover": "covers/lejeune-2020-la-technographie-de-charles-dekeukeleire-le-rol.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "La technographie de Charles Dekeukeleire. Le rôle du cinéma dans la civilisation machinique",
+   "url": "https://journals.openedition.org/itti/496",
+   "words": 7720
+  }
+ ],
+ "wordCount": 7720,
+ "fingerprint": "la-technographie-de-charles-dekeukeleire-le-role-du-cinema-dans-la-civilisation-machinique|mathilde-lejeune",
+ "qa": {
+  "verified": "2026-12-13",
+  "chaptersWithText": 1,
+  "log": []
+ }
+}

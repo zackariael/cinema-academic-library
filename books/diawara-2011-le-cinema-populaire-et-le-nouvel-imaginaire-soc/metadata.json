@@ -1,0 +1,46 @@
+{
+ "title": "Le cinéma populaire et le nouvel imaginaire social",
+ "author": "Manthia Diawara",
+ "year": 2011,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "L’Homme. Revue française d’anthropologie — L’Homme, 198-199 | 2011  De l’anthropologie visuelle",
+ "source": "https://journals.openedition.org/lhomme/22659",
+ "doi": "https://doi.org/10.4000/lhomme.22659",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "RésuméCet article s’intéresse au thème de la mobilité, véritable leitmotiv dans le récit des vidéos nollywoodiennes. Ce genre de narration vidéographique, connu au Niger sous le nom de Nollywood, est devenu la source d’un nouvel imaginaire social chez les Africains désireux d’adopter le mode de vie ostentatoire des classes moyennes (belles voitures, belles villas, belles femmes). Les récits de Nollywood véhiculent, en outre, les oppositions entre tradition et modernité, monde rural et monde urbain, religion et aliénation.",
+ "keywords": "Nigeria; films vidéo; Nollywood; cinéma populaire; culture populaire; cinéma africain; Video Films; Popular Fiction; Popular Culture; African Cinema",
+ "id": "diawara-2011-le-cinema-populaire-et-le-nouvel-imaginaire-soc",
+ "cover": "covers/diawara-2011-le-cinema-populaire-et-le-nouvel-imaginaire-soc.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Le cinéma populaire et le nouvel imaginaire social (1/2)",
+   "file": "001.html",
+   "words": 7280
+  },
+  {
+   "n": 2,
+   "title": "Le cinéma populaire et le nouvel imaginaire social (2/2)",
+   "file": "002.html",
+   "words": 2085
+  }
+ ],
+ "wordCount": 9365,
+ "fingerprint": "le-cinema-populaire-et-le-nouvel-imaginaire-social|manthia-diawara",
+ "contentHash": "c5ed9d535ff5bf2c4ef09624eb0f367addefa247",
+ "qa": {
+  "sourceWords": 9365,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

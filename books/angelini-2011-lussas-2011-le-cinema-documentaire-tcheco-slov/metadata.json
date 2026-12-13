@@ -1,0 +1,40 @@
+{
+ "title": "Lussas 2011 : le cinéma documentaire tchéco-slovaque et la parole dans l’histoire",
+ "author": "Claire Angelini",
+ "year": 2011,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 64 | 2011  Varia",
+ "source": "https://journals.openedition.org/1895/4379",
+ "doi": "https://doi.org/10.4000/1895.4379",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Au sein des collines ardéchoises, Lussas, ou le « village documentaire ». Depuis près de 20 ans, un ensemble de pratiques liées au cinéma documentaire (enseignement, séminaires, programmations) en font un lieu où se déploie, germine et se pense la création documentaire française et internationale. L’une de ses particularités estivales : une session d’une semaine, en forme de festival, qui a lieu à la mi-août, sous le nom d’« états généraux du cinéma documentaire ». Là, différents programmes s...",
+ "keywords": "",
+ "id": "angelini-2011-lussas-2011-le-cinema-documentaire-tcheco-slov",
+ "cover": "covers/angelini-2011-lussas-2011-le-cinema-documentaire-tcheco-slov.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Lussas 2011 : le cinéma documentaire tchéco-slovaque et la parole dans l’histoire",
+   "file": "001.html",
+   "words": 3071
+  }
+ ],
+ "wordCount": 3071,
+ "fingerprint": "lussas-2011-le-cinema-documentaire-tcheco-slovaque-et-la-parole-dans-lhistoire|claire-angelini",
+ "contentHash": "74d759d58df5ce1781fd310d64f11a4878404082",
+ "qa": {
+  "sourceWords": 3071,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

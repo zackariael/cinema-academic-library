@@ -1,0 +1,40 @@
+{
+ "title": "« Dans quel ton jouons-nous ? », le métier de musicien d’orchestre de cinéma à Paris au lendemain de la Première Guerre mondiale",
+ "author": "Céline Pluquet",
+ "year": 2020,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 90 | 2020  Varia",
+ "source": "https://journals.openedition.org/1895/7712",
+ "doi": "https://doi.org/10.4000/1895.7712",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Dans la Cinématographie Française de la fin des années 1910 et au cours des années 1920, Constant Larchet intervient sur la question de la musique au cinéma, en apportant de précieuses informations sur la pratique de musicien de salle de cinéma et sur le savoir-faire qu’elle requiert. Cette importance est confirmée par le tournant que prend un conflit social entre exploitants et musiciens durant l’été 1919 aboutissant à une grève. La standardisation de la pratique musicale dans les salles et la place centrale de l’orchestre, en particulier à Paris, renforcent le rôle du chef d’orchestre de cinéma dans l’élaboration du spectacle cinématographique. Devenu une figure publique, il participera notamment tout au long des années 1920 à la définition de la musique de cinéma et au cinéma, par la création d’adaptations musicales et d’un répertoire spécifiquement cinématographique. Cette étude révèle ainsi le processus d’institutionnalisation de la profession de musicien de salle de cinéma largement renforcé par les accords de 1919 qui serviront de référence durant les années 1920.",
+ "keywords": "",
+ "id": "pluquet-2020-dans-quel-ton-jouons-nous-le-metier-de-musicien",
+ "cover": "covers/pluquet-2020-dans-quel-ton-jouons-nous-le-metier-de-musicien.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "« Dans quel ton jouons-nous ? », le métier de musicien d’orchestre de cinéma à Paris au lendemain de la Première Guerre mondiale",
+   "file": "001.html",
+   "words": 7385
+  }
+ ],
+ "wordCount": 7385,
+ "fingerprint": "dans-quel-ton-jouons-nous-le-metier-de-musicien-dorchestre-de-cinema-a-paris-au-lendemain-de-la-premiere-guerre-mondiale|celine-pluquet",
+ "contentHash": "1d33e5fd6e7d1218fb50cbc944543111bbe309c2",
+ "qa": {
+  "sourceWords": 7385,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

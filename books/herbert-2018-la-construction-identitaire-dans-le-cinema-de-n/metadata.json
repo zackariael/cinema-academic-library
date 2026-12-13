@@ -1,0 +1,46 @@
+{
+ "title": "La construction identitaire dans le cinéma de Ngozi Onwurah : (re-)stylisation du corps et stratégies de subversion",
+ "author": "Émilie Herbert",
+ "year": 2018,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Miranda. Revue pluridisciplinaire du monde anglophone / Multidisciplinary peer-reviewed journal on the English-speaking world — Miranda, 17 | 2018  Paysages et héritages de David Bowie",
+ "source": "https://journals.openedition.org/miranda/13505",
+ "doi": "https://doi.org/10.4000/miranda.13505",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Figure majeure du cinéma Black-British, la réalisatrice Ngozi Onwurah reste largement en marge des études sur le cinéma britannique. Son œuvre, souvent autobiographique, évoque régulièrement la figure de l’enfance et la construction identitaire des enfants noirs et métis au sein de sociétés majoritairement blanches. À travers les concepts de stylisation du corps et de performativité du genre de Judith Butler, ainsi que d’une approche phénoménologique et d’une perspective postcoloniale, nous verrons de quelle manière l’enfance chez Ngozi Onwurah révèle certains processus de subversion des identités raciales et genrées.",
+ "keywords": "genre; race; cinéma britannique; enfance; performativité;  Black-British; Black British cinema; representations of childhood; performativity of race and gender",
+ "id": "herbert-2018-la-construction-identitaire-dans-le-cinema-de-n",
+ "cover": "covers/herbert-2018-la-construction-identitaire-dans-le-cinema-de-n.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "La construction identitaire dans le cinéma de Ngozi Onwurah : (re-)stylisation du corps et stratégies de subversion (1/2)",
+   "file": "001.html",
+   "words": 8671
+  },
+  {
+   "n": 2,
+   "title": "La construction identitaire dans le cinéma de Ngozi Onwurah : (re-)stylisation du corps et stratégies de subversion (2/2)",
+   "file": "002.html",
+   "words": 2838
+  }
+ ],
+ "wordCount": 11509,
+ "fingerprint": "la-construction-identitaire-dans-le-cinema-de-ngozi-onwurah-re-stylisation-du-corps-et-strategies-de-subversion|emilie-herbert",
+ "contentHash": "c11b68b3dec230da55571409991de8e836514dff",
+ "qa": {
+  "sourceWords": 11509,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

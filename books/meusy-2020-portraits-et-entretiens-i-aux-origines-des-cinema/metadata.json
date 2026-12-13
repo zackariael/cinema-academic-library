@@ -1,0 +1,40 @@
+{
+ "title": "Portraits et entretiens (I) : Aux origines des cinémas « Art et Essai » : rencontres avec Angéline Peillon (Studio des Ursulines) 2 et 6 juin 1988",
+ "author": "Jean-Jacques Meusy",
+ "year": 2020,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 92 | 2020  Construire – Détruire – Écouter – Voir",
+ "source": "https://journals.openedition.org/1895/8195",
+ "doi": "https://doi.org/10.4000/1895.8195",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Cet entretien avec une directrice de salles de cinéma inaugure une série de « Portraits et entretiens » réalisés avec des protagonistes de l'exploitation cinématographique ayant développé une politique programmatrice de qualité qui donnera lieu à la notion évolutive d'« Art et essai ». Cette série se poursuivra dans les prochains numéros de la revue.",
+ "keywords": "",
+ "id": "meusy-2020-portraits-et-entretiens-i-aux-origines-des-cinema",
+ "cover": "covers/meusy-2020-portraits-et-entretiens-i-aux-origines-des-cinema.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Portraits et entretiens (I) : Aux origines des cinémas « Art et Essai » : rencontres avec Angéline Peillon (Studio des Ursulines) 2 et 6 juin 1988",
+   "file": "001.html",
+   "words": 4863
+  }
+ ],
+ "wordCount": 4863,
+ "fingerprint": "portraits-et-entretiens-i-aux-origines-des-cinemas-art-et-essai-rencontres-avec-angeline-peillon-studio-des-ursulines-2-et-6-juin-1988|jean-jacques-meusy",
+ "contentHash": "c03b04803795d0768ce10a9db213da84193a357a",
+ "qa": {
+  "sourceWords": 4863,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

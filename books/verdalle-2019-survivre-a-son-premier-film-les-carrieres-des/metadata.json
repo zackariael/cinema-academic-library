@@ -1,0 +1,37 @@
+{
+ "title": "Survivre à son premier film. Les carrières des cinéastes face à la segmentation de l’espace cinématographique français dans les années 2000",
+ "author": "Karim Hammou; Audrey Mariette; Nicolas Robette; Laure de Verdalle",
+ "year": 2019,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Sociologie — Sociologie, N° 4, vol. 10 | 2019",
+ "source": "https://journals.openedition.org/sociologie/6114",
+ "doi": "https://doi.org/10.3917/socio.104.0415",
+ "license": "All rights reserved",
+ "licenseUrl": "",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Si les difficultés d’entrée dans les carrières artistiques sont bien documentées, c’est moins le cas des dynamiques qui président au maintien dans ces carrières. Quelles sont les conditions de la survie professionnelle des cinéastes en France dans le contexte des années 2000 ? En quoi leur point d’entrée dans l’espace des films influence-t-il leurs chances de survie ? À partir d’une base de données renseignant les conditions de production et de réception de l’ensemble des films produits en France de 2000 à 2010, cet article analyse la manière dont les logiques économiques et symboliques interviennent dans l’amorce des carrières de réalisateurs et réalisatrices, du premier au deuxième film. Il vise ainsi à appréhender la question des carrières de manière dynamique, en prenant en compte le rôle joué par le point d’entrée dans l’espace professionnel, et en proposant des outils méthodologiques pour le faire. Nous commençons par montrer que l’espace des films français est un espace segmenté, pour les premiers films comme pour l’ensemble des films. Cet univers hétérogène peut être défini à partir de quatre sous-espaces (« films de la marge », « petits moyens », « films du milieu » et « blockbusters ») au sein desquels les facteurs économiques sont toujours centraux, mais vont de pair avec des définitions variables du succès. Nous étudions alors les carrières des cinéastes en interrogeant les possibilités de circulation entre ces sous-espaces qui s’avèrent relativement cloisonnés : nous vérifions en effet que les carrières s’y déploient selon des modalités différenciées.",
+ "keywords": "espace cinématographique; carrières artistiques; survie; réalisateurs/réalisatrices; premiers films; Cinematographic space; artistic careers; survival; filmmakers; first movies",
+ "id": "verdalle-2019-survivre-a-son-premier-film-les-carrieres-des",
+ "mode": "live",
+ "cover": "covers/verdalle-2019-survivre-a-son-premier-film-les-carrieres-des.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Survivre à son premier film. Les carrières des cinéastes face à la segmentation de l’espace cinématographique français dans les années 2000",
+   "url": "https://journals.openedition.org/sociologie/6114",
+   "words": 10899
+  }
+ ],
+ "wordCount": 10899,
+ "fingerprint": "survivre-a-son-premier-film-les-carrieres-des-cineastes-face-a-la-segmentation-de-lespace-cinematographique-francais-dans-les-annees-2000|karim-hammou-audrey-mariette-nicolas-robette-laure-de-verdalle",
+ "qa": {
+  "verified": "2026-12-13",
+  "chaptersWithText": 1,
+  "log": []
+ }
+}

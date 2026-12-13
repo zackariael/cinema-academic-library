@@ -1,0 +1,40 @@
+{
+ "title": "Journée d’études « La Grèce dans la tourmente cinématographique. Quels regards politiques par temps de crise ? »",
+ "author": "Rémi Néri",
+ "year": 2017,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 83 | 2017  Varia",
+ "source": "https://journals.openedition.org/1895/5771",
+ "doi": "https://doi.org/10.4000/1895.5771",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Le 26 juin 2017 s’est tenue à la Maison de la recherche de l’Université Paris 3 une journée d’études intitulée « La Grèce dans la tourmente cinématographique. Quels regards politiques par temps de crise ? », réunissant un ensemble d’universitaires, critiques et cinéastes venus de plusieurs pays (France, Grèce, Suisse, Grande-Bretagne). Organisée par Evgenia Giannouri (Paris 3), Mélisande Leventopoulos (Paris 8) et Achilleas Papakonstantis (Université de Lausanne), cette journée visait plusieu...",
+ "keywords": "",
+ "id": "neri-2017-journee-detudes-la-grece-dans-la-tourmente-cinemat",
+ "cover": "covers/neri-2017-journee-detudes-la-grece-dans-la-tourmente-cinemat.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Journée d’études « La Grèce dans la tourmente cinématographique. Quels regards politiques par temps de crise ? »",
+   "file": "001.html",
+   "words": 1745
+  }
+ ],
+ "wordCount": 1745,
+ "fingerprint": "journee-detudes-la-grece-dans-la-tourmente-cinematographique-quels-regards-politiques-par-temps-de-crise|remi-neri",
+ "contentHash": "d8f53054c404791867a2a3511e3c3c1babda2b06",
+ "qa": {
+  "sourceWords": 1745,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

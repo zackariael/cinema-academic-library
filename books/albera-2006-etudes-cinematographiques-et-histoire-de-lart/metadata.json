@@ -1,0 +1,37 @@
+{
+ "title": "Études cinématographiques et histoire de l’art",
+ "author": "François Albera",
+ "year": 2006,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Perspective. Actualité en histoire de l’art — Perspective, 3 | 2006  XIXe siècle/XXe siècle",
+ "source": "https://journals.openedition.org/perspective/4257",
+ "doi": "https://doi.org/10.4000/perspective.4257",
+ "license": "All rights reserved",
+ "licenseUrl": "",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "L’article traite des rapports mutuels entre les études cinématographiques et l’histoire de l’art sous quelques-uns de leurs aspects : le pictorialisme cinématographique ; le cinéma « lecteur » du tableau, la méthodologie cinématographique en histoire de l’art ; le film sur l’art et sa contribution à l’étude de l’œuvre d’art ; la question de la transcription technologique de l’art dans un autre support de représentation. L’examen de ces quatre aspects est envisagé dans la conjoncture particulière que façonne ce que d’aucuns appellent « la révolution numérique », et les transformations d’objets et de méthodes de l’histoire de l’art et de l’histoire du cinéma qui en procéderaient.",
+ "keywords": "intermédialité; exposition; cinéma; écran; historiographie; paragone; recherche; pictorialisme; film sur l’art; tableau vivant; documentaire; adaptation; media; exhibition; intermediality; screen; historiography; research; pictorialism; film on art; documentary; France; 1900",
+ "id": "albera-2006-etudes-cinematographiques-et-histoire-de-lart",
+ "mode": "live",
+ "cover": "covers/albera-2006-etudes-cinematographiques-et-histoire-de-lart.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Études cinématographiques et histoire de l’art",
+   "url": "https://journals.openedition.org/perspective/4257",
+   "words": 16738
+  }
+ ],
+ "wordCount": 16738,
+ "fingerprint": "etudes-cinematographiques-et-histoire-de-lart|francois-albera",
+ "qa": {
+  "verified": "2026-12-13",
+  "chaptersWithText": 1,
+  "log": []
+ }
+}

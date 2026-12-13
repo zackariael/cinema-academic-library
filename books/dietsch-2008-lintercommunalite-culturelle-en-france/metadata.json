@@ -1,0 +1,51 @@
+{
+ "title": "L’intercommunalité culturelle en France",
+ "author": "Jean-Cédric Delvainquière; Bruno Dietsch",
+ "year": 2008,
+ "lang": "fr",
+ "type": "book",
+ "publisher": "Département des études, de la prospective et des statistiques",
+ "source": "https://books.openedition.org/deps/305",
+ "doi": "",
+ "license": "CC BY-NC 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "access": "accès ouvert",
+ "subjects": [
+  "Sociologie"
+ ],
+ "keywords": "intercommunalité ; collectivités territoriales ; économie de la culture et de la communication ; décentralisation culturelle; Sociologie de la culture ; Politiques et actions publiques ; France; France; association of municipalities ; economics of culture and Communication ; local authorities; Financement de la culture  politiques publiques et régulations ; dépenses culturelles des collectivités t",
+ "relevance": 36,
+ "summary": "Le développement rapide du financement de la culture par les groupements de communes a suscité une étude de l’Observatoire des politiques culturelles qui illustre les nouvelles formes de la décentralisation culturelle. La variété des situations n’empêche pas l’étude quantitative et qualitative de dégager des tendances qui reproduisent, tout en les bousculant sur certains points, les normes de politique culturelle existantes. Ce mouvement de décentralisation culturelle est encore en devenir, et l’étude se conclut sur quelques considérations prospectives.",
+ "isbn": "978-2-11-139885-6",
+ "id": "dietsch-2008-lintercommunalite-culturelle-en-france",
+ "cover": "covers/dietsch-2008-lintercommunalite-culturelle-en-france.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Avant-propos",
+   "file": "001.html",
+   "words": 165
+  },
+  {
+   "n": 2,
+   "title": "L’intercommunalité culturelle en France",
+   "file": "002.html",
+   "words": 7707
+  }
+ ],
+ "wordCount": 7872,
+ "fingerprint": "lintercommunalite-culturelle-en-france|jean-cedric-delvainquiere-bruno-dietsch",
+ "contentHash": "b41dc2819b81fbcb0ac498df960f3e20c6b5e2c4",
+ "qa": {
+  "sourceWords": 7872,
+  "keptRatio": 1.0,
+  "log": [
+   "Cover download failed (HTTP Error 404: Not Found); using extracted cover.",
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted",
+ "excluded": true,
+ "excludedReason": "off-topic for the thesis"
+}

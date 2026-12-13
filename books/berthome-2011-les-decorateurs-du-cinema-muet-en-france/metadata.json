@@ -1,0 +1,40 @@
+{
+ "title": "Les décorateurs du cinéma muet en France",
+ "author": "Jean-Pierre Berthomé",
+ "year": 2011,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 65 | 2011  Histoire des métiers du cinéma en France avant 1945",
+ "source": "https://journals.openedition.org/1895/4437",
+ "doi": "https://doi.org/10.4000/1895.4437",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Les premiers décors de cinéma sont créés par des peintres formés dans les ateliers de décoration théâtrale. L’industrialisation du cinéma crée, avant la Première Guerre mondiale, un nouveau métier qui devra bientôt maîtriser le domaine des effets spéciaux. Dans les années 1920, le décor de cinéma devient un véritable enjeu esthétique et professionnel que cherchent aussi à investir architectes et décorateurs d’intérieurs.",
+ "keywords": "",
+ "id": "berthome-2011-les-decorateurs-du-cinema-muet-en-france",
+ "cover": "covers/berthome-2011-les-decorateurs-du-cinema-muet-en-france.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Les décorateurs du cinéma muet en France",
+   "file": "001.html",
+   "words": 8592
+  }
+ ],
+ "wordCount": 8592,
+ "fingerprint": "les-decorateurs-du-cinema-muet-en-france|jean-pierre-berthome",
+ "contentHash": "87fa1168bc421743ef8bb5b88f1362e10d93a182",
+ "qa": {
+  "sourceWords": 8592,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

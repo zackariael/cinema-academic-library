@@ -1,0 +1,40 @@
+{
+ "title": "Un cinéma sous étiquettes. Enjeux de la catégorisation des films de réalisateurs immigrés et descendants d’immigrés en France et en Allemagne (1980-2018)",
+ "author": "Claire Tomasella",
+ "year": 2020,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Trajectoires. Revue de la jeune recherche franco-allemande — Trajectoires, 13 | 2020  Intrus",
+ "source": "https://journals.openedition.org/trajectoires/5189",
+ "doi": "https://doi.org/10.4000/trajectoires.5189",
+ "license": "CC BY-NC-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Dans une perspective sociohistorique, cet article interroge la catégorisation des films réalisés par des cinéastes immigrés et enfants d’immigrés en France et en Allemagne. Dans un premier temps, il rend compte de l’apparition et du développement depuis le début des années 1980 de cet étiquetage dans les deux pays. Dans un second temps, l’article porte au jour la stigmatisation qu’exerce cette mise en catégorie des productions, qui renvoie à l’origine des réalisateurs. La stigmatisation concerne non seulement les films marqués au sceau d’une étiquette extérieure au septième art, mais aussi les trajectoires de leurs auteurs, dont le statut d’immigré prédomine sur celui de cinéaste.",
+ "keywords": "banlieue; cinéma; catégorisation; sociohistoire; immigration; diversité; étiquetage; France; Allemagne; Turquie; 20e siècle; 21e siècle; Kino; Kategorisierung; Einwanderung; Vielfalt; Diversität; Etikettierung",
+ "id": "tomasella-2020-un-cinema-sous-etiquettes-enjeux-de-la-catego",
+ "cover": "covers/tomasella-2020-un-cinema-sous-etiquettes-enjeux-de-la-catego.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Un cinéma sous étiquettes. Enjeux de la catégorisation des films de réalisateurs immigrés et descendants d’immigrés en France et en Allemagne (1980-2018)",
+   "file": "001.html",
+   "words": 5743
+  }
+ ],
+ "wordCount": 5743,
+ "fingerprint": "un-cinema-sous-etiquettes-enjeux-de-la-categorisation-des-films-de-realisateurs-immigres-et-descendants-dimmigres-en-france-et-en-allemagne-1980-2018|claire-tomasella",
+ "contentHash": "c32d0955dc1f20bf8bbfd8d6f30e07350ca9c99e",
+ "qa": {
+  "sourceWords": 5743,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

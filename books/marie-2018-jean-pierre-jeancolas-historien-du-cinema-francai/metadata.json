@@ -1,0 +1,40 @@
+{
+ "title": "Jean-Pierre Jeancolas, historien du cinéma français (1937-2017)",
+ "author": "Michel Marie",
+ "year": 2018,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 84 | 2018  Varia",
+ "source": "https://journals.openedition.org/1895/6087",
+ "doi": "https://doi.org/10.4000/1895.6087",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Jean-Pierre Jeancolas (1937-2017), membre de l'AFRHC depuis 1985, vice-président puis président de l'association (1992-1996), eut l'idée du titre de notre revue : 1895.Critique de cinéma dans plusieurs périodiques (Positif, Jeune Cinéma, Politis) il a laissé une œuvre d'historien du cinéma français d'abord mais aussi du cinéma hongrois. C'est cet aspect de ses travaux que plusieurs chercheurs revisitent dans ce dossier afin d'établir l'apport de Jeancolas, les avancées et les limites de ses contributions qu'il voulait ouvertes sur des développements que d'autres peuvent maintenant leur donner, y compris à partir de l'abondante documentation qu'il avait réunie et soigneusement organisée, déposée désormais dans un fonds à son nom à l'Université de Lausanne. On publie en outre un inédit de Jeancolas, communication à un colloque organisé à Oxford en 1991 qui n'a sans doute jamais connu d'édition y compris en anglais : « Le Parti communiste français et le cinéma (1944-1953) ».",
+ "keywords": "",
+ "id": "marie-2018-jean-pierre-jeancolas-historien-du-cinema-francai",
+ "cover": "covers/marie-2018-jean-pierre-jeancolas-historien-du-cinema-francai.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Jean-Pierre Jeancolas, historien du cinéma français (1937-2017)",
+   "file": "001.html",
+   "words": 4378
+  }
+ ],
+ "wordCount": 4378,
+ "fingerprint": "jean-pierre-jeancolas-historien-du-cinema-francais-1937-2017|michel-marie",
+ "contentHash": "b0534d0e53d69e394a5d487f882596b834574d48",
+ "qa": {
+  "sourceWords": 4378,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

@@ -1,0 +1,40 @@
+{
+ "title": "Mettre en récit, donner à voir et partager les expériences vécues post-amputation. Expérimentation et exploration d’un dispositif filmique ethnographique",
+ "author": "Paul-Fabien Groud",
+ "year": 2024,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Revue française des méthodes visuelles — Revue française des méthodes visuelles, HS1 | 2024  Entre méthodologies audio-visuelles et création filmique",
+ "source": "https://journals.openedition.org/rfmv/862",
+ "doi": "https://doi.org/10.4000/12mq1",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Cet article décrit et analyse l’expérimentation d’un dispositif filmique ethnographique menée au sein d’une association française regroupant des personnes amputées. Basé sur un travail de collaboration ethnologue/personnes concernées, deux courts-métrages ethnographiques, Ma vie prothésée et Quelques pas de côté, ont été coréalisés à propos des expériences corporelles, prothétiques et du handicap de cinq bénévoles amputés pairs-accompagnants au sein de l’association. Le premier objectif de ces courts-métrages était de porter à l’écran et d’étudier du point de vue de l’anthropologique audiovisuelle la diversité des expériences vécues. Le second était de faire partager sous forme audiovisuelle, dans une démarche associative, ces vécus aux pairs (récemment) amputés. Le dispositif filmique ethnographique s’est également appuyé sur l’utilisation des courts-métrages comme média, support d’échanges et d’analyses, au cours d’entretiens individuels – réalisés après visionnage – avec les bénévoles qui ont participé au projet audiovisuel. L’intérêt de ce procédé proche de l’elicitation interview était de prolonger un pan de l’analyse filmique liée à l’implication des bénévoles et de questionner la diversité des regards et points de vue sur la mise en image et en récit des expériences vécues. Structuré en deux parties, l’article étudie d’abord les points saillants de ces diverses expériences que les coréalisateurs ont choisi de tourner, monter et diffuser dans les courts-métrages. Puis, en lien avec l’usage de l’elicitation interview, un travail analytique et réflexif est mené sur la variété des regards-critiques portés par les bénévoles associatifs sur ces courts métrages et en relation avec la démarche de partage d’expériences entre pairs.",
+ "keywords": "handicap; corps; anthropologie audiovisuelle; élicitation; amputation; prothèse; expérience; pair; audiovisual anthropology; embodiment; prosthesis; disability; peer",
+ "id": "groud-2024-mettre-en-recit-donner-a-voir-et-partager-les-exp",
+ "cover": "covers/groud-2024-mettre-en-recit-donner-a-voir-et-partager-les-exp.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Mettre en récit, donner à voir et partager les expériences vécues post-amputation. Expérimentation et exploration d’un dispositif filmique ethnographique",
+   "file": "001.html",
+   "words": 5032
+  }
+ ],
+ "wordCount": 5032,
+ "fingerprint": "mettre-en-recit-donner-a-voir-et-partager-les-experiences-vecues-post-amputation-experimentation-et-exploration-dun-dispositif-filmique-ethnographique|paul-fabien-groud",
+ "contentHash": "4ad556295d7531824338779006d5c8681f900177",
+ "qa": {
+  "sourceWords": 5032,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

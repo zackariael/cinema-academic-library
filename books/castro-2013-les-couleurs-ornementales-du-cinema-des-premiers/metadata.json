@@ -1,0 +1,40 @@
+{
+ "title": "Les couleurs ornementales du cinéma des premiers temps",
+ "author": "Teresa Castro",
+ "year": 2013,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 71 | 2013  Le cinéma en couleurs",
+ "source": "https://journals.openedition.org/1895/4766",
+ "doi": "https://doi.org/10.4000/1895.4766",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "L’objectif de ce texte est de revisiter la pratique du coloriage des films à la lumière de la notion d’ornement. Dans ces films des débuts, les couleurs peintes à la main et au pochoir constituent littéralement un supplément, un ajout ornemental sur la surface de la pellicule. L’ornement(ation) est ici à entendre dans plusieurs sens : tout d’abord, en tant que pratique renvoyant à un débat esthétique et socioéconomique très présent dans le contexte européen au tournant du xixe siècle ; ensuite, en tant que procédure à la fois formelle et discursive ; enfin, en tant que valeur esthétique à part entière. Il s’agit, par là même, d’inscrire le cinéma dans une histoire longue de l’ornementation et d’aller au-delà d’une conception péjorative de l’ornement.",
+ "keywords": "",
+ "id": "castro-2013-les-couleurs-ornementales-du-cinema-des-premiers",
+ "cover": "covers/castro-2013-les-couleurs-ornementales-du-cinema-des-premiers.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Les couleurs ornementales du cinéma des premiers temps",
+   "file": "001.html",
+   "words": 6676
+  }
+ ],
+ "wordCount": 6676,
+ "fingerprint": "les-couleurs-ornementales-du-cinema-des-premiers-temps|teresa-castro",
+ "contentHash": "5899cd3b8040661df257777a6d369a1b4fa53097",
+ "qa": {
+  "sourceWords": 6676,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

@@ -1,0 +1,40 @@
+{
+ "title": "Transparences et labyrinthes autour du cinéma mexicain. Instantanés : production, esthétiques et consommation pendant trois décennies (1987-2017)",
+ "author": "Daniel González Marín",
+ "year": 2018,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Cinémas d’Amérique latine — Cinémas d’Amérique latine, 26 | 2018  30 ans de Rencontres",
+ "source": "https://journals.openedition.org/cinelatino/5164",
+ "doi": "https://doi.org/10.4000/cinelatino.5164",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Théorie / analyse filmique"
+ ],
+ "relevance": 30,
+ "summary": "Cet article revoit les changements importants dans la production, l’esthétique et la consommation de cinéma mexicain entre 1987 et 2017, une période qui a oscillé entre le démantèlement de l’industrie – avec un point culminant en 1997, avec seulement neuf films réalisés – et une recrudescence soutenue depuis le début du XXIe siècle.",
+ "keywords": "exploitation; production; néolibéralisme; Imcine; Nouveau cinéma mexicain; projection; publics; Epocine; genres cinématographiques; consommations culturelles; Époque Dorée; exhibición; producción; neoliberalismo; nuevo cine mexicano; públicos; géneros cinematográficos; consumo cultural; Época de Oro",
+ "id": "gonzalez-marin-2018-transparences-et-labyrinthes-autour-du-c",
+ "cover": "covers/gonzalez-marin-2018-transparences-et-labyrinthes-autour-du-c.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Transparences et labyrinthes autour du cinéma mexicain. Instantanés : production, esthétiques et consommation pendant trois décennies (1987-2017)",
+   "file": "001.html",
+   "words": 4125
+  }
+ ],
+ "wordCount": 4125,
+ "fingerprint": "transparences-et-labyrinthes-autour-du-cinema-mexicain-instantanes-production-esthetiques-et-consommation-pendant-trois-decennies-1987-2017|daniel-gonzalez-marin",
+ "contentHash": "d526bbee969034840060218cefc18a70707c48fa",
+ "qa": {
+  "sourceWords": 4125,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

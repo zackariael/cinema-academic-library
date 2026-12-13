@@ -1,0 +1,40 @@
+{
+ "title": "Speculative Revisions of Film History: A Curator’s Notes. (Mapping Subjectivity: Experimentation in Arab Cinema from the 1960s-Now)",
+ "author": "Rasha Salti",
+ "year": 2013,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Revue des mondes musulmans et de la Méditerranée — Revue des mondes musulmans et de la Méditerranée, 134 | 2013  Cinémas arabes du XXIe siècle. Nouveaux territoires, nouveaux enjeux",
+ "source": "https://journals.openedition.org/remmm/8278",
+ "doi": "https://doi.org/10.4000/remmm.8278",
+ "license": "CC BY-NC-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+ "subjects": [
+  "Cinéma arabe"
+ ],
+ "relevance": 42,
+ "summary": "Entre la génération des cinéastes du monde arabe qui ont réalisé des films expérimentaux dans les années 1960 et 1970, et celle des artistes vidéastes des années 2000, il existe une génération de réalisateurs qui a reçu une reconnaissance internationale et une consécration en tant qu’auteurs. Les films de la génération précédente ne circulent que rarement voire jamais, et sont abandonnés dans des archives éparses et difficilement accessibles. Quant aux œuvres des artistes les plus excentriques et les plus affirmés, elles sont presque oubliées. En d’autres termes, il n’y a pas eu de transmission directe à travers le temps et l’espace. Un effort pour retracer des sensibilités partagées, mettre à jour des résonances artistiques et poétiques transgénérationnelles dans cette vaste région du monde pourrait sembler un travail académique pour le moins subjectif. En revanche, lire et déconstruire un film dans le contexte d’une poétique partagée n’est pas inutile ou inintéressant. La programmation intitulée Cartographie de la subjectivité : expérimentation et cinéma arabe, de 1960 jusqu’à aujourd’hui présentée en trois éditions au Musée d’art moderne (MoMA) à New York, est une concrétisation de cet exercice spéculatif. Cet essai est une réflexion suscitée par des recherches sur le terrain, des discussions avec les cinéastes et artistes, et par des consultations d’archives, mais aussi inspirée par les intentions qui ont guidé l’organisation des trois éditions.",
+ "keywords": "archives; transmission; mémoire; Cinéma expérimental; ciné-clubs; activité militante; video art; techniques numériques; censure; installation; subjectivité; militancy; memory; experimental cinema; film-clubs; digital technology; censorship; subjectivity; archival material",
+ "id": "salti-2013-speculative-revisions-of-film-history-a-curators",
+ "cover": "covers/salti-2013-speculative-revisions-of-film-history-a-curators.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Speculative Revisions of Film History: A Curator’s Notes. (Mapping Subjectivity: Experimentation in Arab Cinema from the 1960s-Now)",
+   "file": "001.html",
+   "words": 4646
+  }
+ ],
+ "wordCount": 4646,
+ "fingerprint": "speculative-revisions-of-film-history-a-curators-notes-mapping-subjectivity-experimentation-in-arab-cinema-from-the-1960s-now|rasha-salti",
+ "contentHash": "4399dbbb2614cf1b7dc05fd4cfe3a45513567e6e",
+ "qa": {
+  "sourceWords": 4646,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

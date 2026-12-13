@@ -1,0 +1,40 @@
+{
+ "title": "Lola Montès et le cinéma des attractions",
+ "author": "Susan White",
+ "year": 2001,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 34-35 | 2001  Max Ophuls",
+ "source": "https://journals.openedition.org/1895/199",
+ "doi": "https://doi.org/10.4000/1895.199",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Écrire que Lola Montès rend hommage à ce que Gunning et Gaudreault ont appelé « le cinéma des attractions » est, pour le moins, un euphémisme. La superproduction internationale de 1955 d’Ophuls, son seul film en couleurs (Eastmancolor) et en cinémascope, explore la relation entre cinéma et attraction et entre attraction et narration, dans un contexte précaire entre les pratiques de spectacle traditionnelles et celles d’avant-garde. Cette étude reprend et, dans une certaine mesure, corrige des...",
+ "keywords": "",
+ "id": "white-2001-lola-montes-et-le-cinema-des-attractions",
+ "cover": "covers/white-2001-lola-montes-et-le-cinema-des-attractions.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Lola Montès et le cinéma des attractions",
+   "file": "001.html",
+   "words": 4551
+  }
+ ],
+ "wordCount": 4551,
+ "fingerprint": "lola-montes-et-le-cinema-des-attractions|susan-white",
+ "contentHash": "3c2098f85a3e27e65b7defec13211837f3d00449",
+ "qa": {
+  "sourceWords": 4551,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

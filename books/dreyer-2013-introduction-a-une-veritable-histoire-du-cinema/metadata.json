@@ -1,0 +1,40 @@
+{
+ "title": "“Introduction à une véritable histoire du cinéma” de Godard : se défaire de la littérature",
+ "author": "Sylvain Dreyer",
+ "year": 2013,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Revue critique de fixxion française contemporaine — Revue critique de fixxion française contemporaine, 7 | 2013  Ecrivains-cinéastes",
+ "source": "https://journals.openedition.org/fixxion/8975",
+ "doi": "https://doi.org/10.4000/fixxion.8975",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Jean-Luc Godard se présente volontiers dans ses entretiens comme un écrivain frustré. Ses films des années 60 et 70 trahissent une position ambiguë face au littéraire, mélange de fascination et de méfiance. A l’orée des années 80 le désir de livre renaît : Godard décide alors de publier un livre intitulé Introduction à une véritable histoire du cinéma (Albatros, 1979) présenté comme “une sorte de scénario d’une éventuelle série de films” et annonciateur de la série des Histoire(s) du cinéma – série qui connaît elle-même une vie filmique et une vie littéraire. Notre article tente d’éclairer le statut particulier de ce texte qui vient redoubler (annoncer ? concurrencer ? compléter ? prolonger ?) les ébauches en cours d’une histoire filmée du cinéma et qui permet d’interroger la stratégie paradoxale de Godard à l’égard du champ littéraire.",
+ "keywords": "montage; Godard; Introduction à une véritable histoire du cinéma; Histoire(s) du cinéma; conférences",
+ "id": "dreyer-2013-introduction-a-une-veritable-histoire-du-cinema",
+ "cover": "covers/dreyer-2013-introduction-a-une-veritable-histoire-du-cinema.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "“Introduction à une véritable histoire du cinéma” de Godard : se défaire de la littérature",
+   "file": "001.html",
+   "words": 6550
+  }
+ ],
+ "wordCount": 6550,
+ "fingerprint": "introduction-a-une-veritable-histoire-du-cinema-de-godard-se-defaire-de-la-litterature|sylvain-dreyer",
+ "contentHash": "6652751460d0fa69b221db55e7927a9e39d983a3",
+ "qa": {
+  "sourceWords": 6550,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

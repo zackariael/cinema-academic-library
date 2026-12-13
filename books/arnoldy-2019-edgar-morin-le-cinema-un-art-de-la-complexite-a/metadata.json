@@ -1,0 +1,40 @@
+{
+ "title": "Edgar Morin, le Cinéma, un art de la complexité. Articles et inédits – 1952-1962",
+ "author": "Édouard Arnoldy",
+ "year": 2019,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 87 | 2019  Émulsion – Mouvement – Accéléré – Couleur",
+ "source": "https://journals.openedition.org/1895/6904",
+ "doi": "https://doi.org/10.4000/1895.6904",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Presque exactement au moment d’entamer l’écriture de cette chronique, paraît un ouvrage dont l’importance ne fait pas de doute a priori. Publié aux Presses du Réel dans la collection « Médias/théorie » (dirigée par Emmanuel Alloa, Emanuele Coccia, Antonio Somaini et Emanuele Quinz), le volume est une monographie dédiée à Dziga Vertov et à ses écrits sur le cinéma. Dziga Vertov. Le ciné-œil de la révolution – Écrits sur le cinéma est évidemment important parce qu’il réunit des textes dispersés...",
+ "keywords": "",
+ "id": "arnoldy-2019-edgar-morin-le-cinema-un-art-de-la-complexite-a",
+ "cover": "covers/arnoldy-2019-edgar-morin-le-cinema-un-art-de-la-complexite-a.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Edgar Morin, le Cinéma, un art de la complexité. Articles et inédits – 1952-1962",
+   "file": "001.html",
+   "words": 3186
+  }
+ ],
+ "wordCount": 3186,
+ "fingerprint": "edgar-morin-le-cinema-un-art-de-la-complexite-articles-et-inedits-1952-1962|edouard-arnoldy",
+ "contentHash": "351240256246fcfdea0bbf2d1f743f8d47d1c99b",
+ "qa": {
+  "sourceWords": 3186,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

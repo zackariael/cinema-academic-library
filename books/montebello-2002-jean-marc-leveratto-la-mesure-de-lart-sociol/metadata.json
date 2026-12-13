@@ -1,0 +1,40 @@
+{
+ "title": "Jean-Marc Leveratto, La mesure de l’art, sociologie de la qualité artistique. Paris, Éd. La Dispute, 2000",
+ "author": "Fabrice Montebello",
+ "year": 2002,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Questions de communication — Questions de communication, 1 | 2002  Les médias et les guerres en ex-Yougoslavie",
+ "source": "https://journals.openedition.org/questionsdecommunication/6526",
+ "doi": "https://doi.org/10.4000/questionsdecommunication.6526",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Sociologie"
+ ],
+ "relevance": 30,
+ "summary": "Cet ouvrage peut être considéré comme le programme théorique de la « sociologie de l’expertise culturelle », telle qu’elle est développée et proposée par son auteur au sein de l’Équipe de recherche d’anthropologie et de sociologie de l’expertise à l’université de Metz. Dans la lignée des travaux de Jean-Yves Trépos, attaché à l’analyse des pratiques, et surtout, des situations d’expertise (cf. La sociologie de l’expertise, Paris, Puf, 1996), La sociologie de la qualité artistique considère le...",
+ "keywords": "",
+ "id": "montebello-2002-jean-marc-leveratto-la-mesure-de-lart-sociol",
+ "cover": "covers/montebello-2002-jean-marc-leveratto-la-mesure-de-lart-sociol.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Jean-Marc Leveratto, La mesure de l’art, sociologie de la qualité artistique. Paris, Éd. La Dispute, 2000",
+   "file": "001.html",
+   "words": 1072
+  }
+ ],
+ "wordCount": 1072,
+ "fingerprint": "jean-marc-leveratto-la-mesure-de-lart-sociologie-de-la-qualite-artistique-paris-ed-la-dispute-2000|fabrice-montebello",
+ "contentHash": "945e90fd47cf3d44e36f973e53b4c2fedfbad73d",
+ "qa": {
+  "sourceWords": 1072,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

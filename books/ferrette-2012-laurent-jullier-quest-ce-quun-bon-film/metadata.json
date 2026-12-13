@@ -1,0 +1,37 @@
+{
+ "title": "Laurent Jullier, Qu’est-ce qu’un bon film ?",
+ "author": "Jean Ferrette",
+ "year": 2012,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Lectures — Lectures, Les comptes rendus",
+ "source": "https://journals.openedition.org/lectures/10112",
+ "doi": "https://doi.org/10.4000/lectures.10112",
+ "license": "All rights reserved",
+ "licenseUrl": "",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Exercice doublement périlleux : critiquer un livre critique des critiques de cinéma, c’est s’exposer à se voir retourner à la face les éléments mêmes qui composent ce livre, écrit une première fois il y a plus de dix ans. Cette réédition est bien davantage qu’une mise à jour : c’est une réécriture. La moitié du livre original a fini par passer à la trappe ! Mais qu’un professeur d’études cinématographiques et directeur de recherches à la Sorbonne Nouvelle ose écrire : « à l'université, il s'e...",
+ "keywords": "",
+ "id": "ferrette-2012-laurent-jullier-quest-ce-quun-bon-film",
+ "mode": "live",
+ "cover": "covers/ferrette-2012-laurent-jullier-quest-ce-quun-bon-film.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Laurent Jullier, Qu’est-ce qu’un bon film ?",
+   "url": "https://journals.openedition.org/lectures/10112",
+   "words": 1600
+  }
+ ],
+ "wordCount": 1600,
+ "fingerprint": "laurent-jullier-quest-ce-quun-bon-film|jean-ferrette",
+ "qa": {
+  "verified": "2026-12-13",
+  "chaptersWithText": 1,
+  "log": []
+ }
+}

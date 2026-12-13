@@ -1,0 +1,46 @@
+{
+ "title": "Jean Painlevé et le cinéma animalier. Un processus d'hybridation engagé",
+ "author": "Frédérique Calcagno-Tristant",
+ "year": 2005,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Communication. Information médias théories pratiques — Communication, Vol. 24/1 | 2005",
+ "source": "https://journals.openedition.org/communication/3281",
+ "doi": "https://doi.org/10.4000/communication.3281",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Dans cet article, l'œuvre de Jean Painlevé, cinéaste-chercheur et précurseur du film de vulgarisation scientifique, est un prétexte pour aborder la mouvance des genres. Il s'agit, ici, dans un contexte sociohistorique chaque fois particulier, de faire émerger le processus d'hybridation et d'en révéler la dimension discrète, voire dissimulée. Pour ce faire, nous opérons selon des méthodes pluridisciplinaires liées à la sémiologie de l'image, à la sémiologie du cinéma, à la narratologie et à l'esthétique saisie sous sa forme esthésique.",
+ "keywords": "cinéma; sémiologie; vulgarisation scientifique; hybridation; Painlevé Jean ; semiotics; scientific vulgarization; hybridization; cine; semiología; vulgarización científica; hibridación",
+ "id": "calcagno-tristant-2005-jean-painleve-et-le-cinema-animalier",
+ "cover": "covers/calcagno-tristant-2005-jean-painleve-et-le-cinema-animalier.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Jean Painlevé et le cinéma animalier. Un processus d'hybridation engagé (1/2)",
+   "file": "001.html",
+   "words": 8968
+  },
+  {
+   "n": 2,
+   "title": "Jean Painlevé et le cinéma animalier. Un processus d'hybridation engagé (2/2)",
+   "file": "002.html",
+   "words": 1638
+  }
+ ],
+ "wordCount": 10606,
+ "fingerprint": "jean-painleve-et-le-cinema-animalier-un-processus-d-hybridation-engage|frederique-calcagno-tristant",
+ "contentHash": "b1647d9a837e89544fa6102f6f0269a644fee944",
+ "qa": {
+  "sourceWords": 10606,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

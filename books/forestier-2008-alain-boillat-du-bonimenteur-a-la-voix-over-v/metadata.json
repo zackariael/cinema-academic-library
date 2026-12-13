@@ -1,0 +1,40 @@
+{
+ "title": "Alain Boillat, Du bonimenteur à la voix-over, Voix-attraction et voix-narration au cinéma. Lausanne, Éditions Antipodes, coll. « Médias et histoire », 2007, 539 p.",
+ "author": "Édouard Arnoldy; Laurent Le Forestier",
+ "year": 2008,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 55 | 2008  Varia",
+ "source": "https://journals.openedition.org/1895/4133",
+ "doi": "https://doi.org/10.4000/1895.4133",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Construite sur les vestiges d’une cinéphilie qui avait essayé de penser ensemble histoire et esthétique (dans des directions très diverses, de Sadoul à Bazin), la réflexion universitaire sur le cinéma, en France, s’en est paradoxalement éloignée très vite, au moins sur ce point. Désormais, on travaille soit dans le domaine esthétique, soit dans le domaine historique, et les passages de l’un à l’autre sont généralement considérés avec suspicion. Conséquence ultime de cette évolution : les syst...",
+ "keywords": "",
+ "id": "forestier-2008-alain-boillat-du-bonimenteur-a-la-voix-over-v",
+ "cover": "covers/forestier-2008-alain-boillat-du-bonimenteur-a-la-voix-over-v.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Alain Boillat, Du bonimenteur à la voix-over, Voix-attraction et voix-narration au cinéma. Lausanne, Éditions Antipodes, coll. « Médias et histoire », 2007, 539 p.",
+   "file": "001.html",
+   "words": 2635
+  }
+ ],
+ "wordCount": 2635,
+ "fingerprint": "alain-boillat-du-bonimenteur-a-la-voix-over-voix-attraction-et-voix-narration-au-cinema-lausanne-editions-antipodes-coll-medias-et-histoire-2007-539-p|edouard-arnoldy-laurent-le-forestier",
+ "contentHash": "22b39039a3704aa3e07397e546da1a210297b8a5",
+ "qa": {
+  "sourceWords": 2635,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

@@ -1,0 +1,40 @@
+{
+ "title": "Le Cinéma par le cinéma (français). Filmographie sélective 1895-1940 Fictions et documentaires",
+ "author": "Éric Le Roy",
+ "year": 2011,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 65 | 2011  Histoire des métiers du cinéma en France avant 1945",
+ "source": "https://journals.openedition.org/1895/4449",
+ "doi": "https://doi.org/10.4000/1895.4449",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "La présente filmographie, établie à partir de sources très diverses, ne prétend pas à l’exhaustivité. Si le thème du cinéma au cinéma trouve ses premières illustrations à l’écran dès ses débuts, avec Ferdinand Zecca, il semble bien que le sujet ait laissé producteurs et auteurs extrêmement prudents. Cette liste, qui comprend aussi bien des documentaires (et non des actualités) et des fictions, concerne toutes les œuvres de cinéma produites et diffusées en France des origines à 1940. Cette nom...",
+ "keywords": "",
+ "id": "le-roy-2011-le-cinema-par-le-cinema-francais-filmographie-se",
+ "cover": "covers/le-roy-2011-le-cinema-par-le-cinema-francais-filmographie-se.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Le Cinéma par le cinéma (français). Filmographie sélective 1895-1940 Fictions et documentaires",
+   "file": "001.html",
+   "words": 5462
+  }
+ ],
+ "wordCount": 5462,
+ "fingerprint": "le-cinema-par-le-cinema-francais-filmographie-selective-1895-1940-fictions-et-documentaires|eric-le-roy",
+ "contentHash": "45a6bb8ba6967c7f507a65bccf4174043a0de6a8",
+ "qa": {
+  "sourceWords": 5462,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

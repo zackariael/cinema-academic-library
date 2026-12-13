@@ -1,0 +1,40 @@
+{
+ "title": "Appréhender, partager et concevoir le paysage en pratique à partir de dispositifs filmiques",
+ "author": "Laure Brayer",
+ "year": 2013,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Articulo - Journal of Urban Research — Articulo - Journal of Urban Research, Special issue 4 | 2013  Le nouveau récit du paysage",
+ "source": "https://journals.openedition.org/articulo/2241",
+ "doi": "https://doi.org/10.4000/articulo.2241",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "En proposant un retour vers l’étymologie anglaise du landscape nous laissons de côté la conception moderne du paysage afin de réintégrer le sujet percevant au cœur du paysage et de sa constitution. Cette conception pathique et métabolique nous invite à aborder les transformations ordinaires des lieux et de leur ambiance en considérant les relations toujours changeantes entre l’espace et les corps dans la durée. Cette approche, que nous proposons d’appeler l’approche du paysage en pratique, nous invite à reconsidérer les modes de représentation possibles du paysage. La dimension opératoire des dispositifs filmiques est alors doublement questionnée. Il s’agit, d’une part, d’interroger la capacité du film quant à ses possibles appréhension et traduction des transformations ordinaires des lieux. Nous développons cette hypothèse en nous appuyant sur trois films relevant de la pratique cinématographique ou artistique qui proposent, par trois gestes singuliers (la narration, la tension et la formalisation), différentes mises en forme de la relation espace/corps dans le temps. Chacun à leur manière ces films permettent une représentation des temporalités. D’autre part, et en guise d’ouverture, il s’agit d’aborder la question du partage de la représentation filmique au service de la pensée et de la conception du paysage dans le cadre de projets d’espaces.",
+ "keywords": "ambiance urbaine; paysage en pratique; dispositifs filmiques; temporalités; projet architectural et urbain; urban ambience; taskscape; filmic apparatus; temporalities; architectural and urban projects",
+ "id": "brayer-2013-apprehender-partager-et-concevoir-le-paysage-en",
+ "cover": "covers/brayer-2013-apprehender-partager-et-concevoir-le-paysage-en.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Appréhender, partager et concevoir le paysage en pratique à partir de dispositifs filmiques",
+   "file": "001.html",
+   "words": 6478
+  }
+ ],
+ "wordCount": 6478,
+ "fingerprint": "apprehender-partager-et-concevoir-le-paysage-en-pratique-a-partir-de-dispositifs-filmiques|laure-brayer",
+ "contentHash": "86efa22c193010fdd675ccac0d54e72334b2a8f8",
+ "qa": {
+  "sourceWords": 6478,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

@@ -1,0 +1,46 @@
+{
+ "title": "Il cinema ritrovato. Bologne 25 juin- 2 juillet 2011",
+ "author": "Jean-Pierre Bleys; Marie Frappat; Jean Antoine Gili; Pierre-Emmanuel Jaques",
+ "year": 2012,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 66 | 2012  Varia",
+ "source": "https://journals.openedition.org/1895/4473",
+ "doi": "https://doi.org/10.4000/1895.4473",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Il cinema ritrovato : Bologne 25 juin- 2 juillet 2011 Ce n’est pas trop dire que la programmation de la 25e édition de Il cinema ritrovato qu’organise la Cinémathèque de Bologne était comme de coutume riche et diverse, laissant à chacun l’impression de constamment rater quelque chose entre les quatre lieux de projection (un de plus que l’année précédente), sans compter les présentations nocturnes sur la Piazza Maggiore (un riche programme d’où émergent Nosferatu de Murnau et le Fantôme de l’o...",
+ "keywords": "",
+ "id": "jaques-2012-il-cinema-ritrovato-bologne-25-juin-2-juillet-20",
+ "cover": "covers/jaques-2012-il-cinema-ritrovato-bologne-25-juin-2-juillet-20.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Il cinema ritrovato. Bologne 25 juin- 2 juillet 2011 (1/2)",
+   "file": "001.html",
+   "words": 8959
+  },
+  {
+   "n": 2,
+   "title": "Il cinema ritrovato. Bologne 25 juin- 2 juillet 2011 (2/2)",
+   "file": "002.html",
+   "words": 800
+  }
+ ],
+ "wordCount": 9759,
+ "fingerprint": "il-cinema-ritrovato-bologne-25-juin-2-juillet-2011|jean-pierre-bleys-marie-frappat-jean-antoine-gili-pierre-emmanuel-jaques",
+ "contentHash": "515c9b63bd7499db61f8904ff7d50f6d6ca63930",
+ "qa": {
+  "sourceWords": 9759,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

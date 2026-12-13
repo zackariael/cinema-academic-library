@@ -1,0 +1,40 @@
+{
+ "title": "Le cinéma français des années vingt dans la revue 1895",
+ "author": "no author",
+ "year": 2001,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 33 | 2001  Dictionnaire du cinéma français des années vingt",
+ "source": "https://journals.openedition.org/1895/105",
+ "doi": "https://doi.org/10.4000/1895.105",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "1895, variaAries (Paul), « Visions policières du cinéma : la ligue, le Maire et le Préfet. La censure locale pendant l’entre-deux-guerres », n° 16, juin 1994. Azoury Philippe, « Remonter les bords de la fiction (aspect documentarisant et restauration dans l’Hirondelle et la Mésange) », n° 18, été 1995. Borger (Lenny) et Chirat (Raymond), « Filmographie française de Gaston Ravel », n° 4, juin 1988. Bruneau (Adrien), « Un film sur l’enseignement du dessin par le cinéma (1921) », n° 18, été 1995...",
+ "keywords": "",
+ "id": "author-2001-le-cinema-francais-des-annees-vingt-dans-la-revu",
+ "cover": "covers/author-2001-le-cinema-francais-des-annees-vingt-dans-la-revu.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Le cinéma français des années vingt dans la revue 1895",
+   "file": "001.html",
+   "words": 486
+  }
+ ],
+ "wordCount": 486,
+ "fingerprint": "le-cinema-francais-des-annees-vingt-dans-la-revue-1895|no-author",
+ "contentHash": "051d1f3134c7f2a892e659c7300d3dcc0e308f59",
+ "qa": {
+  "sourceWords": 486,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

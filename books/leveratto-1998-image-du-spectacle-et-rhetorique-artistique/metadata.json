@@ -1,0 +1,37 @@
+{
+ "title": "Image du spectacle et rhétorique artistique",
+ "author": "Jean-Marc Leveratto",
+ "year": 1998,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Le Portique. Revue de philosophie et de sciences humaines — Le Portique, 1 | 1998  La modernité",
+ "source": "https://journals.openedition.org/leportique/347",
+ "doi": "https://doi.org/10.4000/leportique.347",
+ "license": "All rights reserved",
+ "licenseUrl": "",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "L’opposition entre l’art et la technique constitue sans aucun doute un topos du discours contemporain. Entre l’utilitarisme, la froideur aseptisée du monde de la machine et de la technique, et l’esprit de liberté et la richesse humaine qui caractérise le monde de l’art, n’existe-t-il pas en effet la réalité objective d’une rupture historique, qui a séparé définitivement l’artiste moderne de l’artisan habile ? Ne devons-nous pas, par ailleurs, reconnaître l’importance éthique de toute action c...",
+ "keywords": "",
+ "id": "leveratto-1998-image-du-spectacle-et-rhetorique-artistique",
+ "mode": "live",
+ "cover": "covers/leveratto-1998-image-du-spectacle-et-rhetorique-artistique.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Image du spectacle et rhétorique artistique",
+   "url": "https://journals.openedition.org/leportique/347",
+   "words": 10365
+  }
+ ],
+ "wordCount": 10365,
+ "fingerprint": "image-du-spectacle-et-rhetorique-artistique|jean-marc-leveratto",
+ "qa": {
+  "verified": "2026-12-13",
+  "chaptersWithText": 1,
+  "log": []
+ }
+}

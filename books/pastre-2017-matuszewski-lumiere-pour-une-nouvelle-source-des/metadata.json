@@ -1,0 +1,40 @@
+{
+ "title": "Matuszewski/Lumière. Pour une nouvelle source des encyclopédies documentaires cinématographiques",
+ "author": "Béatrice de Pastre",
+ "year": 2017,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Transbordeur. Photographie histoire société — Transbordeur, 1 | 2017  Musées de photographies documentaires",
+ "source": "https://journals.openedition.org/transbordeur/398",
+ "doi": "https://doi.org/10.4000/12gwd",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Les réflexions du photographe polonais Boleslas Matuszewski sur la nécessité de créer des dépôts de bandes filmiques pour nourrir le travail des historiens et l’entreprise de collecte et de valorisation de la production cinématographique Lumière sont contemporaines. Ces deux démarches se sont nourries des débats qui ont présidé à la création des musées de photographies documentaires. Retrouver les traces de cette « tutelle » dans les deux projets permet de mettre en exergue leurs possibles points de rencontre. Ces proximités sont à placer dans la généalogie des encyclopédies visuelles documentaires telles que les développèrent les sociétés Gaumont ou Pathé frères, puis Pathé Cinéma à partir des années 1910.",
+ "keywords": "photographie; archives; cinématographe; Lumière; cinéma documentaire; Matuszewski (Boleslas); photography; cinematographer; documentary film",
+ "id": "pastre-2017-matuszewski-lumiere-pour-une-nouvelle-source-des",
+ "cover": "covers/pastre-2017-matuszewski-lumiere-pour-une-nouvelle-source-des.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Matuszewski/Lumière. Pour une nouvelle source des encyclopédies documentaires cinématographiques",
+   "file": "001.html",
+   "words": 6331
+  }
+ ],
+ "wordCount": 6331,
+ "fingerprint": "matuszewski-lumiere-pour-une-nouvelle-source-des-encyclopedies-documentaires-cinematographiques|beatrice-de-pastre",
+ "contentHash": "67e1b165af88d1807bc614ccc1d3ee27fccfb228",
+ "qa": {
+  "sourceWords": 6331,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

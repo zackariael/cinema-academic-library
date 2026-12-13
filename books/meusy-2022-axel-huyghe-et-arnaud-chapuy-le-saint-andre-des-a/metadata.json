@@ -1,0 +1,40 @@
+{
+ "title": "Axel Huyghe et Arnaud Chapuy, le Saint-André-des-Arts. Désirs de cinéma depuis 1971",
+ "author": "Jean-Jacques Meusy",
+ "year": 2022,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 96 | 2022  Salles - foires - cafés - Dufayel - Truffaut face à ses lectures",
+ "source": "https://journals.openedition.org/1895/9671",
+ "doi": "https://doi.org/10.4000/12y8h",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Le Saint-André des Arts d’Axel Huyghe et Arnaud Chapuy, le premier étant l’auteur du texte et le second des photographies, a des objectifs très différents de celles du Casino et l’histoire du cinéma – Saint-Quentin de Frédéric Pillet. Le livre fait partie d’une collection « salles de cinéma » dirigée par Claude Forest qui comporte déjà Rytmann, l’aventure d’un exploitant de cinémas à Montparnasse, Histoire des cinémas à Conflans-Saint-Honorine et Cinéma Beverley, le dernier porno de Paris. D’...",
+ "keywords": "",
+ "id": "meusy-2022-axel-huyghe-et-arnaud-chapuy-le-saint-andre-des-a",
+ "cover": "covers/meusy-2022-axel-huyghe-et-arnaud-chapuy-le-saint-andre-des-a.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Axel Huyghe et Arnaud Chapuy, le Saint-André-des-Arts. Désirs de cinéma depuis 1971",
+   "file": "001.html",
+   "words": 697
+  }
+ ],
+ "wordCount": 697,
+ "fingerprint": "axel-huyghe-et-arnaud-chapuy-le-saint-andre-des-arts-desirs-de-cinema-depuis-1971|jean-jacques-meusy",
+ "contentHash": "816606900a89317585075b1d519e2f036f3098b4",
+ "qa": {
+  "sourceWords": 697,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

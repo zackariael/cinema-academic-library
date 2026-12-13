@@ -1,0 +1,37 @@
+{
+ "title": "Cinéma français et qualité américaine",
+ "author": "Fabrice Montebello",
+ "year": 2018,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Le Portique. Revue de philosophie et de sciences humaines — Le Portique, 41 | 2018  Style national et qualité cinématographique",
+ "source": "https://journals.openedition.org/leportique/3265",
+ "doi": "https://doi.org/10.4000/leportique.3265",
+ "license": "All rights reserved",
+ "licenseUrl": "",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "The Artist est un film français en hommage au cinéma américain. Il a reçu de nombreuses récompenses internationales. Sa célébration en France comme film français traduit l’ambivalence de ce pays à l’égard du cinéma américain à la fois admiré et détesté depuis la fin de la Première Guerre mondiale. Ce sentiment ambivalent est l’expression d’un cinéma national médiocre incapable de rivaliser avec la qualité des productions américaines.",
+ "keywords": "",
+ "id": "montebello-2018-cinema-francais-et-qualite-americaine",
+ "mode": "live",
+ "cover": "covers/montebello-2018-cinema-francais-et-qualite-americaine.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Cinéma français et qualité américaine",
+   "url": "https://journals.openedition.org/leportique/3265",
+   "words": 1459
+  }
+ ],
+ "wordCount": 1459,
+ "fingerprint": "cinema-francais-et-qualite-americaine|fabrice-montebello",
+ "qa": {
+  "verified": "2026-12-13",
+  "chaptersWithText": 1,
+  "log": []
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "title": "Frédéric Gimello-Mesplomb, Pascal Laborderie, Léo Soullies-Debats (éd.), La ligue de l'enseignement et le cinéma. Une histoire de l’éducation à l’image (1945-1989). Association française de recherche sur l’histoire du cinéma, 2016, 398 p.",
+ "author": "Anne Lancien",
+ "year": 2017,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Histoire de l’éducation — Histoire de l’éducation, 147 | 2017  Les lieux de l’enseignement technique (XIXe-XXe siècles)",
+ "source": "https://journals.openedition.org/histoire-education/3337",
+ "doi": "https://doi.org/10.4000/histoire-education.3337",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "L’articulation entre l’éducation à et par l’image et le cinéma, d’une part, et les politiques d’éducation populaire mises en place par la Ligue de l’enseignement, d’autre part, n’avait jusqu’alors pas bénéficié d’une étude approfondie, malgré la diversité des actions menées en ce sens par l’organisation laïque. Nous ne pouvons ainsi que nous réjouir de la parution de La ligue de l’enseignement et le cinéma. Une histoire de l’éducation à l’image (1945-1989). Fruit d’un travail de quatre années...",
+ "keywords": "",
+ "id": "lancien-2017-frederic-gimello-mesplomb-pascal-laborderie-leo",
+ "cover": "covers/lancien-2017-frederic-gimello-mesplomb-pascal-laborderie-leo.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Frédéric Gimello-Mesplomb, Pascal Laborderie, Léo Soullies-Debats (éd.), La ligue de l'enseignement et le cinéma. Une histoire de l’éducation à l’image (1945-1989). Association française de recherche ",
+   "file": "001.html",
+   "words": 1474
+  }
+ ],
+ "wordCount": 1474,
+ "fingerprint": "frederic-gimello-mesplomb-pascal-laborderie-leo-soullies-debats-ed-la-ligue-de-l-enseignement-et-le-cinema-une-histoire-de-leducation-a-limage-1945-1989-association-francaise-de-recherche-sur-lhistoir|anne-lancien",
+ "contentHash": "e60c8cd2c14725604bbc80c2b2a1c52d0b689726",
+ "qa": {
+  "sourceWords": 1474,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

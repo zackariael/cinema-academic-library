@@ -1,0 +1,37 @@
+{
+ "title": "Voix over et peur au cinéma",
+ "author": "Martin Barnier",
+ "year": 2012,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Cahiers de Narratologie. Analyse et théorie narratives — Cahiers de Narratologie, 22 | 2012  Voix off et narration cinématographique. Second volet",
+ "source": "https://journals.openedition.org/narratologie/6536",
+ "doi": "https://doi.org/10.4000/narratologie.6536",
+ "license": "All rights reserved",
+ "licenseUrl": "",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Les voix over de narration peuvent servir à effrayer les spectateurs de cinéma. Depuis les bonimenteurs-conférenciers des salles d’avant 1914, jusqu’aux films d’horreur des années 1970, en passant par les films des années 1930 et 1940, les voix placées sur des images peuvent créer une atmosphère lugubre. Le contraste entre une voix susurrée et des images pleines de suspens, est générateur d’angoisse. Des exemples tirés de films de Lang, Hitchcock, Tourneur, ou de cinéastes bien moins connus, permettent de vérifier que les voix over s’intègrent dans une longue tradition mais qu’elles évoluent constamment.",
+ "keywords": "son; voix over; peur; angoisse; effroi; films; histoire du cinéma; Lang; Hitchcock; Tourneur; Europe et USA; XXème siècle",
+ "id": "barnier-2012-voix-over-et-peur-au-cinema",
+ "mode": "live",
+ "cover": "covers/barnier-2012-voix-over-et-peur-au-cinema.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Voix over et peur au cinéma",
+   "url": "https://journals.openedition.org/narratologie/6536",
+   "words": 4988
+  }
+ ],
+ "wordCount": 4988,
+ "fingerprint": "voix-over-et-peur-au-cinema|martin-barnier",
+ "qa": {
+  "verified": "2026-12-13",
+  "chaptersWithText": 1,
+  "log": []
+ }
+}

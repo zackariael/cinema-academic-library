@@ -1,0 +1,37 @@
+{
+ "title": "Cinéma, art contemporain",
+ "author": "Philippe Dubois",
+ "year": 2009,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Annuaire de l’EHESS. Comptes rendus des cours et conférences — Annuaire de l’EHESS, Annuaire 2007-2008",
+ "source": "https://journals.openedition.org/annuaire-ehess/19604",
+ "doi": "",
+ "license": "All rights reserved",
+ "licenseUrl": "",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Philippe Dubois, professeur à l’Université Paris-III Il s’agissait, au cours de ce premier séminaire donné à l’École, d’aborder le champ général des relations qui se sont instaurées entre « le cinéma » et « l’art contemporain » depuis quelque vingt-cinq années. Le séminaire s’est construit en deux grandes parties. La première (premier semestre) a développé une tentative de catégorisation des figures relationnelles de ce champ mixte et ouvert. À partir de la question de la « migration », des i...",
+ "keywords": "Signes‚ formes‚ représentations",
+ "id": "dubois-2009-cinema-art-contemporain",
+ "mode": "live",
+ "cover": "covers/dubois-2009-cinema-art-contemporain.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Cinéma, art contemporain",
+   "url": "https://journals.openedition.org/annuaire-ehess/19604",
+   "words": 402
+  }
+ ],
+ "wordCount": 402,
+ "fingerprint": "cinema-art-contemporain|philippe-dubois",
+ "qa": {
+  "verified": "2026-12-13",
+  "chaptersWithText": 1,
+  "log": []
+ }
+}

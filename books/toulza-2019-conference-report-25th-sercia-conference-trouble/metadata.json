@@ -1,0 +1,40 @@
+{
+ "title": "Conference Report: 25th SERCIA Conference: “Trouble on Screen”. Université de Bretagne Occidentale, Brest, France, September 4-6 2019 - Conference organized by Elizabeth Mullen and Nicole Cloarec",
+ "author": "Sophie Chadelle; Mikaël Toulza",
+ "year": 2019,
+ "lang": "en",
+ "type": "article",
+ "publisher": "Miranda. Revue pluridisciplinaire du monde anglophone / Multidisciplinary peer-reviewed journal on the English-speaking world — Miranda, 19 | 2019  Rethinking Laughter in Contemporary Anglophone Theatre",
+ "source": "https://journals.openedition.org/miranda/20877",
+ "doi": "https://doi.org/10.4000/miranda.20877",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "SERCIA (Société d’Etudes et de Recherche sur le Cinéma Anglophone), a society founded in 1993 to gather researchers in the field of English-speaking cinema, held its 25thconference in September 2019 at Université de Bretagne Occidentale in Brest, France. Remarkably organized by Elizabeth Mullen, Associate Professor at Université de Bretagne Occidentale, the conference, which lasted for three days from September 4th to 6th, included 18 panels with 3-4 speakers working on cinema and televi...",
+ "keywords": "narration; réalité; esthétique; récit; cinéma; fiction; Hollywood; performance; forme; trouble; télévision; intermédialité; documentaire; transmédialité; sérialité; feuilleton; audience; narrative; intertextuality; media; reality; aesthetic; form; intermediality; seriality; serial; series; TV; documentary; production; internet; spectatorship; transmediality; realities; Film; Video",
+ "id": "toulza-2019-conference-report-25th-sercia-conference-trouble",
+ "cover": "covers/toulza-2019-conference-report-25th-sercia-conference-trouble.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Conference Report: 25th SERCIA Conference: “Trouble on Screen”. Université de Bretagne Occidentale, Brest, France, September 4-6 2019 - Conference organized by Elizabeth Mullen and Nicole Cloarec",
+   "file": "001.html",
+   "words": 4147
+  }
+ ],
+ "wordCount": 4147,
+ "fingerprint": "conference-report-25th-sercia-conference-trouble-on-screen-universite-de-bretagne-occidentale-brest-france-september-4-6-2019-conference-organized-by-elizabeth-mullen-and-nicole-cloarec|sophie-chadelle-mikael-toulza",
+ "contentHash": "0f9b8f34a1f23185fc35b33da00a3eb3775970a3",
+ "qa": {
+  "sourceWords": 4147,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

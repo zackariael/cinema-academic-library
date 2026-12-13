@@ -1,0 +1,40 @@
+{
+ "title": "Histoire, mémoire et fiction dans le cinéma américain contemporain",
+ "author": "Elie Yazbek",
+ "year": 2011,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Conserveries mémorielles. Revue transdisciplinaire — Conserveries mémorielles, #9 | 2011  Les représentations du passé : entre mémoire et histoire",
+ "source": "https://journals.openedition.org/cm/832",
+ "doi": "",
+ "license": "CC BY-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Le rapport entre l’Histoire et le cinéma, soit entre une référence du passé et sa représentation écranique reste un sujet qui fascine. Cependant, l’étude de ce rapport sans référence au récepteur, donc au spectateur, ne permet pas de cerner tous les tenants et les aboutissants de ce sujet car elle occulte ainsi la problématique de la mémoire spectatorielle et de sa position face à un événement spécifique et, surtout, face à l’image de cet événement. Cette étude se penche sur la question essentielle du rapport qu’entretiennent l’Histoire, sa représentation au cinéma et le positionnement du spectateur au sein d’un dispositif qui fait appel à ses affects, à son « flot mémoriel », à ses souvenirs, dispositif qui tente de palier à « l’oubli » qui est l’une des caractéristiques de la mémoire.",
+ "keywords": "",
+ "id": "yazbek-2011-histoire-memoire-et-fiction-dans-le-cinema-ameri",
+ "cover": "covers/yazbek-2011-histoire-memoire-et-fiction-dans-le-cinema-ameri.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Histoire, mémoire et fiction dans le cinéma américain contemporain",
+   "file": "001.html",
+   "words": 6355
+  }
+ ],
+ "wordCount": 6355,
+ "fingerprint": "histoire-memoire-et-fiction-dans-le-cinema-americain-contemporain|elie-yazbek",
+ "contentHash": "25b4bd8f3416b3879630d835424146d1a06d4d0b",
+ "qa": {
+  "sourceWords": 6355,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

@@ -1,0 +1,37 @@
+{
+ "title": "L’intelligence d’une machine. Pratiques de l’Open Source Intelligence dans le cinéma documentaire contemporain",
+ "author": "Occitane Lacurie",
+ "year": 2023,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Quaderni. Communication, technologies, pouvoir — Quaderni, 108 | 2023  Surveillance et contre-surveillance",
+ "source": "https://journals.openedition.org/quaderni/2629",
+ "doi": "https://doi.org/10.4000/quaderni.2629",
+ "license": "All rights reserved",
+ "licenseUrl": "",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Sur les réseaux sociaux, publiées par des collectifs ou par des organes de presses, les enquêtes vidéographiques ayant recours aux tech-niques de l’Open Source INTelligence se sont multipliées ces dix dernières années, au point de voir des services dédiés fleurir dans les grands journaux. Reconstitutions 3D de scènes de crime, croisements de sources vidéo et photo vernaculaires de l’événement, exploitations de données satellites : autant de types d’images que la restitution sous forme d’images en mouvement rend aisément accessibles pour un lectorat rompu au numérique. Ces nouvelles formes inspirent le cinéma documentaire contemporain qui s’empare de ces modes d’investiga-tion forensiques — différents de ceux de l’enquête ethnographique auxquels son histoire l’avait accoutumé. En dessinant les contours d’un genre, le documentaire forensique, il s’agit donc de comprendre ce que le passage au cinéma de ces méthodes issues de la rencontre du journalisme et de la surveillance fait aux films qui les emploient.",
+ "keywords": "",
+ "id": "lacurie-2023-lintelligence-dune-machine-pratiques-de-lopen-s",
+ "mode": "live",
+ "cover": "covers/lacurie-2023-lintelligence-dune-machine-pratiques-de-lopen-s.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "L’intelligence d’une machine. Pratiques de l’Open Source Intelligence dans le cinéma documentaire contemporain",
+   "url": "https://journals.openedition.org/quaderni/2629",
+   "words": 5932
+  }
+ ],
+ "wordCount": 5932,
+ "fingerprint": "lintelligence-dune-machine-pratiques-de-lopen-source-intelligence-dans-le-cinema-documentaire-contemporain|occitane-lacurie",
+ "qa": {
+  "verified": "2026-12-13",
+  "chaptersWithText": 1,
+  "log": []
+ }
+}

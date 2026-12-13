@@ -1,0 +1,40 @@
+{
+ "title": "Esthétique du kitsch et ruralité dans le cinéma irlandais",
+ "author": "Isabelle Le Corff",
+ "year": 2017,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Revue LISA/LISA e-journal. Littératures, Histoire des Idées, Images, Sociétés du Monde Anglophone – Literature, History of Ideas, Images and Societies of the English-speaking World — Revue LISA/LISA e-journal, vol. XV-n°1 | 2017  Les spécificités du kitsch dans le cinéma anglophone",
+ "source": "https://journals.openedition.org/lisa/9062",
+ "doi": "https://doi.org/10.4000/lisa.9062",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Théorie / analyse filmique"
+ ],
+ "relevance": 30,
+ "summary": "L’histoire du cinéma irlandais est revisitée, en lien avec le contexte socio-politique qui l’a produit, par le prisme du kitsch. Dans la première période étudiée, l’usage répété de l’iconographie du cottage irlandais comme symbole d’authenticité et de tradition nationale met en évidence une figure artificielle caractéristique du kitsch, traduisant une standardisation entendue comme déchéance de goût. À partir de la fin des années 1970 s’opère un glissement ironique de cette représentation, les cinéastes autochtones usant de la représentation du cottage avec ironie, dans l’esprit Camp, afin de fustiger des valeurs nationales traditionalistes. Le kitsch postmoderne des productions cinématographiques récentes promeut quant à lui des valeurs nationales innovantes qui témoignent d’une nouvelle aisance créative en Irlande.",
+ "keywords": "cinéma irlandais; culture populaire; kitsch irlandais; ruralité et kitsch; cottage; Irish cinema; popular culture; Irish kitsch; rurality and kitsch",
+ "id": "le-corff-2017-esthetique-du-kitsch-et-ruralite-dans-le-cinem",
+ "cover": "covers/le-corff-2017-esthetique-du-kitsch-et-ruralite-dans-le-cinem.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Esthétique du kitsch et ruralité dans le cinéma irlandais",
+   "file": "001.html",
+   "words": 6062
+  }
+ ],
+ "wordCount": 6062,
+ "fingerprint": "esthetique-du-kitsch-et-ruralite-dans-le-cinema-irlandais|isabelle-le-corff",
+ "contentHash": "9b7900d93d7f4509e9d2edeb49660eb9cc9341f4",
+ "qa": {
+  "sourceWords": 6062,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

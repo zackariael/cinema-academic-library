@@ -1,0 +1,37 @@
+{
+ "title": "Webdocumentaire, documentaire interactif, idoc, jeu documentaire… Les enjeux des « nouvelles » formes audiovisuelles documentaires",
+ "author": "Claire Chatelet",
+ "year": 2016,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Entrelacs. Cinéma et audiovisuel — Entrelacs, 12 | 2016  Nouvelles formes audiovisuelles documentaires",
+ "source": "https://journals.openedition.org/entrelacs/1704",
+ "doi": "https://doi.org/10.4000/entrelacs.1704",
+ "license": "All rights reserved",
+ "licenseUrl": "",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Pour son douzième numéro, Entrelacs, revue scientifique éditée par l’École Supérieure d’Audiovisuel et le Laboratoire de Recherche en Audiovisuel de l’Université Toulouse Jean-Jaurès (L.A.R.A.), propose de mettre en œuvre une réflexion sur les enjeux des « nouvelles » formes audiovisuelles documentaires, à l’heure des écrans connectés (ordinateurs, tablettes tactiles, écrans hybrides, smartphones). Que reste-t-il du film, quand ses formes, soudain ouvertes, délinéarisées, variables, se déploi...",
+ "keywords": "Webdocumentaire; documentaire interactif; idoc; jeu documentaire; transmedia",
+ "id": "chatelet-2016-webdocumentaire-documentaire-interactif-idoc-j",
+ "mode": "live",
+ "cover": "covers/chatelet-2016-webdocumentaire-documentaire-interactif-idoc-j.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Webdocumentaire, documentaire interactif, idoc, jeu documentaire… Les enjeux des « nouvelles » formes audiovisuelles documentaires",
+   "url": "https://journals.openedition.org/entrelacs/1704",
+   "words": 1067
+  }
+ ],
+ "wordCount": 1067,
+ "fingerprint": "webdocumentaire-documentaire-interactif-idoc-jeu-documentaire-les-enjeux-des-nouvelles-formes-audiovisuelles-documentaires|claire-chatelet",
+ "qa": {
+  "verified": "2026-12-13",
+  "chaptersWithText": 1,
+  "log": []
+ }
+}

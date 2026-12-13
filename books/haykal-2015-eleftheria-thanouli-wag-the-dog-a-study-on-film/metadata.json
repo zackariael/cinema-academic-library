@@ -1,0 +1,40 @@
+{
+ "title": "Eleftheria Thanouli, Wag the Dog : A Study on Film and Reality in the Digital Age. Londres, Bloomsbury, 2013, 176 pages",
+ "author": "Rayan Haykal",
+ "year": 2015,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Questions de communication — Questions de communication, 27 | 2015  L'alimentation, une affaire publique ?",
+ "source": "https://journals.openedition.org/questionsdecommunication/9986",
+ "doi": "https://doi.org/10.4000/questionsdecommunication.9986",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Wag the Dog : A Study on Film and Reality in the Digital Age est une monographie de Eleftheria Thanouli, maîtresse de conférences en théorie du cinéma à l’université de Thessalonique. Le livre traite du lien entre la réalité et la fiction cinématographique dans le contexte d’une révolution numérique qui modifie les techniques du cinéma et le rapport du spectateur au film. La sortie du film Des hommes d’influence (Wag the Dog) de Barry Levinson quelques semaines avant le scandale Clinton-Lewin...",
+ "keywords": "",
+ "id": "haykal-2015-eleftheria-thanouli-wag-the-dog-a-study-on-film",
+ "cover": "covers/haykal-2015-eleftheria-thanouli-wag-the-dog-a-study-on-film.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Eleftheria Thanouli, Wag the Dog : A Study on Film and Reality in the Digital Age. Londres, Bloomsbury, 2013, 176 pages",
+   "file": "001.html",
+   "words": 2060
+  }
+ ],
+ "wordCount": 2060,
+ "fingerprint": "eleftheria-thanouli-wag-the-dog-a-study-on-film-and-reality-in-the-digital-age-londres-bloomsbury-2013-176-pages|rayan-haykal",
+ "contentHash": "89639d66f08dde46959fbc2f161174126be65942",
+ "qa": {
+  "sourceWords": 2060,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

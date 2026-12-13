@@ -1,0 +1,40 @@
+{
+ "title": "Comment le cinéma sonorise l'Antiquité ? Évolution et statisme de la musique des péplums",
+ "author": "Delphine Vincent",
+ "year": 2017,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 81 | 2017  Varia",
+ "source": "https://journals.openedition.org/1895/5279",
+ "doi": "https://doi.org/10.4000/1895.5279",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Qu'en est-il de la musique dans les films situés dans l'Antiquité, les péplums ? Comment reconstitue-t-on une musique dont on sait peu de choses, faute de sources ? Peut-on dégager des clichés musicaux ? Existe-t-il une longue durée de la représentation musicale de l'Antiquité au cinéma ? La difficulté à reconstruire la musique antique a peut-être favorisé le rôle culturel et politique du péplum dont l'historicité n'est que relative, le film historique servant souvent de prétexte à commenter l'actualité. Si la musique des peplums s'est modifiée au cours de l'évolution du genre, elle n'a pas pour autant contribué à en renverser le propos politico-idéologique sous-jacents : ses codes caractérisent toujours l'intrigue du point de vue géographique et non historique. Les choix musicaux laissent présager que l'on est pas encore prêt pour être simplement à l'écoute de l'« autre ».",
+ "keywords": "",
+ "id": "vincent-2017-comment-le-cinema-sonorise-l-antiquite-evolutio",
+ "cover": "covers/vincent-2017-comment-le-cinema-sonorise-l-antiquite-evolutio.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Comment le cinéma sonorise l'Antiquité ? Évolution et statisme de la musique des péplums",
+   "file": "001.html",
+   "words": 6291
+  }
+ ],
+ "wordCount": 6291,
+ "fingerprint": "comment-le-cinema-sonorise-l-antiquite-evolution-et-statisme-de-la-musique-des-peplums|delphine-vincent",
+ "contentHash": "817b6d8976f2a52a34a74f7c7173d3aadb26b546",
+ "qa": {
+  "sourceWords": 6291,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

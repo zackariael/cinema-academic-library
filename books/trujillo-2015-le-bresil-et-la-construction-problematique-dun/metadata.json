@@ -1,0 +1,40 @@
+{
+ "title": "Le Brésil et la construction problématique d’un cinéma national (1896-1954)",
+ "author": "Gabriela Trujillo",
+ "year": 2015,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 77 | 2015  Varia",
+ "source": "https://journals.openedition.org/1895/5066",
+ "doi": "https://doi.org/10.4000/1895.5066",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Ayant acquis son indépendance en 1822, le Brésil est un pays jeune au moment de l’avènement du cinéma. De 1896, date des premières projections dans l’ancienne capitale Rio de Janeiro, à la fin du varguisme au milieu des années 1950, le cinéma brésilien s’invente à partir d’une dialectique entre interventionnisme d’État et influences extérieures. L’« omniographo », machine inaugurale et curiosité scientifique venue d’ailleurs, ouvre l’ère d’un cinéma des attractions local, qui peut ensuite muter en un modèle inspiré de la cinéphilie française et américaine de l’entre-deux guerres. Le président Gétulio Vargas défend à partir des années 1930 l’importance du cinéma comme un enjeu majeur de son état populiste, adoptant des lois protectionnistes qui permettent de poser les bases de l’une des industries les plus fortes de la région, industrie qui a ensuite rêvé de devenir le « Hollywood des Tropiques ».",
+ "keywords": "",
+ "id": "trujillo-2015-le-bresil-et-la-construction-problematique-dun",
+ "cover": "covers/trujillo-2015-le-bresil-et-la-construction-problematique-dun.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Le Brésil et la construction problématique d’un cinéma national (1896-1954)",
+   "file": "001.html",
+   "words": 6625
+  }
+ ],
+ "wordCount": 6625,
+ "fingerprint": "le-bresil-et-la-construction-problematique-dun-cinema-national-1896-1954|gabriela-trujillo",
+ "contentHash": "362b1904e33612997b1b25610f6fb793f08499af",
+ "qa": {
+  "sourceWords": 6625,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

@@ -1,0 +1,46 @@
+{
+ "title": "Tongues Untied (Marlon Riggs, 1989) et Paris is Burning (Jennie Livingston, 1990) : les documentaires du New Queer Cinema",
+ "author": "Camille Bui",
+ "year": 2014,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Revue LISA/LISA e-journal. Littératures, Histoire des Idées, Images, Sociétés du Monde Anglophone – Literature, History of Ideas, Images and Societies of the English-speaking World — Revue LISA/LISA e-journal, vol. XII-n° 1 | 2014  Documentary Filmmaking Practices: from Propaganda to Dissent",
+ "source": "https://journals.openedition.org/lisa/8513",
+ "doi": "https://doi.org/10.4000/lisa.8513",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Au début des années 1990, la critique américaine B. Ruby Rich célébrait la naissance d’un « nouveau cinéma queer » constatant l’arrivée sur les écrans des festivals de nombreux films indépendants gays, lesbiens ou transgenres. À une période où l’activisme gay prenait toute son ampleur, le cinéma queer émergeait à l’intersection de préoccupations politiques et esthétiques. Parmi les films que l’histoire retient au sein de la vague queer, Tongues Untied (Langues Déliées, 1989) de Marlon T. Riggs et Paris is Burning (1990) de Jennie Livingston sont deux documentaires qui articulent la problématique des identités aux notions croisées de race, classe et genre (gender). À la lumière de la conception performative du genre proposée par Judith Butler, cet article interroge la manière dont ces films tentent de déstabiliser les normes de genres en vigueur dans la société américaine, en remettant en cause les représentations sexuelles et sexuées des Noirs américains relayées par le cinéma dominant. Les deux films accordent une visibilité nouvelle à des communautés marginalisées de Noirs et Latino-américains gays et transgenres et participent ainsi à une ouverture des possibles identitaires. Cependant, les modes d’écriture et les postures d’énonciation adoptés diffèrent radicalement. Là où M. Riggs réalise un film-essai rompant avec le réalisme du cinéma dominant, J. Livingston adopte une démarche documentaire proche de l’ethnographie. Grâce à l’analyse comparée des deux écritures documentaires, cet article tente de saisir la manière dont les cinéastes mettent en œuvre des stratégies différentes de résistance à la reproduction d’un savoir identitaire oppressif.",
+ "keywords": "genre; identité sexuelle; afro-américain; documentaire; cinéma queer; essai filmique; film ethnographique; militantisme gay; gender; feminism; sexual identity; documentary; African American; essay film; ethnographic film; gay activism; queer cinema",
+ "id": "bui-2014-tongues-untied-marlon-riggs-1989-et-paris-is-burnin",
+ "cover": "covers/bui-2014-tongues-untied-marlon-riggs-1989-et-paris-is-burnin.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Tongues Untied (Marlon Riggs, 1989) et Paris is Burning (Jennie Livingston, 1990) : les documentaires du New Queer Cinema (1/2)",
+   "file": "001.html",
+   "words": 8971
+  },
+  {
+   "n": 2,
+   "title": "Tongues Untied (Marlon Riggs, 1989) et Paris is Burning (Jennie Livingston, 1990) : les documentaires du New Queer Cinema (2/2)",
+   "file": "002.html",
+   "words": 786
+  }
+ ],
+ "wordCount": 9757,
+ "fingerprint": "tongues-untied-marlon-riggs-1989-et-paris-is-burning-jennie-livingston-1990-les-documentaires-du-new-queer-cinema|camille-bui",
+ "contentHash": "2b957bb33ccc395c764ac2efbd3e2759c37e3e44",
+ "qa": {
+  "sourceWords": 9757,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

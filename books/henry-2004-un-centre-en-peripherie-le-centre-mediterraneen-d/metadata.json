@@ -1,0 +1,40 @@
+{
+ "title": "Un Centre en périphérie : le Centre méditerranéen de création cinématographique (CMCC)",
+ "author": "Boris Henry",
+ "year": 2004,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Double jeu. Théâtre / Cinéma — Double jeu, 2 | 2004  René Allio",
+ "source": "https://journals.openedition.org/doublejeu/2069",
+ "doi": "https://doi.org/10.4000/doublejeu.2069",
+ "license": "CC BY-NC 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Le retour à Marseille de René Allio se dessine en 1974 et se précise dès 1975 par un rapport qu’il écrit au sujet d’un Centre de création cinématographique régional qu’il souhaite fonder dans sa ville natale. S’il revient dans la cité phocéenne à partir de 1977, c’est d’abord pour y préparer Retour à Marseille, son septième long métrage qu’il tourne en 1979. En même temps, il jette les bases de ce qui devient finalement le Centre méditer...",
+ "keywords": "",
+ "id": "henry-2004-un-centre-en-peripherie-le-centre-mediterraneen-d",
+ "cover": "covers/henry-2004-un-centre-en-peripherie-le-centre-mediterraneen-d.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Un Centre en périphérie : le Centre méditerranéen de création cinématographique (CMCC)",
+   "file": "001.html",
+   "words": 4066
+  }
+ ],
+ "wordCount": 4066,
+ "fingerprint": "un-centre-en-peripherie-le-centre-mediterraneen-de-creation-cinematographique-cmcc|boris-henry",
+ "contentHash": "1fb61a88b623d6e4d70646a528178247ea37c45b",
+ "qa": {
+  "sourceWords": 4066,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

@@ -1,0 +1,40 @@
+{
+ "title": "Daisuke Miyao, Japonisme and the Birth of Cinema. Durham, Duke University Press, 2020, 210 p.",
+ "author": "Simon Daniellou",
+ "year": 2021,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 94 | 2021  Transferts culturels - Nanouk - Carmen - Chevalier - Maroc",
+ "source": "https://journals.openedition.org/1895/8794",
+ "doi": "https://doi.org/10.4000/1895.8794",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Fruit d’une recherche amorcée après la consultation du catalogue Lumière à l’occasion d’un séjour à Lyon 3 comme chercheur invité en 2012, Japonisme and the Birth of Cinema s’inscrit dans l’approche transnationale de l’histoire du cinéma adoptée depuis quelques années par Daisuke Miyao de l’Université de Californie à San Diego. Inspiré par le caractère transculturel des formes médiatiques contemporaines et l’inscription du cinéma des premiers temps dans le réseau des « séries culturelles » de...",
+ "keywords": "",
+ "id": "daniellou-2021-daisuke-miyao-japonisme-and-the-birth-of-cine",
+ "cover": "covers/daniellou-2021-daisuke-miyao-japonisme-and-the-birth-of-cine.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Daisuke Miyao, Japonisme and the Birth of Cinema. Durham, Duke University Press, 2020, 210 p.",
+   "file": "001.html",
+   "words": 2620
+  }
+ ],
+ "wordCount": 2620,
+ "fingerprint": "daisuke-miyao-japonisme-and-the-birth-of-cinema-durham-duke-university-press-2020-210-p|simon-daniellou",
+ "contentHash": "3f18486a63b84e8e00bdb97c5f694ec6d6a9ac2d",
+ "qa": {
+  "sourceWords": 2620,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

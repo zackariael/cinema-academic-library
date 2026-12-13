@@ -1,0 +1,40 @@
+{
+ "title": "Vers un cinéma interactif. Les mutations du documentaire à l'ère informatique",
+ "author": "Michael Lew",
+ "year": 2015,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Cahiers de Narratologie. Analyse et théorie narratives — Cahiers de Narratologie, 28 | 2016  Le récit comme acte cognitif",
+ "source": "https://journals.openedition.org/narratologie/7259",
+ "doi": "https://doi.org/10.4000/narratologie.7259",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Michael Lew est un artiste-chercheur indépendant né en 1977. Après avoir obtenu son Master ès Sciences en ingénierie électronique à l'EPFL sur le thème de l'intelligence artificielle, il a été Research Fellow au Media Lab Europe, laboratoire européen du MIT, puis Adjunct Professor et Visiting Scholar à USC dans le département de médias interactifs. En 2012, il a bénéficié d'un soutien du Fonds National Suisse de la Recherche Scientifique dans le cadre du projet sinlab.Apparu en 1967 avec le Kinoautomat, le cinéma interactif devient, avec les web-documentaires, enfin accessible à tous. Cet article examine les particularités de ces films dont le déroulement est non-linéaire et adaptatif aux spectateurs. La prise en compte instantanée des décisions du public permet-elle de réaliser la promesse cybernétique ?A travers une étude illustrée de cas, nous proposons des notions utiles pour étendre le champ de la narratologie contemporaine à l'étude de ces nouveaux objets d'art.",
+ "keywords": "sémiologie; esthétique; récit interactif; histoire de l'art; sciences du langage; sciences de la communication; cinéma interactif; médias de masse; aesthetics; art history; semiology; language sciences; communication sciences; interactive cinema; interactive storytelling; mass media; Europe; Etats-Unis; Canada; 1967-2014",
+ "id": "lew-2015-vers-un-cinema-interactif-les-mutations-du-document",
+ "cover": "covers/lew-2015-vers-un-cinema-interactif-les-mutations-du-document.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Vers un cinéma interactif. Les mutations du documentaire à l'ère informatique",
+   "file": "001.html",
+   "words": 6985
+  }
+ ],
+ "wordCount": 6985,
+ "fingerprint": "vers-un-cinema-interactif-les-mutations-du-documentaire-a-l-ere-informatique|michael-lew",
+ "contentHash": "bf4a2f3333138d401a76c3c70a8c5915892c868a",
+ "qa": {
+  "sourceWords": 6985,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

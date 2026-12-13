@@ -1,0 +1,46 @@
+{
+ "title": "Friedrich Kittler, Médias optiques. Cours berlinois 1999 ; Thomas Elsaesser, Film History as Media Archaeology : Tracking Digital Cinema ; Francesco Casetti, The Lumière Galaxy : 7 Key Words for the Cinema to Come",
+ "author": "Benoît Turquety",
+ "year": 2017,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 81 | 2017  Varia",
+ "source": "https://journals.openedition.org/1895/5296",
+ "doi": "https://doi.org/10.4000/1895.5296",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "1. S'il fallait faire une histoire – ou une archéologie – de l'archéologie des médias et des tentatives connexes, le nom de Friedrich Kittler – décédé en 2011 – apparaîtrait certainement parmi les plus importantes références – avec quelques autres : Marshall McLuhan, Jonathan Crary, Siegfried Zielinski, Lev Manovich, etc. –, que ce soit pour s'en réclamer ou pour s'en distancer. Son ouvrage le plus connu est sans doute Grammophon, Film, Typewriter, publié en 1986 en allemand (Berlin, Brinkman...",
+ "keywords": "",
+ "id": "turquety-2017-friedrich-kittler-medias-optiques-cours-berlin",
+ "cover": "covers/turquety-2017-friedrich-kittler-medias-optiques-cours-berlin.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Friedrich Kittler, Médias optiques. Cours berlinois 1999 ; Thomas Elsaesser, Film History as Media Archaeology : Tracking Digital Cinema ; Francesco Casetti, The Lumière Galaxy : 7 Key Words for the C",
+   "file": "001.html",
+   "words": 8935
+  },
+  {
+   "n": 2,
+   "title": "Friedrich Kittler, Médias optiques. Cours berlinois 1999 ; Thomas Elsaesser, Film History as Media Archaeology : Tracking Digital Cinema ; Francesco Casetti, The Lumière Galaxy : 7 Key Words for the C",
+   "file": "002.html",
+   "words": 461
+  }
+ ],
+ "wordCount": 9396,
+ "fingerprint": "friedrich-kittler-medias-optiques-cours-berlinois-1999-thomas-elsaesser-film-history-as-media-archaeology-tracking-digital-cinema-francesco-casetti-the-lumiere-galaxy-7-key-words-for-the-cinema-to-com|benoit-turquety",
+ "contentHash": "f48e715b4bce7916ba08bb27ebdc4ac0b0595dd3",
+ "qa": {
+  "sourceWords": 9396,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

@@ -1,0 +1,40 @@
+{
+ "title": "États généraux du film documentaire de Lussas (19-25 août 2018) : DEFA : le cinéma « qui n’existait pas »",
+ "author": "François Albera",
+ "year": 2019,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 87 | 2019  Émulsion – Mouvement – Accéléré – Couleur",
+ "source": "https://journals.openedition.org/1895/6825",
+ "doi": "https://doi.org/10.4000/1895.6825",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "La coïncidence (ou la nécessité historique) a voulu qu’au moment où les États généraux du documentaire de Lussas proposaient une rétrospective consacrée à la DEFA (Deutsche Film-Aktiengesellschaft) – la maison de production de films née dans l’immédiat après-guerre dans la partie de l’Allemagne occupée par l’URSS puis devenue celle de la RDA à la fondation de cet État –, Nicolas Offenstadt publiât le Pays disparu. Sur les traces de la RDA (Stock). L’historien explorant les lieux institutionne...",
+ "keywords": "",
+ "id": "albera-2019-etats-generaux-du-film-documentaire-de-lussas-19",
+ "cover": "covers/albera-2019-etats-generaux-du-film-documentaire-de-lussas-19.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "États généraux du film documentaire de Lussas (19-25 août 2018) : DEFA : le cinéma « qui n’existait pas »",
+   "file": "001.html",
+   "words": 2153
+  }
+ ],
+ "wordCount": 2153,
+ "fingerprint": "etats-generaux-du-film-documentaire-de-lussas-19-25-aout-2018-defa-le-cinema-qui-nexistait-pas|francois-albera",
+ "contentHash": "962b7680d16babb9fdc2a939d79ca55da55f0195",
+ "qa": {
+  "sourceWords": 2153,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

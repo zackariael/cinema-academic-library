@@ -1,0 +1,40 @@
+{
+ "title": "L’accéléré dans la théorie des années 1920 : « Germination du blé... Cristallisation... Films documentaires et, surtout, films d’avant-garde »",
+ "author": "Maria Ida Bernabei",
+ "year": 2019,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 87 | 2019  Émulsion – Mouvement – Accéléré – Couleur",
+ "source": "https://journals.openedition.org/1895/6769",
+ "doi": "https://doi.org/10.4000/1895.6769",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Théorie / analyse filmique"
+ ],
+ "relevance": 30,
+ "summary": "Le titre de cet article – un aphorisme de Germaine Dulac de 1925 – vise à montrer que les personnalités telles que Jean Painlevé ou Jan Cornelis Mol ne sont que l’aboutissement d’un lien intime, et bien plus ancien, entre la cinématographie scientifique et l’avant-garde. Le film scientifique a en fait contribué à construire, de manière effective, la théorie du cinéma dans les années 1920, à la fois dans la pratique – par sa systématique inclusion au sein de la programmation de salles spécialisées et ciné-clubs – et dans la théorie, en catalysant la réflexion sur la spécificité du medium, en raison des techniques spécifiques qu’il a développées, notamment ralenti, accéléré, microcinématographie et radiocinématographie. Tout au long de ces pages nous approfondissons le concours des prises de vues en accéléré à la théorie du cinéma de cette époque.",
+ "keywords": "",
+ "id": "bernabei-2019-laccelere-dans-la-theorie-des-annees-1920-germ",
+ "cover": "covers/bernabei-2019-laccelere-dans-la-theorie-des-annees-1920-germ.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "L’accéléré dans la théorie des années 1920 : « Germination du blé... Cristallisation... Films documentaires et, surtout, films d’avant-garde »",
+   "file": "001.html",
+   "words": 8942
+  }
+ ],
+ "wordCount": 8942,
+ "fingerprint": "laccelere-dans-la-theorie-des-annees-1920-germination-du-ble-cristallisation-films-documentaires-et-surtout-films-davant-garde|maria-ida-bernabei",
+ "contentHash": "659b300479714a642e99b473b6e176f663f239e1",
+ "qa": {
+  "sourceWords": 8942,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

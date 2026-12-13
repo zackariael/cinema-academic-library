@@ -1,0 +1,40 @@
+{
+ "title": "Voix trafiquées au cinéma, un rappel aux normes ? Le plug-in TRaX à l’œuvre dans Les Amours d’Astrée et de Céladon (Éric Rohmer, 2007) et Les Garçons sauvages (Bertrand Mandico, 2018)",
+ "author": "Camille Pierre",
+ "year": 2022,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Semen. Revue de sémio-linguistique des textes et discours — Semen, 51 | 2022  Matérialités vocales : voix, genre et médias",
+ "source": "https://journals.openedition.org/semen/17963",
+ "doi": "https://doi.org/10.4000/semen.17963",
+ "license": "CC BY 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Des plug-ins ajoutés au logiciel de mixage sonore permettent de « remodeler » la voix selon le terme choisi par Michel Chion, de transformer le signal audio « pour aboutir à un autre son » (Chion 2010 : 149). Un module d’extension, TRaX, développé par l’IRCAM et commercialisé avec l’entreprise française « Flux » permet de modifier de manière extrêmement précise l’enveloppe spectrale de la voix ; il propose notamment de changer le genre de la voix. Quels effets cela a-t-il sur les liens entre genre et voix dans la représentation cinématographique ? Nous verrons dans cet article au travers de deux cas d’études comment le passage d’un genre à l’autre par le biais d’une manipulation technique numérique du signal sonore nous renvoie à une représentation binaire qui exclut l’entre-deux, l’interstice.",
+ "keywords": "Voix; Genre; Logiciel; Norme; Numérique; Norm; Gender; Digital; Voice; Software",
+ "id": "pierre-2022-voix-trafiquees-au-cinema-un-rappel-aux-normes-l",
+ "cover": "covers/pierre-2022-voix-trafiquees-au-cinema-un-rappel-aux-normes-l.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Voix trafiquées au cinéma, un rappel aux normes ? Le plug-in TRaX à l’œuvre dans Les Amours d’Astrée et de Céladon (Éric Rohmer, 2007) et Les Garçons sauvages (Bertrand Mandico, 2018)",
+   "file": "001.html",
+   "words": 8077
+  }
+ ],
+ "wordCount": 8077,
+ "fingerprint": "voix-trafiquees-au-cinema-un-rappel-aux-normes-le-plug-in-trax-a-luvre-dans-les-amours-dastree-et-de-celadon-eric-rohmer-2007-et-les-garcons-sauvages-bertrand-mandico-2018|camille-pierre",
+ "contentHash": "cfb1408fffcba9cd151601d2f4474ef1266c6822",
+ "qa": {
+  "sourceWords": 8077,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

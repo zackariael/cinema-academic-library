@@ -1,0 +1,46 @@
+{
+ "title": "Mémoire des luttes contre les dictatures du Cône Sud (Argentine, Chili et Uruguay) dans le cinéma documentaire contemporain",
+ "author": "Olivier Hadouchi",
+ "year": 2010,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "L’Ordinaire des Amériques — L’Ordinaire des Amériques, 213 | 2010  Violence et société dans le cinéma latino-américain contemporain",
+ "source": "https://journals.openedition.org/orda/2412",
+ "doi": "https://doi.org/10.4000/orda.2412",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Les dictatures militaires du Cône Sud (Argentine, Chili et Uruguay) ont profondément marqué les sociétés de ces pays en tentant de mettre fin à une décennie d’aspirations au changement social et à une autre manière de faire du cinéma en Amérique latine. Pourtant, depuis la transition démocratique, une nouvelle génération de documentaristes perpétue une mémoire des luttes en donnant la parole aux vaincus et en reconsidérant les films militants des années 60. Ainsi, une mémoire des luttes contre les dictatures se constitue sans cesse au présent, en s’ouvrant à la sphère intime et à l’actualité régionale et internationale.",
+ "keywords": "mémoire; dictature; violence; Chili; résistance; Uruguay; Argentine",
+ "id": "hadouchi-2010-memoire-des-luttes-contre-les-dictatures-du-co",
+ "cover": "covers/hadouchi-2010-memoire-des-luttes-contre-les-dictatures-du-co.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Mémoire des luttes contre les dictatures du Cône Sud (Argentine, Chili et Uruguay) dans le cinéma documentaire contemporain (1/2)",
+   "file": "001.html",
+   "words": 8979
+  },
+  {
+   "n": 2,
+   "title": "Mémoire des luttes contre les dictatures du Cône Sud (Argentine, Chili et Uruguay) dans le cinéma documentaire contemporain (2/2)",
+   "file": "002.html",
+   "words": 628
+  }
+ ],
+ "wordCount": 9607,
+ "fingerprint": "memoire-des-luttes-contre-les-dictatures-du-cone-sud-argentine-chili-et-uruguay-dans-le-cinema-documentaire-contemporain|olivier-hadouchi",
+ "contentHash": "23e777f6dae80a2c55a10459acea47fe3aba6545",
+ "qa": {
+  "sourceWords": 9607,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

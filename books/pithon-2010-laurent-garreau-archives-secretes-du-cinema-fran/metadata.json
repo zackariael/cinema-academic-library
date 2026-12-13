@@ -1,0 +1,40 @@
+{
+ "title": "Laurent Garreau, Archives secrètes du cinéma français (1945-1975). Préface de Jacques Rigaud. Paris, Presses Universitaires de France, 2009 (Collection « Perspectives critiques »), 347 p.",
+ "author": "Rémy Pithon",
+ "year": 2010,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 60 | 2010  Varia",
+ "source": "https://journals.openedition.org/1895/3897",
+ "doi": "https://doi.org/10.4000/1895.3897",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Critique"
+ ],
+ "relevance": 42,
+ "summary": "La censure cinématographique en France a fait couler beaucoup d’encre, tant dans la presse généraliste que dans les revues spécialisées, lorsqu’un film précis était frappé d’une mesure d’interdiction ou de coupures importantes. Et ces débats ponctuels ont fourni la matière à diverses analyses plus ou moins synthétiques, dont quelques-unes parmi les plus solides sont intégrées dans des travaux plus vastes, d’orientation soit historique soit juridique. Ce que Laurent Garreau a entrepris est mét...",
+ "keywords": "",
+ "id": "pithon-2010-laurent-garreau-archives-secretes-du-cinema-fran",
+ "cover": "covers/pithon-2010-laurent-garreau-archives-secretes-du-cinema-fran.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Laurent Garreau, Archives secrètes du cinéma français (1945-1975). Préface de Jacques Rigaud. Paris, Presses Universitaires de France, 2009 (Collection « Perspectives critiques »), 347 p.",
+   "file": "001.html",
+   "words": 3164
+  }
+ ],
+ "wordCount": 3164,
+ "fingerprint": "laurent-garreau-archives-secretes-du-cinema-francais-1945-1975-preface-de-jacques-rigaud-paris-presses-universitaires-de-france-2009-collection-perspectives-critiques-347-p|remy-pithon",
+ "contentHash": "d540c9b17427f7db5e5e5a803dbb8616a5e5cbae",
+ "qa": {
+  "sourceWords": 3164,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

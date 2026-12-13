@@ -1,0 +1,40 @@
+{
+ "title": "Cinéma et histoire dans les Amériques",
+ "author": "Ignacio Del Valle Dávila; Eduardo Morettin",
+ "year": 2016,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "IdeAs. Idées d'Amériques — IdeAs, 7 | 2016  Cinéma et histoire dans les Amériques",
+ "source": "https://journals.openedition.org/ideas/1503",
+ "doi": "https://doi.org/10.4000/ideas.1503",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Le cinéma est l’une des principales expressions artistiques et culturelles des XXe et XXIe siècles. C’est aussi un puissant moyen de communication de masse. Ces caractéristiques en font une source primaire d’un grand intérêt tant pour l’étude des projets politiques que pour celles des imaginaires collectifs au sein de communautés et dans des périodes historiques déterminées. Pour cette raison, nombreux ont été les chercheurs à s’intéresser à la relation entre cinéma et histoire. Le dossier « ...",
+ "keywords": "",
+ "id": "morettin-2016-cinema-et-histoire-dans-les-ameriques",
+ "cover": "covers/morettin-2016-cinema-et-histoire-dans-les-ameriques.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Cinéma et histoire dans les Amériques",
+   "file": "001.html",
+   "words": 3274
+  }
+ ],
+ "wordCount": 3274,
+ "fingerprint": "cinema-et-histoire-dans-les-ameriques|ignacio-del-valle-davila-eduardo-morettin",
+ "contentHash": "03a1f3fca8a8403e50ba93641d2409001d2572db",
+ "qa": {
+  "sourceWords": 3274,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

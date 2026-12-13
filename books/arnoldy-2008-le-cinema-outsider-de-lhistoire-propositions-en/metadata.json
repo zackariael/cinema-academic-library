@@ -1,0 +1,46 @@
+{
+ "title": "Le cinéma, outsider de l’histoire ? Propositions en vue d’une histoire en cinéma",
+ "author": "Édouard Arnoldy",
+ "year": 2008,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 55 | 2008  Varia",
+ "source": "https://journals.openedition.org/1895/4099",
+ "doi": "https://doi.org/10.4000/1895.4099",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Cet article est l’ouverture d’un chantier que l’auteur envisage d’explorer dans un futur proche, très proche – et même déjà présent. Son ambition est de poser des questions à la discipline « histoire du cinéma » qui est, sans doute, à un carrefour de sa propre histoire – après le tumulte de Brighton en 1978 (et l’émergence de « nouveaux objets » ou de « nouvelles méthodes ») et après avoir croisé les chemins de domaines proches (l’histoire, l’histoire de l’art, la philosophie). Dans cette voie parsemée d’embûches, ce texte pose quelques balises, formule quelques hypothèses, soumet quelques choix, en vue d’une histoire en cinéma. Par là, l’auteur entend penser non pas une histoire du cinéma (une histoire seule qui opérerait des jonctions de circonstance entre « séries culturelles et médiatiques »), non pas une discipline réunissant histoire et cinéma (où le cinéma est un des territoires de l’historien, parmi d’autres), mais plutôt une histoire en cinéma, c’est-à-dire une histoire en mouvement, une histoire des mouvements en cinéma et des mouvements en histoire, ensemble – une cartographie. Par là, ce projet ne souhaite pas rompre radicalement ses liens avec les études en histoire du cinéma ou celles conduites par les historiens dans le domaine du cinéma. Ce qui distingue prioritairement une histoire en cinéma c’est son souhait d’envisager ensemble des questions d’histoire ou d’historiographie et des questions de cinéma (et donc aussi des questions d’analyse de films et d’esthétique).",
+ "keywords": "",
+ "id": "arnoldy-2008-le-cinema-outsider-de-lhistoire-propositions-en",
+ "cover": "covers/arnoldy-2008-le-cinema-outsider-de-lhistoire-propositions-en.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Le cinéma, outsider de l’histoire ? Propositions en vue d’une histoire en cinéma (1/2)",
+   "file": "001.html",
+   "words": 8797
+  },
+  {
+   "n": 2,
+   "title": "Le cinéma, outsider de l’histoire ? Propositions en vue d’une histoire en cinéma (2/2)",
+   "file": "002.html",
+   "words": 1356
+  }
+ ],
+ "wordCount": 10153,
+ "fingerprint": "le-cinema-outsider-de-lhistoire-propositions-en-vue-dune-histoire-en-cinema|edouard-arnoldy",
+ "contentHash": "71801b7558797a697ab60a14ae173848f34a3b87",
+ "qa": {
+  "sourceWords": 10153,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

@@ -1,0 +1,40 @@
+{
+ "title": "Avant-propos – Le sériel à l’écran : diversité des pratiques, des formes et des supports",
+ "author": "Alain Boillat",
+ "year": 2023,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Cahiers de Narratologie. Analyse et théorie narratives — Cahiers de Narratologie, 43 | 2023  Impact de la sérialité sur le récit audiovisuel",
+ "source": "https://journals.openedition.org/narratologie/14528",
+ "doi": "https://doi.org/10.4000/narratologie.14528",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Issu d’un colloque international que nous avons coorganisé, en collaboration avec Valentine Robert, à la Section d’histoire et esthétique du cinéma de la Faculté des lettres de l’Université de Lausanne, le dossier de ce numéro intitulé « Impact de la sérialité sur le récit audiovisuel » entend proposer, dans une perspective à la fois théorique et historique, une somme de réflexions dédiées aux formes narratives sérielles à partir d’études de cas emblématiques et diversifiées. Si les Cahiers d...",
+ "keywords": "",
+ "id": "boillat-2023-avant-propos-le-seriel-a-lecran-diversite-des-p",
+ "cover": "covers/boillat-2023-avant-propos-le-seriel-a-lecran-diversite-des-p.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Avant-propos – Le sériel à l’écran : diversité des pratiques, des formes et des supports",
+   "file": "001.html",
+   "words": 3330
+  }
+ ],
+ "wordCount": 3330,
+ "fingerprint": "avant-propos-le-seriel-a-lecran-diversite-des-pratiques-des-formes-et-des-supports|alain-boillat",
+ "contentHash": "381f009cd79b3eabc9f14957309990a0476a9677",
+ "qa": {
+  "sourceWords": 3330,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

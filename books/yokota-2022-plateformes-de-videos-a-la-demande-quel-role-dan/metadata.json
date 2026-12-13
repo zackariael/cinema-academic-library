@@ -1,0 +1,46 @@
+{
+ "title": "Plateformes de vidéos à la demande : quel rôle dans la production cinématographique contemporaine au Japon ?",
+ "author": "Raphaëlle Yokota",
+ "year": 2022,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Ebisu. Études japonaises — Ebisu, 59 | 2022  Films en miroir. Quarante ans de cinéma au Japon (1980-2020)",
+ "source": "https://journals.openedition.org/ebisu/7045",
+ "doi": "https://doi.org/10.4000/ebisu.7045",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "En 2018, Netflix annonçait se lancer dans la production filmique, bientôt suivie par des fournisseurs locaux. Quelle relation les différentes structures de production entretiennent-elles entre elles sur un marché historiquement investi par les grands studios et la télévision ? La vidéo à la demande (VàD), présentée comme une nouvelle voie pour les créateurs, peut-elle véritablement changer le paysage national ? Quelles stratégies les structures japonaises ont-elles adoptées face au géant américain ? Cet article propose un état des lieux de l’offre nationale et internationale en matière de streaming légal, examine les positionnements des différents acteurs et étudie les multiples enjeux de cette nouvelle forme de production, parmi lesquelles de nouvelles dynamiques.",
+ "keywords": "cinéma japonais; plateformes de vidéos à la demande; Netflix; industrie filmique; comité de production; Japanese Film; Streaming Platforms; Film Industry; Film Production; Production Committee; Nihon eiga 日本映画; dōga haishin sābisu 動画配信サービス; Nettofurikkusu [Netflix] ネットフリックス; eiga seisaku 映画製作; seisaku iinkai 製作委員会",
+ "id": "yokota-2022-plateformes-de-videos-a-la-demande-quel-role-dan",
+ "cover": "covers/yokota-2022-plateformes-de-videos-a-la-demande-quel-role-dan.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Plateformes de vidéos à la demande : quel rôle dans la production cinématographique contemporaine au Japon ? (1/2)",
+   "file": "001.html",
+   "words": 8999
+  },
+  {
+   "n": 2,
+   "title": "Plateformes de vidéos à la demande : quel rôle dans la production cinématographique contemporaine au Japon ? (2/2)",
+   "file": "002.html",
+   "words": 2613
+  }
+ ],
+ "wordCount": 11612,
+ "fingerprint": "plateformes-de-videos-a-la-demande-quel-role-dans-la-production-cinematographique-contemporaine-au-japon|raphaelle-yokota",
+ "contentHash": "39629e0ef31055c0bcd18ba4d36d06a6e9b1bbf4",
+ "qa": {
+  "sourceWords": 11612,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

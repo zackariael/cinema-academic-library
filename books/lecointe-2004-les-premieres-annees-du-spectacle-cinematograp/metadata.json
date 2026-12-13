@@ -1,0 +1,46 @@
+{
+ "title": "Les premières années du spectacle cinématographique à Nîmes – 1895-1913",
+ "author": "Thierry Lecointe",
+ "year": 2004,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 43 | 2004  Varia",
+ "source": "https://journals.openedition.org/1895/290",
+ "doi": "https://doi.org/10.4000/1895.290",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Nîmes (Gard) fut la vingt-deuxième ville française à découvrir le cinématographe. Cette étude s’intéresse aux développements spécifiques et à l’avènement du spectacle cinématographique dans cette ville méditerranéenne. Elle montre avec précision les différentes étapes (cinéma itinérant, forains, salles fixes, tournages) et les processus qui ont conduit les spectateurs vers le cinéma, et la ville à se doter de premières salles sédentarisées.",
+ "keywords": "",
+ "id": "lecointe-2004-les-premieres-annees-du-spectacle-cinematograp",
+ "cover": "covers/lecointe-2004-les-premieres-annees-du-spectacle-cinematograp.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Les premières années du spectacle cinématographique à Nîmes – 1895-1913 (1/2)",
+   "file": "001.html",
+   "words": 8948
+  },
+  {
+   "n": 2,
+   "title": "Les premières années du spectacle cinématographique à Nîmes – 1895-1913 (2/2)",
+   "file": "002.html",
+   "words": 3068
+  }
+ ],
+ "wordCount": 12016,
+ "fingerprint": "les-premieres-annees-du-spectacle-cinematographique-a-nimes-1895-1913|thierry-lecointe",
+ "contentHash": "d6fbd42bd9325c48a785a131a1ecaec4e4db55d5",
+ "qa": {
+  "sourceWords": 12016,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

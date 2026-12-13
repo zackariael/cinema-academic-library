@@ -1,0 +1,40 @@
+{
+ "title": "Frédéric Gimello-Mesplomb, dir., Le cinéma des années Reagan. Un modèle hollywoodien ?. Paris, Éd. du Nouveau monde, coll. Histoire et cinéma, 2007,366 p.",
+ "author": "Gérald Arboit",
+ "year": 2007,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Questions de communication — Questions de communication, 12 | 2007  Crises rhétoriques, crises démocratiques",
+ "source": "https://journals.openedition.org/questionsdecommunication/2478",
+ "doi": "https://doi.org/10.4000/questionsdecommunication.2478",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Enfin un ouvrage parlant aussi scientifiquement qu’intelligemment du cinéma, et pas n’importe lequel, puisqu’il s’agit de celui d’une période que les moins de vingt ans ne peuvent connaître (comme cela apparaît p. 214) et pourtant diablement présente : les années de la double présidence de l’acteur hollywoodien devenu gouverneur de Californie, Ronald Reagan, de 1981 à 1989. Certes, on déplorera quelques coquilles (Full Metal Jacket date de 1987 et non de 1977 comme indiqué p. 88 ;quant à Rock...",
+ "keywords": "",
+ "id": "arboit-2007-frederic-gimello-mesplomb-dir-le-cinema-des-anne",
+ "cover": "covers/arboit-2007-frederic-gimello-mesplomb-dir-le-cinema-des-anne.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Frédéric Gimello-Mesplomb, dir., Le cinéma des années Reagan. Un modèle hollywoodien ?. Paris, Éd. du Nouveau monde, coll. Histoire et cinéma, 2007,366 p.",
+   "file": "001.html",
+   "words": 1355
+  }
+ ],
+ "wordCount": 1355,
+ "fingerprint": "frederic-gimello-mesplomb-dir-le-cinema-des-annees-reagan-un-modele-hollywoodien-paris-ed-du-nouveau-monde-coll-histoire-et-cinema-2007-366-p|gerald-arboit",
+ "contentHash": "199c6ba5247e3ebd9b80fe002b2a608c4bd64255",
+ "qa": {
+  "sourceWords": 1355,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

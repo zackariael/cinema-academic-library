@@ -1,0 +1,46 @@
+{
+ "title": "Les coulisses du sublime. Cascades de cinéma, machineries, effets spéciaux",
+ "author": "Emmanuel Grimaud",
+ "year": 2011,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Ateliers d’anthropologie. Revue éditée par le Laboratoire d’ethnologie et de sociologie comparative — Ateliers d’anthropologie, 35 | 2011  Virtuosités ou Les sublimes aventures de la technique",
+ "source": "https://journals.openedition.org/ateliers/8830",
+ "doi": "https://doi.org/10.4000/ateliers.8830",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Toute cascade de cinéma peut être perçue comme une configuration expérimentale posant au spectateur un problème d’attribution. Le cinéma livre en effet depuis ses origines une course frénétique pour rendre visuellement plausibles des actions physiquement impossibles en camouflant leurs conditions de réalisation. Qui est à l’origine de quoi ? Y a-t-il procédé et lequel ? L’acteur était-il soutenu par des machines ou par des câbles ? A-t-il effectué la cascade lui-même ? etc. Or l’acte impossible que le plateau prétend réaliser n’est jamais simplement attribuable à l’acteur, aux techniciens ou à la caméra. Il n’est jamais non plus complètement réductible à du trucage. À la fois de l’ordre de la performance physique (mais pas uniquement), un brin machinique, en grande partie collective (ou distribuée), l’effet de virtuosité au cinéma reste par ailleurs toujours inachevé sans la perception d’un spectateur pour donner à la cascade sa continuité finale. En examinant comment les cascades se font, camouflent et confondent le spectateur sur leurs sources et leur processus, cet article explore les enjeux de cette virtuosité hybride et compliquée qui arrache de façon optique l’acte à ses conditions matérielles d’exécution.",
+ "keywords": "cascade; cinéma; machineries de plateau; effets spéciaux; ethnographie; attribution; stunt; movie; set; machinery; special effects; ethnography",
+ "id": "grimaud-2011-les-coulisses-du-sublime-cascades-de-cinema-mac",
+ "cover": "covers/grimaud-2011-les-coulisses-du-sublime-cascades-de-cinema-mac.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Les coulisses du sublime. Cascades de cinéma, machineries, effets spéciaux (1/2)",
+   "file": "001.html",
+   "words": 8918
+  },
+  {
+   "n": 2,
+   "title": "Les coulisses du sublime. Cascades de cinéma, machineries, effets spéciaux (2/2)",
+   "file": "002.html",
+   "words": 1586
+  }
+ ],
+ "wordCount": 10504,
+ "fingerprint": "les-coulisses-du-sublime-cascades-de-cinema-machineries-effets-speciaux|emmanuel-grimaud",
+ "contentHash": "044e2ec5c85510800512ab84e90f3355bb0c8b76",
+ "qa": {
+  "sourceWords": 10504,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

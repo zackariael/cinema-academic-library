@@ -1,0 +1,40 @@
+{
+ "title": "Migrer sans sa fille. Le cinéma documentaire à l’épreuve de la maternité ouvrière dans le film de María Ruido, La memoria interior… (2002)",
+ "author": "Sonia Kerfa",
+ "year": 2022,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "reCHERches. Culture et histoire dans l'espace roman — reCHERches, 28 | 2022  Exils et migrations",
+ "source": "https://journals.openedition.org/cher/13628",
+ "doi": "https://doi.org/10.4000/cher.13628",
+ "license": "CC BY-NC-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Ce travail vise à éclairer, à partir de l’expérience familiale de la réalisatrice María Ruido, le rôle de sa mère, émigrée espagnole en Allemagne, dans les années 1960 et 1970. Le film retrace un double parcours, celui d’une épouse et mère (ouvrière), en miroir de celui de sa fille (artiste et universitaire). De cette matière, la réalisatrice fait, sur le modèle de l’essai filmique, un objet de réflexion sur l’empreinte que cette mère travailleuse lui a laissée. De cette relation atypique, mise à mal par l’absence, est né un questionnement autour de l’héritage, celui des proches et celui que nous transmet l’Histoire, à l’intersection entre ces deux formes de mémoire.",
+ "keywords": "mémoire; migration; documentaire; essai filmique; maternité; monde ouvrier; memory; documentary; essay film; maternity; working class; memoria; migración; documental; ensayo cinematográfico; maternidad; mundo obrero",
+ "id": "kerfa-2022-migrer-sans-sa-fille-le-cinema-documentaire-a-lep",
+ "cover": "covers/kerfa-2022-migrer-sans-sa-fille-le-cinema-documentaire-a-lep.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Migrer sans sa fille. Le cinéma documentaire à l’épreuve de la maternité ouvrière dans le film de María Ruido, La memoria interior… (2002)",
+   "file": "001.html",
+   "words": 5827
+  }
+ ],
+ "wordCount": 5827,
+ "fingerprint": "migrer-sans-sa-fille-le-cinema-documentaire-a-lepreuve-de-la-maternite-ouvriere-dans-le-film-de-maria-ruido-la-memoria-interior-2002|sonia-kerfa",
+ "contentHash": "9aef046de957e3bdc33ac955877bbeea06ac34cb",
+ "qa": {
+  "sourceWords": 5827,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

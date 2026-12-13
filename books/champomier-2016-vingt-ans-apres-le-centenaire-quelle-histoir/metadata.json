@@ -1,0 +1,40 @@
+{
+ "title": "« Vingt ans après le “centenaire” : quelle histoire pour quelles Mémoires du Cinéma ? »",
+ "author": "Manon Billaut; Emmanuelle Champomier",
+ "year": 2016,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 79 | 2016  Varia",
+ "source": "https://journals.openedition.org/1895/5186",
+ "doi": "https://doi.org/10.4000/1895.5186",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Alors que l’on vient de fêter le Centenaire de la Première Guerre mondiale, célébration qui donna lieu à un grand nombre de manifestations scientifiques et de nouveaux projets de conservation et de diffusion du patrimoine lié à la Grande Guerre – notamment le portail EFG (European Film Gateway) – on peut s’interroger sur la place des commémorations dans la recherche historique. Les pratiques mémorielles seraient-elles l’un des principaux moteurs de la recherche en histoire du cinéma ? C’est à...",
+ "keywords": "",
+ "id": "champomier-2016-vingt-ans-apres-le-centenaire-quelle-histoir",
+ "cover": "covers/champomier-2016-vingt-ans-apres-le-centenaire-quelle-histoir.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "« Vingt ans après le “centenaire” : quelle histoire pour quelles Mémoires du Cinéma ? »",
+   "file": "001.html",
+   "words": 5460
+  }
+ ],
+ "wordCount": 5460,
+ "fingerprint": "vingt-ans-apres-le-centenaire-quelle-histoire-pour-quelles-memoires-du-cinema|manon-billaut-emmanuelle-champomier",
+ "contentHash": "bd9379426da204332ad14522a91cedc89d669783",
+ "qa": {
+  "sourceWords": 5460,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

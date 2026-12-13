@@ -1,0 +1,40 @@
+{
+ "title": "Une esthétique de « la mort au foyer » dans le système de réaménagement filial du cinéma de Pedro Almodovar",
+ "author": "Claudine Le Pallec Marand",
+ "year": 2007,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Criminocorpus. Revue d'Histoire de la justice, des crimes et des peines — Criminocorpus, Crimes et criminels au cinéma",
+ "source": "https://journals.openedition.org/criminocorpus/253",
+ "doi": "https://doi.org/10.4000/criminocorpus.253",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Théorie / analyse filmique"
+ ],
+ "relevance": 30,
+ "summary": "« Un père n’est pas toujours la solution » Qu’est ce que j’ai fait pour mériter ça ? (1984) « Tu dois apprendre à gérer autrement tes problèmes avec les hommes. » Talons aiguilles (1991) 1. Introduction de la perspective féministe dans la figure criminelle au cinéma et la criminologie La figure criminelle au cinéma participe de la diffusion culturelle de théories scientifiques en cours selon la pérennité de la démonstration de l’ouvrage de Marc Renneville sur la représentation culturelle du c...",
+ "keywords": "France",
+ "id": "le-pallec-marand-2007-une-esthetique-de-la-mort-au-foyer-dan",
+ "cover": "covers/le-pallec-marand-2007-une-esthetique-de-la-mort-au-foyer-dan.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Une esthétique de « la mort au foyer » dans le système de réaménagement filial du cinéma de Pedro Almodovar",
+   "file": "001.html",
+   "words": 8833
+  }
+ ],
+ "wordCount": 8833,
+ "fingerprint": "une-esthetique-de-la-mort-au-foyer-dans-le-systeme-de-reamenagement-filial-du-cinema-de-pedro-almodovar|claudine-le-pallec-marand",
+ "contentHash": "b0daa7895da73dc8c7c6988e60b5617d85c67c6a",
+ "qa": {
+  "sourceWords": 8833,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

@@ -1,0 +1,40 @@
+{
+ "title": "Chiara Tognolotti et Laura Vichi, De la photogénie du réel à la théorie d’un cinéma au-delà du réel : l’archipel Jean Epstein",
+ "author": "Sandra Lischi",
+ "year": 2022,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 97 | 2022  Mémoires des lieux – Grémillon – Rossellini – Belleville – La Pagode – Delbez – Truffaut",
+ "source": "https://journals.openedition.org/1895/10269",
+ "doi": "https://doi.org/10.4000/1395o",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Théorie / analyse filmique"
+ ],
+ "relevance": 30,
+ "summary": "Dans le cadre de ce qu’on a appelé la « redécouverte de Jean Epstein » (voir Virgilio Mortari, 1895, no 93, 2021), on a vu en Italie également la parution de diverses publications au cours des vingt dernières années. Certaines d’entre elles grâce à deux chercheuses, Laura Vichi et Chiara Tognolotti : Laura Vichi avec, entre autres, son volume Jean Epstein de 2003 dans la précieuse collection de Il Castoro Cinema ; Chiara Tognolotti – qui a également traité de la figure de Marie Epstein pendan...",
+ "keywords": "",
+ "id": "lischi-2022-chiara-tognolotti-et-laura-vichi-de-la-photogeni",
+ "cover": "covers/lischi-2022-chiara-tognolotti-et-laura-vichi-de-la-photogeni.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Chiara Tognolotti et Laura Vichi, De la photogénie du réel à la théorie d’un cinéma au-delà du réel : l’archipel Jean Epstein",
+   "file": "001.html",
+   "words": 1826
+  }
+ ],
+ "wordCount": 1826,
+ "fingerprint": "chiara-tognolotti-et-laura-vichi-de-la-photogenie-du-reel-a-la-theorie-dun-cinema-au-dela-du-reel-larchipel-jean-epstein|sandra-lischi",
+ "contentHash": "1e140facce7ab2046eecdd169d6bda5733b0e059",
+ "qa": {
+  "sourceWords": 1826,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

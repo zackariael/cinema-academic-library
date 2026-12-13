@@ -1,0 +1,40 @@
+{
+ "title": "Dispositifs de virtualisation dans le cinéma de José Val del Omar",
+ "author": "Carmen Pardo-Salgado",
+ "year": 2025,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Théorème — Théorème, 39 | 2025  Qu’est ce que le virtuel ? Lieux d’ancrage",
+ "source": "https://journals.openedition.org/theoreme/5134",
+ "doi": "https://doi.org/10.4000/16i8r",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "À partir de la notion de dispositif chez Michel Foucault, des textes de Gilbert Simondon sur la technique, et les notions de virtuel et virtualisation chez Gilles Deleuze et Pierre Lévy, ce texte expose la pratique cinématographique de José Val del Omar pour montrer la manière dont il déconstruit les dispositifs cinématographiques du « cinéma total ». Pour cela faire, le texte analyse les inventions du cinéaste – le débordement apanoramique et la diaphonie –, qui travaillent dans ces films en tant qu’authentiques dispositifs de virtualisation. Ces dispositifs agissent comme machines à voire et entendre qui permettent aux spectateurs de sortir du cadre perceptif du cinéma industriel et façonner l’écran psychique du spectateur sur lequel Val del Omar projette le rêve du cinéma. Il s’agit d’un rêve qui convoque la présence virtuelle d’une culture invisible à travers des images et des sons dans lesquels les spectateurs sont plongés.",
+ "keywords": "",
+ "id": "pardo-salgado-2025-dispositifs-de-virtualisation-dans-le-cin",
+ "cover": "covers/pardo-salgado-2025-dispositifs-de-virtualisation-dans-le-cin.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Dispositifs de virtualisation dans le cinéma de José Val del Omar",
+   "file": "001.html",
+   "words": 5862
+  }
+ ],
+ "wordCount": 5862,
+ "fingerprint": "dispositifs-de-virtualisation-dans-le-cinema-de-jose-val-del-omar|carmen-pardo-salgado",
+ "contentHash": "98f306345f1c063f114ef35c59b5538a26cae0d9",
+ "qa": {
+  "sourceWords": 5862,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

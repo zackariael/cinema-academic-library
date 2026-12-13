@@ -1,0 +1,40 @@
+{
+ "title": "Frontiers in Atom Egoyan’s Films: Identity, Imagination, and Crossing through Images",
+ "author": "Isabelle Singer",
+ "year": 2021,
+ "lang": "en",
+ "type": "article",
+ "publisher": "Film journal — Film journal, 7 | 2021  Crossing Borders: Geography, History, Social Classes",
+ "source": "https://journals.openedition.org/filmj/302",
+ "doi": "https://doi.org/10.4000/filmj.302",
+ "license": "CC BY-NC 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Atom Egoyan is a Canadian filmmaker, born in Egypt in 1960, to parents of Turkish nationality, the descendants of Armenian refugees. This amalgamation of identities feeds his work, particularly his earliest films. The frontier theme is expressed in different ways: a symptom of a problematic search for a cultural identity, a relationship to an imaginary territory, a confusing boundary between past and present, reality and imagination, or even between cinema, video, and photography. Scenes at c...",
+ "keywords": "Egoyan (Atom); identity; imagination; Didi-Huberman (Georges); Merleau-Ponty (Maurice)",
+ "id": "singer-2021-frontiers-in-atom-egoyans-films-identity-imagina",
+ "cover": "covers/singer-2021-frontiers-in-atom-egoyans-films-identity-imagina.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Frontiers in Atom Egoyan’s Films: Identity, Imagination, and Crossing through Images",
+   "file": "001.html",
+   "words": 5252
+  }
+ ],
+ "wordCount": 5252,
+ "fingerprint": "frontiers-in-atom-egoyans-films-identity-imagination-and-crossing-through-images|isabelle-singer",
+ "contentHash": "b7b1894603fff7a03e8b4c03d86e6a336f0b6e2a",
+ "qa": {
+  "sourceWords": 5252,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

@@ -1,0 +1,49 @@
+{
+ "title": "Diversité des carrières d’auteur de l’audiovisuel et du spectacle vivant",
+ "author": "Marie Gouyon",
+ "year": 2011,
+ "lang": "fr",
+ "type": "book",
+ "publisher": "Département des études, de la prospective et des statistiques",
+ "source": "https://books.openedition.org/deps/536",
+ "doi": "",
+ "license": "CC BY-NC 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "access": "accès ouvert",
+ "subjects": [
+  "Sociologie"
+ ],
+ "keywords": "SACD ; droits d'auteur ; économie de la culture et de la communication ; professionnalisation ; revenus ; spectacle ; audiovisuel ; INSEE; Sociologie du travail ; Sociologie de la culture ; Travail, emploi ; France; France; économie des droits d'auteur ; Emploi  travail  professions culturelles",
+ "relevance": 36,
+ "summary": "En 2008, la Société des auteurs et compositeurs dramatiques (SACD) a versé 136 millions d’euros de droits à 17 700 auteurs et compositeurs dramatiques. Entre 1997 et 2008, les répertoires gérés par la SACD ont beaucoup évolué, en particulier celui de l’audiovisuel, du fait des mutations technologiques intervenues depuis la fin des années 1990 dans ce secteur : apparition puis généralisation de la télévision numérique terrestre (TNT), développement des chaînes thématiques, etc. Les auteurs se distinguent nettement les uns des autres selon le répertoire (audiovisuel ou spectacle vivant) auquel ils participent, leur durée et leur volume de production, leur niveau de contributions aux diffusions et aux représentations, ainsi par les montants de droits perçus. La population des auteurs et compositeurs dramatiques reste âgée et très masculine, bien que les femmes y soient de plus en plus nombreuses.",
+ "isbn": "978-2-11-139854-2",
+ "id": "gouyon-2011-diversite-des-carrieres-dauteur-de-laudiovisuel",
+ "cover": "covers/gouyon-2011-diversite-des-carrieres-dauteur-de-laudiovisuel.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Diversité des carrières d’auteur de l’audiovisuel et du spectacle vivant (1/2)",
+   "file": "001.html",
+   "words": 8896
+  },
+  {
+   "n": 2,
+   "title": "Diversité des carrières d’auteur de l’audiovisuel et du spectacle vivant (2/2)",
+   "file": "002.html",
+   "words": 2671
+  }
+ ],
+ "wordCount": 11567,
+ "fingerprint": "diversite-des-carrieres-dauteur-de-laudiovisuel-et-du-spectacle-vivant|marie-gouyon",
+ "contentHash": "21e2dcd4d12c99f12ef3ce5e5c4ac54e416e1687",
+ "qa": {
+  "sourceWords": 11567,
+  "keptRatio": 1.0,
+  "log": [
+   "Cover download failed (HTTP Error 404: Not Found); using extracted cover.",
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

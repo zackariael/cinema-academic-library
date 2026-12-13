@@ -1,0 +1,40 @@
+{
+ "title": "Le concept du « kinoobraz » dans le cinéma et la théorie d’Andrei Tarkovski",
+ "author": "Macha Ovtchinnikova",
+ "year": 2016,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Les chantiers de la création. Revue pluridisciplinaire en Lettres, Langues, Arts et Civilisations — Les chantiers de la création, 9 | 2016  L’œuvre hantée",
+ "source": "https://journals.openedition.org/lcc/1222",
+ "doi": "https://doi.org/10.4000/lcc.1222",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Théorie / analyse filmique"
+ ],
+ "relevance": 30,
+ "summary": "Résumé : A travers le concept théorique du kinoobraz (qu’on traduirait par image cinématographique) élaboré par le cinéaste soviétique Andreï Tarkovski, il s’agira d’étudier la relation ambivalente entre son œuvre cinématographique et sa théorie. L’étude porte sur les écrits du cinéaste réunis dans l’ouvrage Le Temps scellé et sur deux extraits de son film autobiographique Le Miroir. L’articulation entre l’image et le son (les voix-off émanant des corps invisibles) permettra de montrer la complexité sensible véhiculée par le concept du kinoobraz.",
+ "keywords": "son; Mots clés : kinoobraz; représentation du temps; concept théorique; pratique filmique; sound; Keywords : kinoobraz; representation of the time; theoretical concept; cinematic practice",
+ "id": "ovtchinnikova-2016-le-concept-du-kinoobraz-dans-le-cinema-et",
+ "cover": "covers/ovtchinnikova-2016-le-concept-du-kinoobraz-dans-le-cinema-et.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Le concept du « kinoobraz » dans le cinéma et la théorie d’Andrei Tarkovski",
+   "file": "001.html",
+   "words": 3520
+  }
+ ],
+ "wordCount": 3520,
+ "fingerprint": "le-concept-du-kinoobraz-dans-le-cinema-et-la-theorie-dandrei-tarkovski|macha-ovtchinnikova",
+ "contentHash": "157287f36ac898ae89ae5a660abba1789ca2d996",
+ "qa": {
+  "sourceWords": 3520,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

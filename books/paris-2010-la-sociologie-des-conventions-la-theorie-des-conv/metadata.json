@@ -1,0 +1,41 @@
+{
+ "title": "La sociologie des conventions. La théorie des conventions, élément central des nouvelles sciences sociales françaises",
+ "author": "Rainer Diaz-Bone (Université de Lucerne); Laurent Thévenot (EHESS Paris)",
+ "year": 2010,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Trivium. Revue franco-allemande de sciences humaines et sociales - Deutsch-französische Zeitschrift für Geistes- und Sozialwissenschaften — Trivium, 5 | 2010 Sociologie des conventions",
+ "source": "https://journals.openedition.org/trivium/3626",
+ "doi": "https://doi.org/10.4000/trivium.3626",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Sociologie",
+  "Théorie / analyse filmique"
+ ],
+ "relevance": 30,
+ "summary": "Cet article introduit un élément central de ce qu’on appelle « les nouvelles sciences sociales françaises » et vise à promouvoir une plus large réception au sein des sciences sociales germanophones des dernières évolutions de ce mouvement en France. La théorie des conventions est un mouvement transdisciplinaire, dont l’innovation consiste à créer un lien entre une économie institutionnaliste et une sociologie pragmatique. En France, cette approche s’est mise en place par le biais d’une colla...",
+ "keywords": "",
+ "id": "paris-2010-la-sociologie-des-conventions-la-theorie-des-conv",
+ "cover": "covers/paris-2010-la-sociologie-des-conventions-la-theorie-des-conv.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "La sociologie des conventions. La théorie des conventions, élément central des nouvelles sciences sociales françaises",
+   "file": "001.html",
+   "words": 7313
+  }
+ ],
+ "wordCount": 7313,
+ "fingerprint": "la-sociologie-des-conventions-la-theorie-des-conventions-element-central-des-nouvelles-sciences-sociales-francaises|rainer-diaz-bone-universite-de-lucerne-laurent-thevenot-ehess-paris",
+ "contentHash": "feeebcd1d16475cb56fede9c2e9ac63be4b70203",
+ "qa": {
+  "sourceWords": 7313,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

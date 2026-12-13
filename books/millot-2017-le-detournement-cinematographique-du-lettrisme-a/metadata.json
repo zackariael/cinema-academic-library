@@ -1,0 +1,40 @@
+{
+ "title": "Le détournement cinématographique, du lettrisme au situationnisme",
+ "author": "Loïc Millot",
+ "year": 2017,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Décadrages. Cinéma, à travers champs — Décadrages, 34-36 | 2017  Cinéma de re-montage",
+ "source": "https://journals.openedition.org/decadrages/1038",
+ "doi": "https://doi.org/10.4000/decadrages.1038",
+ "license": "CC BY-NC-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Si le procédé du détournement a fini par s’identifier à l’organisation situationniste, c’est dans le contexte esthétique et politique du lettrisme qu’a émergé cette pratique de remontage. De l’usage détourné de la pellicule, inauguré dans le Traité de bave et d’éternité (1951) d’Isidore Isou, à celui de la salle, dans Le Film est déjà commencé ? (1951) de Maurice Lemaître, le champ d’intervention des lettristes ne va cesser de s’élargir, jusqu’aux « […] bouleversements de situations, sinon ri...",
+ "keywords": "",
+ "id": "millot-2017-le-detournement-cinematographique-du-lettrisme-a",
+ "cover": "covers/millot-2017-le-detournement-cinematographique-du-lettrisme-a.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Le détournement cinématographique, du lettrisme au situationnisme",
+   "file": "001.html",
+   "words": 7029
+  }
+ ],
+ "wordCount": 7029,
+ "fingerprint": "le-detournement-cinematographique-du-lettrisme-au-situationnisme|loic-millot",
+ "contentHash": "b9cd0746ef53befb13bf77272db66fc1f29a5133",
+ "qa": {
+  "sourceWords": 7029,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

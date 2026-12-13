@@ -1,0 +1,40 @@
+{
+ "title": "Laurent Jullier, Guillaume Soulez, Stendhal, le désir de cinéma, suivi des Privilèges du 10 avril 1840 de Stendhal. Paris, Séguier coll. Carré ciné, 2006, 106 p.",
+ "author": "Papa Cheikh Sakho Jimbira",
+ "year": 2008,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Questions de communication — Questions de communication, 13 | 2008  La responsabilité collective dans la presse",
+ "source": "https://journals.openedition.org/questionsdecommunication/1879",
+ "doi": "https://doi.org/10.4000/questionsdecommunication.1879",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Les Privilèges - texte rédigé par Stendhal en avril 1840 - constituent le point de départ de la réflexion conduite par Laurent Jullier et Guillaume Soulez et sur la manière dont cet écrivain préfigure, à travers son réalisme spécifique, les pouvoirs du dispositif cinématographique qui sera mis au point 50 ans plus tard. Pour rappel, au fil des 23 courts articles des Privilèges, Stendhal se livre à d’étranges rêveries d’une puissance surnaturelle, dans lesquelles un certain God lui donne le po...",
+ "keywords": "",
+ "id": "jimbira-2008-laurent-jullier-guillaume-soulez-stendhal-le-de",
+ "cover": "covers/jimbira-2008-laurent-jullier-guillaume-soulez-stendhal-le-de.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Laurent Jullier, Guillaume Soulez, Stendhal, le désir de cinéma, suivi des Privilèges du 10 avril 1840 de Stendhal. Paris, Séguier coll. Carré ciné, 2006, 106 p.",
+   "file": "001.html",
+   "words": 1321
+  }
+ ],
+ "wordCount": 1321,
+ "fingerprint": "laurent-jullier-guillaume-soulez-stendhal-le-desir-de-cinema-suivi-des-privileges-du-10-avril-1840-de-stendhal-paris-seguier-coll-carre-cine-2006-106-p|papa-cheikh-sakho-jimbira",
+ "contentHash": "b75117e42c513f6eaa7d0b695135f6f39cc2eab6",
+ "qa": {
+  "sourceWords": 1321,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

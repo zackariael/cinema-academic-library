@@ -1,0 +1,40 @@
+{
+ "title": "Sergueï M. Eisenstein, Notes pour une Histoire générale du cinéma. Paris, AFRHC, 2013, 299 p.",
+ "author": "Patrick Désile",
+ "year": 2015,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 76 | 2015  Varia",
+ "source": "https://journals.openedition.org/1895/5028",
+ "doi": "https://doi.org/10.4000/1895.5028",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Les Notes pour une histoire générale du cinéma ont été rédigées par Eisenstein en 1946, 1947 et au début de 1948, dans les derniers mois de sa vie, par conséquent. Directeur du département Cinéma de l’Institut d’histoire de l’art de l’Académie des sciences de l’URSS, il avait été chargé de superviser la rédaction d’une Histoire du cinéma soviétique en plusieurs volumes ; mais dans son esprit ce projet se doubla bientôt d’un autre, celui d’une ambitieuse Histoire générale du cinéma, qui s’atta...",
+ "keywords": "",
+ "id": "desile-2015-serguei-m-eisenstein-notes-pour-une-histoire-gen",
+ "cover": "covers/desile-2015-serguei-m-eisenstein-notes-pour-une-histoire-gen.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Sergueï M. Eisenstein, Notes pour une Histoire générale du cinéma. Paris, AFRHC, 2013, 299 p.",
+   "file": "001.html",
+   "words": 2857
+  }
+ ],
+ "wordCount": 2857,
+ "fingerprint": "serguei-m-eisenstein-notes-pour-une-histoire-generale-du-cinema-paris-afrhc-2013-299-p|patrick-desile",
+ "contentHash": "e145d7ad6588b503c5b9258b6bd35474f6d6d240",
+ "qa": {
+  "sourceWords": 2857,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

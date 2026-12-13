@@ -1,0 +1,40 @@
+{
+ "title": "Historia del cine de animación en Colombia (1926-2008)",
+ "author": "Juan Manuel Pedraza; Oscar Andrade",
+ "year": 2008,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Cinémas d’Amérique latine — Cinémas d’Amérique latine, 16 | 2008  Varia",
+ "source": "https://journals.openedition.org/cinelatino/2246",
+ "doi": "https://doi.org/10.4000/cinelatino.2246",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 12,
+ "summary": "La animación es una industria naciente en Colombia, cuyos inicios se remontan a los años 70. Aunque su figuración internacional sigue siendo menor, ha producido series, largometrajes y animación tanto independiente como publicitaria de gran calidad, contando siempre con su mercado interno para florecer. En ausencia de escuelas formales para el estudio de este arte, el conocimiento se ha gestado de manera empírica apoyado en el estudio autodidacta. En la actualidad muchos autores jóvenes han hecho propuestas estéticas y narrativas arriesgadas enraizadas en la cultura nacional, que a su vez toman elementos estéticos de la animación japonesa y norteamericana.",
+ "keywords": "télévision; cinématographie; Colombie; animation; dessin animé; infographie; publicité; Laverde (Fernando); Santa (Carlos); festival LOOP; cinematografía; animación; Colombia; dibujo animado; infografía; publicidad",
+ "id": "andrade-2008-historia-del-cine-de-animacion-en-colombia-1926",
+ "cover": "covers/andrade-2008-historia-del-cine-de-animacion-en-colombia-1926.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Historia del cine de animación en Colombia (1926-2008)",
+   "file": "001.html",
+   "words": 3319
+  }
+ ],
+ "wordCount": 3319,
+ "fingerprint": "historia-del-cine-de-animacion-en-colombia-1926-2008|juan-manuel-pedraza-oscar-andrade",
+ "contentHash": "dbf7da2e9ef37840077f1c614c5f4edd649190bc",
+ "qa": {
+  "sourceWords": 3319,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

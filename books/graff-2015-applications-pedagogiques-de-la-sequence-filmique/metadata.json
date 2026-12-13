@@ -1,0 +1,40 @@
+{
+ "title": "Applications pédagogiques de la séquence filmique en classes romandes : histoire et perspectives",
+ "author": "Séverine Graff",
+ "year": 2015,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Décadrages. Cinéma, à travers champs — Décadrages, 31 | 2015  Education au cinéma",
+ "source": "https://journals.openedition.org/decadrages/829",
+ "doi": "https://doi.org/10.4000/decadrages.829",
+ "license": "CC BY-NC-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Pour quels objectifs convient-il d’intégrer le cinéma durant le temps scolaire ? Cet article a pour ambition d’esquisser une réponse possible à cette vaste question via la présentation d’un projet du Centre d’études cinématographiques (CEC) de l’Université de Lausanne intitulé Séquences le film au service de l’analyse littéraire. Ce programme met à la disposition des enseignants de français une vingtaine de dossiers pédagogiques liés à des adaptations d’œuvres classiques de la fin du cursus s...",
+ "keywords": "",
+ "id": "graff-2015-applications-pedagogiques-de-la-sequence-filmique",
+ "cover": "covers/graff-2015-applications-pedagogiques-de-la-sequence-filmique.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Applications pédagogiques de la séquence filmique en classes romandes : histoire et perspectives",
+   "file": "001.html",
+   "words": 4787
+  }
+ ],
+ "wordCount": 4787,
+ "fingerprint": "applications-pedagogiques-de-la-sequence-filmique-en-classes-romandes-histoire-et-perspectives|severine-graff",
+ "contentHash": "6a3b544e5add046d987bbb50c6e0464dc456cdeb",
+ "qa": {
+  "sourceWords": 4787,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

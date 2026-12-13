@@ -1,0 +1,40 @@
+{
+ "title": "Jean Pierre ESQUENAZI (1999), Télévision et démocratie. Le politique à la télévision française. 1958-1990. Paris, Presses universitaires de France",
+ "author": "Yves Chevalier",
+ "year": 2001,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Communication. Information médias théories pratiques — Communication, vol. 21/1 | 2001",
+ "source": "https://journals.openedition.org/communication/5433",
+ "doi": "https://doi.org/10.4000/communication.5433",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Télévision et démocratie. À la lecture de ce titre, on a le sentiment que c’est un sujet rebattu, et que depuis vingt ans ce thème revient régulièrement enrichir les collections publiées en Information et Communication. Mais regardons-y de plus près — c’est d’ailleurs précisément ce à quoi invite Jean Pierre Esquenazi, dans une introduction très métadiscursive, voire méthodologique, sur laquelle il faudra revenir. Dans la tradition des publications en Sciences de l’Information et de la Commun...",
+ "keywords": "",
+ "id": "chevalier-2001-jean-pierre-esquenazi-1999-television-et-demo",
+ "cover": "covers/chevalier-2001-jean-pierre-esquenazi-1999-television-et-demo.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Jean Pierre ESQUENAZI (1999), Télévision et démocratie. Le politique à la télévision française. 1958-1990. Paris, Presses universitaires de France",
+   "file": "001.html",
+   "words": 1188
+  }
+ ],
+ "wordCount": 1188,
+ "fingerprint": "jean-pierre-esquenazi-1999-television-et-democratie-le-politique-a-la-television-francaise-1958-1990-paris-presses-universitaires-de-france|yves-chevalier",
+ "contentHash": "fdaf010f8a3271ae8e83ceba8c2a73aa17be7ca6",
+ "qa": {
+  "sourceWords": 1188,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

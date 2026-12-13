@@ -1,0 +1,40 @@
+{
+ "title": "Tableaux pour une expédition cinématographique au pays du panorama : Captain Deasy’s Daring Drive. (Mutoscope & Biograph Co., Emile Lauste et W. R. Booth, GB, 1903)",
+ "author": "Roland Cosandey",
+ "year": 2005,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Décadrages. Cinéma, à travers champs — Décadrages, 6 | 2005  Train et cinéma",
+ "source": "https://journals.openedition.org/decadrages/502",
+ "doi": "https://doi.org/10.4000/decadrages.502",
+ "license": "CC BY-NC-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "« Allons, on ne doute plus de rien à notre époque et rien ne paraît impossible. » « Sensational FilmsMotor Mountaineering in the Alpsas shown at the Palace Theatre.Captain Deasy’s Daring Drivein his Tourist Martini Automobile on the ballastof the cogwheel railway from Cauxto Rochers de Naye, above thelake of Geneva.A Unique Motoring Feat.A Sensational Mountain Ascent.A Picturesque Panorama of Alpine Scenery.Standard Gauge Film £ 1.1s. Od. per Fifty Feet.Total length, 620 ft.A satisfactory len...",
+ "keywords": "",
+ "id": "cosandey-2005-tableaux-pour-une-expedition-cinematographique",
+ "cover": "covers/cosandey-2005-tableaux-pour-une-expedition-cinematographique.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Tableaux pour une expédition cinématographique au pays du panorama : Captain Deasy’s Daring Drive. (Mutoscope & Biograph Co., Emile Lauste et W. R. Booth, GB, 1903)",
+   "file": "001.html",
+   "words": 5719
+  }
+ ],
+ "wordCount": 5719,
+ "fingerprint": "tableaux-pour-une-expedition-cinematographique-au-pays-du-panorama-captain-deasys-daring-drive-mutoscope-biograph-co-emile-lauste-et-w-r-booth-gb-1903|roland-cosandey",
+ "contentHash": "cda65922ede98cbbd0d9cb9dedba4d42f4aabcda",
+ "qa": {
+  "sourceWords": 5719,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

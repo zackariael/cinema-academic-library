@@ -1,0 +1,40 @@
+{
+ "title": "L’accès aux collections des Archives françaises du film-CNC",
+ "author": "Éric Le Roy",
+ "year": 2003,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 41 | 2003  Archives",
+ "source": "https://journals.openedition.org/1895/773",
+ "doi": "https://doi.org/10.4000/1895.773",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Créées en 1969, les Archives françaises du film (nouvelle dénomination de l’ancien Service des archives du film et du dépôt légal) font partie intégrante du Centre national de la cinématographie. Dès leur existence, un règlement d’exploitation rigoureux a été adopté, pour répondre aux inquiétudes d’une catégorie de professionnels suite à « l’Affaire Langlois ». Dans les années soixante-dix, les premiers dépôts sont principalement réalisés par les laboratoires, producteurs, distributeurs, réal...",
+ "keywords": "",
+ "id": "roy-2003-lacces-aux-collections-des-archives-francaises-du-f",
+ "cover": "covers/roy-2003-lacces-aux-collections-des-archives-francaises-du-f.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "L’accès aux collections des Archives françaises du film-CNC",
+   "file": "001.html",
+   "words": 3345
+  }
+ ],
+ "wordCount": 3345,
+ "fingerprint": "lacces-aux-collections-des-archives-francaises-du-film-cnc|eric-le-roy",
+ "contentHash": "b6b6ca6e247e4e44f63fce369f78bc9ec1ff3834",
+ "qa": {
+  "sourceWords": 3345,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

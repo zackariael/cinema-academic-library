@@ -1,0 +1,40 @@
+{
+ "title": "Les formes cinématographiques de l’histoire",
+ "author": "Antoine de Baecque",
+ "year": 2007,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 51 | 2007  Varia",
+ "source": "https://journals.openedition.org/1895/1312",
+ "doi": "https://doi.org/10.4000/1895.1312",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Cet essai envisage le cinéma non pas comme langage, ni comme objet d’une histoire qui serait la sienne, mais en tant qu’il donne forme à une réalité historique en marquant une distance par rapport à elle (la mise en scène) tout en la révélant par imprégnation naturelle (le réalisme « ontologique » du cinéma) : le cinéma donne une forme à l’histoire puisqu’il peut montrer une réalité d’un moment en disposant des fragments de celle-ci selon une organisation originale, la mise en scène. Il rend visible l’histoire en lui donnant une forme. S’appuyant sur des théoriciens de l’histoire (au premier chef Kracauer) qui ont repéré une homologie entre cinéma et histoire, l’article discerne en outre une analogie intrinsèque du cinéma avec l’histoire : recueil des faits et des personnages mémorables (l’intrigue en quoi consiste presque tout film), pratique de mémoire, enfin, puissance de destin commun. La « forme cinématographique de l’histoire » renvoie ainsi à la capacité du cinéma à « embaumer le réel », donc à préserver une réalité archivistique ou une authenticité documentaire de l’histoire ; à rendre ce qu’a été, en détails révélateurs, l’histoire du siècle ; à se faire enfin « projection » du monde.",
+ "keywords": "",
+ "id": "baecque-2007-les-formes-cinematographiques-de-lhistoire",
+ "cover": "covers/baecque-2007-les-formes-cinematographiques-de-lhistoire.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Les formes cinématographiques de l’histoire",
+   "file": "001.html",
+   "words": 6085
+  }
+ ],
+ "wordCount": 6085,
+ "fingerprint": "les-formes-cinematographiques-de-lhistoire|antoine-de-baecque",
+ "contentHash": "80a48a6da587cf690e39f9c1562df188af4b8867",
+ "qa": {
+  "sourceWords": 6085,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

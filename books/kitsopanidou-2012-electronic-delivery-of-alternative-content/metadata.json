@@ -1,0 +1,40 @@
+{
+ "title": "Electronic delivery of alternative contents in cinemas before the digital era: the case of theater television in the US exhibition market in the 1940s and 1950s",
+ "author": "Kira Kitsopanidou",
+ "year": 2012,
+ "lang": "en",
+ "type": "article",
+ "publisher": "Mise au point. Cahiers de l’association française des enseignants et chercheurs en cinéma et audiovisuel — Mise au point, 4 | 2012  Tribulations numériques du Cinéma et de l’Audiovisuel à l’amorce du 21e siècle",
+ "source": "https://journals.openedition.org/map/775",
+ "doi": "https://doi.org/10.4000/map.775",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Au début des années 1950, la 20th Century–Fox a acquis les droits à un système suisse de télévision projetée (theater television) appelé Eidophor, qui allait, selon la direction du studio, élargir le champ des opportunités économiques pour les exploitants de salles. L’idée était de transmettre en direct aux salles abonnées des « événements spéciaux » (des pièces à succès en provenance de Broadway, des opéras, des concerts, des événements sportifs et des films) dans une qualité d’image et de son optimale. En 1952, 300 transmissions ont pu avoir lieu dans les salles de cinéma aux Etats-Unis, dont cinq organisées au niveau national. En décembre 1952, l’opéra Carmen a été diffusé en direct depuis le Metropolitan Opera de New York dans 31 salles de 26 villes différentes. Le gala d’ouverture de l’Opéra en 1954 a même été transmis dans un réseau de salles encore plus étendu. Envisagé au départ comme un complément régulier de la programmation des salles, le contenu hors film fera finalement l’objet d’une exploitation plutôt événementielle. Les exploitants (notamment de circuits importants) n’installeront finalement l’équipement nécessaire que pour les transmissions justifiant la dépense. La numérisation du parc de salles américain et mondial appelle aujourd’hui à réexaminer les stratégies de programmation de contenus hors film dans les années 1950 et à revoir le discours de la 20th Century–Fox au sujet des possibilités ouvertes par la diffusion électronique. Cet article a pour objectif d’étudier l’un des chapitres les moins connus de l’histoire de l’exploitation cinématographique aux Etats-Unis. En effet, à la lumière des évolutions contemporaines dans le domaine des médias numériques, cette première tentative d’introduction à grande échelle d’une forme de distribution dématérialisée de contenus film et hors film vers les salles de cinéma revêt une importance particulière dans l’analyse des évolutions actuelles en matière de stratégies de programmation et des discours qui o",
+ "keywords": "cinéma; télévision; télévision projetée; contenu hors film; salles de cinéma; exploitation cinématographique; theater television; alternative content; motion picture exhibition",
+ "id": "kitsopanidou-2012-electronic-delivery-of-alternative-content",
+ "cover": "covers/kitsopanidou-2012-electronic-delivery-of-alternative-content.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Electronic delivery of alternative contents in cinemas before the digital era: the case of theater television in the US exhibition market in the 1940s and 1950s",
+   "file": "001.html",
+   "words": 6665
+  }
+ ],
+ "wordCount": 6665,
+ "fingerprint": "electronic-delivery-of-alternative-contents-in-cinemas-before-the-digital-era-the-case-of-theater-television-in-the-us-exhibition-market-in-the-1940s-and-1950s|kira-kitsopanidou",
+ "contentHash": "63cd0c0d536e4142d3d9adb9a47d1fa844789329",
+ "qa": {
+  "sourceWords": 6665,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

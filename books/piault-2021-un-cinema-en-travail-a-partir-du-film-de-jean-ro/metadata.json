@@ -1,0 +1,40 @@
+{
+ "title": "Un cinéma en travail ? À partir du film de Jean Rouch et d’Edgar Morin Chronique d’un été",
+ "author": "Marc-Henri Piault",
+ "year": 2021,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Images du travail, travail des images — Images du travail, travail des images, 11 | 2021  Travailler dans la rue",
+ "source": "https://journals.openedition.org/itti/1659",
+ "doi": "https://doi.org/10.4000/itti.1659",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "En analysant le célèbre film de Jean Rouch et d’Edgar Morin, on peut y voir l’une des premières expressions d’un malaise qui commence à saisir une partie de la jeunesse et de la classe ouvrière. À l’aube des années 1960, la France connaît en effet des transformations radicales marquées par la décolonisation, l’exode rural massif et la reconstruction de ses villes et de ses industries. La jeunesse tourne le dos à la guerre et découvre le plaisir, le voyage et les tentations du consumérisme mais aussi les premiers doutes relatifs au progrès et à l’organisation taylorienne du travail. Grâce au dispositif du film visant à donner la parole et grâce aux innovations technologiques du cinéma direct, Chronique d’un été saisit les premiers signes des mutations en cours qui s’affirmeront notamment en 1968. Les deux chercheurs/réalisateurs y voient la possibilité d’une prise de conscience, celle de rencontrer l’autre sans l’assimiler ou le dominer.",
+ "keywords": "travail; cinéma direct; jeunesse; après-guerre; décolonisation; altérité; work; direct cinema; youth; post-war; otherness",
+ "id": "piault-2021-un-cinema-en-travail-a-partir-du-film-de-jean-ro",
+ "cover": "covers/piault-2021-un-cinema-en-travail-a-partir-du-film-de-jean-ro.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Un cinéma en travail ? À partir du film de Jean Rouch et d’Edgar Morin Chronique d’un été",
+   "file": "001.html",
+   "words": 7409
+  }
+ ],
+ "wordCount": 7409,
+ "fingerprint": "un-cinema-en-travail-a-partir-du-film-de-jean-rouch-et-dedgar-morin-chronique-dun-ete|marc-henri-piault",
+ "contentHash": "b532ff0f6f38add999196b6d81d816ea285ed569",
+ "qa": {
+  "sourceWords": 7409,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

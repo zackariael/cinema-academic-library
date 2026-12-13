@@ -1,0 +1,40 @@
+{
+ "title": "Le film documentaire, une base pour la relance du cinéma malgache : de quelques véhémentes pérégrinations (1980-2000)",
+ "author": "Claude Alain Randriamihaingo",
+ "year": 2010,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Études océan Indien — Études océan Indien, 44 | 2010  Images contemporaines dans les sociétés de l’océan Indien occidental",
+ "source": "https://journals.openedition.org/oceanindien/584",
+ "doi": "https://doi.org/10.4000/oceanindien.584",
+ "license": "CC BY-NC 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Le présent article relate un périple d’une vingtaine d’années environ (1980-2000), dans l’environnement du film documentaire à Madagascar. Cette exploration se présente sous la forme d’un tableau général du contexte prévalant et des actions entreprises. Concrètement, cela se fonde sur la conviction selon laquelle le documentaire est le genre le plus approprié pour Madagascar, si on parle de promotion cinématographique. Comme les films de fiction, dans le style « film de cinéma », n’existent ...",
+ "keywords": "cinéma et société -- Madagascar; films documentaires –- Madagascar; Madagascar; Documentary Films –- Madagascar; Semiotics; Motion Pictures -- Social Aspects; sémiotique",
+ "id": "randriamihaingo-2010-le-film-documentaire-une-base-pour-la-r",
+ "cover": "covers/randriamihaingo-2010-le-film-documentaire-une-base-pour-la-r.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Le film documentaire, une base pour la relance du cinéma malgache : de quelques véhémentes pérégrinations (1980-2000)",
+   "file": "001.html",
+   "words": 4446
+  }
+ ],
+ "wordCount": 4446,
+ "fingerprint": "le-film-documentaire-une-base-pour-la-relance-du-cinema-malgache-de-quelques-vehementes-peregrinations-1980-2000|claude-alain-randriamihaingo",
+ "contentHash": "78f89a6f38285bfc09b4d6e9a31d491ac005a8f2",
+ "qa": {
+  "sourceWords": 4446,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

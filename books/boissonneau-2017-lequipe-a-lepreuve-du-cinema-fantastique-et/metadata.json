@@ -1,0 +1,40 @@
+{
+ "title": "L’équipe à l’épreuve du cinéma fantastique et d’horreur",
+ "author": "Mélanie Boissonneau",
+ "year": 2017,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Création collective au cinéma. Revue d'études cinématographiques et audiovisuelles — Création collective au cinéma, 1 | 2017  La création collective au cinéma",
+ "source": "https://journals.openedition.org/ccc/1088",
+ "doi": "https://doi.org/10.4000/15qa3",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Cet article propose d’explorer la mise à l’épreuve de la création collective dans le cinéma fantastique et d’horreur depuis le premier King Kong (Ernest B. Schoedsack et Merian C. Cooper, 1933), et grâce à un corpus américain centré principalement sur l’œuvre de Wes Craven, et des différentes versions de King Kong, qui permettent d’envisager une étude diachronique d’un personnage de réalisateur (Carl Denham, présent dans les versions de 1933 et de 2005). Nous verrons que le genre ne questionne qu’à de rares exceptions la domination du réalisateur au sein de l’équipe du film et le mythe du génie créateur.",
+ "keywords": "représentations; création collective; film d’horreur; réalisateur; collective creation; horror films; director",
+ "id": "boissonneau-2017-lequipe-a-lepreuve-du-cinema-fantastique-et",
+ "cover": "covers/boissonneau-2017-lequipe-a-lepreuve-du-cinema-fantastique-et.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "L’équipe à l’épreuve du cinéma fantastique et d’horreur",
+   "file": "001.html",
+   "words": 5953
+  }
+ ],
+ "wordCount": 5953,
+ "fingerprint": "lequipe-a-lepreuve-du-cinema-fantastique-et-dhorreur|melanie-boissonneau",
+ "contentHash": "e061d976495fbe2d4964104bd049ae0effb2b4b9",
+ "qa": {
+  "sourceWords": 5953,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

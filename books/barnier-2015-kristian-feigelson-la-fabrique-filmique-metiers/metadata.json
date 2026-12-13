@@ -1,0 +1,40 @@
+{
+ "title": "Kristian Feigelson, La Fabrique filmique. Métiers et professions. Paris, A. Colin, coll. Cinéma/Arts visuels, 2011, 254 pages",
+ "author": "Martin Barnier",
+ "year": 2015,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Questions de communication — Questions de communication, 28 | 2015  Plasticité des dispositifs numériques",
+ "source": "https://journals.openedition.org/questionsdecommunication/10256",
+ "doi": "https://doi.org/10.4000/questionsdecommunication.10256",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Cet ouvrage de 254 pages contient de nombreux graphiques et tableaux statistiques qui donnent des informations importantes sur les métiers du cinéma. L’auteur prend l’expression « Fabrique filmique » dans son sens ouvriériste pensé par Dziga Vertov dans la Russie soviétique des années 20. Kristian Feigelson s’attache à la condition des professionnels du cinéma. Pour cela, il a observé en profondeur la fabrication des films grâce à des enquêtes de terrain, il a conduit plus de 150 entretiens d...",
+ "keywords": "",
+ "id": "barnier-2015-kristian-feigelson-la-fabrique-filmique-metiers",
+ "cover": "covers/barnier-2015-kristian-feigelson-la-fabrique-filmique-metiers.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Kristian Feigelson, La Fabrique filmique. Métiers et professions. Paris, A. Colin, coll. Cinéma/Arts visuels, 2011, 254 pages",
+   "file": "001.html",
+   "words": 1864
+  }
+ ],
+ "wordCount": 1864,
+ "fingerprint": "kristian-feigelson-la-fabrique-filmique-metiers-et-professions-paris-a-colin-coll-cinema-arts-visuels-2011-254-pages|martin-barnier",
+ "contentHash": "c61e85763d27447792a2c6587db88e7f5c18d372",
+ "qa": {
+  "sourceWords": 1864,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

@@ -1,0 +1,40 @@
+{
+ "title": "Le scaphandre et le papillon et l’adaptation filmique du « je » littéraire : l’œil qui écrit",
+ "author": "Valentine Robert",
+ "year": 2010,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Décadrages. Cinéma, à travers champs — Décadrages, 16-17 | 2010  Les abîmes de l’adaptation",
+ "source": "https://journals.openedition.org/decadrages/242",
+ "doi": "https://doi.org/10.4000/decadrages.242",
+ "license": "CC BY-NC-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Lorsque le cinéaste Julian Schnabel propose, dix ans après la sortie du livre Le scaphandre et le papillon de Jean-Dominique Bauby (1997), une « adaptation » de cette autobiographie, il prend pour sujet sa création même, en plaçant au premier plan les éléments qui, dans le péritexte, thématisaient les conditions de l’écriture. Bauby a en effet écrit cette autobiographie alors qu’il souffrait de locked-in syndrome, étant entièrement paralysé à l’exception de son œil gauche. C’est avec l’œil qu’il écrivait, dictant chaque lettre d’un battement de cils tandis qu’une assistante récitait à voix haute un code alphabétique. L’acte d’écriture devenait ainsi une performance audiovisuelle, saisissable cinématographiquement. Or Schnabel complexifie ce dispositif en faisant « plonger » le spectateur dans l’univers intérieur de Bauby à l’aide de procédés filmiques (caméra subjective, voix over à la première personne, flashbacks, visions) qui permettent de transposer toute la poésie et la force du texte. Narrant au « je » la vie, la pensée et les sens qui vibrent derrière les battements d’« aile » de cet œil-papillon, cette autobiographie traduit de fait un univers visionnaire que Bauby lui-même appelle son « cinéma personnel ». Schnabel « actualise » cette métaphore avec son film qui repousse les limites de la « focalisation interne » et met en abyme les pouvoirs du cinéma.",
+ "keywords": "",
+ "id": "robert-2010-le-scaphandre-et-le-papillon-et-ladaptation-film",
+ "cover": "covers/robert-2010-le-scaphandre-et-le-papillon-et-ladaptation-film.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Le scaphandre et le papillon et l’adaptation filmique du « je » littéraire : l’œil qui écrit",
+   "file": "001.html",
+   "words": 8858
+  }
+ ],
+ "wordCount": 8858,
+ "fingerprint": "le-scaphandre-et-le-papillon-et-ladaptation-filmique-du-je-litteraire-lil-qui-ecrit|valentine-robert",
+ "contentHash": "c445a74b3c647e997a19feffd08640050636c5ad",
+ "qa": {
+  "sourceWords": 8858,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

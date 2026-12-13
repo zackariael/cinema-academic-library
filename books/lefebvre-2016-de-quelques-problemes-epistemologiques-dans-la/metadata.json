@@ -1,0 +1,46 @@
+{
+ "title": "De quelques problèmes épistémologiques dans la théorie du cinéma",
+ "author": "Martin Lefebvre",
+ "year": 2016,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Mise au point. Cahiers de l’association française des enseignants et chercheurs en cinéma et audiovisuel — Mise au point, 8 | 2016  Chapelles et querelles des théories du cinéma",
+ "source": "https://journals.openedition.org/map/2081",
+ "doi": "https://doi.org/10.4000/map.2081",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Théorie / analyse filmique"
+ ],
+ "relevance": 30,
+ "summary": "À la lumière de récents débats en études cinématographiques quant à la nature de la théorie du cinéma et des savoirs qu’elle est en mesure de produire, nous considérons certaines des positions épistémologiques mises de l’avant par des théoriciens du cinéma. Plus précisément, nous examinons les positions ‘dualistes’ qui opposent des auteurs comme Noël Carroll et Malcolm Turvey et proposons une ‘troisième’ voie en faisant appel à la philosophie pragmatiste de C. S. Peirce.",
+ "keywords": "épistémologie; théories du cinéma; Noël Carroll; Malcolm Turvey; Rudolf Arnheim; Charles S. Peirce; film theory; philosophy of knowledge",
+ "id": "lefebvre-2016-de-quelques-problemes-epistemologiques-dans-la",
+ "cover": "covers/lefebvre-2016-de-quelques-problemes-epistemologiques-dans-la.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "De quelques problèmes épistémologiques dans la théorie du cinéma (1/2)",
+   "file": "001.html",
+   "words": 8961
+  },
+  {
+   "n": 2,
+   "title": "De quelques problèmes épistémologiques dans la théorie du cinéma (2/2)",
+   "file": "002.html",
+   "words": 123
+  }
+ ],
+ "wordCount": 9084,
+ "fingerprint": "de-quelques-problemes-epistemologiques-dans-la-theorie-du-cinema|martin-lefebvre",
+ "contentHash": "46fea8929eab34e5deebc45f1a727f498be240a3",
+ "qa": {
+  "sourceWords": 9084,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

@@ -1,0 +1,40 @@
+{
+ "title": "Puissance du cinéma. Jean Grémillon, le Cinéma ? Plus qu’un art !… Ecrits et propos 1925-1959. Paris, L’Harmattan, 2010",
+ "author": "François Albera",
+ "year": 2011,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 64 | 2011  Varia",
+ "source": "https://journals.openedition.org/1895/4425",
+ "doi": "https://doi.org/10.4000/1895.4425",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Sous un titre emprunté à une série d’article de Grémillon parus dans l’Ecran français en 1947, cet ouvrage, édité, présenté et annoté par Pierre Lherminier – et que préface Paul Vecchiali –, regroupe la plus grande partie des textes écrits par le cinéaste depuis 1925, de ses conférences, allocutions diverses (y compris radiophoniques) et un choix des entretiens qu’il a pu donner à la faveur de la sortie de ses films. Le volume comporte en annexe, une chronologie bio-filmographique, une biblio...",
+ "keywords": "",
+ "id": "albera-2011-puissance-du-cinema-jean-gremillon-le-cinema-plu",
+ "cover": "covers/albera-2011-puissance-du-cinema-jean-gremillon-le-cinema-plu.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Puissance du cinéma. Jean Grémillon, le Cinéma ? Plus qu’un art !… Ecrits et propos 1925-1959. Paris, L’Harmattan, 2010",
+   "file": "001.html",
+   "words": 1995
+  }
+ ],
+ "wordCount": 1995,
+ "fingerprint": "puissance-du-cinema-jean-gremillon-le-cinema-plus-quun-art-ecrits-et-propos-1925-1959-paris-lharmattan-2010|francois-albera",
+ "contentHash": "08d644766f2e7bf51a6b2a27471f96edca04db7b",
+ "qa": {
+  "sourceWords": 1995,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

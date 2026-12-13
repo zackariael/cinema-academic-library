@@ -1,0 +1,40 @@
+{
+ "title": "Aleksandr Troshin et alii (dir.), Istorija kino. Hrestomatija [Histoire du Cinéma. Anthologie]. Moscou, Kanon+, 2011",
+ "author": "Valérie Pozner",
+ "year": 2011,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 63 | 2011  Varia",
+ "source": "https://journals.openedition.org/1895/4338",
+ "doi": "https://doi.org/10.4000/1895.4338",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Cette anthologie de textes russes et soviétiques sur le cinéma avait été entreprise par Alexandre Trochine, fondateur et rédacteur en chef de la revue Kinovedcheski zapiski, disparu en 2008. Le projet a été mené à bien par ses collègues de l’Institut de recherches scientifiques sur le cinéma de Moscou (NIIK). L’objectif était de mettre à la portée des étudiants et spécialistes les principaux textes rédigés entre 1896 et 1999, depuis les déclarations officielles émanant des institutions jusqu’...",
+ "keywords": "",
+ "id": "pozner-2011-aleksandr-troshin-et-alii-dir-istorija-kino-hres",
+ "cover": "covers/pozner-2011-aleksandr-troshin-et-alii-dir-istorija-kino-hres.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Aleksandr Troshin et alii (dir.), Istorija kino. Hrestomatija [Histoire du Cinéma. Anthologie]. Moscou, Kanon+, 2011",
+   "file": "001.html",
+   "words": 1133
+  }
+ ],
+ "wordCount": 1133,
+ "fingerprint": "aleksandr-troshin-et-alii-dir-istorija-kino-hrestomatija-histoire-du-cinema-anthologie-moscou-kanon-2011|valerie-pozner",
+ "contentHash": "8a2eccba9d9f0557fa4815d08f9729952607ccd0",
+ "qa": {
+  "sourceWords": 1133,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

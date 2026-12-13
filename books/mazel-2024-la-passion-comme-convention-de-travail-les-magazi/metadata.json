@@ -1,0 +1,46 @@
+{
+ "title": "La passion comme convention de travail : les magazines français consacrés au cinéma fantastique",
+ "author": "Quentin Mazel",
+ "year": 2024,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Questions de communication — Questions de communication, 45 | 2024  Journalisme culturel en mutation",
+ "source": "https://journals.openedition.org/questionsdecommunication/34937",
+ "doi": "https://doi.org/10.4000/11wx4",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Résumé : Les magazines français entièrement consacrés au cinéma fantastique apparaissent au tournant des années 1980 dans le sillage de nombreux fanzines. Les personnes qui animent ces publications appréhendent leur travail à travers le prisme de la passion. Cette contribution interroge la manière dont le contexte de professionnalisation et de développement de ces publications a conduit à l’expression d’une convention de travail associée à la passion. Il étudie la manière dont des critiques professionnels sont traversés par des logiques propres au milieu amateur. Il décrit le contexte d’apparition de cette presse spécialisée, les propriétés sociales et les relations qui unissent les journalistes de ce segment, pour ensuite analyser la manière dont la « passion » encadre la distribution, l’organisation et la réalisation du travail.",
+ "keywords": "presse; travail; cinéphilie; Critique; passion; convention; press; work; cinephilia; Criticism",
+ "id": "mazel-2024-la-passion-comme-convention-de-travail-les-magazi",
+ "cover": "covers/mazel-2024-la-passion-comme-convention-de-travail-les-magazi.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "La passion comme convention de travail : les magazines français consacrés au cinéma fantastique (1/2)",
+   "file": "001.html",
+   "words": 8992
+  },
+  {
+   "n": 2,
+   "title": "La passion comme convention de travail : les magazines français consacrés au cinéma fantastique (2/2)",
+   "file": "002.html",
+   "words": 1282
+  }
+ ],
+ "wordCount": 10274,
+ "fingerprint": "la-passion-comme-convention-de-travail-les-magazines-francais-consacres-au-cinema-fantastique|quentin-mazel",
+ "contentHash": "7a38dc505efc71678a3560970ffaf90cad47fb93",
+ "qa": {
+  "sourceWords": 10274,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

@@ -1,0 +1,40 @@
+{
+ "title": "Les géodispositifs cinématographiques : l’espace mis en action",
+ "author": "Thierry Joliveau; Pierre-Olivier Mazagol",
+ "year": 2016,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Mappemonde. Revue trimestrielle sur l’image géographique et les formes du territoire — Mappemonde, 118 | 2016  La mise en carte des récits : outils, pratiques et réflexions",
+ "source": "https://journals.openedition.org/mappemonde/11809",
+ "doi": "https://doi.org/10.4000/1691v",
+ "license": "CC BY-NC-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "L’article vise à éclairer la place et le rôle des cartes, SIG, bases de données géographiques et autres géodispositifs qui apparaissent au cinéma. Après une introduction théorique et bibliographique suivie d’une définition, un cadre typologique est proposé pour décrire les géodispositifs que l’on trouve dans les films, à partir de la collection rassemblée dans un blog collectif. Les différents types sont listés et illustrés par des exemples précis de films. Une analyse des géodispositifs proprement cinématographiques précède une conclusion sur le double apport d’une analyse de ce type pour le cinéma et la cartographie.",
+ "keywords": "cartographie; géographie; cinéma; analyse filmique; culture visuelle; geography; mapping; film critique; visual studies; cartografía; geografía; cine; análisis cinematográficos; cultura visual; La mise en carte des récits",
+ "id": "mazagol-2016-les-geodispositifs-cinematographiques-lespace-m",
+ "cover": "covers/mazagol-2016-les-geodispositifs-cinematographiques-lespace-m.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Les géodispositifs cinématographiques : l’espace mis en action",
+   "file": "001.html",
+   "words": 7543
+  }
+ ],
+ "wordCount": 7543,
+ "fingerprint": "les-geodispositifs-cinematographiques-lespace-mis-en-action|thierry-joliveau-pierre-olivier-mazagol",
+ "contentHash": "0cc52c5c43ab4bb664dd7d09f5b274a7c2bcbe64",
+ "qa": {
+  "sourceWords": 7543,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

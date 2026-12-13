@@ -1,0 +1,40 @@
+{
+ "title": "Le cinéma antillais-péyi ou l’île comme clôture",
+ "author": "Guillaume Robillard",
+ "year": 2021,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Norois. Environnement, aménagement, société — Norois, 259-260 | 2021  Habiter et protéger les îles, enjeux contemporains",
+ "source": "https://journals.openedition.org/norois/11119",
+ "doi": "https://doi.org/10.4000/norois.11119",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Face à une vision exotique (touristique) des îles (la fameuse « carte postale »), le cinéma antillais-péyi développe une appropriation historique de ces paysages. L’une des conséquences de cette nécessaire quête de profondeur est d’avoir construit, par inscription de l’Histoire à même les paysages, l’île comme clôture : d’un côté, la montagne associée au marronnage devenant, au fur et à mesure du corpus de films, lieu tragique de défaites et les champs de cannes, lieu de géhenne de l’esclavage, un éternel enclos des personnages (qui y sont nécessairement blessés ou tués, même hors situation d’esclavage) ; de l’autre, la côte comme paysage « premier » de la colonisation, par l’arrivée des Conquistadors comme par celle des esclaves africains, lieu de mort privilégié. Face à la clôture de l’île qui en résulte, le marin-pêcheur « local » proposera une discrète inscription concrète dans l’espace caribéen afin d’ouvrir l’île, encore vécue comme isolée, au Monde, et ainsi réinventer son horizon, à ce jour clos.",
+ "keywords": "paysage; archipel; île; identité territoriale; colonisation; cinéma; landscape; archipelago; island; colonization; movie; place identity; Antilles",
+ "id": "robillard-2021-le-cinema-antillais-peyi-ou-lile-comme-clotur",
+ "cover": "covers/robillard-2021-le-cinema-antillais-peyi-ou-lile-comme-clotur.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Le cinéma antillais-péyi ou l’île comme clôture",
+   "file": "001.html",
+   "words": 8845
+  }
+ ],
+ "wordCount": 8845,
+ "fingerprint": "le-cinema-antillais-peyi-ou-lile-comme-cloture|guillaume-robillard",
+ "contentHash": "3627b294533a2e1a22d9f80d337980585a3c8f88",
+ "qa": {
+  "sourceWords": 8845,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

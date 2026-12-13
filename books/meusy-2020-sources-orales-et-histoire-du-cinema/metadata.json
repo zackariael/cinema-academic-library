@@ -1,0 +1,46 @@
+{
+ "title": "Sources orales et histoire du cinéma",
+ "author": "Jean-Jacques Meusy",
+ "year": 2020,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 92 | 2020  Construire – Détruire – Écouter – Voir",
+ "source": "https://journals.openedition.org/1895/8168",
+ "doi": "https://doi.org/10.4000/1895.8168",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Les historiens académiques ont manifesté pendant longtemps de fortes réticences dans l'utilisation des sources orales, considérant qu'elles n'offraient pas de garanties suffisantes de fiabilité. Par ailleurs tandis que le cinéma était encore considéré comme une distraction populaire peu digne d'intérêt, ils ont laissé aux journalistes et aux critiques le soin de construire l'histoire du cinéma. La plupart des grandes histoires générales du cinéma sont ainsi l'œuvre d'historiens autodidactes qui ont tenté d'appliquer les méthodes de l'historiographie avec plus ou moins de rigueur. De leur côté les ethnologues, étudiant des civilisations essentiellement ou complètement orales, ont été parmi les premiers à établir à cette fin des protocoles spécifiques dans le recueil de données. Et les sociologues ont, à leur tour, cherché à élargir les informations fournies par les sources écrites en procédant à des enquêtes orales. Dans le domaine du cinéma, c'est à partir de 1943-1944 qu'Henri Langlois et Musidora entreprennent de recueillir, au moyen de la sténotypie, les souvenirs des vétérans du cinéma dans le cadre de la « Commission de recherche historique » créée au sein de la Cinémathèque française. Pour ce qui est de l'université et de la recherche historique, ce n'est qu'après la Seconde Guerre mondiale, alors que se développaient des techniques d'enregistrement sonore simples d'utilisation, que les sources orales ont fait leur véritable entrée dans l'historiographie et la méthodologie du recueil et du contrôle des témoignages s'est progressivement affinée. Tandis que l'audience de la télévision s'accroissait, de grandes séries d'émissions diffusèrent des entretiens de cinéastes : Cinéastes de notre temps, Histoire du cinéma par ceux qui l'ont fait, etc. que l'ouverture des Inathèques permet actuellement de consulter. Cette collecte de témoignages, qu'elle se fasse au sein des universités, par la télévision ou par d'autres intervenants, a subi des distorsions. La parole a ",
+ "keywords": "",
+ "id": "meusy-2020-sources-orales-et-histoire-du-cinema",
+ "cover": "covers/meusy-2020-sources-orales-et-histoire-du-cinema.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Sources orales et histoire du cinéma (1/2)",
+   "file": "001.html",
+   "words": 8653
+  },
+  {
+   "n": 2,
+   "title": "Sources orales et histoire du cinéma (2/2)",
+   "file": "002.html",
+   "words": 7373
+  }
+ ],
+ "wordCount": 16026,
+ "fingerprint": "sources-orales-et-histoire-du-cinema|jean-jacques-meusy",
+ "contentHash": "eece41d0b0a256b0c10d9cc6dae504d6ee0b29b5",
+ "qa": {
+  "sourceWords": 16026,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

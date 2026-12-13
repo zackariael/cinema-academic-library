@@ -1,0 +1,46 @@
+{
+ "title": "Habiller les personnages, revêtir la chair. La contribution des costumes à la signification filmique",
+ "author": "Pierluigi Basso Fossali",
+ "year": 2020,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Signata. Annales des sémiotiques / Annals of Semiotics — Signata, 11 | 2020  Le sens de la performance : à partir des arts vivants",
+ "source": "https://journals.openedition.org/signata/2878",
+ "doi": "https://doi.org/10.4000/signata.2878",
+ "license": "CC BY 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "L’objectif principal de cette contribution est la présentation d’une série d’instruments méthodologiques pour réaliser l’analyse des costumes au cinéma. La première proposition concerne une exploration du potentiel heuristique de la sémiotique du corps, élaborée par Jacques Fontanille, pour aborder la signification des vêtements. Ensuite, on vise à éclaircir la position contradictoire du cinéma par rapport à la mode ; d’une part, il profite des taxonomies vestimentaires et donc des conventions pour faciliter la compréhension de la distribution des rôles entre les personnages du film ; d’autre part, il déconstruit les stéréotypes de l’habillement à travers des réélaborations iconiques (lecture esthétique) ou des valorisations indiciaires (lecture symptomatologique) des costumes, lesquels deviennent enfin des opérateurs discursifs très importants dans l’économie d’une œuvre cinématographique. En particulier, on cherche à illustrer la fonction démarcative du costume, qui offre au spectateur une clé privilégiée pour comprendre les transformations narratives d’un personnage. En outre, le costume peut assumer un rôle figural et se positionner ainsi au centre d’une série d’opérations rhétoriques qui sollicitent inévitablement un intertexte. Cela nous invite à distinguer différentes perspectives d’intégration des costumes aux formations discursives cinématographiques afin de saisir aussi leur thématisation en discours ou dans les pratiques qui accompagnent la jouissance et la distribution du film. L’article débouche enfin sur une réflexion plus générale sur l’apport du cinéma à la compréhension des rôles culturels du vêtir.",
+ "keywords": "cinéma; corps; vêtement; costumes; mode; prothèse; body; clothing; movies; fashion; prosthesis",
+ "id": "basso-fossali-2020-habiller-les-personnages-revetir-la-chair",
+ "cover": "covers/basso-fossali-2020-habiller-les-personnages-revetir-la-chair.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Habiller les personnages, revêtir la chair. La contribution des costumes à la signification filmique (1/2)",
+   "file": "001.html",
+   "words": 8990
+  },
+  {
+   "n": 2,
+   "title": "Habiller les personnages, revêtir la chair. La contribution des costumes à la signification filmique (2/2)",
+   "file": "002.html",
+   "words": 4852
+  }
+ ],
+ "wordCount": 13842,
+ "fingerprint": "habiller-les-personnages-revetir-la-chair-la-contribution-des-costumes-a-la-signification-filmique|pierluigi-basso-fossali",
+ "contentHash": "08016b9fd871253e004c16bfb0829f6e364911c1",
+ "qa": {
+  "sourceWords": 13842,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

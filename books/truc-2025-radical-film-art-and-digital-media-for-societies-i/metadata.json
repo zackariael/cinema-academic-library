@@ -1,0 +1,40 @@
+{
+ "title": "Radical Film, Art, and Digital Media for Societies in Turmoil",
+ "author": "Alice Truc",
+ "year": 2025,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Critique d’art. Actualité internationale de la littérature critique sur l’art contemporain — Critique d’art, Toutes les notes de lecture en ligne",
+ "source": "https://journals.openedition.org/critiquedart/114837",
+ "doi": "https://doi.org/10.4000/11zk8",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Lorsque des dizaines de racines différentes s’entremêlent les unes aux autres, des réseaux de communication se forment, qui font naître et grandir des organismes puissants. Ursula Böckler, Julia Lazarus et Alexandra Weltz-Rombach nous présentent une somme des réflexions et des pratiques récemment conduites par le Radical Film Network. Fondé en 2013, ce réseau international réunit des milliers d’artistes, de chercheurs et d’activistes autour d’une liste de distribution et des questions commune...",
+ "keywords": "",
+ "id": "truc-2025-radical-film-art-and-digital-media-for-societies-i",
+ "cover": "covers/truc-2025-radical-film-art-and-digital-media-for-societies-i.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Radical Film, Art, and Digital Media for Societies in Turmoil",
+   "file": "001.html",
+   "words": 505
+  }
+ ],
+ "wordCount": 505,
+ "fingerprint": "radical-film-art-and-digital-media-for-societies-in-turmoil|alice-truc",
+ "contentHash": "b8b4c9e7a9c2cdc4074d4a910994922b90f8070c",
+ "qa": {
+  "sourceWords": 505,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

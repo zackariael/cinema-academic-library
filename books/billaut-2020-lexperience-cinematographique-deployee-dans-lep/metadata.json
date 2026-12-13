@@ -1,0 +1,40 @@
+{
+ "title": "L’expérience cinématographique déployée dans l’épistolaire : le courrier des lecteurs de la rubrique d’André Antoine au Journal (1923-1932)",
+ "author": "Manon Billaut",
+ "year": 2020,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Théorème — Théorème, 32 | 2020  Dans l’intimité des publics",
+ "source": "https://journals.openedition.org/theoreme/767",
+ "doi": "https://doi.org/10.4000/15iit",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "« Je voudrais être digne de cette belle tribune du Journal, vers laquelle se tournent des centaines de mille [sic] de lecteurs ; quelle belle besogne, quelles occasions de servir le théâtre, les auteurs et les artistes, d’aller au grand public, d’être l’écho de ses opinions et l’avocat de ses intérêts ! ». Ainsi Antoine ouvre-t-il son premier article publié sous forme de profession de foi dans Le Journal en mars 1923, se plaçant d’entrée comme le porte-parole du « grand public », c’est-à-dire des milliers de spectateurs et lecteurs qu’il invite à collaborer à sa chronique en lui soumettant ses critiques, remontrances et doléances relatives à l’activité théâtrale et cinématographique. En effet, si le célèbre metteur en scène ne mentionne alors que le théâtre, il ne tarde pas à ouvrir sa tribune aux autres arts du spectacle, le cinéma en tête, mais aussi le music-hall, le café-concert ou encore le cirque. Publié quotidiennement pendant presque dix ans en quatrième page du journal, son « Courrier théâtral » et les lettres de lecteurs qu’il suscite sont une source de choix pour étudier le déploiement de l’expérience cinématographique des spectateurs ordinaires.",
+ "keywords": "cinéma; audiovisuel; publics; réceptions; intimité; André Antoine; lettre; épistolaire; audiovisual; audiences; intimacy; letters; epistolary",
+ "id": "billaut-2020-lexperience-cinematographique-deployee-dans-lep",
+ "cover": "covers/billaut-2020-lexperience-cinematographique-deployee-dans-lep.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "L’expérience cinématographique déployée dans l’épistolaire : le courrier des lecteurs de la rubrique d’André Antoine au Journal (1923-1932)",
+   "file": "001.html",
+   "words": 8513
+  }
+ ],
+ "wordCount": 8513,
+ "fingerprint": "lexperience-cinematographique-deployee-dans-lepistolaire-le-courrier-des-lecteurs-de-la-rubrique-dandre-antoine-au-journal-1923-1932|manon-billaut",
+ "contentHash": "3e83e60b997d81cbbaaae09290007de79f29a699",
+ "qa": {
+  "sourceWords": 8513,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

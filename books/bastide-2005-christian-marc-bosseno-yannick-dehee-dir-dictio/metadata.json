@@ -1,0 +1,40 @@
+{
+ "title": "Christian-Marc Bosséno, Yannick Dehée, dir., Dictionnaire du cinéma populaire français, des origines à nos jours. Paris, Nouveau Monde, 2004, 809 p.",
+ "author": "Bernard Bastide",
+ "year": 2005,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 46 | 2005  Varia",
+ "source": "https://journals.openedition.org/1895/1862",
+ "doi": "https://doi.org/10.4000/1895.1862",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "« Une des pertes les plus dramatiques du cinéma actuel, c’est qu’il a cessé d’être un art populaire pour se transformer en une vulgaire distraction des masses. »(Victor Erice, entretien avec Jordi Ballo, Positif, n°519, mai 2004). Depuis plusieurs décennies la banalisation de la cinéphilie et le développement de l’enseignement du cinéma ont enfanté des dictionnaires du cinéma de toutes sortes : films, acteurs, personnages, cinématographies nationales, périodes, régions, etc. Voilà qu’en octo...",
+ "keywords": "",
+ "id": "bastide-2005-christian-marc-bosseno-yannick-dehee-dir-dictio",
+ "cover": "covers/bastide-2005-christian-marc-bosseno-yannick-dehee-dir-dictio.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Christian-Marc Bosséno, Yannick Dehée, dir., Dictionnaire du cinéma populaire français, des origines à nos jours. Paris, Nouveau Monde, 2004, 809 p.",
+   "file": "001.html",
+   "words": 1234
+  }
+ ],
+ "wordCount": 1234,
+ "fingerprint": "christian-marc-bosseno-yannick-dehee-dir-dictionnaire-du-cinema-populaire-francais-des-origines-a-nos-jours-paris-nouveau-monde-2004-809-p|bernard-bastide",
+ "contentHash": "5f2678d7ab278eacb26ed5efd8a19acea2f53703",
+ "qa": {
+  "sourceWords": 1234,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

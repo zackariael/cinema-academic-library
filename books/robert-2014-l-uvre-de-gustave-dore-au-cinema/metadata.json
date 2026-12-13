@@ -1,0 +1,40 @@
+{
+ "title": "L'œuvre de Gustave Doré au cinéma",
+ "author": "Valentine Robert",
+ "year": 2014,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 72 | 2014  Varia",
+ "source": "https://journals.openedition.org/1895/4812",
+ "doi": "https://doi.org/10.4000/1895.4812",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "« Gustave Doré aurait été un grand chef-opérateur [...], il regarde les choses avec le point de vue de la caméra » ; « comme le réalisateur qui varie les contrastes et le focus en fonction de son sujet et de la tonalité émotionnelle qu'il veut projeter, Doré manipule les styles [...] il possède une vision cinémascopique » ; il a « l'œil cinématographique. » Bien que Doré se soit éteint plus d'une décennie avant l'apparition des premiers films, qu'il ait très peu utilisé la photographie dans s...",
+ "keywords": "",
+ "id": "robert-2014-l-uvre-de-gustave-dore-au-cinema",
+ "cover": "covers/robert-2014-l-uvre-de-gustave-dore-au-cinema.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "L'œuvre de Gustave Doré au cinéma",
+   "file": "001.html",
+   "words": 7972
+  }
+ ],
+ "wordCount": 7972,
+ "fingerprint": "l-uvre-de-gustave-dore-au-cinema|valentine-robert",
+ "contentHash": "bef118e4044e6c8f6e608c76453ea7a4c1819666",
+ "qa": {
+  "sourceWords": 7972,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

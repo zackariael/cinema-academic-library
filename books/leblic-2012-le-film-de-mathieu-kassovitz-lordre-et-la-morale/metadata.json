@@ -1,0 +1,40 @@
+{
+ "title": "Le film de Mathieu Kassovitz, L’Ordre et la morale. Quand la fiction se confronte à la réalité",
+ "author": "Isabelle Leblic",
+ "year": 2012,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Journal de la Société des Océanistes — Journal de la Société des Océanistes, 134 | 2012  Restitution des têtes tatouées momifiées māori",
+ "source": "https://journals.openedition.org/jso/6640",
+ "doi": "https://doi.org/10.4000/jso.6640",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Sorti en France le mercredi 16 novembre 2011, le film que Mathieu Kassovitz a consacré aux événements d’Ouvéa (22 avril - 5 mai 1988) a fait couler beaucoup d’encre en Nouvelle-Calédonie comme en France. Pour remettre en mémoire cette affaire, disons juste qu’il s’agit de l’attaque de la gendarmerie par des indépendantistes kanak ayant débouché sur une prise d’otages qui dura près de 15 jours pour se terminer par un assaut par les forces armées et par ce que d’aucuns ont appelé à l’époque « d...",
+ "keywords": "",
+ "id": "leblic-2012-le-film-de-mathieu-kassovitz-lordre-et-la-morale",
+ "cover": "covers/leblic-2012-le-film-de-mathieu-kassovitz-lordre-et-la-morale.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Le film de Mathieu Kassovitz, L’Ordre et la morale. Quand la fiction se confronte à la réalité",
+   "file": "001.html",
+   "words": 8582
+  }
+ ],
+ "wordCount": 8582,
+ "fingerprint": "le-film-de-mathieu-kassovitz-lordre-et-la-morale-quand-la-fiction-se-confronte-a-la-realite|isabelle-leblic",
+ "contentHash": "f60d4739c241b47f744592cdef6b6a2d3ae1e08a",
+ "qa": {
+  "sourceWords": 8582,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

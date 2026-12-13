@@ -1,0 +1,40 @@
+{
+ "title": "Le cinéma documentaire de Turquie et les fragments de la mémoire arménienne",
+ "author": "Sibil Çekmen",
+ "year": 2023,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Mise au point. Cahiers de l’association française des enseignants et chercheurs en cinéma et audiovisuel — Mise au point, 17 | 2023  Varia",
+ "source": "https://journals.openedition.org/map/6601",
+ "doi": "https://doi.org/10.4000/map.6601",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Cet article propose une analyse des documentaires réalisés en Turquie dans les années 2010, qui retracent le voyage de retour de leur personnage arménien vers les terres d’origine de leurs ancêtres. Il étudie, d’une part, la manière dont ils révèlent le lien spécifique que chacun entretient avec ces terres hantées par la mémoire du génocide, en se focalisant sur la préservation et sur la (re)construction de l’identité dans la période post-génocide, ainsi qu’en collectant dans les régions respectives les fragments persistants des mémoires individuelles ou collectives. Il s’intéresse, d’autre part, à la manière dont ces documentaires opposent l’Histoire officielle d’une Turquie négationniste aux récits individuels de (la famille de) leurs personnages condamnés au silence ou à l’oubli. Il discute finalement la possibilité de ranimer la mémoire collective par le biais de ces documentaires.",
+ "keywords": "silence; nostalgie; transmission; identité; mémoire; exil; arménien; Turquie; post-mémoire; héritage; patrie; assimilation; nostalgia; identity; memory; exile; Armenian; Turkey; post-memory; homeland; assimilation.",
+ "id": "cekmen-2023-le-cinema-documentaire-de-turquie-et-les-fragmen",
+ "cover": "covers/cekmen-2023-le-cinema-documentaire-de-turquie-et-les-fragmen.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Le cinéma documentaire de Turquie et les fragments de la mémoire arménienne",
+   "file": "001.html",
+   "words": 7054
+  }
+ ],
+ "wordCount": 7054,
+ "fingerprint": "le-cinema-documentaire-de-turquie-et-les-fragments-de-la-memoire-armenienne|sibil-cekmen",
+ "contentHash": "551fb8ac2d7621f969cd5ddcc5ecb9014e8e48af",
+ "qa": {
+  "sourceWords": 7054,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

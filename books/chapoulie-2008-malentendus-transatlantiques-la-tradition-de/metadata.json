@@ -1,0 +1,46 @@
+{
+ "title": "Malentendus transatlantiques. La tradition de Chicago, Park et la sociologie française",
+ "author": "Jean-Michel Chapoulie",
+ "year": 2008,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "L’Homme. Revue française d’anthropologie — L’Homme, 187-188 | 2008  Miroirs transatlantiques",
+ "source": "https://journals.openedition.org/lhomme/29267",
+ "doi": "https://doi.org/10.4000/lhomme.29267",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Sociologie"
+ ],
+ "relevance": 30,
+ "summary": "RésuméQue peut apprendre sur les conceptions de base de la sociologie française la non-réception des analyses de Robert Park sur les relations de race et de culture qui constitue l’élément central et le plus élaboré de la tradition de Chicago en sociologie? L’article analyse les contacts de la sociologie française de Maurice Halbwachs jusqu’à la première génération des sociologues français de l’Après-guerre, ainsi que les travaux français sur l’immigration de 1945 à 1970. Il montre que l’incompréhension entre chercheurs français et américains repose sur deux conceptions opposées de la structure sociale qui sont le produit de leurs expériences historiques nationales respectives: en termes de classes sociales chez les premiers, de groupes ethniques chez les seconds. Un second élément favorable à cette non-réception est également mis en évidence: le contexte du développement de la sociologie française jusqu’en 1970 et sa quête d’une légitimité scientifique.",
+ "keywords": "histoire des sciences sociales; conceptualisation; école de Chicago; relations interethniques; relations de race; Robert Park; History of Social Sciences; Chicago School; Ethnic Relations; Race Relations",
+ "id": "chapoulie-2008-malentendus-transatlantiques-la-tradition-de",
+ "cover": "covers/chapoulie-2008-malentendus-transatlantiques-la-tradition-de.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Malentendus transatlantiques. La tradition de Chicago, Park et la sociologie française (1/2)",
+   "file": "001.html",
+   "words": 8881
+  },
+  {
+   "n": 2,
+   "title": "Malentendus transatlantiques. La tradition de Chicago, Park et la sociologie française (2/2)",
+   "file": "002.html",
+   "words": 2931
+  }
+ ],
+ "wordCount": 11812,
+ "fingerprint": "malentendus-transatlantiques-la-tradition-de-chicago-park-et-la-sociologie-francaise|jean-michel-chapoulie",
+ "contentHash": "c2a037c943cf2b94133fc2eb1e90ef33ac77ebe6",
+ "qa": {
+  "sourceWords": 11812,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

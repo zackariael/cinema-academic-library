@@ -1,0 +1,40 @@
+{
+ "title": "Nathalie Heinich, La sociologie de l’art. Paris, Éd. La Découverte, coll. Repères, 2001, 123 p.",
+ "author": "Jean-Marie Privat",
+ "year": 2002,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Questions de communication — Questions de communication, 2 | 2002  L’expertise en situation",
+ "source": "https://journals.openedition.org/questionsdecommunication/7295",
+ "doi": "https://doi.org/10.4000/questionsdecommunication.7295",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Sociologie"
+ ],
+ "relevance": 30,
+ "summary": "La sociologie de l’art est une discipline jeune, mouvante et dynamique dont Nathalie Heinich, retrace l’émergence, les acquis et les perspectives avec distanciation et engagement. Cette brève, mais riche et incisive synthèse se déploie autour de deux axes : l’histoire de la discipline (pp. 10-45), ses résultats scientifiques (pp. 46-109). Une bibliographie sélective qui compte près de 200 titres d’ouvrages ou références d’articles – en français ou en anglais – vient compléter cette présentati...",
+ "keywords": "",
+ "id": "privat-2002-nathalie-heinich-la-sociologie-de-lart-paris-ed",
+ "cover": "covers/privat-2002-nathalie-heinich-la-sociologie-de-lart-paris-ed.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Nathalie Heinich, La sociologie de l’art. Paris, Éd. La Découverte, coll. Repères, 2001, 123 p.",
+   "file": "001.html",
+   "words": 699
+  }
+ ],
+ "wordCount": 699,
+ "fingerprint": "nathalie-heinich-la-sociologie-de-lart-paris-ed-la-decouverte-coll-reperes-2001-123-p|jean-marie-privat",
+ "contentHash": "111f4536bd415dffb41355bcafe97ad65687b390",
+ "qa": {
+  "sourceWords": 699,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

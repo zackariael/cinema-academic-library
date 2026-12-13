@@ -1,0 +1,40 @@
+{
+ "title": "Le cinéma soviétique, un domaine en partage",
+ "author": "Eugénie Zvonkine",
+ "year": 2010,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Mise au point. Cahiers de l’association française des enseignants et chercheurs en cinéma et audiovisuel — Mise au point, 2 | 2010  Cinémas du monde",
+ "source": "https://journals.openedition.org/map/1167",
+ "doi": "https://doi.org/10.4000/map.1167",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Les spécificités de la compréhension des films à travers le prisme des études d'historiens et de slavistes, sur l’exemple des films de Kira Mouratova.Lorsque l’on étudie le domaine du cinéma soviétique, il apparaît qu’un grand nombre de textes écrits en Occident (particulièrement ceux réalisés dans les années 1960 et 1970) ne le sont pas par des chercheurs en cinéma, mais par des historiens, des slavistes ou bien des spécialistes plus généralement dans l’art russe et/ou soviétique. A travers l’étude des textes portant sur les des deux premiers films de Kira Mouratova nous distinguons les caractéristiques de ces différentes approches. L’approche historique s’intéresse au film comme à un événement historique dans une chaîne d’événements (projet, écriture, censure, production, tournage, montage, distribution) et le symptôme d’une époque historique. L’approche « philologique et culturelle » étudie le film en tant que manifestation culturelle ou objet culturel et artistique dans un contexte socio-culturel donné. Nous envisageons une manière de fusionner ces approches avec l’étude spécifiquement cinématographique d’un film.",
+ "keywords": "cinéma; cinéma soviétique; slavistes; analyse filmique; Kira Mouratova; film studies; cultural studies; soviet cinema; film analysis; Kira Muratova",
+ "id": "zvonkine-2010-le-cinema-sovietique-un-domaine-en-partage",
+ "cover": "covers/zvonkine-2010-le-cinema-sovietique-un-domaine-en-partage.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Le cinéma soviétique, un domaine en partage",
+   "file": "001.html",
+   "words": 4583
+  }
+ ],
+ "wordCount": 4583,
+ "fingerprint": "le-cinema-sovietique-un-domaine-en-partage|eugenie-zvonkine",
+ "contentHash": "49b8fb8ba0e65b28bba04f4068e376b2086fae0d",
+ "qa": {
+  "sourceWords": 4583,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

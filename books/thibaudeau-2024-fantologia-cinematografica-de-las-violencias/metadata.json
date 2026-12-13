@@ -1,0 +1,40 @@
+{
+ "title": "Fantología cinematográfica de las violencias políticas en tres coproducciones franco-latinoamericanas",
+ "author": "Pascale Thibaudeau",
+ "year": 2024,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Artelogie. Recherche sur les arts, le patrimoine et la littérature de l'Amérique latine — Artelogie, 22 | 2024  Artelogie - Numéro double spécial",
+ "source": "https://journals.openedition.org/artelogie/15221",
+ "doi": "https://doi.org/10.4000/12wv4",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Este trabajo propone estudiar la memoria de las violencias políticas desde una doble perspectiva: la de los géneros cinematográficos que ofrecen distintas modalidades de aproximación a la realidad y desde la noción de fantología desarrollada por el filósofo Jacques Derrida, que contempla lo espectral como inherente a la realidad misma y al lenguaje. Para ello nos centramos en tres películas recientes sobre episodios de violencia histórica, cuya presencia en las memorias actuales vienen actualizadas cinematográficamente mediante fenómenos espectrales que cobran distintas formas. La Llorona (Jayro Bustamante, 2019) trata del juicio al dictador Enrique Monteverde (alter ego de Efraín Ríos Montt) y del genocidio contra los indígenas recurriendo a los códigos del género fantástico y de terror; Los silencios (Beatriz Seigner, 2018) aborda el conflicto armado en Colombia desde pautas propias de lo real maravilloso, mientras que Nuestras madres (César Díaz, 2019) vuelve sobre el genocidio guatemalteco desde una perspectiva “documentalizante”. Veremos cómo estas tres formas de referirse a realidades violentas del pasado, a pesar de sus diferencias genéricas, no dejan de activar paradigmas espectrales compartidos.",
+ "keywords": "Mémoire; Hantologie; Violence; Justice spectrale; Fictions réparatrices; Violencia; Memoria; Fantología; Justicia espectral; Ficciones reparadoras",
+ "id": "thibaudeau-2024-fantologia-cinematografica-de-las-violencias",
+ "cover": "covers/thibaudeau-2024-fantologia-cinematografica-de-las-violencias.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Fantología cinematográfica de las violencias políticas en tres coproducciones franco-latinoamericanas",
+   "file": "001.html",
+   "words": 5714
+  }
+ ],
+ "wordCount": 5714,
+ "fingerprint": "fantologia-cinematografica-de-las-violencias-politicas-en-tres-coproducciones-franco-latinoamericanas|pascale-thibaudeau",
+ "contentHash": "975d7d020b1104691397ec3824772ed8e5295f44",
+ "qa": {
+  "sourceWords": 5714,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

@@ -1,0 +1,40 @@
+{
+ "title": "Images documentaires dans le récit décolonisateur. Le cinéma politique latino-américain des années 60 et 70",
+ "author": "Susana Sel",
+ "year": 2009,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Cahiers de Narratologie. Analyse et théorie narratives — Cahiers de Narratologie, 16 | 2009  Images et récits",
+ "source": "https://journals.openedition.org/narratologie/1060",
+ "doi": "https://doi.org/10.4000/narratologie.1060",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Cet article évalue l’apport au genre documentaire du Nouveau Cinéma Latino-américain des années soixante et soixante-dix. Dépassant l’opposition fiction-réalité, le Nouveau Cinéma Latino-américain promeut un cinéma de critique sociale grâce à des récits dont les formes varient, mais qui tous contestent la réalité de la domination impérialiste et plaident pour une réhabilitation des cultures et des identités réprimées. Ces nouveaux créateurs, engagés dans la lutte de libération de leurs peuples, sont à l’origine d’ « œuvres ouvertes », destinées à être poursuivies et achevées par l’action des nouveaux spectateurs latino-américains.",
+ "keywords": "récit; nouveaux cinémas; critique sociale; XXe siècle",
+ "id": "sel-2009-images-documentaires-dans-le-recit-decolonisateur-l",
+ "cover": "covers/sel-2009-images-documentaires-dans-le-recit-decolonisateur-l.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Images documentaires dans le récit décolonisateur. Le cinéma politique latino-américain des années 60 et 70",
+   "file": "001.html",
+   "words": 7695
+  }
+ ],
+ "wordCount": 7695,
+ "fingerprint": "images-documentaires-dans-le-recit-decolonisateur-le-cinema-politique-latino-americain-des-annees-60-et-70|susana-sel",
+ "contentHash": "9fa2c6dbd4c6cc4b35982131e8fb97b5df0a8431",
+ "qa": {
+  "sourceWords": 7695,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

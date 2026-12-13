@@ -1,0 +1,40 @@
+{
+ "title": "Histoire de la diffusion du cinéma en Martinique",
+ "author": "Guy Gabriel",
+ "year": 2007,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Cinémas d’Amérique latine — Cinémas d’Amérique latine, 15 | 2007  Raúl Ruiz. Cristián Sánchez. Noir Brésil",
+ "source": "https://journals.openedition.org/cinelatino/6633",
+ "doi": "https://doi.org/10.4000/cinelatino.6633",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Le ciné-club a connu ses heures de gloire pendant trente cinq ans, à l’instigation de passionnés de cinéma certes, mais de culture, en général, comme Anka Bertrand et Roland Suvélor, entre autres. Une véritable occasion pour découvrir un autre cinéma, moins spectaculaire peut-être, mais incitant à la réflexion et qui va faire émerger des cinémas comme le cinéma cubain, notamment.",
+ "keywords": "FOL; CMAC; Anca Bertrand; théâtre Municipal; Roland Suvélor; Cinémathèque française; Fanny Auguiac; Foyer de Bellevue; SERMAC; IDHEC; Teatro Municipal; Cinemateca francesa",
+ "id": "gabriel-2007-histoire-de-la-diffusion-du-cinema-en-martiniqu",
+ "cover": "covers/gabriel-2007-histoire-de-la-diffusion-du-cinema-en-martiniqu.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Histoire de la diffusion du cinéma en Martinique",
+   "file": "001.html",
+   "words": 2752
+  }
+ ],
+ "wordCount": 2752,
+ "fingerprint": "histoire-de-la-diffusion-du-cinema-en-martinique|guy-gabriel",
+ "contentHash": "c761cd96c0781c91cea9e802c0ae729fc73eba25",
+ "qa": {
+  "sourceWords": 2752,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

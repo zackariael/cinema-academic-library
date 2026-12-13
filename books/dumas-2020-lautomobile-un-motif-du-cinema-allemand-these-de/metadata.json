@@ -1,0 +1,40 @@
+{
+ "title": "L’automobile, un motif du cinéma allemand. Thèse de doctorat en études germaniques et en études cinématographiques menée en cotutelle entre l’Université Sorbonne Nouvelle-Paris 3 et la Goethe-Universität zu Frankfurt am Main, soutenue le 13 novembre 2018 sous la direction de Florence Baillet et Vinzenz Hediger",
+ "author": "Louise Dumas",
+ "year": 2020,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Trajectoires. Revue de la jeune recherche franco-allemande — Trajectoires, 13 | 2020  Intrus",
+ "source": "https://journals.openedition.org/trajectoires/4902",
+ "doi": "https://doi.org/10.4000/trajectoires.4902",
+ "license": "CC BY-NC-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "L’automobile, un motif du cinéma allemand se propose de poser les premiers jalons d’une esthétique de l’automobile au cinéma à l’exemple du cinéma allemand. Une première partie esthétique et médiologique avance la thèse que le lien entre automobile et cinéma est à penser sur le mode de la réflexivité. Premièrement, le motif automobile est d’abord une réflexion du cinéma. La voiture en mouvement évoque le cinématographe : percé de différentes fenêtres, rétroviseurs et autr...",
+ "keywords": "",
+ "id": "dumas-2020-lautomobile-un-motif-du-cinema-allemand-these-de",
+ "cover": "covers/dumas-2020-lautomobile-un-motif-du-cinema-allemand-these-de.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "L’automobile, un motif du cinéma allemand. Thèse de doctorat en études germaniques et en études cinématographiques menée en cotutelle entre l’Université Sorbonne Nouvelle-Paris 3 et la Goethe-Universi",
+   "file": "001.html",
+   "words": 959
+  }
+ ],
+ "wordCount": 959,
+ "fingerprint": "lautomobile-un-motif-du-cinema-allemand-these-de-doctorat-en-etudes-germaniques-et-en-etudes-cinematographiques-menee-en-cotutelle-entre-luniversite-sorbonne-nouvelle-paris-3-et-la-goethe-universitat|louise-dumas",
+ "contentHash": "ed90ccbfb2a6dd716fabdb3101ca47c439296d42",
+ "qa": {
+  "sourceWords": 959,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

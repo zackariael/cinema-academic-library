@@ -1,0 +1,40 @@
+{
+ "title": "Nathalie Heinich, Jean-Marie Schaeffer, Art, création, fiction. Entre sociologie et philosophie. Nîmes, J. Chambon, coll. Rayon Art, 2004, 217 p.",
+ "author": "Jonathan Haudot",
+ "year": 2005,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Questions de communication — Questions de communication, 8 | 2005  Mondes arabophones et médias",
+ "source": "https://journals.openedition.org/questionsdecommunication/5717",
+ "doi": "https://doi.org/10.4000/questionsdecommunication.5717",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Sociologie"
+ ],
+ "relevance": 30,
+ "summary": "Art, création, fiction. Entre sociologie et philosophie a pour source d’inspiration la rivalité d’ordre épistémologique entre la sociologie et la philosophie, la capacité à « “dire le vrai” sur l’humain » (p. 8) en constituant la question centrale. Pour Nathalie Heinich et Jean-Marie Schaeffer, cette concurrence disciplinaire relative à l’appréhension d’un même objet est regrettable, car elle nie la condition essentielle de l’interdisciplinarité. Celle-ci, loin d’obscurcir les frontières entr...",
+ "keywords": "",
+ "id": "haudot-2005-nathalie-heinich-jean-marie-schaeffer-art-creati",
+ "cover": "covers/haudot-2005-nathalie-heinich-jean-marie-schaeffer-art-creati.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Nathalie Heinich, Jean-Marie Schaeffer, Art, création, fiction. Entre sociologie et philosophie. Nîmes, J. Chambon, coll. Rayon Art, 2004, 217 p.",
+   "file": "001.html",
+   "words": 3565
+  }
+ ],
+ "wordCount": 3565,
+ "fingerprint": "nathalie-heinich-jean-marie-schaeffer-art-creation-fiction-entre-sociologie-et-philosophie-nimes-j-chambon-coll-rayon-art-2004-217-p|jonathan-haudot",
+ "contentHash": "198f09776476c57de7181ce25fbfaa35f7b1ed82",
+ "qa": {
+  "sourceWords": 3565,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

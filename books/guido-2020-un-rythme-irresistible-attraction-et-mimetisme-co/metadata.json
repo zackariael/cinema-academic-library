@@ -1,0 +1,46 @@
+{
+ "title": "Un rythme irrésistible : attraction et mimétisme corporel aux sources du dispositif cinématographique",
+ "author": "Laurent Guido",
+ "year": 2020,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 90 | 2020  Varia",
+ "source": "https://journals.openedition.org/1895/7696",
+ "doi": "https://doi.org/10.4000/1895.7696",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Cet essai revient sur un motif bien connu du premier cinéma comique, où un mouvement d’ordre « contagieux », associé à de nouvelles formes de danse, se transmet mimétiquement d’un personnage à un autre. Déjà envisagé sous l’angle des pathologies, ce phénomène d’« imitation inconsciente » renvoie aussi au dispositif spectaculaire lui-même, ainsi qu’à des mécanismes perceptifs propres à l’activité des spectateurs, ce que révèle la prise en compte des conceptions du rythme corporel autour de 1900. Cette approche met en avant des problématiques moins liées aux traumatismes qu’à des enjeux de pouvoir, contribuant de ce fait à une réflexion sur les usages historiques et les conceptions théoriques de l’attraction.",
+ "keywords": "",
+ "id": "guido-2020-un-rythme-irresistible-attraction-et-mimetisme-co",
+ "cover": "covers/guido-2020-un-rythme-irresistible-attraction-et-mimetisme-co.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Un rythme irrésistible : attraction et mimétisme corporel aux sources du dispositif cinématographique (1/2)",
+   "file": "001.html",
+   "words": 8946
+  },
+  {
+   "n": 2,
+   "title": "Un rythme irrésistible : attraction et mimétisme corporel aux sources du dispositif cinématographique (2/2)",
+   "file": "002.html",
+   "words": 2474
+  }
+ ],
+ "wordCount": 11420,
+ "fingerprint": "un-rythme-irresistible-attraction-et-mimetisme-corporel-aux-sources-du-dispositif-cinematographique|laurent-guido",
+ "contentHash": "466537850edacec9a3727b1fe01d6a06eaba8067",
+ "qa": {
+  "sourceWords": 11420,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

@@ -1,0 +1,40 @@
+{
+ "title": "Cloé Drieu, Fictions nationales. Cinéma, empire et nation en Ouzbékistan (1919-1937). Pris, Karthala, 2013, 392 p.",
+ "author": "François Albera",
+ "year": 2014,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 73 | 2014  Varia",
+ "source": "https://journals.openedition.org/1895/4876",
+ "doi": "https://doi.org/10.4000/1895.4876",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Ce livre, issu d’une thèse de doctorat soutenu à l’INALCO par une historienne de l’Asie centrale aujourd’hui chargée de recherche au CNRS, étudie, à travers le prisme du cinéma, la politique des nationalités dans l’URSS des années 1920-1930, la construction d’un État soviétique en Ouzbékistan (à partir de 1924 : auparavant le « pays » fait partie d’un ensemble plus vaste, le Turkestan), l’émergence d’élites culturelles et politiques et finalement la construction d’une identité nationale. Dans...",
+ "keywords": "",
+ "id": "albera-2014-cloe-drieu-fictions-nationales-cinema-empire-et",
+ "cover": "covers/albera-2014-cloe-drieu-fictions-nationales-cinema-empire-et.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Cloé Drieu, Fictions nationales. Cinéma, empire et nation en Ouzbékistan (1919-1937). Pris, Karthala, 2013, 392 p.",
+   "file": "001.html",
+   "words": 2978
+  }
+ ],
+ "wordCount": 2978,
+ "fingerprint": "cloe-drieu-fictions-nationales-cinema-empire-et-nation-en-ouzbekistan-1919-1937-pris-karthala-2013-392-p|francois-albera",
+ "contentHash": "bdd0aba9e8711086f547263192507e23165d3540",
+ "qa": {
+  "sourceWords": 2978,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

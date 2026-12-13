@@ -1,0 +1,40 @@
+{
+ "title": "Les scènes du cinéma indépendant dans le Nord-Est parisien",
+ "author": "Hélène Morteau; Elsa Vivant",
+ "year": 2020,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Revue Interventions économiques. Papers in Political Economy — Revue Interventions économiques, 63 | 2020  Activités culturelles et développement local",
+ "source": "https://journals.openedition.org/interventionseconomiques/7132",
+ "doi": "https://doi.org/10.4000/interventionseconomiques.7132",
+ "license": "CC BY 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Face aux logiques très verticales de l’industrie cinématographique, des individus s’auto-organisent et se structurent pour proposer un cinéma indépendant et en marge, inscrit dans le territoire Nord-Est parisien. L’émergence de ces nouvelles scènes répond à des envies de cinémas différentes. Nous mettrons en évidence les dynamiques de constitution, de structuration et d’organisation de deux scènes du cinéma indépendant bénéficiant sur ce territoire d’un fort engagement des politiques locales pour le soutien à la création artistique et à la diffusion. À partir de ce travail empirique, nous discuterons la pertinence des modèles explicatifs habituels des écosystèmes créatifs, à la lumière des débats dans le champ des études urbaines. Aux approches de géographie économique en termes de cluster, nous préférons la notion de scène pour mettre en évidence le rôle des proximités esthétiques dans l’émergence et la structuration des réseaux d’acteurs et de pratiques prenant vie sur des territoires partagés (résidences, lieux de tournage, de postproduction, salles de cinéma…).",
+ "keywords": "cinéma indépendant; banlieue; autoproduction; scène; Nord-Est parisien; independent cinema; suburbs; self-production; northeast Paris",
+ "id": "vivant-2020-les-scenes-du-cinema-independant-dans-le-nord-es",
+ "cover": "covers/vivant-2020-les-scenes-du-cinema-independant-dans-le-nord-es.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Les scènes du cinéma indépendant dans le Nord-Est parisien",
+   "file": "001.html",
+   "words": 8597
+  }
+ ],
+ "wordCount": 8597,
+ "fingerprint": "les-scenes-du-cinema-independant-dans-le-nord-est-parisien|helene-morteau-elsa-vivant",
+ "contentHash": "2111ec34df5a2475017c4300fa1e49c1c52e0e82",
+ "qa": {
+  "sourceWords": 8597,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

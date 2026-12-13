@@ -1,0 +1,46 @@
+{
+ "title": "Travail partagé et cohérence (inter)disciplinaire autour de la rencontre avec l’œuvre cinématographique",
+ "author": "Isabelle Claverie",
+ "year": 2021,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Contextes et didactiques. Revue semestrielle en sciences de l’éducation — Contextes et didactiques, 18 | 2021  Varia",
+ "source": "https://journals.openedition.org/ced/3039",
+ "doi": "https://doi.org/10.4000/ced.3039",
+ "license": "CC BY-NC 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Notre communication s’intéresse aux manières dont les acteurs de terrain s’emparent de nouvelles prescriptions en matière de pratiques culturelles et artistiques dans le curriculum scolaire (2013, Parcours d’Education Artistique et Culturelle). Le dispositif retenu « Lycéens et apprentis au cinéma » entraîne la création d’espaces-temps partagés entre enseignants de diverses disciplines et secteurs d’activité (partenariat). Inscrit au sein d’une approche ergonomique et didactique, notre projet consiste à investiguer l’instrumentalisation de ces nouvelles normes en identifiant les contraintes et les perspectives de développement du pouvoir d’agir de ces acteurs de terrain.",
+ "keywords": "prescriptions; milieu de travail; projet culturel; pratiques d’enseignement; pratiques enseignantes; développement; workplace; cultural device; teaching practices; collaborative practices; development",
+ "id": "claverie-2021-travail-partage-et-coherence-inter-disciplinai",
+ "cover": "covers/claverie-2021-travail-partage-et-coherence-inter-disciplinai.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Travail partagé et cohérence (inter)disciplinaire autour de la rencontre avec l’œuvre cinématographique (1/2)",
+   "file": "001.html",
+   "words": 8987
+  },
+  {
+   "n": 2,
+   "title": "Travail partagé et cohérence (inter)disciplinaire autour de la rencontre avec l’œuvre cinématographique (2/2)",
+   "file": "002.html",
+   "words": 1304
+  }
+ ],
+ "wordCount": 10291,
+ "fingerprint": "travail-partage-et-coherence-inter-disciplinaire-autour-de-la-rencontre-avec-luvre-cinematographique|isabelle-claverie",
+ "contentHash": "04aa1069427fbc3c1c583281bfd0c032a6503098",
+ "qa": {
+  "sourceWords": 10291,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

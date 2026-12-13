@@ -1,0 +1,40 @@
+{
+ "title": "La restauration de films : une histoire (post-)moderne",
+ "author": "Simone Venturini",
+ "year": 2013,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Technè. La science au service de l’histoire de l’art et de la préservation des biens culturels — Technè, 37 | 2013  Conserver l’art contemporain à l’ère de l’obsolescence technologique",
+ "source": "https://journals.openedition.org/techne/15733",
+ "doi": "https://doi.org/10.4000/techne.15733",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Le domaine de la préservation des films se situe aujourd’hui au cœur d’une problématique visant à comprendre et à maîtriser la transition en cours. La restauration de films ne s’est en effet rapprochée que récemment des pratiques de conservation. Dans les années 1980, on s’est ainsi efforcé d’analyser les changements intervenus au niveau du médium lui-même, mais aussi au niveau culturel et symbolique, et les années 1990 ont constitué l’apogée de la réflexion théorique et méthodologique sur la restauration cinématographique. La transition vers le numérique, en revanche, n’a pas provoqué d’évolution significative de la réflexion, mais elle a détourné l’attention vers d’autres aspects de la question. On s’est alors moins intéressé aux méthodologies de restauration qu’aux stratégies de gestion, de diffusion et de présentation. On a aujourd’hui la confirmation que le film constitue une entité ambiguë et ambivalente : d’un côté, il est un bien culturel ; de l’autre, il s’impose comme un élément central des services et des produits offerts par les archives en leur qualité d’entreprises culturelles. De la restauration au sens « noble » du terme, on a abouti, d’un côté, à une approche centrée sur les produits ou assets, et à une gestion de type économique, de l’autre côté, à une approche qui favorise la muséification et soulève des problèmes de conservation. Les relations paradoxales et dialectiques entre la conservation et l’exposition, entre un accès actif ou passif, ne s’épuisent, ne se résolvent et ne se recomposent jamais définitivement ; elles apparaissent au contraire plus que jamais comme le moteur même du système.",
+ "keywords": "conservation; exposition; numérisation; restauration cinématographique; accès; digitization; film restoration; access; presentation and conservation",
+ "id": "venturini-2013-la-restauration-de-films-une-histoire-post-mo",
+ "cover": "covers/venturini-2013-la-restauration-de-films-une-histoire-post-mo.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "La restauration de films : une histoire (post-)moderne",
+   "file": "001.html",
+   "words": 4784
+  }
+ ],
+ "wordCount": 4784,
+ "fingerprint": "la-restauration-de-films-une-histoire-post-moderne|simone-venturini",
+ "contentHash": "8c7e9ee230626873154937356b6522b53aa0884b",
+ "qa": {
+  "sourceWords": 4784,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

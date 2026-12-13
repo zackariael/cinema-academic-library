@@ -1,0 +1,40 @@
+{
+ "title": "Frédéric Gimello-Mesplomb, Pascal Laborderie, Léo Souillés-Débats, dirs, La Ligue de l’enseignement et le cinéma. Une histoire de l’éducation à l’image (1945-1989). Paris, AFRHC, coll. Histoire culturelle, 2016, 398 pages",
+ "author": "Michel Cadé",
+ "year": 2017,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Questions de communication — Questions de communication, 32 | 2017  Environnement, savoirs, société",
+ "source": "https://journals.openedition.org/questionsdecommunication/11660",
+ "doi": "https://doi.org/10.4000/questionsdecommunication.11660",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 42,
+ "summary": "Ce gros livre reprend les acquis d’un colloque de 2015, intitulé « La Ligue de l’enseignement et le cinéma : L’éducation cinématographique dans le réseau de l’Ufoleis (1945-1989) », et dont les directeurs de l’ouvrage furent les maîtres d’œuvre. Contrairement à de nombreux colloques qui sont le fruit d’une opportunité, celui-ci est l’aboutissement d’une recherche engagée pendant quatre ans par une vingtaine de chercheurs, ce qui est le garant à la fois d’une circulation entre les divers artic...",
+ "keywords": "",
+ "id": "cade-2017-frederic-gimello-mesplomb-pascal-laborderie-leo-so",
+ "cover": "covers/cade-2017-frederic-gimello-mesplomb-pascal-laborderie-leo-so.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Frédéric Gimello-Mesplomb, Pascal Laborderie, Léo Souillés-Débats, dirs, La Ligue de l’enseignement et le cinéma. Une histoire de l’éducation à l’image (1945-1989). Paris, AFRHC, coll. Histoire cultur",
+   "file": "001.html",
+   "words": 2656
+  }
+ ],
+ "wordCount": 2656,
+ "fingerprint": "frederic-gimello-mesplomb-pascal-laborderie-leo-souilles-debats-dirs-la-ligue-de-lenseignement-et-le-cinema-une-histoire-de-leducation-a-limage-1945-1989-paris-afrhc-coll-histoire-culturelle-2016-398|michel-cade",
+ "contentHash": "f59d80bd2a60a3e4fc2a58b45a9bb8553bc4d92d",
+ "qa": {
+  "sourceWords": 2656,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

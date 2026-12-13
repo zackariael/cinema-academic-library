@@ -1,0 +1,40 @@
+{
+ "title": "Hervé Dumont et Maria Tortajada (dir.), Histoire du cinéma suisse 1966 – 2000. Lausanne / Hauterive, Cinémathèque suisse / éditions Gilles Attinger, 2007, 2 tomes, XLIII + XI + 1540 p., ill.",
+ "author": "Rémy Pithon",
+ "year": 2008,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 55 | 2008  Varia",
+ "source": "https://journals.openedition.org/1895/4135",
+ "doi": "https://doi.org/10.4000/1895.4135",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Définir ce qu’est — ou n’est pas — un cinéma « national » est devenu bien difficile. Heureuse époque que celle où les histoires du cinéma se divisaient sans aucun scrupule méthodologique en chapitres consacrés aux cinémas nationaux (le cinéma français, le cinéma allemand, le cinéma anglais, etc.), et où l’on entreprenait avec la même innocence un livre consacré entièrement à l’un d‘entre eux. On s’adressait alors à des lecteurs qui admettaient implicitement le flou de la notion, dans un conte...",
+ "keywords": "",
+ "id": "pithon-2008-herve-dumont-et-maria-tortajada-dir-histoire-du",
+ "cover": "covers/pithon-2008-herve-dumont-et-maria-tortajada-dir-histoire-du.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Hervé Dumont et Maria Tortajada (dir.), Histoire du cinéma suisse 1966 – 2000. Lausanne / Hauterive, Cinémathèque suisse / éditions Gilles Attinger, 2007, 2 tomes, XLIII + XI + 1540 p., ill.",
+   "file": "001.html",
+   "words": 2471
+  }
+ ],
+ "wordCount": 2471,
+ "fingerprint": "herve-dumont-et-maria-tortajada-dir-histoire-du-cinema-suisse-1966-2000-lausanne-hauterive-cinematheque-suisse-editions-gilles-attinger-2007-2-tomes-xliii-xi-1540-p-ill|remy-pithon",
+ "contentHash": "c79a62256d3b36a4f474e3a4ac8020b05b078e96",
+ "qa": {
+  "sourceWords": 2471,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

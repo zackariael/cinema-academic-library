@@ -1,0 +1,46 @@
+{
+ "title": "L’usure iconique. Circulation et valeur des images dans le cinéma américain contemporain",
+ "author": "Mathias Kusnierz",
+ "year": 2016,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Transatlantica. Revue d’études américaines. American Studies Journal — Transatlantica, 2 | 2017  Ordinary Chronicles of the End of the World",
+ "source": "https://journals.openedition.org/transatlantica/8330",
+ "doi": "https://doi.org/10.4000/transatlantica.8330",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Le cinéma hollywoodien post-moderne se caractérise par sa réflexivité endémique : les images y semblent toujours renvoyer à elles-mêmes ou à d’autres images avant de représenter le monde. Par conséquent, la critique et certains théoriciens affirment que le cinéma hollywoodien ne prend plus le réel pour objet. À l’aide de la théorie de la valeur de l’attention de Jonathan Beller et du concept d’iconomie de Peter Szendy, cet article s’efforce de montrer que, plutôt que de renvoyer au réel, la réflexivité des images filmiques agit sur le réel grâce à un phénomène que nous théorisons ici et que nous nommons « énergie iconomique ». Celle-ci fait circuler les images avec usure, c’est-à-dire qu’elle accroît leur valeur idéologique. En nous appuyant sur cet ensemble de concepts, nous montrons comment la réflexivité peut être envisagée comme une intervention sur le réel qui fait du cinéma hollywoodien un outil de façonnage idéologique autant que d’émancipation.",
+ "keywords": "idéologie; cinéma hollywoodien; Iconomie; énergie iconomique; valeur; usure; blockbuster; montage; économie de l’attention; faux; ideology; Hollywood cinema; Iconomy; iconomic energy; value; usury; editing; attention economy; fake",
+ "id": "kusnierz-2016-lusure-iconique-circulation-et-valeur-des-imag",
+ "cover": "covers/kusnierz-2016-lusure-iconique-circulation-et-valeur-des-imag.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "L’usure iconique. Circulation et valeur des images dans le cinéma américain contemporain (1/2)",
+   "file": "001.html",
+   "words": 8973
+  },
+  {
+   "n": 2,
+   "title": "L’usure iconique. Circulation et valeur des images dans le cinéma américain contemporain (2/2)",
+   "file": "002.html",
+   "words": 1772
+  }
+ ],
+ "wordCount": 10745,
+ "fingerprint": "lusure-iconique-circulation-et-valeur-des-images-dans-le-cinema-americain-contemporain|mathias-kusnierz",
+ "contentHash": "c36c8ccce08d3e62461a4b2bdb6bb73376676b34",
+ "qa": {
+  "sourceWords": 10745,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

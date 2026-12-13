@@ -1,0 +1,40 @@
+{
+ "title": "Dimitri Vezyroglou, dir., Le cinéma : une affaire d’État 1945-1970. Paris, Documentation française, coll. Travaux et documents, 2014, 280 pages",
+ "author": "Aurélio Savini",
+ "year": 2014,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Questions de communication — Questions de communication, 26 | 2014  La pornographie et ses discours",
+ "source": "https://journals.openedition.org/questionsdecommunication/9429",
+ "doi": "https://doi.org/10.4000/questionsdecommunication.9429",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Le système de soutien public au cinéma (production et diffusion) est souvent présenté comme une exception française laissant penser à une architecture précise dessinée dès ses débuts. Or, il se caractérise plutôt par la permanence d’échanges et de négociations entre les différents acteurs : monde politique (personnalités, travail des commissions), secteur professionnel, administration, dont l’action s’articule autour de 1959, moment décisif où le Centre national de la cinématographie (cnc) es...",
+ "keywords": "",
+ "id": "savini-2014-dimitri-vezyroglou-dir-le-cinema-une-affaire-det",
+ "cover": "covers/savini-2014-dimitri-vezyroglou-dir-le-cinema-une-affaire-det.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Dimitri Vezyroglou, dir., Le cinéma : une affaire d’État 1945-1970. Paris, Documentation française, coll. Travaux et documents, 2014, 280 pages",
+   "file": "001.html",
+   "words": 1966
+  }
+ ],
+ "wordCount": 1966,
+ "fingerprint": "dimitri-vezyroglou-dir-le-cinema-une-affaire-detat-1945-1970-paris-documentation-francaise-coll-travaux-et-documents-2014-280-pages|aurelio-savini",
+ "contentHash": "55d421b9522639c0ce41d9907c411a703e8d7758",
+ "qa": {
+  "sourceWords": 1966,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

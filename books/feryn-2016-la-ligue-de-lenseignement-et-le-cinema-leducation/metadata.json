@@ -1,0 +1,40 @@
+{
+ "title": "« La Ligue de l’Enseignement et le cinéma : l’éducation cinématographique dans le réseau de l’UFOLEIS (1945-1989) ». Colloque, Institut national d’histoire de l’art, 13-14 novembre 2015",
+ "author": "Stéphanie Pourquier Jacquin; Mathieu Feryn",
+ "year": 2016,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 78 | 2016  Varia",
+ "source": "https://journals.openedition.org/1895/5131",
+ "doi": "https://doi.org/10.4000/1895.5131",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Les 13 au 14 novembre 2015, à l’Institut national d’histoire de l’art, s’est tenu un colloque intitulé « La Ligue de l’Enseignement et le cinéma : L’éducation cinématographique dans le réseau de l’UFOLEIS (1945-1989) ». Organisé par la Ligue de l’enseignement, les Universités d’Avignon, de Reims Champagne–Ardenne et de Lorraine en partenariat avec l’Association Française de Recherche sur l’Histoire du Cinéma et la cinémathèque Robert Lynen, il s’inscrivait à la fois dans le cadre de l’anniver...",
+ "keywords": "",
+ "id": "feryn-2016-la-ligue-de-lenseignement-et-le-cinema-leducation",
+ "cover": "covers/feryn-2016-la-ligue-de-lenseignement-et-le-cinema-leducation.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "« La Ligue de l’Enseignement et le cinéma : l’éducation cinématographique dans le réseau de l’UFOLEIS (1945-1989) ». Colloque, Institut national d’histoire de l’art, 13-14 novembre 2015",
+   "file": "001.html",
+   "words": 1029
+  }
+ ],
+ "wordCount": 1029,
+ "fingerprint": "la-ligue-de-lenseignement-et-le-cinema-leducation-cinematographique-dans-le-reseau-de-lufoleis-1945-1989-colloque-institut-national-dhistoire-de-lart-13-14-novembre-2015|stephanie-pourquier-jacquin-mathieu-feryn",
+ "contentHash": "7e45f2516dd9ae2bf036e2d18053a80bae7d7260",
+ "qa": {
+  "sourceWords": 1029,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

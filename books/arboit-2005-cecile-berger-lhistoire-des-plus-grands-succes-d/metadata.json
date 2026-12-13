@@ -1,0 +1,40 @@
+{
+ "title": "Cécile Berger, L’histoire des plus grands succès du cinéma. Paris, Éd. Tana, 2003, 191 p.",
+ "author": "Gérald Arboit",
+ "year": 2005,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Questions de communication — Questions de communication, 7 | 2005  Espaces politiques au féminin",
+ "source": "https://journals.openedition.org/questionsdecommunication/4929",
+ "doi": "https://doi.org/10.4000/questionsdecommunication.4929",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "De même qu’on parle de cinéma d’auteur, cette histoire des plus grands succès du cinéma est une étude d’auteur. Ce catalogue à la Télérama, nanti d’un commentaire intellectualisant comme on n’en trouve que dans les critiques cinématographiques de Libération, cache une vision pessimiste du cinéma. Cécile Berger, chroniqueuse à Synopsis Ciné Télé DVD, la revue des passionnés de tous les modes d’écriture audiovisuelle, présente quarante-huit films qui ont en commun d’être des œuvres de rupture a...",
+ "keywords": "",
+ "id": "arboit-2005-cecile-berger-lhistoire-des-plus-grands-succes-d",
+ "cover": "covers/arboit-2005-cecile-berger-lhistoire-des-plus-grands-succes-d.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Cécile Berger, L’histoire des plus grands succès du cinéma. Paris, Éd. Tana, 2003, 191 p.",
+   "file": "001.html",
+   "words": 1008
+  }
+ ],
+ "wordCount": 1008,
+ "fingerprint": "cecile-berger-lhistoire-des-plus-grands-succes-du-cinema-paris-ed-tana-2003-191-p|gerald-arboit",
+ "contentHash": "678e90a86058ecfd264cc9c717cc6eb0b225a1b4",
+ "qa": {
+  "sourceWords": 1008,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

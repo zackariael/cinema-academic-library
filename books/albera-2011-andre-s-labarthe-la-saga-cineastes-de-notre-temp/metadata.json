@@ -1,0 +1,40 @@
+{
+ "title": "André S. Labarthe, La saga « Cinéastes de notre temps ». Une histoire du cinéma en 100 films. Paris, Capricci, 2011, 255 p. + dvd",
+ "author": "François Albera",
+ "year": 2011,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 64 | 2011  Varia",
+ "source": "https://journals.openedition.org/1895/4413",
+ "doi": "https://doi.org/10.4000/1895.4413",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "L’émission de télévision « Cinéastes de notre temps » puis « Cinéma de notre temps » qui fait l’objet de cet ouvrage est une pièce capitale de la « critique de cinéma audio-visuelle » : capitale car rare (elle n’a pas été remplacée sinon, brièvement, par « Cinéma, cinéma », elle n’a pas eu d’équivalent dans d’autres pays – sauf erreur) et, en l’espèce, originale, inventive, prospective. Elle forme à la fois un ensemble de propositions d’approche du cinéma et des cinéastes variées, euristiques...",
+ "keywords": "",
+ "id": "albera-2011-andre-s-labarthe-la-saga-cineastes-de-notre-temp",
+ "cover": "covers/albera-2011-andre-s-labarthe-la-saga-cineastes-de-notre-temp.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "André S. Labarthe, La saga « Cinéastes de notre temps ». Une histoire du cinéma en 100 films. Paris, Capricci, 2011, 255 p. + dvd",
+   "file": "001.html",
+   "words": 1166
+  }
+ ],
+ "wordCount": 1166,
+ "fingerprint": "andre-s-labarthe-la-saga-cineastes-de-notre-temps-une-histoire-du-cinema-en-100-films-paris-capricci-2011-255-p-dvd|francois-albera",
+ "contentHash": "4685815c036f5eae26873e0460084e224bd387e1",
+ "qa": {
+  "sourceWords": 1166,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

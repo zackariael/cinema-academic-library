@@ -1,0 +1,40 @@
+{
+ "title": "L’espace de la couleur comme espace de jeu dans la littérature enfantine, le cinéma des premiers temps et les fééries",
+ "author": "Joshua Yumibe",
+ "year": 2013,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 71 | 2013  Le cinéma en couleurs",
+ "source": "https://journals.openedition.org/1895/4767",
+ "doi": "https://doi.org/10.4000/1895.4767",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Mêlant réflexions sur la culture de l’imprimé du xixe siècle et sur le cinéma des premiers temps, cet article examine les manières dont la couleur interagit avec l’espace cinématographique afin de créer une expérience spatiale et immersive pour le spectateur. L’article explore comment l’espace coloré imprimé était également conçu pour produire une expérience imaginaire et parallèle pour le lecteur et le spectateur des textes illustrés. S’appuyant sur la notion de Spiel-Raum (espace ludique) de Walter Benjamin qui permet de penser le potentiel spatial de la couleur, l’article délimite la variabilité de l’expérience immersive à travers la culture de l’imprimé et le cinéma des premiers temps en soulignant les façons dont la couleur fut alors utilisée pour attirer le spectateur incarné dans l’environnement intermédial du début du xxe siècle.",
+ "keywords": "",
+ "id": "yumibe-2013-lespace-de-la-couleur-comme-espace-de-jeu-dans-l",
+ "cover": "covers/yumibe-2013-lespace-de-la-couleur-comme-espace-de-jeu-dans-l.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "L’espace de la couleur comme espace de jeu dans la littérature enfantine, le cinéma des premiers temps et les fééries",
+   "file": "001.html",
+   "words": 8203
+  }
+ ],
+ "wordCount": 8203,
+ "fingerprint": "lespace-de-la-couleur-comme-espace-de-jeu-dans-la-litterature-enfantine-le-cinema-des-premiers-temps-et-les-feeries|joshua-yumibe",
+ "contentHash": "205165524daf73dd00cf28aa5e5086fcae0cd5c9",
+ "qa": {
+  "sourceWords": 8203,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

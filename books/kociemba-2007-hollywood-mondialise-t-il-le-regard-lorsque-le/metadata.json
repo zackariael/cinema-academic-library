@@ -1,0 +1,40 @@
+{
+ "title": "Hollywood mondialise-t-il le regard ?. Lorsque le cinéma américain nous donne à lire l’espace Monde",
+ "author": "Valérie Kociemba",
+ "year": 2007,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Les Cahiers d’Outre-Mer. Revue de géographie de Bordeaux — Les Cahiers d’Outre-Mer, 238 | 2007  La mondialisation jusqu'aux marges du monde. La pluie ou le beau temps ?",
+ "source": "https://journals.openedition.org/com/2401",
+ "doi": "https://doi.org/10.4000/com.2401",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Le cinéma hollywoodien est intégré à la mondialisation par ses méthodes de production et le rayonnement de sa force commerciale qui tend à le rendre hégémonique dans le paysage culturel mondial.Quelques films récents prennent la mondialisation comme sujet : Le tour du monde en 80 jours (2003, d’après le roman de J. Verne), The Lord of War (2005, sur le commerce des armes), The Constant Gardener (2005, sur le commerce pharmaceutique en Afrique), Blood Diamond (2006, sur l’exploitation et le trafic du diamant en Sierra Leone), et Babel (2005, sur trois destins dramatiques simultanés).Ces films nous offrent la vision de la mondialisation par Hollywood et nous permettent une réflexion de géographe sur l’organisation et le fonctionnement de l’espace Monde. Ils mettent en relief la maîtrise de l’espace Monde, des relations de domination, et nous interrogent sur la place du continent africain dans la mondialisation.",
+ "keywords": "mondialisation; Afrique; trafic d’armes; diamant de sang; blood diamond; globalization; ONG; NGO; Africa; cinema; arms dealing",
+ "id": "kociemba-2007-hollywood-mondialise-t-il-le-regard-lorsque-le",
+ "cover": "covers/kociemba-2007-hollywood-mondialise-t-il-le-regard-lorsque-le.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Hollywood mondialise-t-il le regard ?. Lorsque le cinéma américain nous donne à lire l’espace Monde",
+   "file": "001.html",
+   "words": 5668
+  }
+ ],
+ "wordCount": 5668,
+ "fingerprint": "hollywood-mondialise-t-il-le-regard-lorsque-le-cinema-americain-nous-donne-a-lire-lespace-monde|valerie-kociemba",
+ "contentHash": "16d56bc09352ecce30b927bf7b08ce739e458e63",
+ "qa": {
+  "sourceWords": 5668,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

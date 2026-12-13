@@ -1,0 +1,40 @@
+{
+ "title": "Cinéma et peinture, peinture et cinéma",
+ "author": "François Albera",
+ "year": 2008,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 54 | 2008  Varia",
+ "source": "https://journals.openedition.org/1895/2932",
+ "doi": "https://doi.org/10.4000/1895.2932",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Il ne manque pas d’articles, d’études, d’ouvrages consacrés aux rapports du cinéma aux « autres arts » depuis les années 1910 (à commencer par Vachel Lindsay en 1916-1921 jusqu’à tel numéro récent de Cinémaction [Sébastien Denis (dir.), « Arts plastiques et cinéma », CinémAction, n°122, 2007], recueil de conférences [Jacques Aumont (dir.), le Septième art. Le cinéma parmi les arts, Paris, Léo Scheer, 2003, 375 p.] ou tel catalogue d’exposition [Renoir, Hitchcock, Buñuel, Disney…]), disons mêm...",
+ "keywords": "",
+ "id": "albera-2008-cinema-et-peinture-peinture-et-cinema",
+ "cover": "covers/albera-2008-cinema-et-peinture-peinture-et-cinema.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Cinéma et peinture, peinture et cinéma",
+   "file": "001.html",
+   "words": 5790
+  }
+ ],
+ "wordCount": 5790,
+ "fingerprint": "cinema-et-peinture-peinture-et-cinema|francois-albera",
+ "contentHash": "59b9ef6ee5e990c1ed00d23dc502efa50f4f849b",
+ "qa": {
+  "sourceWords": 5790,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

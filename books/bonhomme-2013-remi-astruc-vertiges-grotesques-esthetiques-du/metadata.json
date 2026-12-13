@@ -1,0 +1,40 @@
+{
+ "title": "Rémi Astruc, Vertiges grotesques. Esthétiques du choc comique, roman, théâtre, cinéma. Paris, Champion, collection « Unichamp-Essentiel », 2012, 212 p.",
+ "author": "Béatrice Bonhomme",
+ "year": 2013,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Littératures — Littératures, 68 | 2013  Quadrillages labyrinthiques : l’échiquier Caillois",
+ "source": "https://journals.openedition.org/litteratures/119",
+ "doi": "https://doi.org/10.4000/litteratures.119",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Théorie / analyse filmique"
+ ],
+ "relevance": 30,
+ "summary": "Rémi Astruc nous propose une étude comparatiste, vaste, subtile et passionnante, du grotesque. L’ouvrage vise, par l’analyse d’exemples concrets empruntés au roman, au théâtre et au cinéma, à donner un aperçu de l’importance du grotesque dans la littérature, les arts et la culture du xxe siècle. Il nous y introduit par le « vertige » que ressent un jour Baudelaire au spectacle d’une pantomime jouée par une troupe anglaise de passage à Paris. Un choc esthétique si remarquable que le poète s’en...",
+ "keywords": "",
+ "id": "bonhomme-2013-remi-astruc-vertiges-grotesques-esthetiques-du",
+ "cover": "covers/bonhomme-2013-remi-astruc-vertiges-grotesques-esthetiques-du.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Rémi Astruc, Vertiges grotesques. Esthétiques du choc comique, roman, théâtre, cinéma. Paris, Champion, collection « Unichamp-Essentiel », 2012, 212 p.",
+   "file": "001.html",
+   "words": 1118
+  }
+ ],
+ "wordCount": 1118,
+ "fingerprint": "remi-astruc-vertiges-grotesques-esthetiques-du-choc-comique-roman-theatre-cinema-paris-champion-collection-unichamp-essentiel-2012-212-p|beatrice-bonhomme",
+ "contentHash": "e3e87ae89d35d6dde68c76f27e4c44408bba5087",
+ "qa": {
+  "sourceWords": 1118,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

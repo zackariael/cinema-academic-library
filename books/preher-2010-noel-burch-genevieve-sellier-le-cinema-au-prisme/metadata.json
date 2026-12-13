@@ -1,0 +1,40 @@
+{
+ "title": "Noël Burch, Geneviève Sellier, Le Cinéma au prisme des rapports de sexe.. Paris, Vrin, coll. Philosophie et cinéma, 2009, 128 p.",
+ "author": "Gérald Préher",
+ "year": 2010,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Questions de communication — Questions de communication, 18 | 2010  Les non-usagers des TIC",
+ "source": "https://journals.openedition.org/questionsdecommunication/289",
+ "doi": "https://doi.org/10.4000/questionsdecommunication.289",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Ce petit ouvrage de 128 pages, rédigé par deux spécialistes du cinéma, constitue à la fois une synthèse de précédentes recherches et une étude originale des rapports entre les sexes tels qu’ils se présentent dans une sélection d’œuvres du septième art. Les films sont envisagés comme des « constructions culturelles » (p. 9), des « productions culturelles », ou encore comme le produit d’« interactions entre un texte et un contexte de production et de réception » (p. 10). Le premier chapitre, ré...",
+ "keywords": "",
+ "id": "preher-2010-noel-burch-genevieve-sellier-le-cinema-au-prisme",
+ "cover": "covers/preher-2010-noel-burch-genevieve-sellier-le-cinema-au-prisme.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Noël Burch, Geneviève Sellier, Le Cinéma au prisme des rapports de sexe.. Paris, Vrin, coll. Philosophie et cinéma, 2009, 128 p.",
+   "file": "001.html",
+   "words": 1006
+  }
+ ],
+ "wordCount": 1006,
+ "fingerprint": "noel-burch-genevieve-sellier-le-cinema-au-prisme-des-rapports-de-sexe-paris-vrin-coll-philosophie-et-cinema-2009-128-p|gerald-preher",
+ "contentHash": "0c8db8d970cdfa7244a1ae67c09a303b3b0bd223",
+ "qa": {
+  "sourceWords": 1006,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

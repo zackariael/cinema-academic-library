@@ -1,0 +1,46 @@
+{
+ "title": "Artistic Symbiosis: Orson Welles’s Othello (1951) as Cinematic Opera",
+ "author": "Fátima Chinita",
+ "year": 2022,
+ "lang": "en",
+ "type": "article",
+ "publisher": "Interfaces. Image Texte Language — Interfaces, 48 | 2022  Confluences between Film and other Media",
+ "source": "https://journals.openedition.org/interfaces/6307",
+ "doi": "https://doi.org/10.4000/interfaces.6307",
+ "license": "CC BY 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Early film theorist Ricciotto Canudo equated cinema with music because of the Seventh Art’s inherent plasticity; in the 21st century, plasticity extends to the soundtrack. In this article, I explore the fusion of cinema with the musical genre of opera. By considering that film is a performative medium, beyond the actors’ agency, I confirm music’s importance in it as part of the structure and style of opera. Unlike Franco Zeffirelli’s adaptation of Verdi’s opera Otello, Orson Welles’s adaptation of William Shakespeare’s play conforms to Jacques Aumont’s concept of “operatic film” in that it engenders a coexistence of the verbal and the non-verbal, balancing drama and music with a performative intention. However, this film is so musicalized and operatically rendered, especially through its soundtrack, that it exceeds Aumont’s intention and becomes what I call a “cinematic opera”: a film that is operatic in its artificial and ritualistic nature as well as in its well-woven soundtrack of music, sound effects and voice working together in a common musicalized pattern.",
+ "keywords": "intermédialité; cinéma; opéra; musicalization; bande son; Othello; Welles (Orson); intermediality; soundtrack",
+ "id": "chinita-2022-artistic-symbiosis-orson-welless-othello-1951-a",
+ "cover": "covers/chinita-2022-artistic-symbiosis-orson-welless-othello-1951-a.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Artistic Symbiosis: Orson Welles’s Othello (1951) as Cinematic Opera (1/2)",
+   "file": "001.html",
+   "words": 8954
+  },
+  {
+   "n": 2,
+   "title": "Artistic Symbiosis: Orson Welles’s Othello (1951) as Cinematic Opera (2/2)",
+   "file": "002.html",
+   "words": 289
+  }
+ ],
+ "wordCount": 9243,
+ "fingerprint": "artistic-symbiosis-orson-welless-othello-1951-as-cinematic-opera|fatima-chinita",
+ "contentHash": "061d553d9408f7a8f4a7930b52223a289829f0a5",
+ "qa": {
+  "sourceWords": 9243,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

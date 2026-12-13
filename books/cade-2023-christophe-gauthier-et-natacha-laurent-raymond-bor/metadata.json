@@ -1,0 +1,40 @@
+{
+ "title": "Christophe Gauthier et Natacha Laurent, Raymond Borde. Une autre histoire du cinéma. Paris, Éd. les Arènes, 2022, 255 pages",
+ "author": "Michel Cadé",
+ "year": 2023,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Questions de communication — Questions de communication, 44 | 2023  La diplomatie publique à l’heure des réseaux",
+ "source": "https://journals.openedition.org/questionsdecommunication/33448",
+ "doi": "https://doi.org/10.4000/questionsdecommunication.33448",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Christophe Gauthier, directeur d’études à l’École nationale des chartes, et Natacha Laurent, maîtresse de conférences à l’université Toulouse-Jean-Jaurès, ont tous deux un lien fort avec la Cinémathèque de Toulouse : le premier en a été le conservateur de 2006 à 2012, la seconde en a été la déléguée générale de 2005 à 2015. Si aucun des deux n’a travaillé avec Raymond Borde, disparu en 2004, il et elle ont mesuré sur place la part essentielle qu’il eût dans la naissance et le développement de...",
+ "keywords": "",
+ "id": "cade-2023-christophe-gauthier-et-natacha-laurent-raymond-bor",
+ "cover": "covers/cade-2023-christophe-gauthier-et-natacha-laurent-raymond-bor.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Christophe Gauthier et Natacha Laurent, Raymond Borde. Une autre histoire du cinéma. Paris, Éd. les Arènes, 2022, 255 pages",
+   "file": "001.html",
+   "words": 3596
+  }
+ ],
+ "wordCount": 3596,
+ "fingerprint": "christophe-gauthier-et-natacha-laurent-raymond-borde-une-autre-histoire-du-cinema-paris-ed-les-arenes-2022-255-pages|michel-cade",
+ "contentHash": "01d43d685749b5314a733b6f8edc45c4c14535d0",
+ "qa": {
+  "sourceWords": 3596,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

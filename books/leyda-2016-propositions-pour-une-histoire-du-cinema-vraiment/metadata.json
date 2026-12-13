@@ -1,0 +1,40 @@
+{
+ "title": "Propositions pour une « Histoire du cinéma vraiment internationale »",
+ "author": "Jay Leyda",
+ "year": 2016,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 80 | 2016  Varia",
+ "source": "https://journals.openedition.org/1895/5250",
+ "doi": "https://doi.org/10.4000/1895.5250",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Jay Leyda, sollicité de participer à l'entreprise collective que dirige Aristarco doit décliner cette offre pour des raisons d'indisponibilité. Mais il adresse à ses collègues un certain nombre de recommandations de principe et de méthodologie historiographique pour édifier une histoire du cinéma vraiment internationale.",
+ "keywords": "",
+ "id": "leyda-2016-propositions-pour-une-histoire-du-cinema-vraiment",
+ "cover": "covers/leyda-2016-propositions-pour-une-histoire-du-cinema-vraiment.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Propositions pour une « Histoire du cinéma vraiment internationale »",
+   "file": "001.html",
+   "words": 745
+  }
+ ],
+ "wordCount": 745,
+ "fingerprint": "propositions-pour-une-histoire-du-cinema-vraiment-internationale|jay-leyda",
+ "contentHash": "72a223f8c1ab160bde2a6efd143b223211d740ec",
+ "qa": {
+  "sourceWords": 745,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

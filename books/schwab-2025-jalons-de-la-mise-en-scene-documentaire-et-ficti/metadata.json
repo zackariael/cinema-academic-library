@@ -1,0 +1,40 @@
+{
+ "title": "Jalons de la mise en scène documentaire et fictionnelle du football au cinéma",
+ "author": "Jan Tilman Schwab",
+ "year": 2025,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Football(s). Histoire, culture, économie, société — Football(s), 7 | 2025  Au cinéma",
+ "source": "https://journals.openedition.org/footballs/1155",
+ "doi": "https://doi.org/10.4000/15jew",
+ "license": "CC BY 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Le football a probablement été filmé depuis l’invention du cinéma. La preuve : le plus ancien film de football encore conservé, nommé simplement Football, date de 1897. C’est le pionnier du cinéma Alexandre Promio (1868-1926) qui l’a réalisé pour un programme des Frères Lumière proposant des scènes de la vie quotidienne en Angleterre et en Irlande. Ce film ne montre rien de spectaculaire en soi : il présente des joueurs d’un club de football non identifié disputant un match d’entraînement en ...",
+ "keywords": "",
+ "id": "schwab-2025-jalons-de-la-mise-en-scene-documentaire-et-ficti",
+ "cover": "covers/schwab-2025-jalons-de-la-mise-en-scene-documentaire-et-ficti.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Jalons de la mise en scène documentaire et fictionnelle du football au cinéma",
+   "file": "001.html",
+   "words": 7174
+  }
+ ],
+ "wordCount": 7174,
+ "fingerprint": "jalons-de-la-mise-en-scene-documentaire-et-fictionnelle-du-football-au-cinema|jan-tilman-schwab",
+ "contentHash": "c072143eef3c0e637270c0cb0994135949fefb6d",
+ "qa": {
+  "sourceWords": 7174,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

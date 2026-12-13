@@ -1,0 +1,52 @@
+{
+ "title": "Le déni de l’écrit à l’écran. L’écrivain, son œuvre et l’univers filmique",
+ "author": "Alain Boillat",
+ "year": 2010,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Décadrages. Cinéma, à travers champs — Décadrages, 16-17 | 2010  Les abîmes de l’adaptation",
+ "source": "https://journals.openedition.org/decadrages/236",
+ "doi": "https://doi.org/10.4000/decadrages.236",
+ "license": "CC BY-NC-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Cet article introductif se propose d’explorer à travers un grand nombre d’exemples – pour la plupart issus du cinéma hollywoodien contemporain – les implications esthétiques et narratologiques de l’hypothèse selon laquelle la figuration de l’écrivain, de l’acte d’écriture et de l’objet livre constituerait, dans le cinéma dominant du moins, une sorte de paradoxe. En effet, bien que le cinéma ne soit pas avare en figures de romanciers ou de poètes, le film narratif s’accommode mal du déficit en termes de spectaculaire et d’action qu’implique la monstration de l’écrit, et développe en général des stratégies narratives visant à nier la matérialité du texte. Ainsi, les réalisateurs et scénaristes exacerbent la dimension orale du verbal, optent pour des motifs comme la panne d’inspiration de l’écrivain (examinée notamment dans Shining, Stanley Kubrick, 1980, et La fenêtre secrète, David Koepp, 2004), associent l’écrit à un personnage qui le met en actes (La neuvième porte, Roman Polanski, 1999 ; Le livre d’Eli, Albert et Allen Hughes, 2010) ou transforment, dans des biopics qui tendent à la « biofiction », le contenu de l’œuvre d’un auteur en un monde. Ce dernier cas de figure est en particulier envisagé à partir de deux films : Kafka (Steven Soderbergh, 1991) et Le festin nu (David Cronenberg, 1991). Cette étude permet de revenir dans une optique renouvelée sur des questions qui ont trait à l’adaptation d’œuvres littéraires et à la mise en abyme.",
+ "keywords": "",
+ "id": "boillat-2010-le-deni-de-lecrit-a-lecran-lecrivain-son-uvre-e",
+ "cover": "covers/boillat-2010-le-deni-de-lecrit-a-lecran-lecrivain-son-uvre-e.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Le déni de l’écrit à l’écran. L’écrivain, son œuvre et l’univers filmique (1/3)",
+   "file": "001.html",
+   "words": 8916
+  },
+  {
+   "n": 2,
+   "title": "Le déni de l’écrit à l’écran. L’écrivain, son œuvre et l’univers filmique (2/3)",
+   "file": "002.html",
+   "words": 8896
+  },
+  {
+   "n": 3,
+   "title": "Le déni de l’écrit à l’écran. L’écrivain, son œuvre et l’univers filmique (3/3)",
+   "file": "003.html",
+   "words": 1039
+  }
+ ],
+ "wordCount": 18851,
+ "fingerprint": "le-deni-de-lecrit-a-lecran-lecrivain-son-uvre-et-lunivers-filmique|alain-boillat",
+ "contentHash": "97f0400f4848d7f88131571f5e593cf5e0df3078",
+ "qa": {
+  "sourceWords": 18851,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

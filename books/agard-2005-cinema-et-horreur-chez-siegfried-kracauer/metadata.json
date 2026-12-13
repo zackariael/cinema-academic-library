@@ -1,0 +1,37 @@
+{
+ "title": "Cinéma et horreur chez Siegfried Kracauer",
+ "author": "Olivier Agard",
+ "year": 2005,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Germanica — Germanica, 37 | 2005  Beauté et laideur dans la littérature, la philosophie et l'art allemand et autrichien au XXe siècle",
+ "source": "https://journals.openedition.org/germanica/446",
+ "doi": "https://doi.org/10.4000/germanica.446",
+ "license": "All rights reserved",
+ "licenseUrl": "",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Dans ses écrits sur le cinéma, Siegfried Kracauer insiste sur l’affinité du cinéma pour l’horreur. Dans les années 1930 et 40 (en particulier dans De Caligari à Hitler), Kracauer propose une lecture psycho-sociologique de l’horreur à l’écran : elle témoigne selon lui d’une crise culturelle qui frappe la classe moyenne allemande. Dans la Théorie du film (1960), il analyse cette affinité en médiologue et en historien de l’art. Le cinéma est selon lui sans concurrence quand il s’agit de montrer l’horreur, parce qu’il a, en tant que médium moderne, un rapport étroit à la « réalité physique ». Le cinéma peut être comparé au bouclier de Persée dans lequel se reflète la tête de la méduse. Il ne permet cependant pas de vaincre l’horreur, mais seulement d’en prendre conscience, comme dans les films documentaires exemplaires de Georges Franju (Le Sang des bêtes et Hôtel des Invalides).",
+ "keywords": "",
+ "id": "agard-2005-cinema-et-horreur-chez-siegfried-kracauer",
+ "mode": "live",
+ "cover": "covers/agard-2005-cinema-et-horreur-chez-siegfried-kracauer.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Cinéma et horreur chez Siegfried Kracauer",
+   "url": "https://journals.openedition.org/germanica/446",
+   "words": 5650
+  }
+ ],
+ "wordCount": 5650,
+ "fingerprint": "cinema-et-horreur-chez-siegfried-kracauer|olivier-agard",
+ "qa": {
+  "verified": "2026-12-13",
+  "chaptersWithText": 1,
+  "log": []
+ }
+}

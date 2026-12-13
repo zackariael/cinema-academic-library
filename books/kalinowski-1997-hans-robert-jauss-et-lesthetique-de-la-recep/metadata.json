@@ -1,0 +1,47 @@
+{
+ "title": "Hans-Robert Jauss et l’esthétique de la réception. De « L’histoire de la littérature comme provocation pour la science de la littérature » (1967) à « Expérience esthétique et herméneutique littéraire (1982) »",
+ "author": "Isabelle Kalinowski",
+ "year": 1997,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Revue germanique internationale — Revue germanique internationale, 8 | 1997  Théorie de la littérature",
+ "source": "https://journals.openedition.org/rgi/649",
+ "doi": "https://doi.org/10.4000/rgi.649",
+ "license": "CC BY-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nd/4.0/",
+ "subjects": [
+  "Réception / publics",
+  "Théorie / analyse filmique"
+ ],
+ "relevance": 30,
+ "summary": "En publiant L’histoire littéraire comme provocation(1967), le romaniste et théoricien de la littérature Hans Robert Jauss entendait introduire un « changement de paradigme » dans sa discipline : retrouver, contre l’histoire littéraire traditionnelle et ses « substantialisations », la véritable historicité de la littérature à travers la dimension du lecteur. Son « esthétique de la réception », théorie syncrétique qui développe et critique certaines positions des formalistes russes et des structuralistes de Prague, tout en s’inspirant à la fois de l’herméneutique gadamérienne et de la critique adornienne des idéologies, n’est cependant jamais parvenue à combler le fossé entre « lecteur implicite » et lecteur réel, et a délibérément tourné le dos à une histoire sociale de la lecture pour préserver dans une herméneutique de « l’expérience littéraire » l’intégrité du sujetesthétique.",
+ "keywords": "",
+ "id": "kalinowski-1997-hans-robert-jauss-et-lesthetique-de-la-recep",
+ "cover": "covers/kalinowski-1997-hans-robert-jauss-et-lesthetique-de-la-recep.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Hans-Robert Jauss et l’esthétique de la réception. De « L’histoire de la littérature comme provocation pour la science de la littérature » (1967) à « Expérience esthétique et herméneutique littéraire ",
+   "file": "001.html",
+   "words": 8992
+  },
+  {
+   "n": 2,
+   "title": "Hans-Robert Jauss et l’esthétique de la réception. De « L’histoire de la littérature comme provocation pour la science de la littérature » (1967) à « Expérience esthétique et herméneutique littéraire ",
+   "file": "002.html",
+   "words": 622
+  }
+ ],
+ "wordCount": 9614,
+ "fingerprint": "hans-robert-jauss-et-lesthetique-de-la-reception-de-lhistoire-de-la-litterature-comme-provocation-pour-la-science-de-la-litterature-1967-a-experience-esthetique-et-hermeneutique-litteraire-1982|isabelle-kalinowski",
+ "contentHash": "0510ad3d230b03b55331b1e66d012c3430637e50",
+ "qa": {
+  "sourceWords": 9614,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

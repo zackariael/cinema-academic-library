@@ -1,0 +1,46 @@
+{
+ "title": "Le travail à France Culture comme action située. Sociologie de la production radiophonique",
+ "author": "Hervé Glevarec",
+ "year": 1999,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Sociologie du travail — Sociologie du travail, Vol. 41 - n° 3 | 1999  Varia",
+ "source": "https://journals.openedition.org/sdt/38533",
+ "doi": "https://doi.org/10.4000/sdt.38533",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Sociologie"
+ ],
+ "relevance": 30,
+ "summary": "La production radiophonique à France Culture croise deux logiques : celle d’une institution chargée de métiers, d’outils et de schémas organisationnels « maison » ; celle d’une situation orientée vers la combinaison réussie et en temps réel d’un projet d’émission, de savoir faire professionnels, de ressources techniques, d’invités souvent novices et d’un public extérieur. À partir d’une analyse fine de l’ensemble des interactions gestuelles, auditives et visuelles qui interviennent dans l’accomplissement du travail radiophonique, l’article nous montre comment les exigences propres à ce « travail en situation » finissent par prendre le pas sur la logique organisationnelle qui préside en amont.",
+ "keywords": "Journalistes; Coordination; Émission en direct; Professionnels de la radio; Techniques radiophoniques; France; Journalists; Live Broadcasts; Radio Professionals",
+ "id": "glevarec-1999-le-travail-a-france-culture-comme-action-situe",
+ "cover": "covers/glevarec-1999-le-travail-a-france-culture-comme-action-situe.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Le travail à France Culture comme action située. Sociologie de la production radiophonique (1/2)",
+   "file": "001.html",
+   "words": 8999
+  },
+  {
+   "n": 2,
+   "title": "Le travail à France Culture comme action située. Sociologie de la production radiophonique (2/2)",
+   "file": "002.html",
+   "words": 862
+  }
+ ],
+ "wordCount": 9861,
+ "fingerprint": "le-travail-a-france-culture-comme-action-situee-sociologie-de-la-production-radiophonique|herve-glevarec",
+ "contentHash": "76a77e5207336f60434e3944c3a9cfb671f2b58b",
+ "qa": {
+  "sourceWords": 9861,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

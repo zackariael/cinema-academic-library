@@ -1,0 +1,40 @@
+{
+ "title": "Le cinéma comme institution",
+ "author": "Shiguéhiko Hasumi",
+ "year": 2022,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Ebisu. Études japonaises — Ebisu, 59 | 2022  Films en miroir. Quarante ans de cinéma au Japon (1980-2020)",
+ "source": "https://journals.openedition.org/ebisu/7405",
+ "doi": "https://doi.org/10.4000/ebisu.7405",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Recueillis en 1983 dans Cinéma, écriture de la tentation (1983), ces quatre textes « quelque peu contre-théoriques », comme Hasumi Shiguéhiko les qualifie lui-même, ont été écrits en 1980 et 1981. Ils permettent de saisir l’originalité de sa pratique critique, fondée sur la rencontre de l’œuvre comme événement, comme sur la difficulté d’en rendre compte eu égard à la configuration épistémologique des pensées contemporaines. Pour désigner ses cibles, Hasumi use des notions d’institution, de récit et de narration, et même de culture. Certainement provocantes, ses positions s’appuient avant tout sur une connaissance précise des débats contemporains en théorie littéraire et cinématographique, en philosophie et en sémiologie.",
+ "keywords": "cinéma; littérature; critique; institution; récit; narration; discours; Literature; Narrative; Criticism; Discourse; eiga 映画; bungaku 文学; monogatari 物語; eiga hyōron 映画評論; seido 制度; setsuwa 説話; gensetsu 言説",
+ "id": "hasumi-2022-le-cinema-comme-institution",
+ "cover": "covers/hasumi-2022-le-cinema-comme-institution.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Le cinéma comme institution",
+   "file": "001.html",
+   "words": 4787
+  }
+ ],
+ "wordCount": 4787,
+ "fingerprint": "le-cinema-comme-institution|shiguehiko-hasumi",
+ "contentHash": "9db9541c00959bb435d96d8ae04451df4fd9d05d",
+ "qa": {
+  "sourceWords": 4787,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

@@ -5,6 +5,31 @@ reception studies and Moroccan / Maghrebi cinema, readable chapter by chapter
 in LNReader's native reader (progress tracking and offline downloads work
 because every section is a stable chapter URL).
 
+## Live repository
+Paste into the app (Sources → Add a plugin repository):
+`https://zackariael.github.io/cinema-academic-library/plugins.min.json`
+(requires the GitHub repository to be public with Pages on: branch `main`, folder `/`).
+
+## Current collection (see catalog/stats.json)
+Only openly licensed (Creative Commons) or public-domain texts are copied here.
+Works that are free to read on OpenEdition under the "Licence OpenEdition Books",
+or deposited on HAL without an open licence, are listed in
+`inventory/references.csv` with the reason, not in the plugin.
+
+## Growing the collection
+```
+python3 tools/discover.py --root .            # OpenAlex + HAL candidates -> sources/candidates.json
+python3 tools/fetch_sources.py --root . --only openedition-journals --limit 500 --min-score 5
+python3 tools/fetch_sources.py --root . --only openedition-books --limit 300
+python3 tools/fetch_sources.py --root . --only hal --limit 700
+node tools/build.js && node tools/serve.js . 8787 &
+node test/run-tests.js http://127.0.0.1:8787/plugins.min.json --report test/pipeline-test-report.md
+tools/sync_repo.sh . ../cinema-academic-library https://zackariael.github.io/cinema-academic-library/
+```
+`fetch_sources.py` reads the licence on each source page; `sources/processed.json`
+remembers what was already checked. The importer uses an honest tool user agent
+and respects robots.txt.
+
 ## Layout
 ```
 plugins.min.json                  repository manifest (paste its URL in the app)

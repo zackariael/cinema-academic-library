@@ -1,0 +1,40 @@
+{
+ "title": "Atelier : La part de fiction dans le cinéma documentaire",
+ "author": "no author",
+ "year": 2009,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Conserveries mémorielles. Revue transdisciplinaire — Conserveries mémorielles, #6 | 2009  La Part de fiction dans les images documentaires",
+ "source": "https://journals.openedition.org/cm/412",
+ "doi": "",
+ "license": "CC BY-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Cet atelier du Lhivic a permis d’examiner la dimension fictionnelle du style documentaire. On a abordé ce sujet pragmatiquement et dans une optique interdisciplinaire, à partir d’extraits de films documentaires et de textes (de Baecque, Delage, Kracauer, Ricœur, etc.). Ces problématiques renvoient directement à celles de l’écriture de l’histoire, discipline dont on interroge particulièrement depuis le tournant linguistique les modes de mise en récit. Tout l’enjeu était alors de ne pas utilise...",
+ "keywords": "",
+ "id": "author-2009-atelier-la-part-de-fiction-dans-le-cinema-docume",
+ "cover": "covers/author-2009-atelier-la-part-de-fiction-dans-le-cinema-docume.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Atelier : La part de fiction dans le cinéma documentaire",
+   "file": "001.html",
+   "words": 492
+  }
+ ],
+ "wordCount": 492,
+ "fingerprint": "atelier-la-part-de-fiction-dans-le-cinema-documentaire|no-author",
+ "contentHash": "35bf3ae8fe65d8a0f0f33166053fb2ed757b0a79",
+ "qa": {
+  "sourceWords": 492,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

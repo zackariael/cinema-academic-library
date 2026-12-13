@@ -1,0 +1,46 @@
+{
+ "title": "« Never Meet Your Heroes ». Généalogie cinématographique et matrice science-fictionnelle dans The Boys",
+ "author": "Thomas Carrier-Lafleur; Baptiste Creps",
+ "year": 2022,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "ReS Futurae. Revue d’études sur la science-fiction — ReS Futurae, 19 | 2022  Séries télévisées de science-fiction",
+ "source": "https://journals.openedition.org/resf/10835",
+ "doi": "https://doi.org/10.4000/resf.10835",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Cet article propose d’étudier The Boys (Prime Vidéo, 2019-en production) depuis une approche généalogique qui fera la lumière sur l’héritage proprement cinématographique de la série, avec une insistance particulière sur sa matrice science-fictionnelle. Le point de départ de cette réflexion réside dans le changement paradigmatique qu’incarne The Boys, à la suite du cinéma de Zack Snyder (Watchmen, 2009 et Batman v Superman : Dawn of Justice, 2016), qui consiste à proposer une relecture réaliste des mythologies du super-héros, dont le modèle traditionnel se trouve ainsi fortement critiqué, voire déconstruit. De même, les auteurs montreront comment l’utilisation de l’imaginaire science- fictionnel, notamment par le recours au film-matrice Scanners (David Cronenberg, 1981), compose une source généalogique patente alors que, dans le même temps, The Boys renouvelle son rapport à la mémoire cinéphilique et à la critique médiatique et politique dans une synthèse formelle du Nouvel Hollywood.",
+ "keywords": "super-héros; Hollywood; sérialité; satire; seriality; superhero; Hollywood (New); consumer society",
+ "id": "creps-2022-never-meet-your-heroes-genealogie-cinematographiq",
+ "cover": "covers/creps-2022-never-meet-your-heroes-genealogie-cinematographiq.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "« Never Meet Your Heroes ». Généalogie cinématographique et matrice science-fictionnelle dans The Boys (1/2)",
+   "file": "001.html",
+   "words": 8666
+  },
+  {
+   "n": 2,
+   "title": "« Never Meet Your Heroes ». Généalogie cinématographique et matrice science-fictionnelle dans The Boys (2/2)",
+   "file": "002.html",
+   "words": 4458
+  }
+ ],
+ "wordCount": 13124,
+ "fingerprint": "never-meet-your-heroes-genealogie-cinematographique-et-matrice-science-fictionnelle-dans-the-boys|thomas-carrier-lafleur-baptiste-creps",
+ "contentHash": "01431fd2be151b8337129c4dcae641d2e7883a59",
+ "qa": {
+  "sourceWords": 13124,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

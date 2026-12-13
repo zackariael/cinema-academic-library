@@ -1,0 +1,42 @@
+{
+ "title": "Maroc, légitimité religieuse du pouvoir et démocratie : un couplage impossible",
+ "author": "Ahmed Benani",
+ "year": 2001,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Civilisations. Revue internationale d’anthropologie et de sciences humaines — Civilisations, 48 | 2001  La question de l'islam et de l'Etat à l'aube du XXIe siècle",
+ "source": "https://journals.openedition.org/civilisations/3464",
+ "doi": "https://doi.org/10.4000/civilisations.3464",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma marocain"
+ ],
+ "relevance": 30,
+ "summary": "The gap between the intellectual language and the local dialects in Morocco has projected intellectuals in a cultural space which was not from Maghreb. More over there has been a general ignorance of the population about the multidimensional and intellectual aspects of Islamic thought and no knowledge and use of Islamic critical stance. The Moroccan kings have legitimate their power by a non criticised interpretation of holly writings, by a contractual root and by a mythical link with the Prophet. It quite succeeded until now to prevent the transformation of « subjects » to « citizens ». In general what has to be conquered in North Africa and by the Islamic thought is surely a critical stance acknowledged of the multiple and complex dimensions of the manifestation of religion in society which is far from a mere discredit of religion.",
+ "keywords": "",
+ "id": "benani-2001-maroc-legitimite-religieuse-du-pouvoir-et-democr",
+ "cover": "covers/benani-2001-maroc-legitimite-religieuse-du-pouvoir-et-democr.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Maroc, légitimité religieuse du pouvoir et démocratie : un couplage impossible",
+   "file": "001.html",
+   "words": 6640
+  }
+ ],
+ "wordCount": 6640,
+ "fingerprint": "maroc-legitimite-religieuse-du-pouvoir-et-democratie-un-couplage-impossible|ahmed-benani",
+ "contentHash": "de05fc949907a324dc63d7bac580ed78563856f9",
+ "qa": {
+  "sourceWords": 6640,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted",
+ "excluded": true,
+ "excludedReason": "off-topic for the thesis"
+}

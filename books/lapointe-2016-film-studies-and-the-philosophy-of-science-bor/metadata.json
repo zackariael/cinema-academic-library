@@ -1,0 +1,40 @@
+{
+ "title": "Film Studies and the Philosophy of Science: Bordwellian Paradigms and Marxist Quarrels",
+ "author": "Julien Lapointe",
+ "year": 2016,
+ "lang": "en",
+ "type": "article",
+ "publisher": "Mise au point. Cahiers de l’association française des enseignants et chercheurs en cinéma et audiovisuel — Mise au point, 8 | 2016  Chapelles et querelles des théories du cinéma",
+ "source": "https://journals.openedition.org/map/2047",
+ "doi": "https://doi.org/10.4000/map.2047",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Cet article se veut une contribution à l’histoire de la théorie du cinéma. Nous visons à démontrer que celle-ci requiert certains éclairages que seules l’historiographie et la philosophie des sciences sont en mesure de lui prodiguer. L’argument est divisé en trois sections : dans la première partie nous examinons en quoi les efforts récents pour historiciser la théorie du cinéma errent en utilisant certains termes et certaines approches empruntés à la philosophie de la science. Dans la deuxième partie nous nous efforçons de réconcilier la conception des changements de paradigmes de Thomas S. Kuhn avec la conception généalogique de l’activité scientifique développée par Stephen Toulmin. Dans la troisième partie, nous redéployons notre perspective kuhnienne-toulminienne pour examiner le débat qui a opposé David Bordwell et Andrew Britton autour de l’étude du cinéma américain classique. Par le fait même, nous nous interrogeons sur les meilleures façons de concevoir les différences disciplinaires disciplinaires qui existent en études cinématographiques. Notre conclusion, enfin, spécule sur l’existence d’une visée commune en études cinématographiques.",
+ "keywords": "épistémologie; théorie du cinéma; David Bordwell; Andrew Britton; cinéma classique; Stephen Toulmin; Thomas Kuhn; epistemology; film theory; classical cinema",
+ "id": "lapointe-2016-film-studies-and-the-philosophy-of-science-bor",
+ "cover": "covers/lapointe-2016-film-studies-and-the-philosophy-of-science-bor.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Film Studies and the Philosophy of Science: Bordwellian Paradigms and Marxist Quarrels",
+   "file": "001.html",
+   "words": 8382
+  }
+ ],
+ "wordCount": 8382,
+ "fingerprint": "film-studies-and-the-philosophy-of-science-bordwellian-paradigms-and-marxist-quarrels|julien-lapointe",
+ "contentHash": "f61f80a04a97a64890b4f060b150f18214984355",
+ "qa": {
+  "sourceWords": 8382,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

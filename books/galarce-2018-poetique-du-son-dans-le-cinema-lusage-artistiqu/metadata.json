@@ -1,0 +1,40 @@
+{
+ "title": "Poétique du son dans le cinéma. L’usage artistique et la dimension éthique",
+ "author": "Gustavo Celedón; Cristian Galarce",
+ "year": 2018,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Filigrane. Musique, Sons, Esthétique, Société — Filigrane, 23 | 2018  L’éthique de la musique et du son",
+ "source": "https://journals.openedition.org/filigrane/893",
+ "doi": "https://doi.org/10.4000/12i87",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Pensé comme usage, le son comprend une multiplicité de champs ou d’activités. L’un d’entre eux, c’est le cinéma. Considéré normalement comme une valeur ajoutée, le son dans le cinéma tend à reproduire une constante culturelle : la domination de la vue sur l’écoute et sur les autres sens. Cette domination nous parle d’une hiérarchie et d’une inégalité sur lesquelles est fondée la vie sensible en général. Une intervention éthique et politique du son acquiert donc une fonction désarticulant aussi bien la hiérarchie que l’inégalité à la base de l’ordre sensible. Dans le cinéma, cela consisterait à faire vivre la dimension sonore et audible tout en expérimentant des façons différentes dans les relations image-son afin de projeter des associations elles aussi différentes entre les sens. En somme, il s’agit d’avoir un cinéma ouvert à une expérience sensible désorganisée par rapport à l’architecture d’une sensibilité « visualisée ».",
+ "keywords": "",
+ "id": "galarce-2018-poetique-du-son-dans-le-cinema-lusage-artistiqu",
+ "cover": "covers/galarce-2018-poetique-du-son-dans-le-cinema-lusage-artistiqu.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Poétique du son dans le cinéma. L’usage artistique et la dimension éthique",
+   "file": "001.html",
+   "words": 7669
+  }
+ ],
+ "wordCount": 7669,
+ "fingerprint": "poetique-du-son-dans-le-cinema-lusage-artistique-et-la-dimension-ethique|gustavo-celedon-cristian-galarce",
+ "contentHash": "3bff81be54f659d2cb69019a1ac4240ad84ea514",
+ "qa": {
+  "sourceWords": 7669,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

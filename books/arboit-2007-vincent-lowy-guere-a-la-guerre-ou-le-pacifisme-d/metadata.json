@@ -1,0 +1,40 @@
+{
+ "title": "Vincent Lowy, Guère à la guerre ou le pacifisme dans le cinéma français 1936-1940. Paris, Éd. L’Harmattan, coll. Esthétiques, 2006, 227 p.",
+ "author": "Gérald Arboit",
+ "year": 2007,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Questions de communication — Questions de communication, 12 | 2007  Crises rhétoriques, crises démocratiques",
+ "source": "https://journals.openedition.org/questionsdecommunication/2483",
+ "doi": "https://doi.org/10.4000/questionsdecommunication.2483",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Théorie / analyse filmique"
+ ],
+ "relevance": 30,
+ "summary": "Après s’être penché sur la représentation des camps nazis (L’Histoire infilmable. Les camps d’extermination nazis à l’écran, Paris, Éd. L’Harmattan, 200 l), Vincent Lowy poursuit son voyage au sein de la Seconde Guerre mondiale avec un nouveau point de vue. Dans Guère à la guerre ou le pacifisme dans le cinéma français (1936-1940), il explore le temps du « Moment munichois à l’écran » (pp. 59-109), depuis la démission des démocraties face à Hitler (1936-1938) jusqu’à la marche à la guerre (19...",
+ "keywords": "",
+ "id": "arboit-2007-vincent-lowy-guere-a-la-guerre-ou-le-pacifisme-d",
+ "cover": "covers/arboit-2007-vincent-lowy-guere-a-la-guerre-ou-le-pacifisme-d.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Vincent Lowy, Guère à la guerre ou le pacifisme dans le cinéma français 1936-1940. Paris, Éd. L’Harmattan, coll. Esthétiques, 2006, 227 p.",
+   "file": "001.html",
+   "words": 998
+  }
+ ],
+ "wordCount": 998,
+ "fingerprint": "vincent-lowy-guere-a-la-guerre-ou-le-pacifisme-dans-le-cinema-francais-1936-1940-paris-ed-lharmattan-coll-esthetiques-2006-227-p|gerald-arboit",
+ "contentHash": "627d7244aab394365a9cd6e432fe9251f0e73ee4",
+ "qa": {
+  "sourceWords": 998,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

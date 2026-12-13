@@ -1,0 +1,40 @@
+{
+ "title": "Spectres de l’Histoire et de la mémoire. La guérilla antifranquiste dans le cinéma documentaire des années 1990-2010",
+ "author": "Virginie Gautier N’dah-Sekou",
+ "year": 2016,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "HispanismeS. Revue de la Société des Hispanistes Français — HispanismeS, 7 | 2016  Spectres de la guérilla dans les cinémas hispaniques",
+ "source": "https://journals.openedition.org/hispanismes/6958",
+ "doi": "https://doi.org/10.4000/hispanismes.6958",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Cet article propose une analyse de trois documentaires sur la mémoire de la résistance au franquisme produits à l’étranger (France et États-Unis) entre 1996 et 2010, à travers le prisme de « l’hantologie » de Jacques Derrida mais également des réflexions de Paul Ricœur sur la « hantise ». À travers ces films, la figure du spectre permet d’interroger le rapport au passé et à la mémoire, et la question de l’héritage de l’antifranquisme au-delà des frontières de l’Espagne.",
+ "keywords": "mémoire; cinéma documentaire; résistance armée au franquisme; spectres; hantologie; héritage; memory; documentary films; armed resistance to Francoism; hauntology; legacy",
+ "id": "gautier-ndah-sekou-2016-spectres-de-lhistoire-et-de-la-memoi",
+ "cover": "covers/gautier-ndah-sekou-2016-spectres-de-lhistoire-et-de-la-memoi.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Spectres de l’Histoire et de la mémoire. La guérilla antifranquiste dans le cinéma documentaire des années 1990-2010",
+   "file": "001.html",
+   "words": 7411
+  }
+ ],
+ "wordCount": 7411,
+ "fingerprint": "spectres-de-lhistoire-et-de-la-memoire-la-guerilla-antifranquiste-dans-le-cinema-documentaire-des-annees-1990-2010|virginie-gautier-ndah-sekou",
+ "contentHash": "3bdd43139b4f8c45ccf07643ec0074b21ec94ddd",
+ "qa": {
+  "sourceWords": 7411,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

@@ -1,0 +1,40 @@
+{
+ "title": "L’alcool, le cinéma et le philosophe. L’influence de Friedrich Nietzsche sur la théorie cinématographique de Jean Epstein à travers les notes du fonds Epstein",
+ "author": "Chiara Tognolotti",
+ "year": 2005,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 46 | 2005  Varia",
+ "source": "https://journals.openedition.org/1895/314",
+ "doi": "https://doi.org/10.4000/1895.314",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Théorie / analyse filmique"
+ ],
+ "relevance": 30,
+ "summary": "La consultation des manuscrits contenus dans le fonds Epstein conservé à la BiFi, permet de mettre en lumière les études que le théoricien et cinéaste conduisait dans les dernières années de sa vie, et de reconstruire le « chantier intellectuel » dans lequel la pensée epsteinienne s’est formée. Ce sont en particulier les fiches consacrées aux œuvres de Friedrich Nietzsche qui ont une place significative dans le fonds. Le but de cet article est d’envisager, à travers l’analyse de cette source, l’importance que l’étude du philosophe allemand a eue dans l’élaboration de la théorie epsteinienne du cinéma, notamment dans ses derniers développements, Esprit de cinéma et Alcool et cinéma.",
+ "keywords": "",
+ "id": "tognolotti-2005-lalcool-le-cinema-et-le-philosophe-linfluenc",
+ "cover": "covers/tognolotti-2005-lalcool-le-cinema-et-le-philosophe-linfluenc.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "L’alcool, le cinéma et le philosophe. L’influence de Friedrich Nietzsche sur la théorie cinématographique de Jean Epstein à travers les notes du fonds Epstein",
+   "file": "001.html",
+   "words": 6239
+  }
+ ],
+ "wordCount": 6239,
+ "fingerprint": "lalcool-le-cinema-et-le-philosophe-linfluence-de-friedrich-nietzsche-sur-la-theorie-cinematographique-de-jean-epstein-a-travers-les-notes-du-fonds-epstein|chiara-tognolotti",
+ "contentHash": "a14891398e5ae85a6b53b8bf1df69a5d7b9a7780",
+ "qa": {
+  "sourceWords": 6239,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

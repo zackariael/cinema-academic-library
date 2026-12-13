@@ -1,0 +1,40 @@
+{
+ "title": "Crise et cinéma, pour quel combat face à l’arrivée des plateformes ?",
+ "author": "Pauline Escande-Gauquié",
+ "year": 2022,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Théorème — Théorème, 34 | 2022  Crise, quelle crise ?",
+ "source": "https://journals.openedition.org/theoreme/631",
+ "doi": "https://doi.org/10.4000/11t0k",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Basé sur une recherche et une enquête menées entre 2012 et 2018 auprès de professionnels du milieu cinématographique (agents, scénaristes, réalisateurs, producteurs, distributeurs, exploitants, techniciens, comédiens), cet article étudie leurs usages d’une rhétorique de crise dans un contexte marqué par l’essor des plateformes comme Netflix, Amazon Prime, etc. Cette rhétorique alerte sur les dangers relatifs à la numérisation de la filière culturelle, dont une large partie des membres du secteur du cinéma français constituant notre population d’enquêtés, estime qu’elle viendrait menacer la diversité culturelle et la place traditionnellement dévolue à la salle de cinéma. La puissance opérée par les géants du numérique sur l’économie et la création du 7e art génère ainsi un sentiment de crise chez les professionnels. Elle s’incarne par un « lobbying affectif » de leur part auprès des acteurs institutionnels afin qu’ils obligent ces nouveaux entrants à se soumettre aux règles du secteur qui garantissent la création et la diversité (taxe, chronologie des médias, etc.).",
+ "keywords": "",
+ "id": "escande-gauquie-2022-crise-et-cinema-pour-quel-combat-face-a",
+ "cover": "covers/escande-gauquie-2022-crise-et-cinema-pour-quel-combat-face-a.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Crise et cinéma, pour quel combat face à l’arrivée des plateformes ?",
+   "file": "001.html",
+   "words": 8777
+  }
+ ],
+ "wordCount": 8777,
+ "fingerprint": "crise-et-cinema-pour-quel-combat-face-a-larrivee-des-plateformes|pauline-escande-gauquie",
+ "contentHash": "b731b8942bcc306ccc9efad4f57b78a29ee1b55a",
+ "qa": {
+  "sourceWords": 8777,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

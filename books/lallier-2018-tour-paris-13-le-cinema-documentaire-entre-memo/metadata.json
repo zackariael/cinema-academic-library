@@ -1,0 +1,40 @@
+{
+ "title": "Tour Paris 13 : le cinéma documentaire entre mémoire et scénographie de l’éphémère",
+ "author": "Thomas Lallier",
+ "year": 2018,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "EchoGéo — EchoGéo, 44 | 2018  Les valorisations territoriales et touristiques du street art",
+ "source": "https://journals.openedition.org/echogeo/15456",
+ "doi": "https://doi.org/10.4000/echogeo.15456",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Le 1er octobre 2013, un banal immeuble des années 1950 appartenant à un ensemble de trois unités d’habitation, situé entre la gare d’Austerlitz et le métro Quai de la Gare dans le treizième arrondissement de Paris, allait accueillir un mois durant plus de 25 000 visiteurs, certains patientant parfois plus d’une dizaine d’heures avant de pouvoir rentrer dans le bâtiment. Rebaptisé Tour Paris 13, cet édifice de neuf étages appartenant à ICF Habitat La Sablière, une des sociétés gérant le patrim...",
+ "keywords": "",
+ "id": "lallier-2018-tour-paris-13-le-cinema-documentaire-entre-memo",
+ "cover": "covers/lallier-2018-tour-paris-13-le-cinema-documentaire-entre-memo.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Tour Paris 13 : le cinéma documentaire entre mémoire et scénographie de l’éphémère",
+   "file": "001.html",
+   "words": 3387
+  }
+ ],
+ "wordCount": 3387,
+ "fingerprint": "tour-paris-13-le-cinema-documentaire-entre-memoire-et-scenographie-de-lephemere|thomas-lallier",
+ "contentHash": "41c94397792cdeb750fd2d3f417160ed823e1089",
+ "qa": {
+  "sourceWords": 3387,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

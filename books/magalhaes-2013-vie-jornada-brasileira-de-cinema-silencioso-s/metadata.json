@@ -1,0 +1,40 @@
+{
+ "title": "VIe Jornada brasileira de cinema silencioso (São Paolo, 11-19 août 2012)",
+ "author": "Rosa Magalhaes",
+ "year": 2013,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 69 | 2013  Varia",
+ "source": "https://journals.openedition.org/1895/4621",
+ "doi": "https://doi.org/10.4000/1895.4621",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Comment rendre le « cinéma des premiers temps » accessible à « tout le monde » et comment le peuple advient-il en tant que sujet dans le cinéma soviétique des années vingt ? Ces deux interrogations, a priori sans rapport entre elles mais qui concernent l’une et l’autre l’histoire et la théorie du cinéma et notre rapport présent à ce que les films du passé nous transmettent, s’articulaient cet été, neuf jours durant, au sein d’une manifestation de grande ampleur, la Jornada brasileira de cinem...",
+ "keywords": "",
+ "id": "magalhaes-2013-vie-jornada-brasileira-de-cinema-silencioso-s",
+ "cover": "covers/magalhaes-2013-vie-jornada-brasileira-de-cinema-silencioso-s.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "VIe Jornada brasileira de cinema silencioso (São Paolo, 11-19 août 2012)",
+   "file": "001.html",
+   "words": 2068
+  }
+ ],
+ "wordCount": 2068,
+ "fingerprint": "vie-jornada-brasileira-de-cinema-silencioso-sao-paolo-11-19-aout-2012|rosa-magalhaes",
+ "contentHash": "d92a8d3e08d9ee6e80ad4e032a19f847e3c113f5",
+ "qa": {
+  "sourceWords": 2068,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

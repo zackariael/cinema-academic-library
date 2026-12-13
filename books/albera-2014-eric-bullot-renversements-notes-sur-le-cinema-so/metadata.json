@@ -1,0 +1,40 @@
+{
+ "title": "Eric Bullot, Renversements. Notes sur le cinéma – Sortir du cinéma. Histoire virtuelle des relations de l’art et du cinéma – Raphaël Bassan, Abécédaire de l’expérimental – la Part de l’Œil. Revue de pensée des arts plastiques – Maria Soliña Barreiro González, La mirada obsesiva : imágenes del tiempo en el cine de vanguardia europeo de los años 20",
+ "author": "François Albera",
+ "year": 2014,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 74 | 2014  Varia",
+ "source": "https://journals.openedition.org/1895/4922",
+ "doi": "https://doi.org/10.4000/1895.4922",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Y a-t-il une « histoire » du cinéma expérimental, qu’appelle-t-on « expérimental » (seul mot que retînt Dominique Noguez pour désigner un certain type de cinéma, mais mot qu’il ne voulait écrire que biffé tandis que le festival de Knokke-le-Zoute, lui, en omettait toutes les voyelles) ? Ces questions accompagnent des courants cinématographiques assez divers qu’on peut rétro-baptiser ainsi dès... Marey, Cohl ou Lucien Bull (Brenez) ou, au contraire, sont liées à l’émergence du mot (or, Jean Gi...",
+ "keywords": "",
+ "id": "albera-2014-eric-bullot-renversements-notes-sur-le-cinema-so",
+ "cover": "covers/albera-2014-eric-bullot-renversements-notes-sur-le-cinema-so.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Eric Bullot, Renversements. Notes sur le cinéma – Sortir du cinéma. Histoire virtuelle des relations de l’art et du cinéma – Raphaël Bassan, Abécédaire de l’expérimental – la Part de l’Œil. Revue de p",
+   "file": "001.html",
+   "words": 2208
+  }
+ ],
+ "wordCount": 2208,
+ "fingerprint": "eric-bullot-renversements-notes-sur-le-cinema-sortir-du-cinema-histoire-virtuelle-des-relations-de-lart-et-du-cinema-raphael-bassan-abecedaire-de-lexperimental-la-part-de-lil-revue-de-pensee-des-arts|francois-albera",
+ "contentHash": "31edf3c7173e5d3cbdbba41676f05191894fe9c2",
+ "qa": {
+  "sourceWords": 2208,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

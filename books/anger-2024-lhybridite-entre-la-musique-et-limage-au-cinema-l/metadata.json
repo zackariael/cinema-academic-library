@@ -1,0 +1,40 @@
+{
+ "title": "L’hybridité entre la musique et l’image au cinéma : la question du support",
+ "author": "Violaine Anger",
+ "year": 2024,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Itinéraires. Littérature, textes, cultures — Itinéraires, 2023-1 | 2024  Hybridités cinématographiques : picturalité et musicalité du septième art",
+ "source": "https://journals.openedition.org/itineraires/14713",
+ "doi": "https://doi.org/10.4000/121sb",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "Cet article compare trois œuvres marquées, à l’image, par l’abstraction, et par un travail étroit sur le lien entre la musique et l’image : certaines aquarelles de Paul Klee, images immobiles mais imprégnées d’une réflexion sur le temps ; Toccata et Fugue de Bach dans la version de Fantasia de Walt Disney ; Trama de Christian Lebrat. La notion d’hybridité semble pertinente pour Klee, très peu pertinente pour Disney et sans doute pertinente pour Lebrat, mais au prix d’un changement d’objet : le travail sur la pellicule, contrairement à Klee qui travaille le support comme lieu d’accueil d’une énergie sans orientation, de lignes et de couleurs. Disney, focalisé sur la question de la synchronisation, contourne ces questions, préférant demeurer en fait dans le cadre de la représentation et de l’imitation. Cette comparaison permet donc de préciser l’un des enjeux majeurs de la notion d’hybridité, celle du support et de comprendre qu’elle engage, en fait, une sémiologie.",
+ "keywords": "traduction; support; rythme visuel; figuration; synchronisation; translation; visual rhythm",
+ "id": "anger-2024-lhybridite-entre-la-musique-et-limage-au-cinema-l",
+ "cover": "covers/anger-2024-lhybridite-entre-la-musique-et-limage-au-cinema-l.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "L’hybridité entre la musique et l’image au cinéma : la question du support",
+   "file": "001.html",
+   "words": 6777
+  }
+ ],
+ "wordCount": 6777,
+ "fingerprint": "lhybridite-entre-la-musique-et-limage-au-cinema-la-question-du-support|violaine-anger",
+ "contentHash": "f8b6bee09f15c3125d6a4d81e6a67a7aec133d4e",
+ "qa": {
+  "sourceWords": 6777,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}
