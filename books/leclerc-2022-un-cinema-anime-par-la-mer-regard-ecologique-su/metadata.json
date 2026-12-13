@@ -1,0 +1,142 @@
+{
+ "title": "Un cinéma animé par la mer : regard écologique sur le cinéma d'animation à partir des films de Jean-François Laguionie",
+ "author": "Léonie Leclerc",
+ "year": 2022,
+ "lang": "fr",
+ "type": "thesis",
+ "halType": "MEM",
+ "source": "https://dumas.ccsd.cnrs.fr/dumas-03978824v1",
+ "license": "CC BY-NC-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "keywords": "Jean-François Laguionie 1939-; Animation; Mer; Fluidité; Milieu; Médium; Plasmaticité; Maillage",
+ "summary": "En posant un regard attentif sur la présence de la mer dans certains films de Jean-François Laguionie, cette recherche part du constat que l'élément naturel dépasse sa représentation : il est un rythme, une forme, une substance, une puissance narrative, une méthode, et au-delà. Il déploie les images et constitue leur matériau, de telle sorte que se dessine une forme de cinéma indissociable de la mer. De ce constat naît un double questionnement : d'abord, quel regard sur le monde nous offre un cinéma porté par la mer ? La constitution d'un environnement filmique fluide met en avant un certain type de présence au monde incarné par les personnages, qui remet en cause des normes anthropocentrées terrestres et invite à un mode d'existence autre. Aussi, dans quelle mesure le cinéma d'animation est-il un médium qui appelle à l'expérimentation d'un tel mode d'existence ? L'animation, art où la création des formes est régie par la plasmaticité, est le médium privilégié d'un cinéma de la mer. C'est que ce médium semble porter en lui les fondements d'une pensée écologique qui appelle à remodeler les relations entre le vivant humain et le vivant non-humain.",
+ "relevance": 36,
+ "publisher": "HAL",
+ "id": "leclerc-2022-un-cinema-anime-par-la-mer-regard-ecologique-su",
+ "cover": "covers/leclerc-2022-un-cinema-anime-par-la-mer-regard-ecologique-su.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Pages liminaires",
+   "file": "001.html",
+   "words": 655
+  },
+  {
+   "n": 2,
+   "title": "INTRODUCTION",
+   "file": "002.html",
+   "words": 3653
+  },
+  {
+   "n": 3,
+   "title": "La mer au cinéma",
+   "file": "003.html",
+   "words": 946
+  },
+  {
+   "n": 4,
+   "title": "La mer comme agent de la narration — p. 17–37 (1/2)",
+   "file": "004.html",
+   "words": 8994
+  },
+  {
+   "n": 5,
+   "title": "La mer comme agent de la narration — p. 38 (2/2)",
+   "file": "005.html",
+   "words": 839
+  },
+  {
+   "n": 6,
+   "title": "La mer comme agent de l'image",
+   "file": "006.html",
+   "words": 6848
+  },
+  {
+   "n": 7,
+   "title": "Fluidité",
+   "file": "007.html",
+   "words": 683
+  },
+  {
+   "n": 8,
+   "title": "La Fabrique",
+   "file": "008.html",
+   "words": 1309
+  },
+  {
+   "n": 9,
+   "title": "Le mouvement",
+   "file": "009.html",
+   "words": 5854
+  },
+  {
+   "n": 10,
+   "title": "La profondeur",
+   "file": "010.html",
+   "words": 7874
+  },
+  {
+   "n": 11,
+   "title": "Milieu",
+   "file": "011.html",
+   "words": 965
+  },
+  {
+   "n": 12,
+   "title": "Écocinéma",
+   "file": "012.html",
+   "words": 2022
+  },
+  {
+   "n": 13,
+   "title": "La plasmaticité",
+   "file": "013.html",
+   "words": 7281
+  },
+  {
+   "n": 14,
+   "title": "Le maillage",
+   "file": "014.html",
+   "words": 5862
+  },
+  {
+   "n": 15,
+   "title": "Médium",
+   "file": "015.html",
+   "words": 1453
+  },
+  {
+   "n": 16,
+   "title": "CONCLUSION",
+   "file": "016.html",
+   "words": 1225
+  },
+  {
+   "n": 17,
+   "title": "BIBLIOGRAPHIE",
+   "file": "017.html",
+   "words": 2477
+  },
+  {
+   "n": 18,
+   "title": "DÉCLARATION SUR L'HONNEUR",
+   "file": "018.html",
+   "words": 242
+  }
+ ],
+ "wordCount": 59182,
+ "fingerprint": "un-cinema-anime-par-la-mer-regard-ecologique-sur-le-cinema-d-animation-a-partir-des-films-de-jean-francois-laguionie|leonie-leclerc",
+ "contentHash": "e7e5273070ec0de50fb80a0230167df8f9a0579f",
+ "qa": {
+  "sourceWords": 58934,
+  "keptRatio": 1.004,
+  "log": [],
+  "pages": 139,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

@@ -1,0 +1,48 @@
+{
+ "title": "Sur les traces du public des théâtres de Pompéi : des spectateurs aux usagers",
+ "author": "Éloïse Letellier-Taillefer",
+ "year": 2024,
+ "lang": "fr",
+ "type": "article",
+ "halType": "COUV",
+ "source": "https://shs.hal.science/halshs-04648849v1",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Réception / publics"
+ ],
+ "keywords": "Ludi; Tessères; Spectateurs de théâtre; Théâtre antique; Théâtre romain; Pompéi",
+ "summary": "",
+ "relevance": 36,
+ "publisher": "HAL",
+ "id": "letellier-taillefer-2024-sur-les-traces-du-public-des-theatr",
+ "cover": "covers/letellier-taillefer-2024-sur-les-traces-du-public-des-theatr.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Sur les traces du public des théâtres de Pompéi : des specta — p. 1–19 (1/2)",
+   "file": "001.html",
+   "words": 8909
+  },
+  {
+   "n": 2,
+   "title": "Sur les traces du public des théâtres de Pompéi : des specta — p. 20–29 (2/2)",
+   "file": "002.html",
+   "words": 4355
+  }
+ ],
+ "wordCount": 13264,
+ "fingerprint": "sur-les-traces-du-public-des-theatres-de-pompei-des-spectateurs-aux-usagers|eloise-letellier-taillefer",
+ "contentHash": "8c704ca34b3164239976d32b132b1eeab7dbd47d",
+ "qa": {
+  "sourceWords": 13386,
+  "keptRatio": 0.991,
+  "log": [
+   "No outline found: book kept as page-ranged sections."
+  ],
+  "pages": 29,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

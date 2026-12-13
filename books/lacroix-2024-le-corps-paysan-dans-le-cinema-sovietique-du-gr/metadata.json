@@ -1,0 +1,72 @@
+{
+ "title": "Le corps paysan dans le cinéma soviétique du « Grand Tournant Stalinien » (1928-1934)",
+ "author": "Guilhem Lacroix",
+ "year": 2024,
+ "lang": "fr",
+ "type": "thesis",
+ "halType": "MEM",
+ "source": "https://dumas.ccsd.cnrs.fr/dumas-04758843v1",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "keywords": "Soviet cinema -- 1900-1945; Peasantry -- USSR -- 1900-1945; Ideology and cinema; Enthousiasme film; 1929; Turksib film; 1935; Le bonheur film; 1931; Odna film; 1930; Le sel de Svanétie film; 1929; La ligne générale film; 1930; La terre film; Cinéma soviétique -- 1900-1945; Paysannerie -- URSS -- 1900-1945; Idéologie et cinéma",
+ "summary": "La fin des années 1920 est marquée par deux processus différents en URSS : l’annonce de la collectivisation des campagnes et la mise au pas idéologique de l’industrie cinématographique. La mainmise de Staline sur l’appareil d’État nous amène à penser ces deux choses comme étant étroitement liées. Le régime stalinien souhaite révolutionner les campagnes, malgré une base militante insuffisante dans la paysannerie, et veut édifier l’image de cette révolution grâce au cinéma, « de tous les arts, le plus important ». Sans doute, l’étau se resserre autour des premiers cinéastes d’avant-garde, contraints de brider leurs ambitions créatives pour répondre aux exigences politiques. Néanmoins, chaque cinéaste s’empare du thème de la collectivisation à sa manière et propose des figurations différentes de la paysannerie, corps social immense en URSS, mais largement ignoré de la première époque du cinéma soviétique. Notre travail, une étude du corps paysan à travers un corpus de sept films produits entre 1928 et 1934, approche les ambitions figuratives des cinéastes qui tentent de construire un « nouvel homme soviétique » rural. L’ambivalence de l’Ancien et le Nouveau, pour reprendre le titre du film d’Eisenstein, anime les campagnes et leur mise à l’écran. Le nouveau bouleverse certainement l’ancien, la machine qu’est le tracteur modifie en profondeur le rapport de l’homme à la terre. Pourtant, l’ancien semble survivre au sein du nouveau, les images soviétiques de la ruralité révolutionné",
+ "relevance": 42,
+ "publisher": "HAL",
+ "id": "lacroix-2024-le-corps-paysan-dans-le-cinema-sovietique-du-gr",
+ "cover": "covers/lacroix-2024-le-corps-paysan-dans-le-cinema-sovietique-du-gr.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Le corps paysan dans le cinéma soviétique du « Grand Tournan — p. 1–23 (1/6)",
+   "file": "001.html",
+   "words": 8992
+  },
+  {
+   "n": 2,
+   "title": "Le corps paysan dans le cinéma soviétique du « Grand Tournan — p. 24–44 (2/6)",
+   "file": "002.html",
+   "words": 8998
+  },
+  {
+   "n": 3,
+   "title": "Le corps paysan dans le cinéma soviétique du « Grand Tournan — p. 45–69 (3/6)",
+   "file": "003.html",
+   "words": 8998
+  },
+  {
+   "n": 4,
+   "title": "Le corps paysan dans le cinéma soviétique du « Grand Tournan — p. 70–93 (4/6)",
+   "file": "004.html",
+   "words": 8999
+  },
+  {
+   "n": 5,
+   "title": "Le corps paysan dans le cinéma soviétique du « Grand Tournan — p. 94–119 (5/6)",
+   "file": "005.html",
+   "words": 8997
+  },
+  {
+   "n": 6,
+   "title": "Le corps paysan dans le cinéma soviétique du « Grand Tournan — p. 120–129 (6/6)",
+   "file": "006.html",
+   "words": 2967
+  }
+ ],
+ "wordCount": 47951,
+ "fingerprint": "le-corps-paysan-dans-le-cinema-sovietique-du-grand-tournant-stalinien-1928-1934|guilhem-lacroix",
+ "contentHash": "81430d1d0e716d686c8c02660de84f778bdb8232",
+ "qa": {
+  "sourceWords": 47825,
+  "keptRatio": 1.003,
+  "log": [
+   "No outline found: book kept as page-ranged sections."
+  ],
+  "pages": 129,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

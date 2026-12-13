@@ -1,0 +1,72 @@
+{
+ "title": "Cinéma en marge, Arménie en mémoire Formes hybrides et expressions d’une identité, 1967-2015 (Serge Avédikian, Yervant Gianikian & Angela Ricci Lucchi, Ornella Macchia, Sergueï Paradjanov, Artavazd Pelechian, Gariné Torossian)",
+ "author": "Shana Kechichian",
+ "year": 2025,
+ "lang": "fr",
+ "type": "thesis",
+ "halType": "MEM",
+ "source": "https://dumas.ccsd.cnrs.fr/dumas-05582644v1",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "keywords": "Mémoire; Expérimental; Animation; Court-métrage; Arménie; Cinéma",
+ "summary": "Ce mémoire explore six courts ou moyens métrages réalisés par des cinéastes d’origine arménienne, des années 1960 aux années 2010. De manière expérimentale, avec l’utilisation du found-footage entre-autres, ou avec les arts plastiques tels que la peinture ou l’animation, chaque film met en avant la culture arménienne et son identité. Entre histoire du cinéma, grande histoire, culture, mémoire et diaspora, les six films (Nous, Artavazd Pelechian / Hommes, années, vie, Yervant Gianikian et Angela Ricci-Lucci / Girl from Moush, Gariné Torossian / Hakob Hovnatanyan, Sergueï Paradjanov / Chienne d’histoire, Serge Avédikian / Papiers d’Arménie, Ornella Macchia) font un tour d’horizon de la représentation arménienne au cinéma, en dehors des circuits plus classiques… De quelles manières raconter une histoire, transmettre une culture, sensibiliser à un imaginaire et une mémoire, sans trop de dialogue ? Comment cette culture peut-elle être mise en avant dans le cinéma et dans les arts plus en général ?",
+ "relevance": 36,
+ "publisher": "HAL",
+ "id": "kechichian-2025-cinema-en-marge-armenie-en-memoire-formes-hy",
+ "cover": "covers/kechichian-2025-cinema-en-marge-armenie-en-memoire-formes-hy.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Cinéma en marge, Arménie en mémoire Formes hybrides et expre — p. 1–30 (1/6)",
+   "file": "001.html",
+   "words": 8990
+  },
+  {
+   "n": 2,
+   "title": "Cinéma en marge, Arménie en mémoire Formes hybrides et expre — p. 31–52 (2/6)",
+   "file": "002.html",
+   "words": 8990
+  },
+  {
+   "n": 3,
+   "title": "Cinéma en marge, Arménie en mémoire Formes hybrides et expre — p. 53–77 (3/6)",
+   "file": "003.html",
+   "words": 8991
+  },
+  {
+   "n": 4,
+   "title": "Cinéma en marge, Arménie en mémoire Formes hybrides et expre — p. 78–97 (4/6)",
+   "file": "004.html",
+   "words": 8931
+  },
+  {
+   "n": 5,
+   "title": "Cinéma en marge, Arménie en mémoire Formes hybrides et expre — p. 98–111 (5/6)",
+   "file": "005.html",
+   "words": 8987
+  },
+  {
+   "n": 6,
+   "title": "Cinéma en marge, Arménie en mémoire Formes hybrides et expre — p. 112–116 (6/6)",
+   "file": "006.html",
+   "words": 1128
+  }
+ ],
+ "wordCount": 46017,
+ "fingerprint": "cinema-en-marge-armenie-en-memoire-formes-hybrides-et-expressions-dune-identite-1967-2015-serge-avedikian-yervant-gianikian-angela-ricci-lucchi-ornella-macchia-serguei-paradjanov-artavazd-pelechian-ga|shana-kechichian",
+ "contentHash": "a3ef98cb68601fe42ef6d4a8c3990627b60a4aa9",
+ "qa": {
+  "sourceWords": 45922,
+  "keptRatio": 1.002,
+  "log": [
+   "No outline found: book kept as page-ranged sections."
+  ],
+  "pages": 116,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

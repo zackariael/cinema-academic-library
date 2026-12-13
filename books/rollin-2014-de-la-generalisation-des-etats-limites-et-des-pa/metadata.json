@@ -1,0 +1,126 @@
+{
+ "title": "De la généralisation des états-limites et des pathologies de l'agir à l'adolescence, à travers le cinéma des années 50 à nos jours",
+ "author": "Maxime Rollin",
+ "year": 2014,
+ "lang": "fr",
+ "type": "thesis",
+ "halType": "MEM",
+ "source": "https://dumas.ccsd.cnrs.fr/dumas-05285708v1",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "keywords": "Identifications; Cinéma; Personnalité de base; Borderline; Etats-limites; Adolescence; Adolescents -- Psychopathologie -- Au cinéma; État-limite psychiatrie -- Au cinéma",
+ "summary": "Pour de nombreux cliniciens de l'adolescence, les états-limites, les troubles borderline de la personnalité et les pathologies dites de l'agir, c'est-à-dire caractérisées par des passages à l'acte répétés de diverses formes, se sont généralisés en France depuis les années 60. Plusieurs psychiatres, anthropologues et sociologues l'expliquent par les modifications profondes de la société et de la famille contemporaines, au travers des valeurs qu'elles transmettent à l'individu. Nous nous sommes demandés si l'on retrouvait cette évolution clinique dans le cinéma, en partant des années 50, soit quelques années avant le basculement repéré par les cliniciens, et en remontant jusqu'à nos jours. Nous avons opéré une sélection arbitraire parmi les films français ou américains sur l'adolescence, à raison d'un par décennie environ. De 1955 à 2003, un corpus de quatre oeuvres a ainsi été constitué, puis analysé sur les plans psychopathologiques et critériologiques. Nous avons retrouvé au cinéma cette généralisation des troubles de la personnalité borderline et des pathologies de l'agir, en même temps qu'une évolution dans les formes ou l'expression de certains passages à l'acte, comme les scarifications et les conduites sexuelles à risque par exemple. Nous avons ensuite discuté de la pertinence et de la validité du trouble borderline à l'adolescence, à la lumière des travaux de quelques auteurs sur la notion de personnalité de base, avant de questionner enfin l'influence que pourrait avo",
+ "relevance": 36,
+ "publisher": "HAL",
+ "id": "rollin-2014-de-la-generalisation-des-etats-limites-et-des-pa",
+ "cover": "covers/rollin-2014-de-la-generalisation-des-etats-limites-et-des-pa.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "De la généralisation des états-limites et des pathologies de — p. 1–27 (1/15)",
+   "file": "001.html",
+   "words": 8831
+  },
+  {
+   "n": 2,
+   "title": "De la généralisation des états-limites et des pathologies de — p. 28–45 (2/15)",
+   "file": "002.html",
+   "words": 8958
+  },
+  {
+   "n": 3,
+   "title": "De la généralisation des états-limites et des pathologies de — p. 46–63 (3/15)",
+   "file": "003.html",
+   "words": 8632
+  },
+  {
+   "n": 4,
+   "title": "De la généralisation des états-limites et des pathologies de — p. 64–79 (4/15)",
+   "file": "004.html",
+   "words": 8753
+  },
+  {
+   "n": 5,
+   "title": "De la généralisation des états-limites et des pathologies de — p. 80–95 (5/15)",
+   "file": "005.html",
+   "words": 8762
+  },
+  {
+   "n": 6,
+   "title": "De la généralisation des états-limites et des pathologies de — p. 96–113 (6/15)",
+   "file": "006.html",
+   "words": 8820
+  },
+  {
+   "n": 7,
+   "title": "De la généralisation des états-limites et des pathologies de — p. 114–127 (7/15)",
+   "file": "007.html",
+   "words": 8544
+  },
+  {
+   "n": 8,
+   "title": "De la généralisation des états-limites et des pathologies de — p. 128–143 (8/15)",
+   "file": "008.html",
+   "words": 8833
+  },
+  {
+   "n": 9,
+   "title": "De la généralisation des états-limites et des pathologies de — p. 144–156 (9/15)",
+   "file": "009.html",
+   "words": 8338
+  },
+  {
+   "n": 10,
+   "title": "De la généralisation des états-limites et des pathologies de — p. 157–173 (10/15)",
+   "file": "010.html",
+   "words": 8900
+  },
+  {
+   "n": 11,
+   "title": "De la généralisation des états-limites et des pathologies de — p. 174–190 (11/15)",
+   "file": "011.html",
+   "words": 8949
+  },
+  {
+   "n": 12,
+   "title": "De la généralisation des états-limites et des pathologies de — p. 191–205 (12/15)",
+   "file": "012.html",
+   "words": 8943
+  },
+  {
+   "n": 13,
+   "title": "De la généralisation des états-limites et des pathologies de — p. 206–223 (13/15)",
+   "file": "013.html",
+   "words": 8971
+  },
+  {
+   "n": 14,
+   "title": "De la généralisation des états-limites et des pathologies de — p. 224–242 (14/15)",
+   "file": "014.html",
+   "words": 8969
+  },
+  {
+   "n": 15,
+   "title": "De la généralisation des états-limites et des pathologies de — p. 243–245 (15/15)",
+   "file": "015.html",
+   "words": 658
+  }
+ ],
+ "wordCount": 123861,
+ "fingerprint": "de-la-generalisation-des-etats-limites-et-des-pathologies-de-l-agir-a-l-adolescence-a-travers-le-cinema-des-annees-50-a-nos-jours|maxime-rollin",
+ "contentHash": "7010032a0d28aeac0cb0251e2d4c01cbeb3def12",
+ "qa": {
+  "sourceWords": 123649,
+  "keptRatio": 1.002,
+  "log": [
+   "No outline found: book kept as page-ranged sections."
+  ],
+  "pages": 245,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

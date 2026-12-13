@@ -1,0 +1,46 @@
+{
+ "title": "Introduction to the Frédéric Gimello-Mesplomb's book : The Invention of the Spectator: How has Early film Spectatorship shaped Audience and Reception Theory. Selected Writings (1900s-1910s). The 1910s : Pioneering insights into audiences studies.",
+ "author": "Frédéric Gimello-Mesplomb",
+ "year": 2024,
+ "lang": "en",
+ "type": "article",
+ "halType": "COUV",
+ "source": "https://shs.hal.science/halshs-04830093v1",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Réception / publics",
+  "Critique",
+  "Genre / femmes",
+  "Sociologie",
+  "Théorie / analyse filmique"
+ ],
+ "keywords": "Censorship; Research; Audience research; Edible Films/economics; Edible Films/history; Cinematography; Audience Studies; Audience characteristics; Spectatorship; Spectators; Film history; 1910s cinema; Audience studies; Early cinema; Film audiences; Spectatorship; Cinema history; Film theory; Media reception; Sociology of cinema; Sociology of audiences; Spectator agency; Moviegoing habits; Silent ",
+ "summary": "THE 1910s : PIONEERING INSIGHTS INTO AUDIENCES STUDIES By Frédéric Gimello-Mesplomb ____________________________________ This book endeavors to unearth the earliest texts, often overlooked or obscure, about the discourse on cinema audiences. We aspire to challenge the prevailing notion that views these pioneering texts from the pre-1920s era as rudimentary attempts, primarily focused on either compiling lists of cinema spectators or delineating their socio-demographic profiles. Contrary to this perception, we aim to demonstrate that these initial writings on audiences have significantly shaped subsequent endeavors, ultimately contributing to establishing a comprehensive theory of audiences—a still delineating and defining field. Drawing from key texts such as Elsaesser and Barker’s Early Cinema: Space, Frame, Narrative (1990), we argue that these early efforts were deeply intertwined with the immense social, economic and cultural transformations reshaping the fabric of modern life in the late 19th and early 20th centuries. The rise of industrial capitalism, urbanization and new forms of industrial labor reorganized experiences of work and leisure in profound ways. Meanwhile, technological innovations from mass printing to photography and moving pictures gave birth to new mass media forms and consumer products catering to emerging urban populations. In this heady milieu of social flux, the introduction of cinema sparked intense debate across many spheres. On one hand, movies w",
+ "relevance": 100,
+ "publisher": "HAL",
+ "id": "gimello-mesplomb-2024-introduction-to-the-frederic-gimello-m",
+ "cover": "covers/gimello-mesplomb-2024-introduction-to-the-frederic-gimello-m.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Introduction to the Frédéric Gimello-Mesplomb's book : The Invention of the Spectator: How has Early film Spectatorship shaped Audience and Reception Theory. Selected Writings (1900s-1910s). The 1910s",
+   "file": "001.html",
+   "words": 2323
+  }
+ ],
+ "wordCount": 2323,
+ "fingerprint": "introduction-to-the-frederic-gimello-mesplomb-s-book-the-invention-of-the-spectator-how-has-early-film-spectatorship-shaped-audience-and-reception-theory-selected-writings-1900s-1910s-the-1910s-pionee|frederic-gimello-mesplomb",
+ "contentHash": "a97a134da541a089329e1961e0c4683865405e52",
+ "qa": {
+  "sourceWords": 2378,
+  "keptRatio": 0.977,
+  "log": [
+   "No outline found: book kept as page-ranged sections."
+  ],
+  "pages": 10,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

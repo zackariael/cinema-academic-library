@@ -1,0 +1,72 @@
+{
+ "title": "Figuration et parole dans quatre films de Pedro Costa : une expression politique de la mémoire. <i>Dans la chambre de Vanda</i> (2000), <i>En avant jeunesse</i> (2006), <i>Cavalo Dinheiro</i> (2014), <i>Vitalina Varela</i> (2019)",
+ "author": "Marie Marquelet",
+ "year": 2020,
+ "lang": "fr",
+ "type": "thesis",
+ "halType": "MEM",
+ "source": "https://dumas.ccsd.cnrs.fr/dumas-02941768v1",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "keywords": "Cinéma -- Thèmes et motifs; Cinéma -- Production et réalisation; Parole -- Au cinéma; Lieu philosophie -- Au cinéma; Mémoire; Langage cinématographique; Cinéma et politique; Cinéma -- Portugal -- 1990-; Pedro Costa 1959-",
+ "summary": "Dans un premier temps il nous faudra donc nous intéresser à la parole dans ses rapports aux espaces. Nous nous proposerons ainsi d’interroger comment, à partir de lieux existants, Costa créé des espaces où peuvent se déployer différents types de paroles. Nous verrons alors qu’en même temps que la parole passe d’un registre réaliste à un registre que nous nommerons prosopopéen s’opère aussi une mutation des espaces, passant d’une représentation proche de la réalité à une figuration s’en détachant. La seconde partie sera l’occasion de nous saisir de la question des corps. Nous verrons ainsi comment coexistent au sein des films de notre corpus deux états des corps. Les uns dépossédés qui concordent à un certain épuisement de la parole, voire à sa résignation. Les autres se réaffirmant quant à eux par la force de fabulation des personnages. Ainsi nous verrons que dans l’oeuvre de Costa la parole associée au travail de figuration des corps tend à ce que les personnages se ressaisissent de leur propre histoire en s’emparant de leur représentation. Enfin la troisième partie nous permettra de saisir ce que la parole, pourtant portée par un individu, peut exprimer d’une communauté. Il s’agira ainsi de voir selon quelles modalités se réalise ce passage. Sans pour autant nous détacher complétement des espaces et des corps nous nous devrons toutefois d’aborder la parole dans une dimension moins matérielle. Aussi prêterons-nous attention à des phénomènes de subjectivisation, autrement dit",
+ "relevance": 36,
+ "publisher": "HAL",
+ "id": "marquelet-2020-figuration-et-parole-dans-quatre-films-de-ped",
+ "cover": "covers/marquelet-2020-figuration-et-parole-dans-quatre-films-de-ped.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Figuration et parole dans quatre films de Pedro Costa : une  — p. 1–27 (1/6)",
+   "file": "001.html",
+   "words": 8994
+  },
+  {
+   "n": 2,
+   "title": "Figuration et parole dans quatre films de Pedro Costa : une  — p. 28–51 (2/6)",
+   "file": "002.html",
+   "words": 8998
+  },
+  {
+   "n": 3,
+   "title": "Figuration et parole dans quatre films de Pedro Costa : une  — p. 52–75 (3/6)",
+   "file": "003.html",
+   "words": 8992
+  },
+  {
+   "n": 4,
+   "title": "Figuration et parole dans quatre films de Pedro Costa : une  — p. 76–98 (4/6)",
+   "file": "004.html",
+   "words": 8992
+  },
+  {
+   "n": 5,
+   "title": "Figuration et parole dans quatre films de Pedro Costa : une  — p. 99–126 (5/6)",
+   "file": "005.html",
+   "words": 8995
+  },
+  {
+   "n": 6,
+   "title": "Figuration et parole dans quatre films de Pedro Costa : une  — p. 127–134 (6/6)",
+   "file": "006.html",
+   "words": 2093
+  }
+ ],
+ "wordCount": 47064,
+ "fingerprint": "figuration-et-parole-dans-quatre-films-de-pedro-costa-une-expression-politique-de-la-memoire-i-dans-la-chambre-de-vanda-i-2000-i-en-avant-jeunesse-i-2006-i-cavalo-dinheiro-i-2014-i-vitalina-varela-i-2|marie-marquelet",
+ "contentHash": "6d6f6ba1bbc0891e9ac154f116c7e44e2d48e5ba",
+ "qa": {
+  "sourceWords": 46934,
+  "keptRatio": 1.003,
+  "log": [
+   "No outline found: book kept as page-ranged sections."
+  ],
+  "pages": 134,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

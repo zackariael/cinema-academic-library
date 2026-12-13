@@ -1,0 +1,70 @@
+{
+ "title": "Quels films pour transmettre quelle(s) histoire(s) cinématographique(s) et culturelle(s) aux apprenants de FLE ?",
+ "author": "Ejla Kovačević",
+ "year": 2020,
+ "lang": "fr",
+ "type": "thesis",
+ "halType": "MEM",
+ "source": "https://dumas.ccsd.cnrs.fr/dumas-03227322v1",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "keywords": "Pedagogy of cinema; Representations; French cinema; Didactique du cinéma; Représentations; Cinéma français",
+ "summary": "Cette recherche explore les avantages et les défis de la didactique du cinéma dans le contexte de l’enseignement du FLE, en interrogeant particulièrement les enjeux de la constitution d’un corpus cinématographique qui permettrait la transmission des représentations véridiques du cinéma et de la culture française. Cette étude de cas menée auprès d’un public d’adultes croates dans le cadre de l’atelier cinéma à Zagreb, vise à examiner les représentations du cinéma et de la culture française que se font les apprenants à travers les films. L’étude repose sur une recherche-action incluant l’analyse de données diverses (productions écrites, enregistrements des cours, questionnaire, journal de cinéma des apprenants). Elle accorde une attention particulière au contexte social des apprenants dans l’interprétation des données, à savoir au cercle culturel et universitaire, qui se révèle dans cette étude comme être à l’origine de certains stéréotypes sur la France. L’étude montre d’ailleurs que la contextualisation des films et les interactions mettant en évidence la relativité d’interprétations filmiques contribuent au développement de la réflexion critique des apprenants.",
+ "relevance": 48,
+ "publisher": "HAL",
+ "id": "kovacevic-2020-quels-films-pour-transmettre-quelle-s-histoir",
+ "cover": "covers/kovacevic-2020-quels-films-pour-transmettre-quelle-s-histoir.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Pages liminaires — p. 1–28 (1/4)",
+   "file": "001.html",
+   "words": 8992
+  },
+  {
+   "n": 2,
+   "title": "Pages liminaires — p. 29–51 (2/4)",
+   "file": "002.html",
+   "words": 9000
+  },
+  {
+   "n": 3,
+   "title": "Pages liminaires — p. 52–78 (3/4)",
+   "file": "003.html",
+   "words": 8993
+  },
+  {
+   "n": 4,
+   "title": "Pages liminaires — p. 79–101 (4/4)",
+   "file": "004.html",
+   "words": 7561
+  },
+  {
+   "n": 5,
+   "title": "Avant-gardiste et dérangeante (adjectif verbal)",
+   "file": "005.html",
+   "words": 420
+  },
+  {
+   "n": 6,
+   "title": "Effacée de l’Histoire",
+   "file": "006.html",
+   "words": 2004
+  }
+ ],
+ "wordCount": 36970,
+ "fingerprint": "quels-films-pour-transmettre-quelle-s-histoire-s-cinematographique-s-et-culturelle-s-aux-apprenants-de-fle|ejla-kovacevic",
+ "contentHash": "3ec712ee2d64463839d95ce09853dc1c6adf69f4",
+ "qa": {
+  "sourceWords": 36853,
+  "keptRatio": 1.003,
+  "log": [],
+  "pages": 119,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

@@ -1,0 +1,73 @@
+{
+ "title": "La distribution e-cinéma en France (2015-2018) : histoire, identité(s), perspectives sectorielles et enjeux nationaux d'une modalité de sortie en ligne",
+ "author": "Corentin Galliou",
+ "year": 2019,
+ "lang": "fr",
+ "type": "thesis",
+ "halType": "MEM",
+ "source": "https://dumas.ccsd.cnrs.fr/dumas-02368908v1",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "keywords": "Cinéma -- Aspect économique; Industrie du cinéma -- 21e siècle; Cinéphiles -- 21e siècle; Distribution des films -- Thèses et écrits académiquess; Cinéma numérique; Vidéo à la demande -- France; Cinémas à domicile -- France",
+ "summary": "Le choix de cet objet d'étude provient du désir initial de travailler sur les stratégies d'adaptation opérées à partir du début des années 2000 par les professionnels de l'industrie cinématographique, en réponse à l'arrivée d'Internet. La découverte du e-cinéma aux débuts de nos recherches nous a ensuite incité à nous recentrer sur l'étude d'une période plus resserrée et plus contemporaine que celle à l'origine envisagée. Indépendamment du fait qu'il comporte l'avantage de délimiter d'emblée l'étude dans le temps (à partir de 2015) et dans la géographie (en France), le e-cinéma représente à nos yeux un cas significatif de la sortie en ligne, puisqu'il cristallise selon nous assez bien les enjeux posés par une telle pratique à l'échelle de notre pays. Comme il constitue – au même titre que toute autre démarche de sortie en ligne – une remise en question de l'exploitation cinématographique telle qu'on avait originellement l'habitude de la concevoir, il nous paraît bon de débuter par une mise en contexte générale de l'évolution de la place de la salle de cinéma dans la diffusion des films – quitte à ce que notre introduction soit un peu disproportionnée (...)",
+ "relevance": 48,
+ "publisher": "HAL",
+ "id": "galliou-2019-la-distribution-e-cinema-en-france-2015-2018-hi",
+ "cover": "covers/galliou-2019-la-distribution-e-cinema-en-france-2015-2018-hi.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "La distribution e-cinéma en France (2015-2018) : histoire, i — p. 1–26 (1/6)",
+   "file": "001.html",
+   "words": 8992
+  },
+  {
+   "n": 2,
+   "title": "La distribution e-cinéma en France (2015-2018) : histoire, i — p. 27–50 (2/6)",
+   "file": "002.html",
+   "words": 8983
+  },
+  {
+   "n": 3,
+   "title": "La distribution e-cinéma en France (2015-2018) : histoire, i — p. 51–75 (3/6)",
+   "file": "003.html",
+   "words": 8997
+  },
+  {
+   "n": 4,
+   "title": "La distribution e-cinéma en France (2015-2018) : histoire, i — p. 76–98 (4/6)",
+   "file": "004.html",
+   "words": 8992
+  },
+  {
+   "n": 5,
+   "title": "La distribution e-cinéma en France (2015-2018) : histoire, i — p. 99–127 (5/6)",
+   "file": "005.html",
+   "words": 9000
+  },
+  {
+   "n": 6,
+   "title": "La distribution e-cinéma en France (2015-2018) : histoire, i — p. 128–131 (6/6)",
+   "file": "006.html",
+   "words": 438
+  }
+ ],
+ "wordCount": 45402,
+ "fingerprint": "la-distribution-e-cinema-en-france-2015-2018-histoire-identite-s-perspectives-sectorielles-et-enjeux-nationaux-d-une-modalite-de-sortie-en-ligne|corentin-galliou",
+ "contentHash": "e6a148e4deb3e281ab19b8fb9cabc56f4923cf08",
+ "qa": {
+  "sourceWords": 45341,
+  "keptRatio": 1.001,
+  "log": [
+   "Page 116 is a scan but tesseract is not installed (OCR skipped).",
+   "No outline found: book kept as page-ranged sections."
+  ],
+  "pages": 131,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

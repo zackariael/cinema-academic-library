@@ -1,0 +1,42 @@
+{
+ "title": "Erotisme et censure : le cinéma français dans l'Espagne franquiste",
+ "author": "Vincent Leroy",
+ "year": 2024,
+ "lang": "fr",
+ "type": "article",
+ "halType": "ART",
+ "source": "https://nantes-universite.hal.science/hal-05674882v1",
+ "license": "CC BY 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "subjects": [
+  "Censure / controverses"
+ ],
+ "keywords": "Censorship; Cultural transfer eroticism French cinema Franco's Spain censorship transfert culturel érotisme cinéma français Espagne franquiste censure; Cultural transfer; Censorship transfert culturel; Érotisme; Cinéma français; Espagne franquiste; Censure; Franco's Spain; Cultural transfer; Eroticism; French cinema; Censure; Espagne franquiste; Cinéma français; Érotisme; Transfert culturel",
+ "summary": "The reception of French cinema in Franco’s Spain in the 1950s is the result of a study based on cultural and cinematographic transfer. Spanish film censorship, through its history, evolution, members, missions and organisation, had a considerable influence on the reception of French cinema in Spain, being its primary cause. And within this censorial organisation, sentimental, sensual, erotic and sexual content dominated the list of themes monitored and censored on the movies by Franco’s authorities. At the edge of the 1950s, French cinema, influenced by the New Wave movement, among others, represented many films reflecting the eroticism of French actresses. However, eroticism in Spain during the same period was closely monitored by the regime’s censors. This article looks at the essential relationship within the cultural transfer of French cinema to Spain in a very specific context, Franco’s dictatorship in the 1950s, through the prism of the eroticism of French cinema.",
+ "relevance": 54,
+ "publisher": "HAL",
+ "id": "leroy-2024-erotisme-et-censure-le-cinema-francais-dans-l-esp",
+ "cover": "covers/leroy-2024-erotisme-et-censure-le-cinema-francais-dans-l-esp.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Erotisme et censure : le cinéma français dans l'Espagne franquiste",
+   "file": "001.html",
+   "words": 8575
+  }
+ ],
+ "wordCount": 8575,
+ "fingerprint": "erotisme-et-censure-le-cinema-francais-dans-l-espagne-franquiste|vincent-leroy",
+ "contentHash": "8f26c311b9b352661b2299d0fe6714a7619a6055",
+ "qa": {
+  "sourceWords": 8541,
+  "keptRatio": 1.004,
+  "log": [
+   "No outline found: book kept as page-ranged sections."
+  ],
+  "pages": 23,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

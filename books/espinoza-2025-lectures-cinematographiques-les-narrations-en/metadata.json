@@ -1,0 +1,132 @@
+{
+ "title": "Lectures cinématographiques‎ : les narrations en voix-off dans <i>Un homme qui dort</i> (Georges Perec et Bernard Queysanne, 1974) et <i>The Age of Innocence</i> (Martin Scorsese, 1993)",
+ "author": "Vanessa Espinoza",
+ "year": 2025,
+ "lang": "fr",
+ "type": "thesis",
+ "halType": "MEM",
+ "source": "https://dumas.ccsd.cnrs.fr/dumas-05527463v1",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Genre / femmes"
+ ],
+ "keywords": "Sexual differentiation -- In cinema -- 1970-; Cinema and women -- 1970-; Women -- In cinema -- 1970-; Un homme qui dort film; The age of innocence film; Voice-over -- France -- 1970-; Voice-over -- United States -- 1970-; Différenciation sexuelle -- Au cinéma -- 1970-; Cinéma et femmes -- 1970-; Femmes -- Au cinéma -- 1970-; Voix off‎ -- États-Unis‎ -- 1970-; Voix off‎ -- France‎ -- 1970-; The age",
+ "summary": "À travers la comparaison entre les esthétiques cinématographiques d'une côte à l'autre de l'Atlantique (comprises conceptions du cinéma de genre et avant-gardes du XXe siècle) ce mémoire cherche à trouver une esthétique générale par rapport à l'utilisation extensive de la voix-off, aussi comme la signification rendue au grain féminin sur celle-ci dans une culture qui met en avance la différence sexuelle.",
+ "relevance": 36,
+ "publisher": "HAL",
+ "id": "espinoza-2025-lectures-cinematographiques-les-narrations-en",
+ "cover": "covers/espinoza-2025-lectures-cinematographiques-les-narrations-en.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Pages liminaires",
+   "file": "001.html",
+   "words": 387
+  },
+  {
+   "n": 2,
+   "title": "Introduction",
+   "file": "002.html",
+   "words": 6350
+  },
+  {
+   "n": 3,
+   "title": "Chapitre 1 : Le texte lu, le texte cité : préservation et différentiation",
+   "file": "003.html",
+   "words": 2547
+  },
+  {
+   "n": 4,
+   "title": "De la voix narrative à la voix narration — p. 22–38 (1/2)",
+   "file": "004.html",
+   "words": 8996
+  },
+  {
+   "n": 5,
+   "title": "De la voix narrative à la voix narration — p. 39–40 (2/2)",
+   "file": "005.html",
+   "words": 1359
+  },
+  {
+   "n": 6,
+   "title": "Narratrices et intériorités : mécanismes et paradoxes de la  — p. 41–56 (1/2)",
+   "file": "006.html",
+   "words": 8922
+  },
+  {
+   "n": 7,
+   "title": "Narratrices et intériorités : mécanismes et paradoxes de la  — p. 57–71 (2/2)",
+   "file": "007.html",
+   "words": 8430
+  },
+  {
+   "n": 8,
+   "title": "The Age of innocence : Le mur des richesses",
+   "file": "008.html",
+   "words": 4248
+  },
+  {
+   "n": 9,
+   "title": "Un homme qui dort : décalages et synchronismes pour une vie  — p. 81–97 (1/2)",
+   "file": "009.html",
+   "words": 9000
+  },
+  {
+   "n": 10,
+   "title": "Un homme qui dort : décalages et synchronismes pour une vie  — p. 98 (2/2)",
+   "file": "010.html",
+   "words": 19
+  },
+  {
+   "n": 11,
+   "title": "Chapitre 3 : Quand les films bavards se taisent : les mots perdus",
+   "file": "011.html",
+   "words": 996
+  },
+  {
+   "n": 12,
+   "title": "The Age of Innocence : La vision du raté",
+   "file": "012.html",
+   "words": 4563
+  },
+  {
+   "n": 13,
+   "title": "Un homme qui dort : La réponse du silence",
+   "file": "013.html",
+   "words": 5091
+  },
+  {
+   "n": 14,
+   "title": "Conclusion",
+   "file": "014.html",
+   "words": 1445
+  },
+  {
+   "n": 15,
+   "title": "Bibliographie",
+   "file": "015.html",
+   "words": 898
+  },
+  {
+   "n": 16,
+   "title": "Annexe",
+   "file": "016.html",
+   "words": 299
+  }
+ ],
+ "wordCount": 63550,
+ "fingerprint": "lectures-cinematographiques-les-narrations-en-voix-off-dans-i-un-homme-qui-dort-i-georges-perec-et-bernard-queysanne-1974-et-i-the-age-of-innocence-i-martin-scorsese-1993|vanessa-espinoza",
+ "contentHash": "536a1f2144f73c8b3439e54b30309cfebc795027",
+ "qa": {
+  "sourceWords": 63422,
+  "keptRatio": 1.002,
+  "log": [
+   "Page 79 is a scan but tesseract is not installed (OCR skipped)."
+  ],
+  "pages": 125,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

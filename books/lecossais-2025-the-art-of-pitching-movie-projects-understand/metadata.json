@@ -1,0 +1,78 @@
+{
+ "title": "The Art of Pitching Movie Projects. Understanding the Dynamics of Workshops and Networks in the Film and TV Industry",
+ "author": "Hélène Laurichesse; Bérénice Bonhomme; Anne-Sophie Béliard; Sarah Lécossais",
+ "year": 2025,
+ "lang": "en",
+ "type": "book",
+ "halType": "OUV",
+ "source": "https://shs.hal.science/halshs-05724053v1",
+ "license": "CC BY 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "subjects": [
+  "Réception / publics",
+  "Festivals",
+  "Sociologie",
+  "Transnational / migrations",
+  "Théorie / analyse filmique"
+ ],
+ "keywords": "عرض الأفلام; مشاريع الأفلام; مهرجانات سينمائية; إنتاج سمعي بصري; كتابة السيناريو; أسواق الأفلام; منتديات الإنتاج المشترك; أعمال قيد الإنجاز; مسلسلات تلفزيونية; اقتباسات أدبية; قطاع الرسوم المتحركة; سينما عابرة للحدود; سينما فنية معولمة; تمويل الأفلام; جلسات العرض; ورش عمل أوروبية; مخرجون من أمريكا اللاتينية; تسليع الأفلام; تطوير الأفلام الوثائقية; مدرب العروض; عرض نتفليكس; سرد القصص; مسرعات المشار",
+ "summary": "The Art of Pitching Movie Projects\" offers a comprehensive analytical exploration of how pitching has become the central engine of the contemporary film and television industry worldwide. Edited by Helene Laurichesse and Berenice Bonhomme, this volume dissects the shift in audiovisual markets, moving from purely transactional models to highly relational networks. Today, international film festivals are no longer just screening venues; they have transformed into \"business festivals\" that host complex project markets, co-production forums, and Work-in-Progress (WIP) sessions. This book provides an unprecedented look at how these intermediation mechanisms shape the development, financing, and ultimate aesthetic of global cinema and television. Through nine researched chapters, academic experts and industry professionals break down the stakes of pitching across various sectors. In the realm of television series, pitching is revealed not merely as a tool to sell a specific project, but as a crucial performance to showcase a screenwriter's talent and secure future hiring. The landscape of literary adaptations is also undergoing a revolution, with initiatives like \"Shoot the Book!\" at the Cannes Film Market accelerating interactions between publishers and producers, demonstrating how literary works are pitched to become high-budget films or premium series. The book does not shy away from questioning the effectiveness and potential formatting risks of these practices. It examines the",
+ "relevance": 66,
+ "publisher": "HAL",
+ "id": "lecossais-2025-the-art-of-pitching-movie-projects-understand",
+ "cover": "covers/lecossais-2025-the-art-of-pitching-movie-projects-understand.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "The Art of Pitching Movie Projects. Understanding the Dynami — p. 1–47 (1/6)",
+   "file": "001.html",
+   "words": 8995
+  },
+  {
+   "n": 2,
+   "title": "The Art of Pitching Movie Projects. Understanding the Dynami — p. 48–82 (2/6)",
+   "file": "002.html",
+   "words": 8947
+  },
+  {
+   "n": 3,
+   "title": "The Art of Pitching Movie Projects. Understanding the Dynami — p. 83–117 (3/6)",
+   "file": "003.html",
+   "words": 8915
+  },
+  {
+   "n": 4,
+   "title": "The Art of Pitching Movie Projects. Understanding the Dynami — p. 118–152 (4/6)",
+   "file": "004.html",
+   "words": 8975
+  },
+  {
+   "n": 5,
+   "title": "The Art of Pitching Movie Projects. Understanding the Dynami — p. 153–185 (5/6)",
+   "file": "005.html",
+   "words": 8971
+  },
+  {
+   "n": 6,
+   "title": "The Art of Pitching Movie Projects. Understanding the Dynami — p. 186–196 (6/6)",
+   "file": "006.html",
+   "words": 2359
+  }
+ ],
+ "wordCount": 47162,
+ "fingerprint": "the-art-of-pitching-movie-projects-understanding-the-dynamics-of-workshops-and-networks-in-the-film-and-tv-industry|helene-laurichesse-berenice-bonhomme-anne-sophie-beliard-sarah-lecossais",
+ "contentHash": "cb6aea38abe6845496f65ae4c2f3a238f219dcec",
+ "qa": {
+  "sourceWords": 46946,
+  "keptRatio": 1.005,
+  "log": [
+   "Page 6 is a scan but tesseract is not installed (OCR skipped).",
+   "Page 7 is a scan but tesseract is not installed (OCR skipped).",
+   "No outline found: book kept as page-ranged sections."
+  ],
+  "pages": 196,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

@@ -1,0 +1,79 @@
+{
+ "title": "Adolescence, vulnérabilité et fractures familiales dans le cinéma de François Ozon",
+ "author": "Mathilde Vray",
+ "year": 2026,
+ "lang": "fr",
+ "type": "thesis",
+ "halType": "MEM",
+ "source": "https://dumas.ccsd.cnrs.fr/dumas-05729893v1",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Sociologie",
+  "Théorie / analyse filmique"
+ ],
+ "keywords": "Sociologie; Analyse filmique; Famille; Adolescence; Cinéma français; François Ozon",
+ "summary": "<div><p>Surnommé « l’enfant terrible du cinéma français » à ses débuts et souvent perçu comme un cinéaste provocateur par la critique, François Ozon se distingue par la singularité avec laquelle il aborde les thématiques liées à l’adolescence et à la famille, motifs récurrents tout au long de son œuvre. Ce mémoire de recherche propose d’interroger la manière dont ces deux sujets sont représentés dans son cinéma, en s’appuyant sur des courts et longs-métrages réalisés sur plusieurs périodes de sa carrière, des années 1990 jusqu’à aujourd’hui.</p> <p>En croisant l’analyse filmique et de la mise en scène avec des outils sociologiques, cette étude cherche à répondre aux questions suivantes : Quelles sont les spécificités du cinéma de François Ozon dans sa représentation de l’adolescence et de la sphère familiale ? Comment son œuvre prend-elle en charge les fractures familiales entre adolescents et adultes ? À travers cette analyse, il s’agit également d’explorer l’évolution de ces thématiques au fil de sa filmographie, tout en mettant en lumière les tensions internes et familiales propres aux personnages adolescents. </p></div>",
+ "relevance": 36,
+ "publisher": "HAL",
+ "id": "vray-2026-adolescence-vulnerabilite-et-fractures-familiales",
+ "cover": "covers/vray-2026-adolescence-vulnerabilite-et-fractures-familiales.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Adolescence, vulnérabilité et fractures familiales dans le c — p. 1–29 (1/7)",
+   "file": "001.html",
+   "words": 8999
+  },
+  {
+   "n": 2,
+   "title": "Adolescence, vulnérabilité et fractures familiales dans le c — p. 30–50 (2/7)",
+   "file": "002.html",
+   "words": 8994
+  },
+  {
+   "n": 3,
+   "title": "Adolescence, vulnérabilité et fractures familiales dans le c — p. 51–73 (3/7)",
+   "file": "003.html",
+   "words": 8996
+  },
+  {
+   "n": 4,
+   "title": "Adolescence, vulnérabilité et fractures familiales dans le c — p. 74–95 (4/7)",
+   "file": "004.html",
+   "words": 8997
+  },
+  {
+   "n": 5,
+   "title": "Adolescence, vulnérabilité et fractures familiales dans le c — p. 96–115 (5/7)",
+   "file": "005.html",
+   "words": 8985
+  },
+  {
+   "n": 6,
+   "title": "Adolescence, vulnérabilité et fractures familiales dans le c — p. 116–139 (6/7)",
+   "file": "006.html",
+   "words": 8978
+  },
+  {
+   "n": 7,
+   "title": "Adolescence, vulnérabilité et fractures familiales dans le c — p. 140–144 (7/7)",
+   "file": "007.html",
+   "words": 945
+  }
+ ],
+ "wordCount": 54894,
+ "fingerprint": "adolescence-vulnerabilite-et-fractures-familiales-dans-le-cinema-de-francois-ozon|mathilde-vray",
+ "contentHash": "eb784c98558e009ba8e4b58d89e2a8db08705d0a",
+ "qa": {
+  "sourceWords": 54760,
+  "keptRatio": 1.002,
+  "log": [
+   "No outline found: book kept as page-ranged sections."
+  ],
+  "pages": 144,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

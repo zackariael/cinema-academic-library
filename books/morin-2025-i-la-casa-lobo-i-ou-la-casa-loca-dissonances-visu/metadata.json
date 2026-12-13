@@ -1,0 +1,66 @@
+{
+ "title": "<i>La casa lobo</i> ou la casa loca : dissonances visuelles, narratives et cognitives à travers le stop motion",
+ "author": "Manon Morin",
+ "year": 2025,
+ "lang": "fr",
+ "type": "thesis",
+ "halType": "MEM",
+ "source": "https://dumas.ccsd.cnrs.fr/dumas-05497991v1",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "keywords": "Horror films -- Chile; Cristóbal León 1980-; Joaquín Cociña 1980-; Cognitive dissonance -- At the cinema; Ugliness -- At the cinema; Animation film -- Chile; Stop-motion; Joaquín Cociña 1980-; Films d'horreur -- Chili; Animation cinéma -- Chili; Laideur -- Au cinéma; Dissonance cognitive -- Au cinéma; Cristóbal León 1980-; Stop-motion",
+ "summary": "Ce mémoire explore comment les dissonances visuelles dans <i>La casa lobo</i> (2018) de Cristobal León et Joaquín Cociña, intéragissent avec et façonnent des dissonances cognitives chez les personnages mais aussi chez les spectateurs.",
+ "relevance": 48,
+ "publisher": "HAL",
+ "id": "morin-2025-i-la-casa-lobo-i-ou-la-casa-loca-dissonances-visu",
+ "cover": "covers/morin-2025-i-la-casa-lobo-i-ou-la-casa-loca-dissonances-visu.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "<i>La casa lobo</i> ou la casa loca : dissonances visuelles, — p. 1–24 (1/5)",
+   "file": "001.html",
+   "words": 8986
+  },
+  {
+   "n": 2,
+   "title": "<i>La casa lobo</i> ou la casa loca : dissonances visuelles, — p. 25–44 (2/5)",
+   "file": "002.html",
+   "words": 8999
+  },
+  {
+   "n": 3,
+   "title": "<i>La casa lobo</i> ou la casa loca : dissonances visuelles, — p. 45–66 (3/5)",
+   "file": "003.html",
+   "words": 8985
+  },
+  {
+   "n": 4,
+   "title": "<i>La casa lobo</i> ou la casa loca : dissonances visuelles, — p. 67–87 (4/5)",
+   "file": "004.html",
+   "words": 8998
+  },
+  {
+   "n": 5,
+   "title": "<i>La casa lobo</i> ou la casa loca : dissonances visuelles, — p. 88–98 (5/5)",
+   "file": "005.html",
+   "words": 4061
+  }
+ ],
+ "wordCount": 40029,
+ "fingerprint": "i-la-casa-lobo-i-ou-la-casa-loca-dissonances-visuelles-narratives-et-cognitives-a-travers-le-stop-motion|manon-morin",
+ "contentHash": "f20689634e0a87d0e24aa844316962a100f5db38",
+ "qa": {
+  "sourceWords": 39934,
+  "keptRatio": 1.002,
+  "log": [
+   "No outline found: book kept as page-ranged sections."
+  ],
+  "pages": 98,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

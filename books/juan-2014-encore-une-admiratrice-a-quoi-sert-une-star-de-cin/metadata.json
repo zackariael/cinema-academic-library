@@ -4,37 +4,79 @@
  "year": 2014,
  "lang": "fr",
  "type": "article",
- "publisher": "Mise au point. Cahiers de l’association française des enseignants et chercheurs en cinéma et audiovisuel — Mise au point, 6 | 2014  Quoi de neuf sur les stars ?",
- "source": "https://journals.openedition.org/map/1684",
- "doi": "https://doi.org/10.4000/map.1684",
+ "halType": "ART",
+ "source": "https://normandie-univ.hal.science/hal-02002553v1",
  "license": "CC BY-NC-ND 4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
  "subjects": [
   "Réception / publics"
  ],
- "relevance": 60,
- "summary": "Cet article s’intéresse aux lettres d’admirateurs et d’admiratrices reçues en 1921 par Sandra Milowanoff, à la suite de son interprétation dans Les deux gamines de Louis Feuillade, et entre 1931 et 1932 par Jean Gabin, alors que celui-ci commençait sa formidable carrière. Ces deux ensembles épistolaires — dont la conservation est exceptionnelle pour la France de l’entre-deux-guerres — font entendre une parole difficilement accessible et rarement prise en compte par l’histoire du cinéma. Une étude des destinataires et des auteurs de ces lettres conduit à analyser les liens entre vedettariat et cinéphilie, puis à examiner la manière dont les stars servent à prolonger le plaisir de la fiction et introduire un peu de rêve dans la réalité. Ainsi, au plus près de ces sources, ce sont les fonctions et les usages des stars qui sont interrogés, non dans une perspective économique et esthétique, mais socialement et culturellement, du point de vue des spectateurs et des spectatrices de cinéma.",
- "keywords": "star-system; star; fan; cinéphile; Vedette; vedettariat; spectateur; lettre; Sandra Milowanoff; Jean Gabin; movie-goer; film-lover; letter; cinema audiences",
+ "keywords": "Film-lover; Movie-goer; Sandra Milowanoff; Cinema audiences; Jean Gabin; Letter; Cinéphile; Lettre; Spectateur; Fan; Vedette; Star-system; Star; Vedettariat",
+ "summary": "Cet article s’intéresse aux lettres d’admirateurs et d’admiratrices reçues en 1921 par Sandra Milovanoff, à la suite de son interprétation dans Les deux gamines de Louis Feuillade, et entre 1931 et 1932 par Jean Gabin, alors que celui-ci commençait sa formidable carrière. Ces deux ensembles épistolaires – dont la conservation est exceptionnelle pour la France de l’entre-deux-guerres – font entendre une parole difficilement accessible et rarement prise en compte par l’histoire du cinéma. Une étude des destinataires et des auteurs de ces lettres conduit à analyser les liens entre vedettariat et cinéphilie, puis à examiner la manière dont les stars servent à prolonger le plaisir de la fiction et introduire un peu de rêve dans la réalité. Ainsi, au plus près de ces sources, ce sont les fonctions et les usages des stars qui sont interrogés, non dans une perspective économique et esthétique, mais socialement et culturellement, du point de vue des spectateurs et des spectatrices de cinéma.",
+ "relevance": 42,
+ "publisher": "HAL",
  "id": "juan-2014-encore-une-admiratrice-a-quoi-sert-une-star-de-cin",
  "cover": "covers/juan-2014-encore-une-admiratrice-a-quoi-sert-une-star-de-cin.jpg",
- "coverGenerated": true,
+ "coverGenerated": false,
  "chapters": [
   {
    "n": 1,
-   "title": "« Encore une admiratrice ! » À quoi sert une star de cinéma : réflexion à l’aune de lettres de spectateurs et de spectatrices (début des années 1920, début des années 1930)",
+   "title": "Pages liminaires",
    "file": "001.html",
-   "words": 6475
+   "words": 408
+  },
+  {
+   "n": 2,
+   "title": "« Encore une admiratrice ! » À quoi sert une star de cinéma : réflexion à l’aune de lettres de spectateurs et de spectatrices (début des années 1920, début des années 1930)",
+   "file": "002.html",
+   "words": 503
+  },
+  {
+   "n": 3,
+   "title": "Étoiles et vers de terre",
+   "file": "003.html",
+   "words": 1024
+  },
+  {
+   "n": 4,
+   "title": "Stars et cinéphilie",
+   "file": "004.html",
+   "words": 1136
+  },
+  {
+   "n": 5,
+   "title": "Requêtes et confidences",
+   "file": "005.html",
+   "words": 806
+  },
+  {
+   "n": 6,
+   "title": "Conclusion",
+   "file": "006.html",
+   "words": 529
+  },
+  {
+   "n": 7,
+   "title": "Liste des illustrations",
+   "file": "007.html",
+   "words": 485
+  },
+  {
+   "n": 8,
+   "title": "Filmographie",
+   "file": "008.html",
+   "words": 1997
   }
  ],
- "wordCount": 6475,
+ "wordCount": 6888,
  "fingerprint": "encore-une-admiratrice-a-quoi-sert-une-star-de-cinema-reflexion-a-laune-de-lettres-de-spectateurs-et-de-spectatrices-debut-des-annees-1920-debut-des-annees-1930|myriam-juan",
- "contentHash": "0389d3d5955e2734d1944f4bc1ed59bdc06e0e7c",
+ "contentHash": "e586b2f5068d6d7ef0bfcbf123944e57fc2ccc7d",
  "qa": {
-  "sourceWords": 6475,
-  "keptRatio": 1.0,
-  "log": [
-   "No official cover found: generated a typographic cover."
-  ]
+  "sourceWords": 7286,
+  "keptRatio": 0.945,
+  "log": [],
+  "pages": 24,
+  "ocr_pages": []
  },
  "mode": "hosted"
 }

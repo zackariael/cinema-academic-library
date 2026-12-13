@@ -1,0 +1,42 @@
+{
+ "title": "Figuration détritique et décharges visuelles. De quelques déchets au cinéma",
+ "author": "Jean-Michel Durafour",
+ "year": 2020,
+ "lang": "fr",
+ "type": "article",
+ "halType": "ART",
+ "source": "https://amu.hal.science/hal-04097113v1",
+ "license": "CC BY-NC-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+ "subjects": [
+  "Théorie / analyse filmique"
+ ],
+ "keywords": "Théorie du cinéma; Cinéma; Esthétique du cinéma; Ecologie; Ecologie art",
+ "summary": "",
+ "relevance": 36,
+ "publisher": "HAL",
+ "id": "durafour-2020-figuration-detritique-et-decharges-visuelles-d",
+ "cover": "covers/durafour-2020-figuration-detritique-et-decharges-visuelles-d.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Figuration détritique et décharges visuelles. De quelques déchets au cinéma",
+   "file": "001.html",
+   "words": 6025
+  }
+ ],
+ "wordCount": 6025,
+ "fingerprint": "figuration-detritique-et-decharges-visuelles-de-quelques-dechets-au-cinema|jean-michel-durafour",
+ "contentHash": "59fffda60a807fcca95ee47233c557bf872907eb",
+ "qa": {
+  "sourceWords": 6011,
+  "keptRatio": 1.002,
+  "log": [
+   "No outline found: book kept as page-ranged sections."
+  ],
+  "pages": 21,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

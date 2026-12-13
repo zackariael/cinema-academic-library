@@ -1,0 +1,67 @@
+{
+ "title": "Penser l'inclusivité en festival de cirque sous le prisme des différents publics et de la médiation culturelle",
+ "author": "Carla Gallon",
+ "year": 2025,
+ "lang": "fr",
+ "type": "thesis",
+ "halType": "MEM",
+ "source": "https://dumas.ccsd.cnrs.fr/dumas-05335024v1",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Réception / publics",
+  "Festivals"
+ ],
+ "keywords": "Arts; Publics; Spectacle vivant; Médiation culturelle; Cirque; Festival; Inclusivité; Démocratisation culturelle",
+ "summary": "Ce travail, qui s'intéresse à l'inclusivité en festival de cirque, est construit en deux parties : une première qui retranscrit mon expérience en tant que stagiaire chargée de communication et d'actions culturelles au Festival des 7 Collines à Saint-Étienne, et une seconde, plus théorique, qui s'interroge de manière plus globale sur l'inclusivité des publics sous le prisme des différents publics et de la médiation culturelle. Cette réflexion s'articule autour d'ouvrages théoriques sur la question de la démocratisation culturelle, de ma propre expérience professionnelle, ainsi que d'un travail de terrain avec des questionnaires et entretiens menés auprès de différents acteurs : artistes, professionnels de la culture, spectateurs du festival et publics bénéficiaires d'actions culturelles en lien avec le Festival des 7 Collines. Il s'agit d'analyser le public présent sur le Festival des 7 Collines, de mesurer les bénéfices et les limites des actions menées en faveur d'une diversification des publics, et de proposer des solutions concrètes en faveur de cette démarche d'inclusivité. Ce travail interroge aussi les discours institutionnels concernant l'inclusivité et la démocratisation culturelle, pouvant tendre à victimiser les classes populaires ou à prêter à la culture des intentions plus importantes que son champ d'action le lui permet.",
+ "relevance": 60,
+ "publisher": "HAL",
+ "id": "gallon-2025-penser-l-inclusivite-en-festival-de-cirque-sous",
+ "cover": "covers/gallon-2025-penser-l-inclusivite-en-festival-de-cirque-sous.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Penser l'inclusivité en festival de cirque sous le prisme de — p. 1–24 (1/5)",
+   "file": "001.html",
+   "words": 9000
+  },
+  {
+   "n": 2,
+   "title": "Penser l'inclusivité en festival de cirque sous le prisme de — p. 25–45 (2/5)",
+   "file": "002.html",
+   "words": 8993
+  },
+  {
+   "n": 3,
+   "title": "Penser l'inclusivité en festival de cirque sous le prisme de — p. 46–64 (3/5)",
+   "file": "003.html",
+   "words": 8993
+  },
+  {
+   "n": 4,
+   "title": "Penser l'inclusivité en festival de cirque sous le prisme de — p. 65–91 (4/5)",
+   "file": "004.html",
+   "words": 8994
+  },
+  {
+   "n": 5,
+   "title": "Penser l'inclusivité en festival de cirque sous le prisme de — p. 92–113 (5/5)",
+   "file": "005.html",
+   "words": 7480
+  }
+ ],
+ "wordCount": 43460,
+ "fingerprint": "penser-l-inclusivite-en-festival-de-cirque-sous-le-prisme-des-differents-publics-et-de-la-mediation-culturelle|carla-gallon",
+ "contentHash": "d708ac748061e884c39e34b253469e944e8bceb1",
+ "qa": {
+  "sourceWords": 43354,
+  "keptRatio": 1.002,
+  "log": [
+   "No outline found: book kept as page-ranged sections."
+  ],
+  "pages": 113,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

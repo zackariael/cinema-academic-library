@@ -1,0 +1,142 @@
+{
+ "title": "Le cinéma d’animation dans les pays francophones d’Afrique de l’Ouest : Entre invisibilité, transmission culturelle et précarité industrielle.",
+ "author": "Edjèdji Assou",
+ "year": 2026,
+ "lang": "fr",
+ "type": "thesis",
+ "halType": "MEM",
+ "source": "https://dumas.ccsd.cnrs.fr/dumas-05662184v1",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma africain"
+ ],
+ "keywords": "Production; Formation; Diffusion; Film d'animation; Afrique de l'Ouest; Afrique francophone; Afrique; Dessin animé; Cinéma d'animation",
+ "summary": "Ce mémoire explore les causes de l'invisibilisation du cinéma d'animation dans les pays francophones d'Afrique de l'Ouest (Bénin, Burkina, Côte d'Ivoire, Mali, Sénégal, Togo). Partant du constat qu'Anna Bazil et le masque sacré (2009), premier film d'animation béninois primé en festival, n'a pu être diffusé sur la télévision nationale tandis que des séries étrangères y passaient en boucle, l'auteur mène une enquête croisée. La première partie retrace l'histoire de l'animation dans la sous-région, des pionniers (Moustapha Alassane, 1965) aux premières productions locales, puis analyse les modèles de formation : autodidaxie, studios-écoles, ateliers avec experts étrangers, résidences gratuites, partenariats avec chaînes internationales (Gulli, TV5MONDE) et apport de la diaspora formée à Gobelins. L'absence d'écoles spécialisées reste le principal frein. La seconde partie étudie les moteurs de création à travers les parcours d'Honoré Essoh (Côte d'Ivoire) et Daniel Atchali (Togo). Tous deux sont passés de la prise de vue réelle à l'animation par nécessité économique et volonté de transmission culturelle. L'analyse esthétique de Pokou, princesse ashanti (2013), premier long métrage d’animation en Afrique de l’Ouest et Nubu et Yara (2017-2021) révèle une tension entre ancrage culturel souhaité (costumes, décors, expressions locales) et contraintes techniques, budgétaires et linguistiques (recours dominant au français). L'étude des circuits de diffusion et des politiques publiques ",
+ "relevance": 54,
+ "publisher": "HAL",
+ "id": "assou-2026-le-cinema-danimation-dans-les-pays-francophones-d",
+ "cover": "covers/assou-2026-le-cinema-danimation-dans-les-pays-francophones-d.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Pages liminaires",
+   "file": "001.html",
+   "words": 327
+  },
+  {
+   "n": 2,
+   "title": "",
+   "file": "002.html",
+   "words": 699
+  },
+  {
+   "n": 3,
+   "title": "Introduction",
+   "file": "003.html",
+   "words": 2336
+  },
+  {
+   "n": 4,
+   "title": "1.1: De la grotte au théâtre optique",
+   "file": "004.html",
+   "words": 1536
+  },
+  {
+   "n": 5,
+   "title": "1.2: Les premiers films d’animation dans les pays francophones d’Afrique de l’Ouest",
+   "file": "005.html",
+   "words": 2489
+  },
+  {
+   "n": 6,
+   "title": "2.1: Les techniques",
+   "file": "006.html",
+   "words": 1342
+  },
+  {
+   "n": 7,
+   "title": "2.2: Les métiers impliqués dans la création d’un film d’animation 2D numérique",
+   "file": "007.html",
+   "words": 931
+  },
+  {
+   "n": 8,
+   "title": "2.3: Les modèles de formation dans les pays francophones d’Afrique de l’Ouest",
+   "file": "008.html",
+   "words": 4318
+  },
+  {
+   "n": 9,
+   "title": "3.1: Les moteurs de la création chez Honoré Essoh et Daniel Atchali",
+   "file": "009.html",
+   "words": 1438
+  },
+  {
+   "n": 10,
+   "title": "3.2: Autres moteurs de la création",
+   "file": "010.html",
+   "words": 548
+  },
+  {
+   "n": 11,
+   "title": "Chapitre 4: Esthétique et diffusion des films d’animation",
+   "file": "011.html",
+   "words": 431
+  },
+  {
+   "n": 12,
+   "title": "4.1: Esthétique et réalités culturelles",
+   "file": "012.html",
+   "words": 2322
+  },
+  {
+   "n": 13,
+   "title": "4.2: Problématiques liées à la diffusion des films d’animation dans les pays francophones d’Afrique de l’Ouest",
+   "file": "013.html",
+   "words": 1714
+  },
+  {
+   "n": 14,
+   "title": "4.3: Rôles du politique dans la création et la diffusion des films d’animation",
+   "file": "014.html",
+   "words": 1342
+  },
+  {
+   "n": 15,
+   "title": "Conclusion",
+   "file": "015.html",
+   "words": 1875
+  },
+  {
+   "n": 16,
+   "title": "Bibliographie:",
+   "file": "016.html",
+   "words": 739
+  },
+  {
+   "n": 17,
+   "title": "Glossaire:",
+   "file": "017.html",
+   "words": 278
+  },
+  {
+   "n": 18,
+   "title": "Annexes:",
+   "file": "018.html",
+   "words": 7482
+  }
+ ],
+ "wordCount": 32147,
+ "fingerprint": "le-cinema-danimation-dans-les-pays-francophones-dafrique-de-louest-entre-invisibilite-transmission-culturelle-et-precarite-industrielle|edjedji-assou",
+ "contentHash": "ff62f096338c2615024c1a3c6d5ea8312e28eb12",
+ "qa": {
+  "sourceWords": 32056,
+  "keptRatio": 1.003,
+  "log": [],
+  "pages": 94,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

@@ -1,0 +1,66 @@
+{
+ "title": "La parenté avec le non-humain dans les films d'Apichatpong Weerasethakul",
+ "author": "Kristina Abdeeva",
+ "year": 2025,
+ "lang": "fr",
+ "type": "thesis",
+ "halType": "MEM",
+ "source": "https://dumas.ccsd.cnrs.fr/dumas-05527545v1",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "keywords": "Cinema -- Thailand -- 21st century; Apichatpong Weerasethakul 1970-; Donna Haraway 1944-; Loong Bonmee raleuk chat film; Ghosts -- At the cinema -- Thailand; Animals -- At the cinema -- Thailand; Film narrative -- Thailand; Cinema -- Themes and motifs; Sud Pralad film; Donna Haraway 1944-; Cinéma -- Thèmes motifs; Récit filmique‎ -- Thaïlande; Cinéma‎ -- Thaïlande -- XXIe siècle; Animaux -- Au cin",
+ "summary": "Ce mémoire analyse l'œuvre cinématographique d'Apichatpong Weerasethakul, dont l'esthétique unique réunit le vernaculaire et le surnaturel en mettant en scène la coexistence des humains, des fantômes, des animaux et d'autres entités non humaines. À travers un récit non-linéaire, ses films explorent la mémoire, la réincarnation et l'altérité, tout en résistant à une lecture strictement anthropocentrique. L'approche posthumaniste de Donna Haraway, s'appuyant notamment sur les concepts de Chthulucène, de sympoïèse et de « making kin » (faire parenté), sert ici de cadre théorique pour réfléchir aux relations entre les espèces dans l'univers cinématographique du réalisateur. L'étude se concentre en particulier sur <i>Tropical Malady</i> (2004) et <i>Oncle Boonmee</i> qui se souvient de ses vies antérieures (2009), dans lesquels les jungles et les grottes deviennent des espaces de mémoire et de transformation. Il met en évidence la manière dont ces films proposent de nouvelles formes de parenté avec le non-humain et poussent les limites du langage cinématographique.",
+ "relevance": 42,
+ "publisher": "HAL",
+ "id": "abdeeva-2025-la-parente-avec-le-non-humain-dans-les-films-d",
+ "cover": "covers/abdeeva-2025-la-parente-avec-le-non-humain-dans-les-films-d.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "La parenté avec le non-humain dans les films d'Apichatpong W — p. 1–23 (1/5)",
+   "file": "001.html",
+   "words": 8989
+  },
+  {
+   "n": 2,
+   "title": "La parenté avec le non-humain dans les films d'Apichatpong W — p. 24–43 (2/5)",
+   "file": "002.html",
+   "words": 8987
+  },
+  {
+   "n": 3,
+   "title": "La parenté avec le non-humain dans les films d'Apichatpong W — p. 44–62 (3/5)",
+   "file": "003.html",
+   "words": 8992
+  },
+  {
+   "n": 4,
+   "title": "La parenté avec le non-humain dans les films d'Apichatpong W — p. 63–82 (4/5)",
+   "file": "004.html",
+   "words": 8986
+  },
+  {
+   "n": 5,
+   "title": "La parenté avec le non-humain dans les films d'Apichatpong W — p. 83–98 (5/5)",
+   "file": "005.html",
+   "words": 5730
+  }
+ ],
+ "wordCount": 41684,
+ "fingerprint": "la-parente-avec-le-non-humain-dans-les-films-d-apichatpong-weerasethakul|kristina-abdeeva",
+ "contentHash": "7aefd7ee734e4ea3b6b6950829bf8e29097ccd23",
+ "qa": {
+  "sourceWords": 41700,
+  "keptRatio": 1.0,
+  "log": [
+   "No outline found: book kept as page-ranged sections."
+  ],
+  "pages": 98,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

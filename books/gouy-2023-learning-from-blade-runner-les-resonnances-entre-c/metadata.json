@@ -1,0 +1,72 @@
+{
+ "title": "Learning from Blade Runner : les résonnances entre cinéma de science-fiction et architecture",
+ "author": "Tom Gouy",
+ "year": 2023,
+ "lang": "fr",
+ "type": "thesis",
+ "halType": "MEM",
+ "source": "https://dumas.ccsd.cnrs.fr/dumas-04275438v1",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "keywords": "Science-fiction; Architecture; Cinéma",
+ "summary": "Ce mémoire est une monographie de la saga cinématographique Blade Runner (Ridley Scott, 1982 et Denis Villeneuve, 2017). Il a pour objectif d’analyser les deux films et leur genre respectif : la science-fiction, afin de révéler les relations qui existent entre le cinéma de science-fiction et l’architecture. Quelle est l’influence du cinéma sur l’architecture ? Quelle est l’influence du cinéma de science-fiction sur l’architecture ? Dans une première partie, le développement s’intéresse aux relations incertaines qu’a eue l’architecture avec les autres formes d’arts (du XVème siècle au XXIème siècle), afin d’amorcer l’apparition du cinéma en tant que septième art et de la relation que le cinéma et l’architecture v ont entretenir durant le XXème siècle jusqu’à aujourd’hui, avec l’utilisation de l’image comme interface principale. La deuxième partie vient aborder l’influence de Blade Runner sur l’architecture. Plus précisément, l’image de la ville dans les deux films : entre réflexion, représentation et influence du cinéma de science-fiction sur l’architecture. En troisième partie et au-delà de l’influence, le mémoire aborde l’apport du cinéma de science-fiction sur l’architecture, dans la réflexion, la mise en œuvre et la réalisation de ces films iconiques.",
+ "relevance": 36,
+ "publisher": "HAL",
+ "id": "gouy-2023-learning-from-blade-runner-les-resonnances-entre-c",
+ "cover": "covers/gouy-2023-learning-from-blade-runner-les-resonnances-entre-c.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Learning from Blade Runner : les résonnances entre cinéma de — p. 1–18 (1/6)",
+   "file": "001.html",
+   "words": 8940
+  },
+  {
+   "n": 2,
+   "title": "Learning from Blade Runner : les résonnances entre cinéma de — p. 19–28 (2/6)",
+   "file": "002.html",
+   "words": 8987
+  },
+  {
+   "n": 3,
+   "title": "Learning from Blade Runner : les résonnances entre cinéma de — p. 29–41 (3/6)",
+   "file": "003.html",
+   "words": 8993
+  },
+  {
+   "n": 4,
+   "title": "Learning from Blade Runner : les résonnances entre cinéma de — p. 42–57 (4/6)",
+   "file": "004.html",
+   "words": 8889
+  },
+  {
+   "n": 5,
+   "title": "Learning from Blade Runner : les résonnances entre cinéma de — p. 58–76 (5/6)",
+   "file": "005.html",
+   "words": 8923
+  },
+  {
+   "n": 6,
+   "title": "Learning from Blade Runner : les résonnances entre cinéma de — p. 77–92 (6/6)",
+   "file": "006.html",
+   "words": 7630
+  }
+ ],
+ "wordCount": 52362,
+ "fingerprint": "learning-from-blade-runner-les-resonnances-entre-cinema-de-science-fiction-et-architecture|tom-gouy",
+ "contentHash": "ab94981464f9e83b39df54c8a38cb47766b371de",
+ "qa": {
+  "sourceWords": 52754,
+  "keptRatio": 0.993,
+  "log": [
+   "No outline found: book kept as page-ranged sections."
+  ],
+  "pages": 92,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

@@ -1,0 +1,108 @@
+{
+ "title": "<i>Après Mein Kampf mes crimes</i> (Ryder, 1940/1945) et <i>Untel père et fils</i> (Duvivier, 1943/1945). Deux films à l’image de la difficile propagande cinématographique française mise en place au sein du Service Cinéma du Commissariat général à l’Information pendant la « drôle de guerre »",
+ "author": "Célia De Saint Riquier",
+ "year": 2023,
+ "lang": "fr",
+ "type": "thesis",
+ "halType": "MEM",
+ "source": "https://dumas.ccsd.cnrs.fr/dumas-05033357v1",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "keywords": "France Commissariat général à l'Information 1939-1940; Cinéma et propagande -- France; Films de propagande",
+ "summary": "Ce mémoire s’attache à interroger la paternité souvent affirmée dans la littérature spécialisée du Service Cinéma du Commissariat général à l’Information sur les films <i>Après Mein Kampf mes crimes</i> d’Alexandre Ryder et <i>Untel père et fils</i> de Julien Duvivier. Si la relation entre l’institution et ces films est en réalité plus complexe qu’elle n'y paraît, les deux œuvres proposent, presque malgré elles, un certain reflet des composantes et problématiques du Service Cinéma. Cette section du CGI, créée pendant la « drôle de guerre », connaît un certain nombre de difficultés l’empêchant de mettre en place une action de propagande cinématographique efficace, à l’instar de ses voisins allemands ou plus tard américains. Dans les difficultés que ces films rencontrent tout comme dans les maladresses de leur propos propagandiste, les deux longs-métrages témoignent de toute la complexe propagande du septième art que cherche à mettre en place à la fois Jean Giraudoux, qui dirige le CGI et le personnel du Service Cinéma.",
+ "relevance": 36,
+ "publisher": "HAL",
+ "id": "riquier-2023-i-apres-mein-kampf-mes-crimes-i-ryder-1940-1945",
+ "cover": "covers/riquier-2023-i-apres-mein-kampf-mes-crimes-i-ryder-1940-1945.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "<i>Après Mein Kampf mes crimes</i> (Ryder, 1940/1945) et <i> — p. 1–29 (1/12)",
+   "file": "001.html",
+   "words": 8987
+  },
+  {
+   "n": 2,
+   "title": "<i>Après Mein Kampf mes crimes</i> (Ryder, 1940/1945) et <i> — p. 30–48 (2/12)",
+   "file": "002.html",
+   "words": 8992
+  },
+  {
+   "n": 3,
+   "title": "<i>Après Mein Kampf mes crimes</i> (Ryder, 1940/1945) et <i> — p. 49–64 (3/12)",
+   "file": "003.html",
+   "words": 8982
+  },
+  {
+   "n": 4,
+   "title": "<i>Après Mein Kampf mes crimes</i> (Ryder, 1940/1945) et <i> — p. 65–83 (4/12)",
+   "file": "004.html",
+   "words": 8992
+  },
+  {
+   "n": 5,
+   "title": "<i>Après Mein Kampf mes crimes</i> (Ryder, 1940/1945) et <i> — p. 84–100 (5/12)",
+   "file": "005.html",
+   "words": 8990
+  },
+  {
+   "n": 6,
+   "title": "<i>Après Mein Kampf mes crimes</i> (Ryder, 1940/1945) et <i> — p. 101–116 (6/12)",
+   "file": "006.html",
+   "words": 9000
+  },
+  {
+   "n": 7,
+   "title": "<i>Après Mein Kampf mes crimes</i> (Ryder, 1940/1945) et <i> — p. 117–135 (7/12)",
+   "file": "007.html",
+   "words": 9000
+  },
+  {
+   "n": 8,
+   "title": "<i>Après Mein Kampf mes crimes</i> (Ryder, 1940/1945) et <i> — p. 136–155 (8/12)",
+   "file": "008.html",
+   "words": 8964
+  },
+  {
+   "n": 9,
+   "title": "<i>Après Mein Kampf mes crimes</i> (Ryder, 1940/1945) et <i> — p. 156–175 (9/12)",
+   "file": "009.html",
+   "words": 8992
+  },
+  {
+   "n": 10,
+   "title": "<i>Après Mein Kampf mes crimes</i> (Ryder, 1940/1945) et <i> — p. 176–193 (10/12)",
+   "file": "010.html",
+   "words": 8997
+  },
+  {
+   "n": 11,
+   "title": "<i>Après Mein Kampf mes crimes</i> (Ryder, 1940/1945) et <i> — p. 194–214 (11/12)",
+   "file": "011.html",
+   "words": 8992
+  },
+  {
+   "n": 12,
+   "title": "<i>Après Mein Kampf mes crimes</i> (Ryder, 1940/1945) et <i> — p. 215–234 (12/12)",
+   "file": "012.html",
+   "words": 5598
+  }
+ ],
+ "wordCount": 104486,
+ "fingerprint": "i-apres-mein-kampf-mes-crimes-i-ryder-1940-1945-et-i-untel-pere-et-fils-i-duvivier-1943-1945-deux-films-a-limage-de-la-difficile-propagande-cinematographique-francaise-mise-en-place-au-sein-du-service|celia-de-saint-riquier",
+ "contentHash": "af111a3bb73cefa3ddc2bcb331d6d2e6bb6f350a",
+ "qa": {
+  "sourceWords": 107323,
+  "keptRatio": 0.974,
+  "log": [
+   "No outline found: book kept as page-ranged sections."
+  ],
+  "pages": 234,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

@@ -1,0 +1,42 @@
+{
+ "title": "Toward an Archaeology of the Cinema/Technology Relation: From Mechanization to “Digital Cinema”",
+ "author": "Benoît Turquety",
+ "year": 2014,
+ "lang": "en",
+ "type": "article",
+ "halType": "COUV",
+ "source": "https://univ-paris8.hal.science/hal-04231328v1",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "keywords": "Technology; Film history; Walter Benjamin",
+ "summary": "As is well known, the history of the cinematic medium has established itself from the very beginning as a technological history. The reasons for this fact are numerous and complex: from patents and their economic – or patriotic – impli- cations, to the pedagogy of the mechanisms of the illusion to the curious. In any case, all the historical essays on moving pictures published between 1895 and around 1925 conceive their task as the description of the evolution of the ma- chines, and the historical-ideological determination of the important innova- tions. The history of the medium began to be conceived differently when it began to be perceived as an art form, a transformation that can already be sensed in Terry Ramsaye’s book of 1926, and is completed in Paul Rotha’s 1930 volume and Bardèche and Brasillach’s 1935 history of film.2 But in fact, during that time, the history of technology as a discipline was not yet founded. Its project was constructed precisely during these early 1930s. So there seems to be an odd historical delay or missed beat between the evolutions of the history of cinema and of the history of technology, the first being techno- logically oriented before the second emerged, and then turning away from the machines. A strange coincidence.",
+ "relevance": 36,
+ "publisher": "HAL",
+ "id": "turquety-2014-toward-an-archaeology-of-the-cinema-technology",
+ "cover": "covers/turquety-2014-toward-an-archaeology-of-the-cinema-technology.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Toward an Archaeology of the Cinema/Technology Relation: From Mechanization to “Digital Cinema”",
+   "file": "001.html",
+   "words": 8393
+  }
+ ],
+ "wordCount": 8393,
+ "fingerprint": "toward-an-archaeology-of-the-cinema-technology-relation-from-mechanization-to-digital-cinema|benoit-turquety",
+ "contentHash": "6eeff2942463b8cea89fabd7d9b18adeddc0ab5e",
+ "qa": {
+  "sourceWords": 8565,
+  "keptRatio": 0.98,
+  "log": [
+   "No outline found: book kept as page-ranged sections."
+  ],
+  "pages": 21,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

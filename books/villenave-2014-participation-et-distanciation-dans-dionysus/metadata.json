@@ -1,0 +1,42 @@
+{
+ "title": "Participation et distanciation dans Dionysus in ’69. De la performance de Richard Schechner au film de Brian De Palma",
+ "author": "Baptiste Villenave",
+ "year": 2014,
+ "lang": "fr",
+ "type": "article",
+ "halType": "ART",
+ "source": "https://normandie-univ.hal.science/hal-01613472v1",
+ "license": "CC BY-NC 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "subjects": [
+  "Théorie / analyse filmique"
+ ],
+ "keywords": "Brian DePalma; Performance Studies; Theatre and performing arts; Richard Schechner; Film Studies; Cinema - United States; Film aesthetics; Cinéma et théâtre; Cinéma - Etats-Unis; Cinéma - 20e siècle; Etudes cinématogaphiques; Brian De Palma; Cinéma - Esthétique; Théâtre et cinéma; Cinéma",
+ "summary": "Dans sa performance <I>Dionysus in ’69</I> (1968), manifeste du théâtre environnemental, Richard Schechner remet en cause l’opposition entre scène et salle, mais surtout, le temps de certaines scènes de communion collective, appelle le spectateur à participer physiquement. Au contraire, à d’autres moments, il multiplie les effets de distanciation. Dans quelle mesure Brian De Palma, dans le film qui résulte de la captation du spectacle (1970), cherche-t-il à traduire cinématographiquement ces caractéristiques originales ?",
+ "relevance": 36,
+ "publisher": "HAL",
+ "id": "villenave-2014-participation-et-distanciation-dans-dionysus",
+ "cover": "covers/villenave-2014-participation-et-distanciation-dans-dionysus.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Participation et distanciation dans Dionysus in ’69. De la performance de Richard Schechner au film de Brian De Palma",
+   "file": "001.html",
+   "words": 6449
+  }
+ ],
+ "wordCount": 6449,
+ "fingerprint": "participation-et-distanciation-dans-dionysus-in-69-de-la-performance-de-richard-schechner-au-film-de-brian-de-palma|baptiste-villenave",
+ "contentHash": "b01447b17240f4e68e204156886063ee16425af7",
+ "qa": {
+  "sourceWords": 6532,
+  "keptRatio": 0.987,
+  "log": [
+   "No outline found: book kept as page-ranged sections."
+  ],
+  "pages": 15,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

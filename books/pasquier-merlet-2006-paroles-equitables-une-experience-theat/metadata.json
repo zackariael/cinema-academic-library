@@ -1,0 +1,49 @@
+{
+ "title": "Paroles équitables, une expérience théâtrale de l’altérité",
+ "author": "Elisabeth Pasquier-Merlet",
+ "year": 2006,
+ "lang": "fr",
+ "type": "article",
+ "halType": "ART",
+ "source": "https://shs.hal.science/halshs-03138570v1",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma africain",
+  "Transnational / migrations"
+ ],
+ "keywords": "Pièce de théâtre; Bangui; Nantes; Migration; Rapports Européens-Africains; Rapport nord-sud; Pièce de théâtre",
+ "summary": "Cet article est certes une mise en récit d’une expérience théâtrale peu ordinaire permettant d’en garder la mémoire et d’en expliciter l’histoire, la méthode et les choix. II dévoile les difficultés mais aussi « les rencontres » qui, aux différentes étapes de la réalisation de ces « paroles équitables » (entretiens, répétition, représentation, etc.), contribuent à enrichir le sens de ces paroles récoltées. II permet surtout par sa posture réflexive d’insister sur les différents types d’enjeux que porte une telle expérience. Enjeux politiques : redonner la parole à des personnes qui en sont habituellement privées, réhabiliter l’oralité, bousculer les représentations du monde, de l’autre et de soi et notamment le rapport Nord/Sud. Enjeu méthodologique : interroger la situation d’entretien. Seule la parole des interviewés restera, sans être suivie des mots analysant et clarifiant du chercheur. Ici, celui-ci devient un passeur entre les interviewés et les comédiens, ils renseignent ces derniers sur le langage du corps, l’intonation, etc. qui ajoutent au sens des mots. Et ce pour que ces mêmes comédiens prêtent les langages de leur corps pour devenir, à leur tour, les passeurs de ces paroles. Cette expérience repose également sur l’enjeu du déplacement de la recherche hors de son univers habituel et de ces modes de dévoilement du monde, elle s’ouvre alors à et dans l’espace public pour mieux y être réappropriée par ces citoyens/spectateurs.",
+ "relevance": 36,
+ "publisher": "HAL",
+ "id": "pasquier-merlet-2006-paroles-equitables-une-experience-theat",
+ "cover": "covers/pasquier-merlet-2006-paroles-equitables-une-experience-theat.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Paroles équitables, une expérience théâtrale de l’altérité — p. 1–26 (1/2)",
+   "file": "001.html",
+   "words": 8990
+  },
+  {
+   "n": 2,
+   "title": "Paroles équitables, une expérience théâtrale de l’altérité — p. 27–31 (2/2)",
+   "file": "002.html",
+   "words": 996
+  }
+ ],
+ "wordCount": 9986,
+ "fingerprint": "paroles-equitables-une-experience-theatrale-de-lalterite|elisabeth-pasquier-merlet",
+ "contentHash": "fdc1c5954d058cf982ef85f9b86b0cdec55aafcc",
+ "qa": {
+  "sourceWords": 10302,
+  "keptRatio": 0.969,
+  "log": [
+   "No outline found: book kept as page-ranged sections."
+  ],
+  "pages": 31,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

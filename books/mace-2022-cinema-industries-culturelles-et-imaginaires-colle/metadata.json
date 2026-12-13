@@ -1,0 +1,42 @@
+{
+ "title": "Cinéma, industries culturelles et imaginaires collectifs dans l'œuvre d'Edgar Morin",
+ "author": "Eric Macé",
+ "year": 2022,
+ "lang": "fr",
+ "type": "article",
+ "halType": "ART",
+ "source": "https://shs.hal.science/halshs-03735513v1",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "keywords": "Collective imaginaries; Cultural industries; Cinema; Edgar Morin; Imaginaires collectifs; Industries culturelles; Cinéma; Edgar Morin",
+ "summary": "L'article souligne l'originalité des études d'Edgar Morin sur le cinéma, les industries culturelles et la culture de masse. Dans un contexte où les intellectuels rejettent la culture de masse comme culture dégradée et comme instrument d'abêtissement idéologique et de domination des classes populaires par le capitalisme, Morin revalorise la culture de masse. Les principales analyses que Morin a menées sur le cinéma et les stars de cinéma sont présentées de manière synthétique : le cinéma comme construction et expression des mythes sociaux et des imaginaires collectifs, et la contradiction invention/standardisation comme moteur de la culture de masse et comme une des clés de comprendre sa dynamique. Le manque de reconnaissance dont a souffert en France l'approche socio-anthropologique de la culture de masse de Morin est commenté, largement causé par le rejet que Pierre Bourdieu a manifesté envers “L'Esprit du temps”. Enfin, la réévaluation que les études de Morin sur la culture de masse ont eue à la suite du développement des Cultural Studies est soulignée.",
+ "relevance": 48,
+ "publisher": "HAL",
+ "id": "mace-2022-cinema-industries-culturelles-et-imaginaires-colle",
+ "cover": "covers/mace-2022-cinema-industries-culturelles-et-imaginaires-colle.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Cinéma, industries culturelles et imaginaires collectifs dans l'œuvre d'Edgar Morin",
+   "file": "001.html",
+   "words": 3265
+  }
+ ],
+ "wordCount": 3265,
+ "fingerprint": "cinema-industries-culturelles-et-imaginaires-collectifs-dans-l-uvre-d-edgar-morin|eric-mace",
+ "contentHash": "fc759a511f63b0128caa0ea1a9b6d2d8cf6a2829",
+ "qa": {
+  "sourceWords": 3257,
+  "keptRatio": 1.002,
+  "log": [
+   "No outline found: book kept as page-ranged sections."
+  ],
+  "pages": 6,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

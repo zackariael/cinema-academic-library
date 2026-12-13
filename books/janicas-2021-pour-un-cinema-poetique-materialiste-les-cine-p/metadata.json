@@ -1,0 +1,46 @@
+{
+ "title": "Pour un cinéma poétique « matérialiste » : les ciné-poèmes dansés de Marie Menken",
+ "author": "Bárbara Janicas",
+ "year": 2021,
+ "lang": "fr",
+ "type": "article",
+ "halType": "COUV",
+ "source": "https://univ-paris8.hal.science/hal-04127797v1",
+ "license": "CC BY 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "keywords": "Caméra somatique; Ciné-danse; Ciné-poème; Marie Menken",
+ "summary": "Ce chapitre propose d’aborder le cinéma de Marie Menken, souvent rapproché de la peinture et parfois aussi de la danse, comme le domaine d’affirmation d’un autre cinéma poétique « matérialiste » au sein de l’avant-garde américaine des années 1940-1970. En privilégiant la dimension expérientielle et matérielle de son travail avec le support filmique, nous allons montrer que la poésie des films de Menken tient moins au modèle lyrique célébré à l’époque par Maya Deren, qu’à l’idée du « ciné-poème » véhiculée par les avant-gardes des années 1920. En nous appuyant sur les témoignages de Stan Brakhage et Jonas Mekas, qui furent les premiers à louer la capacité de Menken à traduire la réalité filmée en « poésie d’images vibrantes de mouvement », nous allons essayer de montrer comment sa pratique filmique expérimentale invite à l’expérience somatique d’une forme d’expression poétique des objets, de la lumière, et du corps-mobile invisible derrière l’appareil.",
+ "relevance": 36,
+ "publisher": "HAL",
+ "id": "janicas-2021-pour-un-cinema-poetique-materialiste-les-cine-p",
+ "cover": "covers/janicas-2021-pour-un-cinema-poetique-materialiste-les-cine-p.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Pages liminaires",
+   "file": "001.html",
+   "words": 165
+  },
+  {
+   "n": 2,
+   "title": "Bárbara Janicas (Université Paris 8, EDESTA-ESTCA)",
+   "file": "002.html",
+   "words": 6608
+  }
+ ],
+ "wordCount": 6773,
+ "fingerprint": "pour-un-cinema-poetique-materialiste-les-cine-poemes-danses-de-marie-menken|barbara-janicas",
+ "contentHash": "8b21fd8a97a9c9fe7446f420a1529b910ac23e20",
+ "qa": {
+  "sourceWords": 6753,
+  "keptRatio": 1.003,
+  "log": [],
+  "pages": 15,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

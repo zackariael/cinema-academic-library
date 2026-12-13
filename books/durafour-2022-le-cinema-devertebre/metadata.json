@@ -1,0 +1,42 @@
+{
+ "title": "Le cinéma dévertébré",
+ "author": "Jean-Michel Durafour",
+ "year": 2022,
+ "lang": "fr",
+ "type": "article",
+ "halType": "COUV",
+ "source": "https://amu.hal.science/hal-04434304v1",
+ "license": "CC BY 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "subjects": [
+  "Théorie / analyse filmique"
+ ],
+ "keywords": "Insects; Experimental Cinema; Film Theory; Film Aesthetics; Cinéma expérimental; Insectes; Théorie du cinéma; Esthétique du cinéma",
+ "summary": "",
+ "relevance": 36,
+ "publisher": "HAL",
+ "id": "durafour-2022-le-cinema-devertebre",
+ "cover": "covers/durafour-2022-le-cinema-devertebre.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Le cinéma dévertébré",
+   "file": "001.html",
+   "words": 5966
+  }
+ ],
+ "wordCount": 5966,
+ "fingerprint": "le-cinema-devertebre|jean-michel-durafour",
+ "contentHash": "7a3772f7fab34e4380c688b8a84ffa958996e15d",
+ "qa": {
+  "sourceWords": 5948,
+  "keptRatio": 1.003,
+  "log": [
+   "No outline found: book kept as page-ranged sections."
+  ],
+  "pages": 13,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

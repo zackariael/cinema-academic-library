@@ -1,0 +1,114 @@
+{
+ "title": "L'institution du Jeu de Paume : au prisme des migrations, hybridations et mutations modernes et contemporaines du cinéma",
+ "author": "Carla Le Touzé",
+ "year": 2019,
+ "lang": "fr",
+ "type": "thesis",
+ "halType": "MEM",
+ "source": "https://dumas.ccsd.cnrs.fr/dumas-02370656v1",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Critique",
+  "Transnational / migrations"
+ ],
+ "keywords": "Jeu de paume Paris; Chantal Akerman 1950-2015; André Malraux 1901-1976; Jack Lang 1939-; Diffusion de la culture; Cinéma -- Histoire et critique; Musées et cinéma; Politique culturelle -- France",
+ "summary": "Il s'agissait pour nous de proposer une recherche qui fasse face à des problématiques contemporaines pour le cinéma et son matériau filmique. Terrain dont certains théoriciens, historiens, cinéastes, commissaires d'exposition, directeurs d'institutions ont posé les balises, les clefs d'analyse et de compréhension depuis déjà quelques années. Ces personnes, de par leurs écrits, ont accompagné et guidé notre réflexion au cours de ces trois années de recherche, qu'elles en soient remerciées pour leurs pensées éclairantes qui ont contribué à proposer ici une modeste ouverture sur la question du <i>cinéma exposé</i>. L'enjeu de notre approche fut de concevoir un lieu spécifique comme un cas d'étude, d'analyser la manière dont il réceptionne le médium cinématographique et d'interroger la valeur, les perspectives qu'il lui confère. En somme, de rapporter la question du cinéma au lieu même de son <i>exposition</i>. Plusieurs questionnements ont irrigué cette réflexion : Où va un cinéma qui ne trouve plus une légitimité et une reconnaissance à l'ère d'une salle de cinéma déclinée sur des formes plurielles ? Le musée et la galerie d'art contemporain constituent-ils des formes de refuges ou des zones de mutations formelles pour le cinéma ? Le devenir musée du cinéma peut-il être perçu comme une nécessité ou une récupération prescrite son déplacement ? Au-delà du rôle déjà endossé par les cinémathèques, que propose le champ de l'exposition pour le cinéma et son dispositif ? Qu'est-ce qui",
+ "relevance": 48,
+ "publisher": "HAL",
+ "id": "touze-2019-l-institution-du-jeu-de-paume-au-prisme-des-migra",
+ "cover": "covers/touze-2019-l-institution-du-jeu-de-paume-au-prisme-des-migra.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Pages liminaires",
+   "file": "001.html",
+   "words": 1274
+  },
+  {
+   "n": 2,
+   "title": "Introduction",
+   "file": "002.html",
+   "words": 7285
+  },
+  {
+   "n": 3,
+   "title": "Apparition et déploiement du cinéma au Jeu de Paume. — p. 24–45 (1/6)",
+   "file": "003.html",
+   "words": 8992
+  },
+  {
+   "n": 4,
+   "title": "Apparition et déploiement du cinéma au Jeu de Paume. — p. 46–65 (2/6)",
+   "file": "004.html",
+   "words": 8995
+  },
+  {
+   "n": 5,
+   "title": "Apparition et déploiement du cinéma au Jeu de Paume. — p. 66–82 (3/6)",
+   "file": "005.html",
+   "words": 8998
+  },
+  {
+   "n": 6,
+   "title": "Apparition et déploiement du cinéma au Jeu de Paume. — p. 83–102 (4/6)",
+   "file": "006.html",
+   "words": 8991
+  },
+  {
+   "n": 7,
+   "title": "Apparition et déploiement du cinéma au Jeu de Paume. — p. 103–122 (5/6)",
+   "file": "007.html",
+   "words": 8996
+  },
+  {
+   "n": 8,
+   "title": "Apparition et déploiement du cinéma au Jeu de Paume. — p. 123–138 (6/6)",
+   "file": "008.html",
+   "words": 4750
+  },
+  {
+   "n": 9,
+   "title": "Rencontre avec Chantal Akerman, Cinéma du réel 2012, Mis en ligne le 4 juillet 2012. (Consulté le 1 Aout 2019) URL : https://youtu.be/lisI6z3UgRc",
+   "file": "009.html",
+   "words": 8055
+  }
+ ],
+ "wordCount": 66336,
+ "fingerprint": "l-institution-du-jeu-de-paume-au-prisme-des-migrations-hybridations-et-mutations-modernes-et-contemporaines-du-cinema|carla-le-touze",
+ "contentHash": "3f1733f230eab66610038155ca438ba52c56427a",
+ "qa": {
+  "sourceWords": 65952,
+  "keptRatio": 1.006,
+  "log": [
+   "Page 152 is a scan but tesseract is not installed (OCR skipped).",
+   "Page 153 is a scan but tesseract is not installed (OCR skipped).",
+   "Page 154 is a scan but tesseract is not installed (OCR skipped).",
+   "Page 155 is a scan but tesseract is not installed (OCR skipped).",
+   "Page 156 is a scan but tesseract is not installed (OCR skipped).",
+   "Page 157 is a scan but tesseract is not installed (OCR skipped).",
+   "Page 159 is a scan but tesseract is not installed (OCR skipped).",
+   "Page 160 is a scan but tesseract is not installed (OCR skipped).",
+   "Page 161 is a scan but tesseract is not installed (OCR skipped).",
+   "Page 174 is a scan but tesseract is not installed (OCR skipped).",
+   "Page 175 is a scan but tesseract is not installed (OCR skipped).",
+   "Page 176 is a scan but tesseract is not installed (OCR skipped).",
+   "Page 177 is a scan but tesseract is not installed (OCR skipped).",
+   "Page 178 is a scan but tesseract is not installed (OCR skipped).",
+   "Page 179 is a scan but tesseract is not installed (OCR skipped).",
+   "Page 180 is a scan but tesseract is not installed (OCR skipped).",
+   "Page 181 is a scan but tesseract is not installed (OCR skipped).",
+   "Page 182 is a scan but tesseract is not installed (OCR skipped).",
+   "Page 183 is a scan but tesseract is not installed (OCR skipped).",
+   "Page 184 is a scan but tesseract is not installed (OCR skipped).",
+   "Page 185 is a scan but tesseract is not installed (OCR skipped).",
+   "Page 187 is a scan but tesseract is not installed (OCR skipped).",
+   "Page 188 is a scan but tesseract is not installed (OCR skipped).",
+   "Page 189 is a scan but tesseract is not installed (OCR skipped)."
+  ],
+  "pages": 210,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

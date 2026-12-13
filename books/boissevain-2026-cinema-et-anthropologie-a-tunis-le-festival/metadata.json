@@ -1,0 +1,43 @@
+{
+ "title": "Cinéma et anthropologie à Tunis : le festival Jean Rouch hors les murs, un rendez-vous attendu",
+ "author": "Katia Boissevain",
+ "year": 2026,
+ "lang": "fr",
+ "type": "article",
+ "halType": "ART",
+ "source": "https://shs.hal.science/halshs-05746725v1",
+ "license": "CC BY-NC-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+ "subjects": [
+  "Cinéma maghrébin",
+  "Festivals"
+ ],
+ "keywords": "الكتابات البصرية; السينما الوثائقية; الأنثروبولوجيا البصرية; التكوين; Training; Visual writings; Visual anthropology; Documentary cinema; Training; Cinéma documentaire; Anthropologie visuelle; Écritures visuelles; Formation; Documentary cinema; Visual anthropology; Visual writings",
+ "summary": "Chaque année depuis 2024, le festival international Jean Rouch hors les murs à Tunis investit la salle historique de L’Africa, sur l’avenue Habib Bourguiba, pour faire dialoguer cinéma documentaire, anthropologie visuelle et sciences humaines et sociales. Né d’une collaboration entre le Comité ethnographique du film et l’IRMC dans le cadre de son axe « Écritures visuelles », ce rendez-vous propose projections, débats et ateliers de formation réunissant chercheur·ses, cinéastes et étudiant·es venu·es du Maghreb, d’Afrique de l’Ouest et d’Europe. À travers cette expérience collective, le festival contribue à renouveler les manières de regarder et de penser le monde, en mettant en lumière la puissance heuristique des images, les formes sensibles de la connaissance anthropologique et les dynamiques de transmission qui se tissent autour du cinéma documentaire.",
+ "relevance": 54,
+ "publisher": "HAL",
+ "id": "boissevain-2026-cinema-et-anthropologie-a-tunis-le-festival",
+ "cover": "covers/boissevain-2026-cinema-et-anthropologie-a-tunis-le-festival.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Cinéma et anthropologie à Tunis : le festival Jean Rouch hors les murs, un rendez-vous attendu",
+   "file": "001.html",
+   "words": 3291
+  }
+ ],
+ "wordCount": 3291,
+ "fingerprint": "cinema-et-anthropologie-a-tunis-le-festival-jean-rouch-hors-les-murs-un-rendez-vous-attendu|katia-boissevain",
+ "contentHash": "ca40fecefcd5a7deedb5aac98a0c27e3780cc45d",
+ "qa": {
+  "sourceWords": 3356,
+  "keptRatio": 0.981,
+  "log": [
+   "No outline found: book kept as page-ranged sections."
+  ],
+  "pages": 4,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

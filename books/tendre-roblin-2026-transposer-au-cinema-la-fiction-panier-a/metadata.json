@@ -1,0 +1,142 @@
+{
+ "title": "Transposer au cinéma la fiction-panier à partir d’Ursula K. Le Guin : Faire l’expérience d’une narration non-patriarcale",
+ "author": "Lou Le Tendre-Roblin",
+ "year": 2026,
+ "lang": "fr",
+ "type": "thesis",
+ "halType": "MEM",
+ "source": "https://dumas.ccsd.cnrs.fr/dumas-05834926v1",
+ "license": "CC BY-NC-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "keywords": "Narration; Care; Ursula K Le Guin; Conflict; Feminism; Carrier bag fiction; Care; Ursula K Le Guin; Conflit; Narration; Féminisme; Fiction-panier",
+ "summary": "<div><p>Dans ce mémoire, je reviens sur la théorie de la fiction-panier, amenée par Ursula K. Le Guin, autrice de science-fiction, dans Le fourre-tout de la fiction, une hypothèse (1986). La fiction-panier, histoire de la cueillette et de la vie, se présente comme alternative à la fiction-lance, laquelle est centrée autour du conflit patriarcal. Je cherche à montrer comment la fiction-panier peut nous amener à une expérience de narration non-patriarcale, à travers sa transposition au cinéma. Il s’agit de comprendre quels paramètres spécifiques au cinéma peuvent construire la fiction-panier et quelles en sont les conséquences. Dans un premier temps, je m’intéresse aux possibilités qu’offre un décentrement vis-à-vis du conflit patriarcal, soit le fait de s’éloigner d’un centre normatif. J’en traite les conséquences en termes de narration (anarchique ou par interconnexions), représentation, et rapport à la temporalité. Dans un second temps, je me penche sur la façon dont la fiction-panier renouvelle l’attention au cinéma, à travers la narration mais aussi la réception. Le public est alors intéressé plutôt que captif, en mesure de cultiver son attention envers autrui grâce à sa position de spectateur-ice caring. Ce mémoire encourage le renouvellement de notre perception de la narration au cinéma, pour raconter les histoires autrement et ainsi raconter les histoires autres.</p></div>",
+ "relevance": 36,
+ "publisher": "HAL",
+ "id": "tendre-roblin-2026-transposer-au-cinema-la-fiction-panier-a",
+ "cover": "covers/tendre-roblin-2026-transposer-au-cinema-la-fiction-panier-a.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Pages liminaires",
+   "file": "001.html",
+   "words": 402
+  },
+  {
+   "n": 2,
+   "title": "Remerciements",
+   "file": "002.html",
+   "words": 158
+  },
+  {
+   "n": 3,
+   "title": "Introduction générale au projet de recherche",
+   "file": "003.html",
+   "words": 3709
+  },
+  {
+   "n": 4,
+   "title": "Préambule",
+   "file": "004.html",
+   "words": 391
+  },
+  {
+   "n": 5,
+   "title": "I- Se décentrer du conflit patriarcal, s’éloigner d’un centre normatif",
+   "file": "005.html",
+   "words": 403
+  },
+  {
+   "n": 6,
+   "title": "1- Une narration anarchique",
+   "file": "006.html",
+   "words": 4920
+  },
+  {
+   "n": 7,
+   "title": "2- Des interconnexions constantes",
+   "file": "007.html",
+   "words": 2922
+  },
+  {
+   "n": 8,
+   "title": "3- Une temporalité non-linéaire",
+   "file": "008.html",
+   "words": 3873
+  },
+  {
+   "n": 9,
+   "title": "4- Conséquences sur les représentations",
+   "file": "009.html",
+   "words": 3757
+  },
+  {
+   "n": 10,
+   "title": "II- Entre politique et poétique de l’attention au cinéma",
+   "file": "010.html",
+   "words": 2767
+  },
+  {
+   "n": 11,
+   "title": "1- L’attention aux délaissé-es : une narration du care",
+   "file": "011.html",
+   "words": 4810
+  },
+  {
+   "n": 12,
+   "title": "2- Intéresser plutôt que captiver",
+   "file": "012.html",
+   "words": 5199
+  },
+  {
+   "n": 13,
+   "title": "3- Lae spectateur-ice caring",
+   "file": "013.html",
+   "words": 6544
+  },
+  {
+   "n": 14,
+   "title": "Conclusion",
+   "file": "014.html",
+   "words": 1244
+  },
+  {
+   "n": 15,
+   "title": "Bibliographie (par thématique, puis ordre alphabétique)",
+   "file": "015.html",
+   "words": 1579
+  },
+  {
+   "n": 16,
+   "title": "Filmographie (par ordre chronologique)",
+   "file": "016.html",
+   "words": 147
+  },
+  {
+   "n": 17,
+   "title": "Mots-clés :",
+   "file": "017.html",
+   "words": 267
+  },
+  {
+   "n": 18,
+   "title": "Keywords :",
+   "file": "018.html",
+   "words": 251
+  }
+ ],
+ "wordCount": 43343,
+ "fingerprint": "transposer-au-cinema-la-fiction-panier-a-partir-dursula-k-le-guin-faire-lexperience-dune-narration-non-patriarcale|lou-le-tendre-roblin",
+ "contentHash": "50c857d735f9e0b2c34760aac6a794605bfcb031",
+ "qa": {
+  "sourceWords": 43232,
+  "keptRatio": 1.003,
+  "log": [],
+  "pages": 116,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

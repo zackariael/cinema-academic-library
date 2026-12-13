@@ -1,0 +1,78 @@
+{
+ "title": "L’intérêt du cinéma comme médium pédagogique. Une nouvelle approche de l’enseignement du français au collège",
+ "author": "Irina Lammler",
+ "year": 2018,
+ "lang": "fr",
+ "type": "thesis",
+ "halType": "MEM",
+ "source": "https://dumas.ccsd.cnrs.fr/dumas-03892977v1",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "keywords": "Enseignement et cinéma; Éducation à l’image; Émotion et cinéma; Pédagogie par l’émotion; Français et cinéma; Pédagogie de l’image",
+ "summary": "Partant de constats issus de ma pratique d’enseignante de français depuis 8 ans, j’interroge avec ce travail la place que le cinéma peut prendre dans le cours de français au collège et l’intérêt qu’il peut y avoir à s’appuyer sur ce médium pour favoriser les apprentissages. Je tente de comprendre pourquoi le cinéma permet aujourd’hui, davantage que le texte littéraire, de faire renouer les élèves avec le plaisir de l’interprétation et pourquoi il favorise leur attention et donc leur adhésion aux apprentissages. Mais pour un professeur de Lettres modernes, privilégier l’étude de films et d’images à l’étude de textes ne va pas de soi. Si les programmes de l’Éducation nationale encouragent les enseignants à multiplier les supports pour enseigner, peut-on véritablement envisager tout un chapitre de cours autour d’une œuvre cinématographique ? Dans ce cas-là, quelles approches sont à privilégier pour éviter de rencontrer avec les images les mêmes difficultés que les élèves rencontrent avec les textes littéraires ? Ces deux interrogations guident toute ma démarche. La première partie de ce mémoire revient de façon plus développée sur mes expériences professionnelles et fait le point sur ce que Jacques Rancière nomme « la force éducatrice des images » qui est une remise en question de la passivité supposée des spectateurs devant les images. Au contraire, il apparaît que parce que le cinéma parle aux émotions, il pousse à partager, à échanger. Or dans un contexte scolaire, la capacit",
+ "relevance": 42,
+ "publisher": "HAL",
+ "id": "lammler-2018-linteret-du-cinema-comme-medium-pedagogique-une",
+ "cover": "covers/lammler-2018-linteret-du-cinema-comme-medium-pedagogique-une.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "L’intérêt du cinéma comme médium pédagogique. Une nouvelle a — p. 1–22 (1/6)",
+   "file": "001.html",
+   "words": 8882
+  },
+  {
+   "n": 2,
+   "title": "L’intérêt du cinéma comme médium pédagogique. Une nouvelle a — p. 23–42 (2/6)",
+   "file": "002.html",
+   "words": 8985
+  },
+  {
+   "n": 3,
+   "title": "L’intérêt du cinéma comme médium pédagogique. Une nouvelle a — p. 43–61 (3/6)",
+   "file": "003.html",
+   "words": 8989
+  },
+  {
+   "n": 4,
+   "title": "L’intérêt du cinéma comme médium pédagogique. Une nouvelle a — p. 62–79 (4/6)",
+   "file": "004.html",
+   "words": 8947
+  },
+  {
+   "n": 5,
+   "title": "L’intérêt du cinéma comme médium pédagogique. Une nouvelle a — p. 80–96 (5/6)",
+   "file": "005.html",
+   "words": 8985
+  },
+  {
+   "n": 6,
+   "title": "L’intérêt du cinéma comme médium pédagogique. Une nouvelle a — p. 97–127 (6/6)",
+   "file": "006.html",
+   "words": 8457
+  }
+ ],
+ "wordCount": 53245,
+ "fingerprint": "linteret-du-cinema-comme-medium-pedagogique-une-nouvelle-approche-de-lenseignement-du-francais-au-college|irina-lammler",
+ "contentHash": "e8f380ebf5efb8fc66a2373785f1d3316d3c00e9",
+ "qa": {
+  "sourceWords": 53135,
+  "keptRatio": 1.002,
+  "log": [
+   "Page 121 is a scan but tesseract is not installed (OCR skipped).",
+   "Page 122 is a scan but tesseract is not installed (OCR skipped).",
+   "Page 123 is a scan but tesseract is not installed (OCR skipped).",
+   "Page 124 is a scan but tesseract is not installed (OCR skipped).",
+   "Page 125 is a scan but tesseract is not installed (OCR skipped).",
+   "Page 126 is a scan but tesseract is not installed (OCR skipped).",
+   "No outline found: book kept as page-ranged sections."
+  ],
+  "pages": 127,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

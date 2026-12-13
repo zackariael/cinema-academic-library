@@ -1,0 +1,52 @@
+{
+ "title": "Tendances et spécificités de la musique dans le cinéma de la Nouvelle Vague : Déconstruire le mythe d'une innovation de la bande-son",
+ "author": "Frédéric Gimello-Mesplomb",
+ "year": 2017,
+ "lang": "fr",
+ "type": "article",
+ "halType": "COUV",
+ "source": "https://shs.hal.science/halshs-01870562v1",
+ "license": "CC BY-NC 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "subjects": [
+  "Cinéma arabe",
+  "Critique",
+  "Genre / femmes",
+  "Sociologie",
+  "Théorie / analyse filmique"
+ ],
+ "keywords": "Filmmusik; Französische Nouvelle Vague; Musikalische Komposition; Atonalität; Athematismus; Zeitgenössische Musik; Jazz; Visuelle Symbolik; Klangästhetik; Filmschnitt; Kultureller Transfer; Hollywood; Art historical methodologies; New wave french cinema; New wave; Film music; Film music studies; Film scoring; Film score; Soundtrack; French New Wave; Musical composition; Atonality; A-thematism; Con",
+ "summary": "Bien que la Nouvelle Vague soit souvent perçue comme un phénomène façonné par le discours critique, de nombreuses interactions entre les innovations techniques de l'industrie cinématographique et l'esthétique musicale des films français du début des années 1960 permettent de valider la conception de cette mouvance comme une véritable « école artistique ». Mais la Nouvelle Vague a-t-elle véritablement initié un renouveau musical dans le cinéma français ? Ce texte explore les nouveaux usages de la musique adoptés par les cinéastes de la Nouvelle Vague entre 1957 et 1965. Elle s'appuie sur une analyse historiographique de la période et examine les principales innovations sonores retenues dans l'histoire esthétique du cinéma et des techniques. Trois axes d'étude principaux structurent cette investigation : a)L’esthétique visuelle et sonore, notamment l’utilisation du symbolisme des couleurs et des timbres ; b) La forme musicale, avec une attention particulière portée à l’atonalité et à l’a-thématisme inspirés de la musique contemporaine et du jazz ; Le montage, et c) la relation spécifique entre image et musique chez des cinéastes emblématiques comme Jean-Luc Godard et Éric Rohmer. Ce chapitre interroge également l’innovation artistique propre aux tendances musicales qui émergent à l'époque de la Nouvelle Vague, en mettant en lumière les transferts culturels entre l’Europe et Hollywood. Ces échanges, qui influencent profondément les procédés musicaux, montrent comment les cinéast",
+ "relevance": 60,
+ "publisher": "HAL",
+ "id": "gimello-mesplomb-2017-tendances-et-specificites-de-la-musiqu",
+ "cover": "covers/gimello-mesplomb-2017-tendances-et-specificites-de-la-musiqu.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Tendances et spécificités de la musique dans le cinéma de la — p. 1–16 (1/2)",
+   "file": "001.html",
+   "words": 8872
+  },
+  {
+   "n": 2,
+   "title": "Tendances et spécificités de la musique dans le cinéma de la — p. 17–23 (2/2)",
+   "file": "002.html",
+   "words": 4862
+  }
+ ],
+ "wordCount": 13734,
+ "fingerprint": "tendances-et-specificites-de-la-musique-dans-le-cinema-de-la-nouvelle-vague-deconstruire-le-mythe-d-une-innovation-de-la-bande-son|frederic-gimello-mesplomb",
+ "contentHash": "886e37387e076ac2438e5f466c4b539b0d9397ee",
+ "qa": {
+  "sourceWords": 13697,
+  "keptRatio": 1.003,
+  "log": [
+   "No outline found: book kept as page-ranged sections."
+  ],
+  "pages": 23,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

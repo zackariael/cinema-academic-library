@@ -1,0 +1,81 @@
+{
+ "title": "Abysses : les imaginaires sous-marins au confluent des sciences et des techniques et leur représentation au cinéma",
+ "author": "Rahmy El Kays",
+ "year": 2017,
+ "lang": "fr",
+ "type": "thesis",
+ "halType": "MEM",
+ "source": "https://dumas.ccsd.cnrs.fr/dumas-01703118v1",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "keywords": "Histoire des Sciences; John-Ernest Williamson 1881-1966; Jacques-Yves Cousteau 1910-1997; Plongée sous-marine; Aventures marines; Utopie; Hans Hass 1919-2013; Histoire des techniques; Scaphandre autonome; Vulgarisation scientifique; Exploration sous-marine; Caméra; Documentaire; Cinéma; Océanographie; Imaginaire; Étienne-Jules Marey 1830-1904; Louis Boutan 1859-1934; Jean Painlevé 1902-1989",
+ "summary": "La question traitée est celle de l’utilisation des techniques du cinéma dans la représentation de certaines catégories du discours scientifique, plus particulièrement celles qui émergent avec la naissance, puis le développement de l’océanographie au 19ème siècle. Cette problématique sera abordée sous l’angle d’une histoire des techniques d’une part, et son déploiement en relation avec la construction du récit scientifique, d’autre part. Cette histoire des techniques, contrairement à ce que pourrait être une historiographie générale des objectifs et des pratiques du cinéma scientifique, prendra appui sur un élément particulier, exemplaire de la relation entre culture populaire et culture savante, puisqu’il s’agit des représentations des mondes sous-marins au cinéma. Son déploiement se fera à partir des premières recherches et expérimentations en photographie sous-marine (Louis Boutan) et des études sur le mouvement des êtres vivants dans l’eau (Étienne-Jules Marey) pour aboutir à l’invention d’un genre cinématographique à part entière, mêlant aventures marines et représentation de la vie dans les océans, dont Jacques-Yves Cousteau et Hans Hass seront les principaux représentants au tournant des années 1950.",
+ "relevance": 48,
+ "publisher": "HAL",
+ "id": "kays-2017-abysses-les-imaginaires-sous-marins-au-confluent-d",
+ "cover": "covers/kays-2017-abysses-les-imaginaires-sous-marins-au-confluent-d.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Pages liminaires",
+   "file": "001.html",
+   "words": 172
+  },
+  {
+   "n": 2,
+   "title": "Page_titre",
+   "file": "002.html",
+   "words": 70
+  },
+  {
+   "n": 3,
+   "title": "PLAN_MEMOIRE1",
+   "file": "003.html",
+   "words": 346
+  },
+  {
+   "n": 4,
+   "title": "ABYSSES — p. 5–21 (1/4)",
+   "file": "004.html",
+   "words": 8757
+  },
+  {
+   "n": 5,
+   "title": "ABYSSES — p. 22–37 (2/4)",
+   "file": "005.html",
+   "words": 8789
+  },
+  {
+   "n": 6,
+   "title": "ABYSSES — p. 38–53 (3/4)",
+   "file": "006.html",
+   "words": 8928
+  },
+  {
+   "n": 7,
+   "title": "ABYSSES — p. 54–69 (4/4)",
+   "file": "007.html",
+   "words": 4499
+  }
+ ],
+ "wordCount": 31561,
+ "fingerprint": "abysses-les-imaginaires-sous-marins-au-confluent-des-sciences-et-des-techniques-et-leur-representation-au-cinema|rahmy-el-kays",
+ "contentHash": "f231be807ecc248da5f03e5004d6b6d80f9ea60a",
+ "qa": {
+  "sourceWords": 31512,
+  "keptRatio": 1.002,
+  "log": [
+   "Page 63 is a scan but tesseract is not installed (OCR skipped).",
+   "Page 64 is a scan but tesseract is not installed (OCR skipped).",
+   "Page 66 is a scan but tesseract is not installed (OCR skipped).",
+   "Page 69 is a scan but tesseract is not installed (OCR skipped)."
+  ],
+  "pages": 69,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

@@ -1,0 +1,156 @@
+{
+ "title": "Animaux à l’écran : une histoire de regards, de techniques et de respect du vivant",
+ "author": "Marion Caserta",
+ "year": 2026,
+ "lang": "fr",
+ "type": "thesis",
+ "halType": "MEM",
+ "source": "https://dumas.ccsd.cnrs.fr/dumas-05658738v1",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Théorie / analyse filmique"
+ ],
+ "keywords": "Analyse d’expérience; Interdisciplinarité; Respect du vivant; Cinéma; Histoire des arts",
+ "summary": "Ce mémoire interroge la place du cinéma animalier dans l’enseignement de l’histoire des arts à l’école primaire, ainsi que ses apports pédagogiques pour la construction de savoirs culturels, techniques et éthiques chez les élèves. À partir d’une réflexion croisant analyse théorique et expériences de terrain en stage, il met en évidence l’intérêt du cinéma comme support transdisciplinaire permettant d’aborder à la fois des enjeux artistiques, scientifiques et citoyens, notamment autour de la représentation de l’animal et du respect du vivant.",
+ "relevance": 36,
+ "publisher": "HAL",
+ "id": "caserta-2026-animaux-a-lecran-une-histoire-de-regards-de-tec",
+ "cover": "covers/caserta-2026-animaux-a-lecran-une-histoire-de-regards-de-tec.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Pages liminaires",
+   "file": "001.html",
+   "words": 867
+  },
+  {
+   "n": 2,
+   "title": "",
+   "file": "002.html",
+   "words": 372
+  },
+  {
+   "n": 3,
+   "title": "Introduction :",
+   "file": "003.html",
+   "words": 421
+  },
+  {
+   "n": 4,
+   "title": "I.​L’importance du cinéma dans l’Histoire des arts à l’école :",
+   "file": "004.html",
+   "words": 2261
+  },
+  {
+   "n": 5,
+   "title": "II.​La place omniprésente des animaux dans le cinéma en contradiction avec leur faible présence dans les programmes scolaires :",
+   "file": "005.html",
+   "words": 1473
+  },
+  {
+   "n": 6,
+   "title": "I.​Présentation du lieu de stage:",
+   "file": "006.html",
+   "words": 729
+  },
+  {
+   "n": 7,
+   "title": "II.​Présentation du projet et outils d’observation de la classe :",
+   "file": "007.html",
+   "words": 1173
+  },
+  {
+   "n": 8,
+   "title": "III.​L’étude des relations entre les hommes et les animaux au cinéma à partir de l’analyse de bandes-annonces : conduite d’une séquence en histoire des arts et développement progressif des apprentissa",
+   "file": "008.html",
+   "words": 2872
+  },
+  {
+   "n": 9,
+   "title": "I.​Bilan de mon expérience de mise en place d’une séquence histoire des arts et pistes d’amélioration pour la pratique du stage n°2 :",
+   "file": "009.html",
+   "words": 265
+  },
+  {
+   "n": 10,
+   "title": "I.​Présentation du lieu de stage:",
+   "file": "010.html",
+   "words": 284
+  },
+  {
+   "n": 11,
+   "title": "II.​L’analyse d’une séquence autour de deux adaptations de  l’histoire du Livre de la Jungle de Rudyard Kipling :",
+   "file": "011.html",
+   "words": 1919
+  },
+  {
+   "n": 12,
+   "title": "I.​L’évolution de ma réflexion autour de cette séquence virtuelle :",
+   "file": "012.html",
+   "words": 3025
+  },
+  {
+   "n": 13,
+   "title": "Conclusion :",
+   "file": "013.html",
+   "words": 363
+  },
+  {
+   "n": 14,
+   "title": "",
+   "file": "014.html",
+   "words": 100
+  },
+  {
+   "n": 15,
+   "title": "II.​Anglais :",
+   "file": "015.html",
+   "words": 191
+  },
+  {
+   "n": 16,
+   "title": "",
+   "file": "016.html",
+   "words": 184
+  },
+  {
+   "n": 17,
+   "title": "3.​Annexe 3, le tableau de séquence de départ pour le stage 1 :",
+   "file": "017.html",
+   "words": 2148
+  },
+  {
+   "n": 18,
+   "title": "4.​Annexe 4, la trace écrite de la séance n°1 :",
+   "file": "018.html",
+   "words": 124
+  },
+  {
+   "n": 19,
+   "title": "8.​Annexe 8, les différentes propositions de traces écrites :",
+   "file": "019.html",
+   "words": 202
+  },
+  {
+   "n": 20,
+   "title": "13.​Annexe 13, la fiche séquence sur Le livre de la Jungle :",
+   "file": "020.html",
+   "words": 1756
+  }
+ ],
+ "wordCount": 20729,
+ "fingerprint": "animaux-a-lecran-une-histoire-de-regards-de-techniques-et-de-respect-du-vivant|marion-caserta",
+ "contentHash": "590bc7890f756afe944096042c8e9da539515332",
+ "qa": {
+  "sourceWords": 20651,
+  "keptRatio": 1.004,
+  "log": [
+   "Page 79 is a scan but tesseract is not installed (OCR skipped)."
+  ],
+  "pages": 80,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

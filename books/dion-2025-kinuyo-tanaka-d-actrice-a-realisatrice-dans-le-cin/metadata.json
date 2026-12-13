@@ -1,0 +1,70 @@
+{
+ "title": "Kinuyo Tanaka, d'actrice à réalisatrice dans le cinéma japonais de l'âge d'or",
+ "author": "Laure Dion",
+ "year": 2025,
+ "lang": "fr",
+ "type": "thesis",
+ "halType": "MEM",
+ "source": "https://dumas.ccsd.cnrs.fr/dumas-05512659v1",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Genre / femmes"
+ ],
+ "keywords": "Film directors -- Japan -- 20th century; Women in the film industry -- Japan -- 20th century; Women -- Social conditions -- At the cinema -- Japan -- 20th century; Women -- At the cinema -- Japan -- 20th century; Cinema and women -- Japan -- 20th century; Cinema -- Japan -- 20th century; Film actresses -- Japan -- 20th century; Kinuyo Tanaka 1909-1977; Actrices de cinéma‎ -- Japon -- XXe siècle; F",
+ "summary": "Ce mémoire se propose de mettre en lumière le travail, trop longtemps oublié et méconnu, de Kinuyo Tanaka en faisant le lien et la distinction avec le travail des réalisateurs qui lui sont contemporains. Le contexte socio-politique et historique du Japon ont conduit les cinéastes de cette génération (nés au début du 20e siècle) à aborder des thèmes parfois similaires tels que la prostitution, la misère d’après-guerre souvent cristallisées autour de la condition de la femme. Comparer les films de Kinuyo Tanaka et ceux dans lesquels elle a joué à travers des thèmes similaires permet d’en relever les particularités et se poser les questions suivantes : que ressort-il de ces comparaisons ? Quelles sont les innovations dans le cinéma de Tanaka par rapport à ses collègues cinéastes ? Quels enseignements a-t-elle retirés de sa carrière d’actrice pour les réutiliser dans ses films ? Existe-t-il une différence entre le regard masculin et féminin ?",
+ "relevance": 36,
+ "publisher": "HAL",
+ "id": "dion-2025-kinuyo-tanaka-d-actrice-a-realisatrice-dans-le-cin",
+ "cover": "covers/dion-2025-kinuyo-tanaka-d-actrice-a-realisatrice-dans-le-cin.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Pages liminaires — p. 1–28 (1/3)",
+   "file": "001.html",
+   "words": 8994
+  },
+  {
+   "n": 2,
+   "title": "Pages liminaires — p. 29–56 (2/3)",
+   "file": "002.html",
+   "words": 8998
+  },
+  {
+   "n": 3,
+   "title": "Pages liminaires — p. 57–59 (3/3)",
+   "file": "003.html",
+   "words": 697
+  },
+  {
+   "n": 4,
+   "title": "Ouvrages et articles sur Kinuyo Tanaka (actrice et réalisatrice)",
+   "file": "004.html",
+   "words": 237
+  },
+  {
+   "n": 5,
+   "title": "Ouvrages et articles sur le cinéma japonais",
+   "file": "005.html",
+   "words": 239
+  },
+  {
+   "n": 6,
+   "title": "Documentaires, podcast et conférences",
+   "file": "006.html",
+   "words": 1796
+  }
+ ],
+ "wordCount": 20961,
+ "fingerprint": "kinuyo-tanaka-d-actrice-a-realisatrice-dans-le-cinema-japonais-de-l-age-d-or|laure-dion",
+ "contentHash": "f72551e5488f8873a25fb8c8ddb068efcaf943b8",
+ "qa": {
+  "sourceWords": 20889,
+  "keptRatio": 1.003,
+  "log": [],
+  "pages": 74,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

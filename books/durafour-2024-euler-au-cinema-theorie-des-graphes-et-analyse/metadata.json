@@ -1,0 +1,42 @@
+{
+ "title": "Euler au cinéma : théorie des graphes et analyse de films. \"Seuls les anges ont des ailes\" (Howard Hawks, 1939)",
+ "author": "Jean-Michel Durafour",
+ "year": 2024,
+ "lang": "fr",
+ "type": "article",
+ "halType": "COUV",
+ "source": "https://amu.hal.science/hal-04912494v1",
+ "license": "CC BY 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "subjects": [
+  "Théorie / analyse filmique"
+ ],
+ "keywords": "Film Studies; Film Theory; Film Aesthetics; Film Analysis; Cinema; Hollywood Cinema; Howard Hawks; Théorie du cinéma; Esthétique du cinéma; Cinéma",
+ "summary": "",
+ "relevance": 42,
+ "publisher": "HAL",
+ "id": "durafour-2024-euler-au-cinema-theorie-des-graphes-et-analyse",
+ "cover": "covers/durafour-2024-euler-au-cinema-theorie-des-graphes-et-analyse.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Euler au cinéma : théorie des graphes et analyse de films. \"Seuls les anges ont des ailes\" (Howard Hawks, 1939)",
+   "file": "001.html",
+   "words": 8701
+  }
+ ],
+ "wordCount": 8701,
+ "fingerprint": "euler-au-cinema-theorie-des-graphes-et-analyse-de-films-seuls-les-anges-ont-des-ailes-howard-hawks-1939|jean-michel-durafour",
+ "contentHash": "2f7768d681c0028990e40c992fb35c473bc45c54",
+ "qa": {
+  "sourceWords": 8693,
+  "keptRatio": 1.001,
+  "log": [
+   "No outline found: book kept as page-ranged sections."
+  ],
+  "pages": 17,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

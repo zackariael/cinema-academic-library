@@ -1,0 +1,72 @@
+{
+ "title": "Les dispositifs à écran rétroéclairé dans le cinéma de Jane Schoenbrun : <i>A Self-Induced Hallucination</i> (2018), <i>We’re All Going to the World’s Fair</i> (2021), <i>I Saw the TV Glow</i> (2024)",
+ "author": "Valentin Moquet",
+ "year": 2025,
+ "lang": "fr",
+ "type": "thesis",
+ "halType": "MEM",
+ "source": "https://dumas.ccsd.cnrs.fr/dumas-05532926v1",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Réception / publics"
+ ],
+ "keywords": "Schoenbrun Jane 1987-; Films d'horreur -- États-Unis -- XXIe siècle; Cinéma -- Éclairage -- États-Unis -- XXIe siècle; Effets spéciaux lumineux -- Au cinéma -- États-Unis -- XXIe siècle; Cinéma -- Publics -- XXIe siècle",
+ "summary": "Les dispositifs à écrans rétroéclairés sont des dispositifs de diffusion qui produisent la lumière qui permet à l'image d'apparaître. Les trois principaux sont la télévision, l'ordinateur et le smartphone. Le cinéma de Jane Schoenbrun, qui ne compte à ce jour que trois films, offre une place centrale à ces dispositifs, ils sont au cœur de chacun de ses films. Nous allons, au travers de ce mémoire, nous demander comment, à partir des dispositifs à écrans rétroéclairés, Jane Schoenbrun participe à la définition d’une nouvelle spectatorialité ? Comment est-ce que, dans ses films, les écrans rétroéclairés, et notamment leurs interactions avec les personnages, permettent de mettre en évidence de nouvelles manières d’aborder la façon d’être spectateur, notamment d’agir en tant que spectateur, et quelles sont-elles ?",
+ "relevance": 36,
+ "publisher": "HAL",
+ "id": "moquet-2025-les-dispositifs-a-ecran-retroeclaire-dans-le-cin",
+ "cover": "covers/moquet-2025-les-dispositifs-a-ecran-retroeclaire-dans-le-cin.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Les dispositifs à écran rétroéclairé dans le cinéma de Jane  — p. 1–21 (1/6)",
+   "file": "001.html",
+   "words": 8992
+  },
+  {
+   "n": 2,
+   "title": "Les dispositifs à écran rétroéclairé dans le cinéma de Jane  — p. 22–41 (2/6)",
+   "file": "002.html",
+   "words": 8982
+  },
+  {
+   "n": 3,
+   "title": "Les dispositifs à écran rétroéclairé dans le cinéma de Jane  — p. 42–58 (3/6)",
+   "file": "003.html",
+   "words": 8998
+  },
+  {
+   "n": 4,
+   "title": "Les dispositifs à écran rétroéclairé dans le cinéma de Jane  — p. 59–76 (4/6)",
+   "file": "004.html",
+   "words": 8998
+  },
+  {
+   "n": 5,
+   "title": "Les dispositifs à écran rétroéclairé dans le cinéma de Jane  — p. 77–94 (5/6)",
+   "file": "005.html",
+   "words": 8994
+  },
+  {
+   "n": 6,
+   "title": "Les dispositifs à écran rétroéclairé dans le cinéma de Jane  — p. 95–112 (6/6)",
+   "file": "006.html",
+   "words": 5773
+  }
+ ],
+ "wordCount": 50737,
+ "fingerprint": "les-dispositifs-a-ecran-retroeclaire-dans-le-cinema-de-jane-schoenbrun-i-a-self-induced-hallucination-i-2018-i-were-all-going-to-the-worlds-fair-i-2021-i-i-saw-the-tv-glow-i-2024|valentin-moquet",
+ "contentHash": "62e3ebd103291340ae5730792a5cd9cdc46e484a",
+ "qa": {
+  "sourceWords": 50634,
+  "keptRatio": 1.002,
+  "log": [
+   "No outline found: book kept as page-ranged sections."
+  ],
+  "pages": 112,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

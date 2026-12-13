@@ -1,0 +1,42 @@
+{
+ "title": "Cinéma du corpus, cinéma du cortex",
+ "author": "Jean-Michel Durafour",
+ "year": 2024,
+ "lang": "fr",
+ "type": "article",
+ "halType": "COUV",
+ "source": "https://amu.hal.science/hal-04912509v1",
+ "license": "CC BY 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "subjects": [
+  "Théorie / analyse filmique"
+ ],
+ "keywords": "Film Aesthetics; Film Studies; Dinosaurs; Robert Smithson; Howard Hawks; Film Theory; Théorie du cinéma; Esthétique du cinéma; Etudes cinématographiques; Gilles Deleuze",
+ "summary": "",
+ "relevance": 36,
+ "publisher": "HAL",
+ "id": "durafour-2024-cinema-du-corpus-cinema-du-cortex",
+ "cover": "covers/durafour-2024-cinema-du-corpus-cinema-du-cortex.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Cinéma du corpus, cinéma du cortex",
+   "file": "001.html",
+   "words": 6104
+  }
+ ],
+ "wordCount": 6104,
+ "fingerprint": "cinema-du-corpus-cinema-du-cortex|jean-michel-durafour",
+ "contentHash": "ff99ab2e8044e3b2c7c170729f4fbddb1e239ada",
+ "qa": {
+  "sourceWords": 6099,
+  "keptRatio": 1.001,
+  "log": [
+   "No outline found: book kept as page-ranged sections."
+  ],
+  "pages": 12,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

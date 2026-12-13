@@ -1,0 +1,272 @@
+{
+ "title": "Réparer les morts et enterrer les vivants. Les enjeux de la résurrection numérique au cinéma",
+ "author": "Jules Lasbleiz",
+ "year": 2024,
+ "lang": "fr",
+ "type": "thesis",
+ "halType": "MEM",
+ "source": "https://dumas.ccsd.cnrs.fr/dumas-04622246v1",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "keywords": "Digital; Ressurected actors; Computer-generated imagery; Synthespian; Digital ressurection; Cyberstar; Clone; Acteurs ressuscités; Images de synthèse; Résurrection numérique; Techniques numériques -- Cinéma; Traitement d'images -- Cinéma",
+ "summary": "Dans ce mémoire, nous avons tenté de voir en quoi la pratique de résurrection numérique, soit le fait de reproduire en images de synthèse l'apparence corporelle d'un acteur défunt, avait opéré un déplacement dans la manière de penser le principe de résurrection au cinéma. l'une des spécificités du cinéma traditionnel réside effectivement - pour un auteur comme André Bazin par exemple - dans sa capacité à redonner à voir la vie passée, et seulement la vie passée, d'un sujet le temps de la projection d' un film. Or, de leur côté, les images de synthèse semblent justement avoir permis de s'affranchir de cette idée en faisant faire de nouvelles choses à l'écran à des personnes décédées, c'est-à-dire à des personnes dont l'image projetée n'a pas été filmée (en tout cas pas telle qu'elle) au préalable par une caméra. C'est alors toute une conception du cinéma, art fondamentalement \"résurrecteur\", qui, à partir de là, paraissait mise à mal. Nous avons donc interrogé la manière dont ces résurrections numériques étaient élaborées sur le plan technique afin de comprendre ce qui pouvait motiver l'usage d'une telle pratique. Nous avons également interrogé les nombreux discours éthiques qui entouraient la prétique pour finalement, nous demander quelles conséquences (esthétiques comme économiques) une telle pratique pouvait avoir sur une industrie comme Hollywood, dont toute la dynamique tourne autour de la fétichisation des corps - et désormais des morts.",
+ "relevance": 36,
+ "publisher": "HAL",
+ "id": "lasbleiz-2024-reparer-les-morts-et-enterrer-les-vivants-les",
+ "cover": "covers/lasbleiz-2024-reparer-les-morts-et-enterrer-les-vivants-les.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Pages liminaires",
+   "file": "001.html",
+   "words": 228
+  },
+  {
+   "n": 2,
+   "title": "Remerciements",
+   "file": "002.html",
+   "words": 340
+  },
+  {
+   "n": 3,
+   "title": "Règles typographiques",
+   "file": "003.html",
+   "words": 151
+  },
+  {
+   "n": 4,
+   "title": "Introduction",
+   "file": "004.html",
+   "words": 504
+  },
+  {
+   "n": 5,
+   "title": "Ontologie et images de synthèse",
+   "file": "005.html",
+   "words": 2269
+  },
+  {
+   "n": 6,
+   "title": "Acteurs et permanence d’acteurs",
+   "file": "006.html",
+   "words": 1590
+  },
+  {
+   "n": 7,
+   "title": "Un angle mort de la recherche",
+   "file": "007.html",
+   "words": 468
+  },
+  {
+   "n": 8,
+   "title": "Parenthèse méthodologique",
+   "file": "008.html",
+   "words": 427
+  },
+  {
+   "n": 9,
+   "title": "De la technique à l’esthétique",
+   "file": "009.html",
+   "words": 594
+  },
+  {
+   "n": 10,
+   "title": "Sauver l’être par l’apparence, sauver l’apparence par la technique",
+   "file": "010.html",
+   "words": 883
+  },
+  {
+   "n": 11,
+   "title": "Le masque de la vérité",
+   "file": "011.html",
+   "words": 6719
+  },
+  {
+   "n": 12,
+   "title": "Le rôle d’une vie ou la franchisation de l’apparence corporelle",
+   "file": "012.html",
+   "words": 7433
+  },
+  {
+   "n": 13,
+   "title": "Ressusciter la star",
+   "file": "013.html",
+   "words": 7184
+  },
+  {
+   "n": 14,
+   "title": "Corps de synthèse et dé-ontologie du cinéma",
+   "file": "014.html",
+   "words": 884
+  },
+  {
+   "n": 15,
+   "title": "Performance capture et crise d’identité",
+   "file": "015.html",
+   "words": 7685
+  },
+  {
+   "n": 16,
+   "title": "L’imaginaire animiste de la résurrection numérique",
+   "file": "016.html",
+   "words": 6347
+  },
+  {
+   "n": 17,
+   "title": "La résurrection numérique : une manipulation dérangeante",
+   "file": "017.html",
+   "words": 5931
+  },
+  {
+   "n": 18,
+   "title": "L’acteur ressuscité ou la mémoire en crise",
+   "file": "018.html",
+   "words": 932
+  },
+  {
+   "n": 19,
+   "title": "Les mythes ne meurent jamais",
+   "file": "019.html",
+   "words": 5575
+  },
+  {
+   "n": 20,
+   "title": "L’acteur à l’époque de sa modularité numérique",
+   "file": "020.html",
+   "words": 8833
+  },
+  {
+   "n": 21,
+   "title": "Conclusion",
+   "file": "021.html",
+   "words": 1234
+  },
+  {
+   "n": 22,
+   "title": "1. Sur les films faisant usage de la résurrection numérique",
+   "file": "022.html",
+   "words": 1623
+  },
+  {
+   "n": 23,
+   "title": "2. Sur le deepfake",
+   "file": "023.html",
+   "words": 248
+  },
+  {
+   "n": 24,
+   "title": "3. Sur les films du corpus annexe et le numérique en général",
+   "file": "024.html",
+   "words": 285
+  },
+  {
+   "n": 25,
+   "title": "6. Films utilisés comme sources",
+   "file": "025.html",
+   "words": 186
+  },
+  {
+   "n": 26,
+   "title": "1. Théorie et esthétique du cinéma",
+   "file": "026.html",
+   "words": 201
+  },
+  {
+   "n": 27,
+   "title": "2. Sémiologie et cinéma",
+   "file": "027.html",
+   "words": 212
+  },
+  {
+   "n": 28,
+   "title": "3. Approches narratologiques du cinéma",
+   "file": "028.html",
+   "words": 212
+  },
+  {
+   "n": 29,
+   "title": "4. Écrits sur l’animation",
+   "file": "029.html",
+   "words": 233
+  },
+  {
+   "n": 30,
+   "title": "5. Cinéma et numérique",
+   "file": "030.html",
+   "words": 750
+  },
+  {
+   "n": 31,
+   "title": "6. Corps, acteur et personnage",
+   "file": "031.html",
+   "words": 773
+  },
+  {
+   "n": 32,
+   "title": "7. Hollywood et le star system",
+   "file": "032.html",
+   "words": 504
+  },
+  {
+   "n": 33,
+   "title": "8. Capitalisme et industrie culturelle",
+   "file": "033.html",
+   "words": 199
+  },
+  {
+   "n": 34,
+   "title": "9. Références diverses",
+   "file": "034.html",
+   "words": 517
+  },
+  {
+   "n": 35,
+   "title": "2. Corpus annexe",
+   "file": "035.html",
+   "words": 191
+  },
+  {
+   "n": 36,
+   "title": "3. Autres films et franchises cités",
+   "file": "036.html",
+   "words": 366
+  },
+  {
+   "n": 37,
+   "title": "4. Séries citées",
+   "file": "037.html",
+   "words": 446
+  }
+ ],
+ "wordCount": 73157,
+ "fingerprint": "reparer-les-morts-et-enterrer-les-vivants-les-enjeux-de-la-resurrection-numerique-au-cinema|jules-lasbleiz",
+ "contentHash": "e33a9520f2d0a346df018d9d15ba45b9cbd0c8e5",
+ "qa": {
+  "sourceWords": 72783,
+  "keptRatio": 1.005,
+  "log": [
+   "Page 3 is a scan but tesseract is not installed (OCR skipped).",
+   "Page 4 is a scan but tesseract is not installed (OCR skipped).",
+   "Page 5 is a scan but tesseract is not installed (OCR skipped).",
+   "Page 7 is a scan but tesseract is not installed (OCR skipped).",
+   "Page 9 is a scan but tesseract is not installed (OCR skipped).",
+   "Page 11 is a scan but tesseract is not installed (OCR skipped).",
+   "Page 39 is a scan but tesseract is not installed (OCR skipped).",
+   "Page 71 is a scan but tesseract is not installed (OCR skipped).",
+   "Page 103 is a scan but tesseract is not installed (OCR skipped).",
+   "Page 131 is a scan but tesseract is not installed (OCR skipped).",
+   "Page 153 is a scan but tesseract is not installed (OCR skipped).",
+   "Page 163 is a scan but tesseract is not installed (OCR skipped).",
+   "Page 181 is a scan but tesseract is not installed (OCR skipped).",
+   "Page 188 is a scan but tesseract is not installed (OCR skipped).",
+   "Page 189 is a scan but tesseract is not installed (OCR skipped)."
+  ],
+  "pages": 189,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

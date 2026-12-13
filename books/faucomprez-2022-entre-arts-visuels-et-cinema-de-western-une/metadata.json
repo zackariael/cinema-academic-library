@@ -1,0 +1,63 @@
+{
+ "title": "Entre arts visuels et cinéma de Western. Une itinérance des genres",
+ "author": "Quentin Faucomprez",
+ "year": 2022,
+ "lang": "fr",
+ "type": "thesis",
+ "halType": "MEM",
+ "source": "https://dumas.ccsd.cnrs.fr/dumas-03888054v1",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Postcolonial",
+  "Genre / femmes"
+ ],
+ "keywords": "Cinema; Western genre; Cowboys; Visual arts; Contemporary art; Gender studies; Postcolonial studies; Études postcoloniales; Études sur le genre; Art contemporain; Arts visuels; Cowboys; Western; Cinéma",
+ "summary": "Le cinéma de Western, depuis <i>Le Vol du grand rapide</i> en 1903 en passant par <i>Le Bon, la Brute et le Truand</i> en 1966, représente un archétype masculin attaché au genre. Le Cowboy des films de Western est solitaire, froid, avare de paroles tout en étant en quête de justice et d’aventures. La figure du Cowboy s’éloigne des réalités du métier, faisant appel à un imaginaire de cinéma lié à des récits spectaculaires, et propose une vision archétype du masculin. Ces archétypes genrés sont-ils liés aux genres de cinéma qui les représentent ? Par la reprise de ces genres, n’est-il pas possible de déplacer la manière dont nous pouvons représenter ces figures et ainsi leur donner de nouveaux sens ? L’hybridation des arts et des cultures permet-elle une ouverture des champs des représentations ? Ce travail de recherche se focalise alors sur les relations possibles entre art contemporain et cinéma de Western, au travers du travail de trois artistes visuels, Youssef Nabil, Richard Prince, et Justine Pluvinage, et comment iels se réapproprient les codes du genre de cinéma de Western dans leurs pratiques.",
+ "relevance": 48,
+ "publisher": "HAL",
+ "id": "faucomprez-2022-entre-arts-visuels-et-cinema-de-western-une",
+ "cover": "covers/faucomprez-2022-entre-arts-visuels-et-cinema-de-western-une.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Entre arts visuels et cinéma de Western. Une itinérance des  — p. 1–16 (1/4)",
+   "file": "001.html",
+   "words": 8988
+  },
+  {
+   "n": 2,
+   "title": "Entre arts visuels et cinéma de Western. Une itinérance des  — p. 17–27 (2/4)",
+   "file": "002.html",
+   "words": 8995
+  },
+  {
+   "n": 3,
+   "title": "Entre arts visuels et cinéma de Western. Une itinérance des  — p. 28–39 (3/4)",
+   "file": "003.html",
+   "words": 8999
+  },
+  {
+   "n": 4,
+   "title": "Entre arts visuels et cinéma de Western. Une itinérance des  — p. 40–42 (4/4)",
+   "file": "004.html",
+   "words": 1835
+  }
+ ],
+ "wordCount": 28817,
+ "fingerprint": "entre-arts-visuels-et-cinema-de-western-une-itinerance-des-genres|quentin-faucomprez",
+ "contentHash": "1b8e669b38e1cb38b9b65a5c582fa283e694d2ef",
+ "qa": {
+  "sourceWords": 28817,
+  "keptRatio": 1.0,
+  "log": [
+   "Page 2 is a scan but tesseract is not installed (OCR skipped).",
+   "Page 3 is a scan but tesseract is not installed (OCR skipped).",
+   "No outline found: book kept as page-ranged sections."
+  ],
+  "pages": 42,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

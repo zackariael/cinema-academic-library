@@ -1,0 +1,94 @@
+{
+ "title": "<i>Le Seigneur des Anneaux</i> de Peter Jackson : vers une redéfinition de l’héroïsme dans le cinéma de fantasy",
+ "author": "Camille Kuntz",
+ "year": 2025,
+ "lang": "fr",
+ "type": "thesis",
+ "halType": "MEM",
+ "source": "https://dumas.ccsd.cnrs.fr/dumas-05481535v1",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Théorie / analyse filmique"
+ ],
+ "keywords": "Heroism; Cinema; Medievalism; Fantasy; Héroïsme; John Ronald Reuel‎ Tolkien 1892-1973; Peter Jackson 1961-; Cinéma; Médiévalisme; Médiévisme esthétique; Films de fantasy -- 2001-2025; Héros personnes -- 2001-2025; Lord of the rings film",
+ "summary": "Bien que le cinéma de fantasy ait suscité de nombreux travaux, peu d’études se sont véritablement intéressées à la question spécifique de l’héroïsme dans <i>Le Seigneur des Anneaux</i> de Peter Jackson. Ce mémoire de Master examine comment la trilogie reconfigure les codes héroïques hérités des traditions médiévales et tolkieniennes pour les adapter à un public contemporain. À travers une analyse croisant approches littéraires, sociologiques et filmiques, il met en évidence la coexistence d’un héroïsme archétypal et d’un héroïsme humanisé, marqué par la vulnérabilité psychologique et la diversité des figures héroïques. Enfin, il montre que cette redéfinition a exercé une influence déterminante sur l’évolution du cinéma de fantasy contemporain en contribuant à transformer la représentation du héros en un modèle plus complexe et moderne. En somme, cette recherche suggère que l’adaptation jacksonienne constitue un tournant majeur, où l’héroïsme cesse d’être un modèle figé pour devenir une construction en constante négociation.",
+ "relevance": 36,
+ "publisher": "HAL",
+ "id": "kuntz-2025-i-le-seigneur-des-anneaux-i-de-peter-jackson-vers",
+ "cover": "covers/kuntz-2025-i-le-seigneur-des-anneaux-i-de-peter-jackson-vers.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Pages liminaires",
+   "file": "001.html",
+   "words": 167
+  },
+  {
+   "n": 2,
+   "title": "1140550bc85a7d3838ff472fd2c9d5e904dd78d8cebefe76d01dbb9cb79884dc.pdf",
+   "file": "002.html",
+   "words": 220
+  },
+  {
+   "n": 3,
+   "title": "ac86e132d0ebd972393486c045f0ff9b0d1e93655318575038736e9603386a1b.pdf",
+   "file": "003.html",
+   "words": 360
+  },
+  {
+   "n": 4,
+   "title": "1140550bc85a7d3838ff472fd2c9d5e904dd78d8cebefe76d01dbb9cb798 — p. 5–27 (1/7)",
+   "file": "004.html",
+   "words": 8988
+  },
+  {
+   "n": 5,
+   "title": "1140550bc85a7d3838ff472fd2c9d5e904dd78d8cebefe76d01dbb9cb798 — p. 28–46 (2/7)",
+   "file": "005.html",
+   "words": 8996
+  },
+  {
+   "n": 6,
+   "title": "1140550bc85a7d3838ff472fd2c9d5e904dd78d8cebefe76d01dbb9cb798 — p. 47–66 (3/7)",
+   "file": "006.html",
+   "words": 9000
+  },
+  {
+   "n": 7,
+   "title": "1140550bc85a7d3838ff472fd2c9d5e904dd78d8cebefe76d01dbb9cb798 — p. 67–85 (4/7)",
+   "file": "007.html",
+   "words": 8999
+  },
+  {
+   "n": 8,
+   "title": "1140550bc85a7d3838ff472fd2c9d5e904dd78d8cebefe76d01dbb9cb798 — p. 86–106 (5/7)",
+   "file": "008.html",
+   "words": 8953
+  },
+  {
+   "n": 9,
+   "title": "1140550bc85a7d3838ff472fd2c9d5e904dd78d8cebefe76d01dbb9cb798 — p. 107–125 (6/7)",
+   "file": "009.html",
+   "words": 8989
+  },
+  {
+   "n": 10,
+   "title": "1140550bc85a7d3838ff472fd2c9d5e904dd78d8cebefe76d01dbb9cb798 — p. 126–138 (7/7)",
+   "file": "010.html",
+   "words": 3952
+  }
+ ],
+ "wordCount": 58624,
+ "fingerprint": "i-le-seigneur-des-anneaux-i-de-peter-jackson-vers-une-redefinition-de-lheroisme-dans-le-cinema-de-fantasy|camille-kuntz",
+ "contentHash": "537e6c2d052fb2ba49c068a77df6efcb7714a7e4",
+ "qa": {
+  "sourceWords": 58359,
+  "keptRatio": 1.005,
+  "log": [],
+  "pages": 138,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

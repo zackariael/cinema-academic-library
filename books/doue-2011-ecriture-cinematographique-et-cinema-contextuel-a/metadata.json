@@ -1,0 +1,42 @@
+{
+ "title": "Ecriture cinématographique et cinéma contextuel à travers l'expérience de D. Piţa",
+ "author": "Mylène Doué",
+ "year": 2011,
+ "lang": "fr",
+ "type": "article",
+ "halType": "ART",
+ "source": "https://univoak.hal.science/hal-05257565v1",
+ "license": "CC BY-NC-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "keywords": "",
+ "summary": "Résumé : Le cinéma se lie au patrimoine culturel / artistique dont il est issu s’il répond aux exigences techniques d’un cinéaste soucieux d’art. L’art cinématographique de D. PIŢA, la lecture croisée de ses réflexions dévoile quelques secrets du métier de cinéaste. D. PIŢA est un metteur en scène au service d’une société. Le travail de régisseur explicite le mental d’un artiste face à son époque. L’écriture à l’écran délivre autant d’énigmes que de recherches sur le sens à donner, par effet de style : invite à comprendre le cinéma et ce qui est permis à travers lui. Abstract : As a means of creating, cinema obviously links cultural and artistical patrimony with the natural forms issued from the medium as long as it fulfils the concerns and demands of technicity from a filmmaker. The context of cinematographic arts according to D. PIŢA leads to many prospects : throughout the readings of both his works and remarks, the film director from the New Romanian Wave unveils some aspects of the trading « made home ». Entertainment enterprise, testimony upon one time virtually conversed, edited parts smartly removable, one film is the fruit of one long and harsh working team. And beyond that, in each film realised, it’s in itself, a bit left apart – that part of oneself, common, which D. PIŢA indubitably lays to the service of one society sharing sense and ambition about what he defines as passion: so as to make dreams come true, so as to make the multiple faces of the film industry e",
+ "relevance": 36,
+ "publisher": "HAL",
+ "id": "doue-2011-ecriture-cinematographique-et-cinema-contextuel-a",
+ "cover": "covers/doue-2011-ecriture-cinematographique-et-cinema-contextuel-a.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Ecriture cinématographique et cinéma contextuel à travers l'expérience de D. Piţa",
+   "file": "001.html",
+   "words": 4940
+  }
+ ],
+ "wordCount": 4940,
+ "fingerprint": "ecriture-cinematographique-et-cinema-contextuel-a-travers-l-experience-de-d-pita|mylene-doue",
+ "contentHash": "e2f00ef9f579f5343625367b2f648163214e1c77",
+ "qa": {
+  "sourceWords": 5000,
+  "keptRatio": 0.988,
+  "log": [
+   "No outline found: book kept as page-ranged sections."
+  ],
+  "pages": 13,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

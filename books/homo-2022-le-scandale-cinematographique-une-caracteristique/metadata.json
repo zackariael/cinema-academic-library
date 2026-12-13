@@ -1,0 +1,130 @@
+{
+ "title": "Le scandale cinématographique, une caractéristique identitaire du Festival de Cannes ? (1973-2021)",
+ "author": "Salomé Homo",
+ "year": 2022,
+ "lang": "fr",
+ "type": "thesis",
+ "halType": "MEM",
+ "source": "https://dumas.ccsd.cnrs.fr/dumas-04227065v1",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Réception / publics",
+  "Festivals"
+ ],
+ "keywords": "Scandales artistiques -- 21e siècle; Scandales artistiques -- 20e siècle; Histoire du cinéma; Cinéma -- Appréciation; Festival de Cannes‎ -- Publics; Cinéma et société‎ -- France; Festivals de cinéma; Festival de Cannes",
+ "summary": "Désormais incontournable dans la sphère culturelle et médiatique, le Festival de Cannes semble projeter tous les ans un film considéré par le public cannois comme scandaleux. Mais pour quelles raisons les festivaliers se considèrent-ils scandalisés par une oeuvre filmique, alors que le but principal du Festival et de ses sélectionneurs professionnels est précisément de présenter un ensemble de longs-métrages sortant de l'ordinaire ? Existent-ils des limites que le film et son réalisateur ne sont pas censés dépasser ? Quels sont les principaux éléments visuels et sonores que le public déprécie ? Par ailleurs, qui sont ces festivaliers criant au scandale ? Ce mémoire propose de répondre à ces questionnements en parcourant l'histoire du Festival de Cannes, et principalement entre les années 1973 et 2021, afin de déterminer si le scandale cinématographique est devenu, au fil des éditions cannoises, un élément identitaire fondamental. Grâce aux archives du festival cannois, à l'étude du terme \"scandale\" mais aussi à l'analyse d'ouvrages consacrés au Festival ainsi qu'à celle des critiques journalistiques de plusieurs oeuvres cinématographiques, il sera également possible de savoir si ce sont réellement les organisateurs du Festival, ou ses différents publics, qui créent le scandale.",
+ "relevance": 54,
+ "publisher": "HAL",
+ "id": "homo-2022-le-scandale-cinematographique-une-caracteristique",
+ "cover": "covers/homo-2022-le-scandale-cinematographique-une-caracteristique.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Pages liminaires",
+   "file": "001.html",
+   "words": 786
+  },
+  {
+   "n": 2,
+   "title": "Introduction Générale",
+   "file": "002.html",
+   "words": 4347
+  },
+  {
+   "n": 3,
+   "title": "Première Partie",
+   "file": "003.html",
+   "words": 8676
+  },
+  {
+   "n": 4,
+   "title": "Seconde Partie — p. 42–64 (1/3)",
+   "file": "004.html",
+   "words": 8989
+  },
+  {
+   "n": 5,
+   "title": "Seconde Partie — p. 65–84 (2/3)",
+   "file": "005.html",
+   "words": 8997
+  },
+  {
+   "n": 6,
+   "title": "Seconde Partie — p. 85 (3/3)",
+   "file": "006.html",
+   "words": 488
+  },
+  {
+   "n": 7,
+   "title": "Troisième Partie — p. 86–107 (1/3)",
+   "file": "007.html",
+   "words": 8987
+  },
+  {
+   "n": 8,
+   "title": "Troisième Partie — p. 108–128 (2/3)",
+   "file": "008.html",
+   "words": 8996
+  },
+  {
+   "n": 9,
+   "title": "Troisième Partie — p. 129–134 (3/3)",
+   "file": "009.html",
+   "words": 2490
+  },
+  {
+   "n": 10,
+   "title": "Conclusion",
+   "file": "010.html",
+   "words": 1711
+  },
+  {
+   "n": 11,
+   "title": "Sources",
+   "file": "011.html",
+   "words": 764
+  },
+  {
+   "n": 12,
+   "title": "Bibliographie",
+   "file": "012.html",
+   "words": 3266
+  },
+  {
+   "n": 13,
+   "title": "Annexes",
+   "file": "013.html",
+   "words": 158
+  },
+  {
+   "n": 14,
+   "title": "Filmographie",
+   "file": "014.html",
+   "words": 324
+  },
+  {
+   "n": 15,
+   "title": "Médiagraphie",
+   "file": "015.html",
+   "words": 1775
+  }
+ ],
+ "wordCount": 60754,
+ "fingerprint": "le-scandale-cinematographique-une-caracteristique-identitaire-du-festival-de-cannes-1973-2021|salome-homo",
+ "contentHash": "733274aa005449a087fc57459cc1e1547761274c",
+ "qa": {
+  "sourceWords": 60443,
+  "keptRatio": 1.005,
+  "log": [
+   "Page 3 is a scan but tesseract is not installed (OCR skipped).",
+   "Page 8 is a scan but tesseract is not installed (OCR skipped).",
+   "Page 139 is a scan but tesseract is not installed (OCR skipped).",
+   "Page 170 is a scan but tesseract is not installed (OCR skipped)."
+  ],
+  "pages": 170,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

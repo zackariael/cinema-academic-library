@@ -1,0 +1,85 @@
+{
+ "title": "« Les merveilles du cinéma suédois ». Circulation et réception critique du cinéma suédois en France (1912-1928)",
+ "author": "Thibault Deveyer",
+ "year": 2026,
+ "lang": "fr",
+ "type": "thesis",
+ "halType": "MEM",
+ "source": "https://dumas.ccsd.cnrs.fr/dumas-05678772v1",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Réception / publics",
+  "Critique"
+ ],
+ "keywords": "French cinephilia; Reception study; Exotism in cinema; Film criticism; Silent cinema; Swedish cinema; Réception cinématographique; Exotisme cinématographique; Critique cinématographique; Cinéphilie française; Films muets; Cinéma -- Suède",
+ "summary": "Cette recherche met en lumière les critères d’appréciation du « premier âge d’or de l’école suédoise » entre 1912 et 1928 à travers l’émergence de la critique cinématographique et des premières communautés de cinéphiles en France. Nous retracerons les conditions de possibilité et les moments forts de cette critique par le biais d’une étude de réception et d’un cas d’école : le cinéma suédois des années 1910-1920. Nous explorons comment les films de Victor Sjöström, Mauritz Stiller et quelques autres ont nourri la critique afin de proposer un modèle alternatif pour penser le cinéma qui leur était contemporain. Nous sommes ainsi amenés à interroger au nom de quoi le regard français s’est passionnément penché sur cette cinématographie et quelles promesses il y a projetées, cela même lorsque les grandes personnalités du cinéma suédois s’exileront vers Hollywood. À travers la compréhension des thématiques associées à ces films, il s’agira de mettre en exergue un imaginaire du Nord comme catalyseur des réflexions sur le cinéma comme art.",
+ "relevance": 66,
+ "publisher": "HAL",
+ "id": "deveyer-2026-les-merveilles-du-cinema-suedois-circulation-et",
+ "cover": "covers/deveyer-2026-les-merveilles-du-cinema-suedois-circulation-et.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "« Les merveilles du cinéma suédois ». Circulation et récepti — p. 1–26 (1/8)",
+   "file": "001.html",
+   "words": 8999
+  },
+  {
+   "n": 2,
+   "title": "« Les merveilles du cinéma suédois ». Circulation et récepti — p. 27–46 (2/8)",
+   "file": "002.html",
+   "words": 8979
+  },
+  {
+   "n": 3,
+   "title": "« Les merveilles du cinéma suédois ». Circulation et récepti — p. 47–69 (3/8)",
+   "file": "003.html",
+   "words": 8990
+  },
+  {
+   "n": 4,
+   "title": "« Les merveilles du cinéma suédois ». Circulation et récepti — p. 70–87 (4/8)",
+   "file": "004.html",
+   "words": 8895
+  },
+  {
+   "n": 5,
+   "title": "« Les merveilles du cinéma suédois ». Circulation et récepti — p. 88–106 (5/8)",
+   "file": "005.html",
+   "words": 8996
+  },
+  {
+   "n": 6,
+   "title": "« Les merveilles du cinéma suédois ». Circulation et récepti — p. 107–125 (6/8)",
+   "file": "006.html",
+   "words": 8991
+  },
+  {
+   "n": 7,
+   "title": "« Les merveilles du cinéma suédois ». Circulation et récepti — p. 126–153 (7/8)",
+   "file": "007.html",
+   "words": 9000
+  },
+  {
+   "n": 8,
+   "title": "« Les merveilles du cinéma suédois ». Circulation et récepti — p. 154–166 (8/8)",
+   "file": "008.html",
+   "words": 2536
+  }
+ ],
+ "wordCount": 65386,
+ "fingerprint": "les-merveilles-du-cinema-suedois-circulation-et-reception-critique-du-cinema-suedois-en-france-1912-1928|thibault-deveyer",
+ "contentHash": "8c9f25a8eb9885cb09c57fa4571786f66c7bd36c",
+ "qa": {
+  "sourceWords": 65230,
+  "keptRatio": 1.002,
+  "log": [
+   "No outline found: book kept as page-ranged sections."
+  ],
+  "pages": 166,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

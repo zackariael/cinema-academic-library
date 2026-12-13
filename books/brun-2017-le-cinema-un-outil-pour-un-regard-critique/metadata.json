@@ -1,0 +1,49 @@
+{
+ "title": "Le cinéma, un outil pour un regard critique ?",
+ "author": "Amandine Brun",
+ "year": 2017,
+ "lang": "fr",
+ "type": "thesis",
+ "halType": "MEM",
+ "source": "https://dumas.ccsd.cnrs.fr/dumas-01615430v1",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Critique",
+  "Théorie / analyse filmique"
+ ],
+ "keywords": "Regard critique; Éducation à l’image; Élève; Cycle 3; Cinéma; Analyse filmique",
+ "summary": "Ce mémoire s’intéresse à l’éducation au regard et plus précisément à l’éducation au cinéma à l’école. Ce travail de réflexion est parti du constat que les élèves étaient confrontés régulièrement aux films, mais ne parvenaient pas à les mettre en perspective. À leurs yeux, le cinéma est principalement source de divertissement et non de réflexion. C’est pourquoi ce travail de recherche s’interroge sur l’émergence du regard critique à travers le cinéma chez les élèves de cycle 3.",
+ "relevance": 48,
+ "publisher": "HAL",
+ "id": "brun-2017-le-cinema-un-outil-pour-un-regard-critique",
+ "cover": "covers/brun-2017-le-cinema-un-outil-pour-un-regard-critique.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Le cinéma, un outil pour un regard critique ? — p. 1–29 (1/2)",
+   "file": "001.html",
+   "words": 8997
+  },
+  {
+   "n": 2,
+   "title": "Le cinéma, un outil pour un regard critique ? — p. 30–51 (2/2)",
+   "file": "002.html",
+   "words": 7578
+  }
+ ],
+ "wordCount": 16575,
+ "fingerprint": "le-cinema-un-outil-pour-un-regard-critique|amandine-brun",
+ "contentHash": "d6985f5d57848bfcae78fbb235e70860f9dab2c2",
+ "qa": {
+  "sourceWords": 16477,
+  "keptRatio": 1.006,
+  "log": [
+   "No outline found: book kept as page-ranged sections."
+  ],
+  "pages": 51,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

@@ -1,0 +1,73 @@
+{
+ "title": "Un imaginaire violent mais maîtrisé : étude du rapport entre ambiguïté des personnages et besoin de contrôle dans le cinéma de Steven Craig Zahler",
+ "author": "Axel Errero",
+ "year": 2025,
+ "lang": "fr",
+ "type": "thesis",
+ "halType": "MEM",
+ "source": "https://dumas.ccsd.cnrs.fr/dumas-05284927v1",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Théorie / analyse filmique"
+ ],
+ "keywords": "Mastery; Aesthetic; Ambiguity; Cinema -- United States; Violence; Esthétique; Ambiguïté; Maîtrise; Violence; Cinéma -- États-Unis; S Craig Zahler 1973-",
+ "summary": "Ce mémoire analyse l'oeuvre cinématographique de Steven Craig Zahler à travers ses trois films (Bone Tomahawk, Section 99 et Traîné sur le bitume), en s'attachant au rapport singulier qu'il entretient avec l'ambiguïté d'une violence maîtrisée. Son cinéma se distingue par ce paradoxe central, entre brutalité extrême voire archaïque, et le contrôle de celle-ci. La mise en scène méthodique des films de Zahler confère une forme de maîtrise à la violence représentée. Il explore des univers où les institutions – justice, couple, société – échouent à maintenir un horizon collectif, et où les personnages, ambigus, recourent au langage du corps lorsque la parole ne suffit plus. Cette recherche met en évidence la façon dont Zahler s'inscrit dans une certaine tradition du cinéma tout en affirmant une singularité : son goût pour les silences, la lenteur, l'insistance sur la matérialité des corps et la construction d'espaces pesants. À travers une utilisation du gore proche du grotesque, son retour du refoulé et l'éclatement graphique des corps, la mise en scène de Zahler interroge le besoin de contrôle dans un monde fragmenté, révélant un cinéma du \"et\" où l'ambiguïté et la maîtrise se conjuguent sans jamais se résoudre. Cette étude esthétique et thématique conclut que l'intérêt du cinéma de Zahler réside moins dans une célébration de la violence que dans son rôle de révélateur d'un ordre moral en ruine, ouvrant des pistes de réflexion sur la place de l'ambiguïté et de cette zone trouble",
+ "relevance": 36,
+ "publisher": "HAL",
+ "id": "errero-2025-un-imaginaire-violent-mais-maitrise-etude-du-rap",
+ "cover": "covers/errero-2025-un-imaginaire-violent-mais-maitrise-etude-du-rap.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Un imaginaire violent mais maîtrisé : étude du rapport entre — p. 1–23 (1/6)",
+   "file": "001.html",
+   "words": 8997
+  },
+  {
+   "n": 2,
+   "title": "Un imaginaire violent mais maîtrisé : étude du rapport entre — p. 24–46 (2/6)",
+   "file": "002.html",
+   "words": 8990
+  },
+  {
+   "n": 3,
+   "title": "Un imaginaire violent mais maîtrisé : étude du rapport entre — p. 47–67 (3/6)",
+   "file": "003.html",
+   "words": 8989
+  },
+  {
+   "n": 4,
+   "title": "Un imaginaire violent mais maîtrisé : étude du rapport entre — p. 68–90 (4/6)",
+   "file": "004.html",
+   "words": 8992
+  },
+  {
+   "n": 5,
+   "title": "Un imaginaire violent mais maîtrisé : étude du rapport entre — p. 91–114 (5/6)",
+   "file": "005.html",
+   "words": 8996
+  },
+  {
+   "n": 6,
+   "title": "Un imaginaire violent mais maîtrisé : étude du rapport entre — p. 115–130 (6/6)",
+   "file": "006.html",
+   "words": 4325
+  }
+ ],
+ "wordCount": 49289,
+ "fingerprint": "un-imaginaire-violent-mais-maitrise-etude-du-rapport-entre-ambiguite-des-personnages-et-besoin-de-controle-dans-le-cinema-de-steven-craig-zahler|axel-errero",
+ "contentHash": "51c6613ab4f7da5046ac0a313ea114d9f9cd7542",
+ "qa": {
+  "sourceWords": 49047,
+  "keptRatio": 1.005,
+  "log": [
+   "Page 96 is a scan but tesseract is not installed (OCR skipped).",
+   "No outline found: book kept as page-ranged sections."
+  ],
+  "pages": 130,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

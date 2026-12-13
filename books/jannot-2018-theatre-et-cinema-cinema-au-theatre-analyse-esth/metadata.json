@@ -1,0 +1,78 @@
+{
+ "title": "Théâtre et cinéma, cinéma au théâtre : analyse esthétique d'un cas d'intermédialité au prisme de l'expérience futuriste",
+ "author": "Mélanie Jannot",
+ "year": 2018,
+ "lang": "fr",
+ "type": "thesis",
+ "halType": "MEM",
+ "source": "https://dumas.ccsd.cnrs.fr/dumas-01897740v1",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Théorie / analyse filmique"
+ ],
+ "keywords": "Avant-garde esthétique; Théâtre -- Thèmes et motifs; Futurisme cinéma -- Au théâtre; Intermédialité; Relations entre les arts; Cinéma et théâtre",
+ "summary": "Théâtre et cinéma sont des arts de la représentation et à ce titre, ils ont souvent été confrontés de manière comparative, voire étudiés dans l’idée d’une dualité. C’est que le cinématographe déclenche à l’orée du changement de siècle une évidente révolution, culturelle et artistique. Fort de cela, et malgré les premières méfiances qu’il génère, ce nouveau médium semblait devoir être l’art concurrentiel du théâtre. Mais la menace envisagée ici trouve son pendant à la réciproque : le cinéma craindrait d’être dévalué dans sa confrontation à l’art théâtral. Finalement, tantôt le théâtre est « le mauvais modèle », tantôt c’est le cinéma qui est le « rejeton dégradé ». Les discours fonctionnent en miroir, proposant toujours des analyses éminemment comparatives et disjonctives, mais aussi et surtout, recherchant une sorte de filiation. Paradoxalement, un tel désir de distinction semble résulter de la potentielle correspondance fondamentale des deux arts, sur bien des aspects. Par exemple, déjà, la propension de chacun d’entre eux, du fait de leur nature complexe, à être des arts de la synthèse, qui contiendraient – ou pourraient contenir – tous les autres. Ces premières considérations, bien qu’elles présentent encore un intérêt certain, ne constituent plus aujourd’hui le coeur du débat. Aussi, la matière de nos futures hypothèses s’est nourrie non à la lumière de ces débats passés mais selon le prisme plus récent de l'intermédialité (...)",
+ "relevance": 36,
+ "publisher": "HAL",
+ "id": "jannot-2018-theatre-et-cinema-cinema-au-theatre-analyse-esth",
+ "cover": "covers/jannot-2018-theatre-et-cinema-cinema-au-theatre-analyse-esth.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Théâtre et cinéma, cinéma au théâtre : analyse esthétique d' — p. 1–27 (1/7)",
+   "file": "001.html",
+   "words": 8994
+  },
+  {
+   "n": 2,
+   "title": "Théâtre et cinéma, cinéma au théâtre : analyse esthétique d' — p. 28–51 (2/7)",
+   "file": "002.html",
+   "words": 8988
+  },
+  {
+   "n": 3,
+   "title": "Théâtre et cinéma, cinéma au théâtre : analyse esthétique d' — p. 52–73 (3/7)",
+   "file": "003.html",
+   "words": 8994
+  },
+  {
+   "n": 4,
+   "title": "Théâtre et cinéma, cinéma au théâtre : analyse esthétique d' — p. 74–95 (4/7)",
+   "file": "004.html",
+   "words": 8972
+  },
+  {
+   "n": 5,
+   "title": "Théâtre et cinéma, cinéma au théâtre : analyse esthétique d' — p. 96–117 (5/7)",
+   "file": "005.html",
+   "words": 8993
+  },
+  {
+   "n": 6,
+   "title": "Théâtre et cinéma, cinéma au théâtre : analyse esthétique d' — p. 118–138 (6/7)",
+   "file": "006.html",
+   "words": 8995
+  },
+  {
+   "n": 7,
+   "title": "Théâtre et cinéma, cinéma au théâtre : analyse esthétique d' — p. 139–153 (7/7)",
+   "file": "007.html",
+   "words": 3209
+  }
+ ],
+ "wordCount": 57145,
+ "fingerprint": "theatre-et-cinema-cinema-au-theatre-analyse-esthetique-d-un-cas-d-intermedialite-au-prisme-de-l-experience-futuriste|melanie-jannot",
+ "contentHash": "f47f5e7778c57b050f820b5e7e9198818efca01a",
+ "qa": {
+  "sourceWords": 56997,
+  "keptRatio": 1.003,
+  "log": [
+   "No outline found: book kept as page-ranged sections."
+  ],
+  "pages": 153,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

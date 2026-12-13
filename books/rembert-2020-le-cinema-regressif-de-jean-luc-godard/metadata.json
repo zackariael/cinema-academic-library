@@ -1,0 +1,109 @@
+{
+ "title": "Le cinéma régressif de Jean-Luc Godard",
+ "author": "Swann Rembert",
+ "year": 2020,
+ "lang": "fr",
+ "type": "thesis",
+ "halType": "MEM",
+ "source": "https://dumas.ccsd.cnrs.fr/dumas-03223326v1",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Théorie / analyse filmique"
+ ],
+ "keywords": "Jean-Luc Godard 1930-2022; Cinéma-esthétique; Régressif",
+ "summary": "Jean-Luc Godard l'a déclaré à maintes reprises, à la fois blessé et amusé : il n'a jamais réussi à faire des films « comme les autres ». Mais est-ce bien souhaitable ? Godard honnit ce qui est advenu du cinéma, ou plutôt, il fait le constat douloureux de sa disparition jusqu'à déclarer, à l'unisson avec quelques scrutateurs visionnaires de l'image tels que Serge Daney, sa mort pure et simple à l'orée des années 1980. De fait, une meurtrissure incommensurable strie la surface chaotique de l’œuvre du cinéaste qui habite la décrépitude du cinéma tout en en interrogeant les reliques. C'est que, singulièrement, le cinéma demeure un mystère pour le cinéaste de la Nouvelle Vague, une question contre laquelle il s'échine, et, à force d'y perdre ses forces, embrasse dans son inexorable fuite. Le « régressif » n'est autre que le subissement de cette fuite du cinéma, une pulsion vécue et dont, espère-t- il, il pourra faire quelque chose. Régression des formes, régression des histoires, régression des actions. Une sorte de pulsion négative, une pulsion d'anéantissement du film, de création d'un « non-film » hante le cinéma de Godard. Celle-ci prend des formes diverses, notamment, pour les plus évidentes d'entre elles, des contours comiques, burlesques, jusqu'au scatologique. Notre recherche tend à montrer que le « régressif », complexe subi, attitude désespérée face à un cinéma qui a failli à son rôle historique, au bord du déclinisme voire du décadentisme, incarne, in fine, un modus ope",
+ "relevance": 36,
+ "publisher": "HAL",
+ "id": "rembert-2020-le-cinema-regressif-de-jean-luc-godard",
+ "cover": "covers/rembert-2020-le-cinema-regressif-de-jean-luc-godard.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Le cinéma régressif de Jean-Luc Godard — p. 1–18 (1/12)",
+   "file": "001.html",
+   "words": 8987
+  },
+  {
+   "n": 2,
+   "title": "Le cinéma régressif de Jean-Luc Godard — p. 19–32 (2/12)",
+   "file": "002.html",
+   "words": 8999
+  },
+  {
+   "n": 3,
+   "title": "Le cinéma régressif de Jean-Luc Godard — p. 33–49 (3/12)",
+   "file": "003.html",
+   "words": 8986
+  },
+  {
+   "n": 4,
+   "title": "Le cinéma régressif de Jean-Luc Godard — p. 50–64 (4/12)",
+   "file": "004.html",
+   "words": 8917
+  },
+  {
+   "n": 5,
+   "title": "Le cinéma régressif de Jean-Luc Godard — p. 65–80 (5/12)",
+   "file": "005.html",
+   "words": 8992
+  },
+  {
+   "n": 6,
+   "title": "Le cinéma régressif de Jean-Luc Godard — p. 81–95 (6/12)",
+   "file": "006.html",
+   "words": 8983
+  },
+  {
+   "n": 7,
+   "title": "Le cinéma régressif de Jean-Luc Godard — p. 96–110 (7/12)",
+   "file": "007.html",
+   "words": 9000
+  },
+  {
+   "n": 8,
+   "title": "Le cinéma régressif de Jean-Luc Godard — p. 111–127 (8/12)",
+   "file": "008.html",
+   "words": 8989
+  },
+  {
+   "n": 9,
+   "title": "Le cinéma régressif de Jean-Luc Godard — p. 128–143 (9/12)",
+   "file": "009.html",
+   "words": 8998
+  },
+  {
+   "n": 10,
+   "title": "Le cinéma régressif de Jean-Luc Godard — p. 144–158 (10/12)",
+   "file": "010.html",
+   "words": 8894
+  },
+  {
+   "n": 11,
+   "title": "Le cinéma régressif de Jean-Luc Godard — p. 159–174 (11/12)",
+   "file": "011.html",
+   "words": 8984
+  },
+  {
+   "n": 12,
+   "title": "Le cinéma régressif de Jean-Luc Godard — p. 175–197 (12/12)",
+   "file": "012.html",
+   "words": 8831
+  }
+ ],
+ "wordCount": 107560,
+ "fingerprint": "le-cinema-regressif-de-jean-luc-godard|swann-rembert",
+ "contentHash": "af4d9cfbc9a2d727528848ee3d8cd59c4df1129a",
+ "qa": {
+  "sourceWords": 107192,
+  "keptRatio": 1.003,
+  "log": [
+   "Page 3 is a scan but tesseract is not installed (OCR skipped).",
+   "No outline found: book kept as page-ranged sections."
+  ],
+  "pages": 197,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

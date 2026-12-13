@@ -1,0 +1,54 @@
+{
+ "title": "Grands ensembles sur grand écran : de la représentation architecturale à l'observation sociologique",
+ "author": "Salomé Doubroff",
+ "year": 2021,
+ "lang": "fr",
+ "type": "thesis",
+ "halType": "MEM",
+ "source": "https://dumas.ccsd.cnrs.fr/dumas-03676554v1",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Sociologie"
+ ],
+ "keywords": "Grand ensemble; Sociologie urbaine; Cinéma-art",
+ "summary": "Construits pour répondre à la crise du logement d’après-guerre, les grands ensembles ont largement été représentés positivement ou négativement dans la presse écrite, les médias puis au cinéma. Pour cette étude sur la représentation des grands ensembles dans le cinéma, le mémoire s’est concentré sur la région parisienne, symbole de la politique constructiviste de l’époque et majoritairement représentés dans les films encore aujourd’hui. Comment le cinéma a représenté et représente-t-il architecturalement et sociologiquement les grands ensembles ?",
+ "relevance": 60,
+ "publisher": "HAL",
+ "id": "doubroff-2021-grands-ensembles-sur-grand-ecran-de-la-represe",
+ "cover": "covers/doubroff-2021-grands-ensembles-sur-grand-ecran-de-la-represe.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Grands ensembles sur grand écran : de la représentation arch — p. 1–59 (1/3)",
+   "file": "001.html",
+   "words": 8903
+  },
+  {
+   "n": 2,
+   "title": "Grands ensembles sur grand écran : de la représentation arch — p. 60–110 (2/3)",
+   "file": "002.html",
+   "words": 8964
+  },
+  {
+   "n": 3,
+   "title": "Grands ensembles sur grand écran : de la représentation arch — p. 111–141 (3/3)",
+   "file": "003.html",
+   "words": 3789
+  }
+ ],
+ "wordCount": 21656,
+ "fingerprint": "grands-ensembles-sur-grand-ecran-de-la-representation-architecturale-a-l-observation-sociologique|salome-doubroff",
+ "contentHash": "7925247c7054639454877beb839aef8f22d98cd6",
+ "qa": {
+  "sourceWords": 21391,
+  "keptRatio": 1.012,
+  "log": [
+   "No outline found: book kept as page-ranged sections."
+  ],
+  "pages": 141,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

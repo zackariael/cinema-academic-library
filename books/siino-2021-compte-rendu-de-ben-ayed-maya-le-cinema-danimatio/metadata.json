@@ -1,0 +1,42 @@
+{
+ "title": "Compte rendu de BEN AYED Maya, Le cinéma d’animation en Tunisie. Un cinéma de la marge en contexte autoritaire, Paris, L’Harmattan, 2019, 294 p.",
+ "author": "François Siino",
+ "year": 2021,
+ "lang": "fr",
+ "type": "article",
+ "halType": "ART",
+ "source": "https://shs.hal.science/halshs-03529883v1",
+ "license": "CC BY-NC 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "subjects": [
+  "Cinéma maghrébin"
+ ],
+ "keywords": "Tunisia; Politics; Bourguiba; Art; Animation; Tunisie; Cinéma d'animation; Art; Bourguiba; Politique",
+ "summary": "Si l’on connaît bien l’histoire déjà longue du cinéma tunisien et que l’on peut mesurer son importance – eu égard à la taille du pays – sur la scène des festivals internationaux, on ignore en revanche à peu près tout de l’existence d’une tradition du cinéma d’animation dont les premières images sont pourtant produites à peu près en même temps que les plus anciennes prises de vues réelles de la Tunisie indépendante. C’est l’un des grands mérites de l’ouvrage de Maya Ben Ayed, issu d’une thèse soutenue en 2017, que de retracer l’histoire de cet art méconnu dont elle montre qu’il a pourtant beaucoup à dire des évolutions de la société tunisienne dans la seconde moitié du XXe siècle.",
+ "relevance": 48,
+ "publisher": "HAL",
+ "id": "siino-2021-compte-rendu-de-ben-ayed-maya-le-cinema-danimatio",
+ "cover": "covers/siino-2021-compte-rendu-de-ben-ayed-maya-le-cinema-danimatio.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Compte rendu de BEN AYED Maya, Le cinéma d’animation en Tunisie. Un cinéma de la marge en contexte autoritaire, Paris, L’Harmattan, 2019, 294 p.",
+   "file": "001.html",
+   "words": 2139
+  }
+ ],
+ "wordCount": 2139,
+ "fingerprint": "compte-rendu-de-ben-ayed-maya-le-cinema-danimation-en-tunisie-un-cinema-de-la-marge-en-contexte-autoritaire-paris-lharmattan-2019-294-p|francois-siino",
+ "contentHash": "db918aee3b33f21b80b8626a6c0d6239426afde5",
+ "qa": {
+  "sourceWords": 2138,
+  "keptRatio": 1.0,
+  "log": [
+   "No outline found: book kept as page-ranged sections."
+  ],
+  "pages": 4,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

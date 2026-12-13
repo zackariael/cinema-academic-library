@@ -1,0 +1,67 @@
+{
+ "title": "Entre la panique, la célébration et le débat : le rôle des festivals par rapport à la croissance de l'intelligence artificielle dans le cinéma",
+ "author": "Justin Brückner",
+ "year": 2025,
+ "lang": "fr",
+ "type": "thesis",
+ "halType": "MEM",
+ "source": "https://dumas.ccsd.cnrs.fr/dumas-05527420v1",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Réception / publics",
+  "Festivals"
+ ],
+ "keywords": "Cinema -- Effects of technological innovations; Cinelytic; LargoAI; Cinema -- Technology -- 2000-; Film industry -- 2000-; Film industry -- Effects of technological innovations; Sponsorship -- Cinema; Advertising sponsorship -- Cinema; Film festivals -- 2000-; Artificial intelligence -- At the cinema; Artificial intelligence -- Cinema; Droit d'auteur -- Documents audiovisuels; Intelligence artific",
+ "summary": "Ce mémoire interroge la place des festivals de cinéma face à l’intégration croissante de l’IA dans le cinéma, en mettant en évidence les tensions entre panique, célébration et débat critique. Dans une première partie, l’étude retrace l’évolution des représentations de l’IA au cinéma, depuis les figures classiques de la science-fiction jusqu’aux récits plus récents où la machine devient partenaire émotionnel ou miroir de l’humanité. Elle montre comment les festivals, en diffusant ces œuvres, contribuent à construire un imaginaire collectif autour de l’IA et, de plus en plus, intègrent dans leur programmation des films partiellement ou entièrement produits avec des outils génératifs. La deuxième partie s’attache aux logiques stratégiques qui accompagnent cette intégration. Elle analyse les enjeux financiers et logistiques, notamment le rôle croissant des entreprises technologiques qui sponsorisent ou organisent certains festivals, transformant ces espaces en vitrines promotionnelles tout en soulevant la question de l’indépendance curatoriale. Elle s’intéresse également à l’introduction d’outils comme Largo.AI ou Cinelytic dans les marchés professionnels, qui laissent entrevoir une transformation des modes de sélection, de distribution et de prédiction du succès des films. Enfin, elle examine la manière dont les festivals constituent des plateformes politiques où les professionnels peuvent partager leurs inquiétudes et leurs visions à travers de tables rondes, panels et débats p",
+ "relevance": 48,
+ "publisher": "HAL",
+ "id": "bruckner-2025-entre-la-panique-la-celebration-et-le-debat-le",
+ "cover": "covers/bruckner-2025-entre-la-panique-la-celebration-et-le-debat-le.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Entre la panique, la célébration et le débat : le rôle des f — p. 1–25 (1/5)",
+   "file": "001.html",
+   "words": 8994
+  },
+  {
+   "n": 2,
+   "title": "Entre la panique, la célébration et le débat : le rôle des f — p. 26–47 (2/5)",
+   "file": "002.html",
+   "words": 8996
+  },
+  {
+   "n": 3,
+   "title": "Entre la panique, la célébration et le débat : le rôle des f — p. 48–68 (3/5)",
+   "file": "003.html",
+   "words": 8974
+  },
+  {
+   "n": 4,
+   "title": "Entre la panique, la célébration et le débat : le rôle des f — p. 69–91 (4/5)",
+   "file": "004.html",
+   "words": 8997
+  },
+  {
+   "n": 5,
+   "title": "Entre la panique, la célébration et le débat : le rôle des f — p. 92–95 (5/5)",
+   "file": "005.html",
+   "words": 1272
+  }
+ ],
+ "wordCount": 37233,
+ "fingerprint": "entre-la-panique-la-celebration-et-le-debat-le-role-des-festivals-par-rapport-a-la-croissance-de-l-intelligence-artificielle-dans-le-cinema|justin-bruckner",
+ "contentHash": "a4da92a464b45ec5360d63a55b879b7cf10aa470",
+ "qa": {
+  "sourceWords": 37170,
+  "keptRatio": 1.002,
+  "log": [
+   "No outline found: book kept as page-ranged sections."
+  ],
+  "pages": 95,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

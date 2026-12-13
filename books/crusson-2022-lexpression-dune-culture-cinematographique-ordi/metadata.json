@@ -1,0 +1,100 @@
+{
+ "title": "L’expression d’une culture cinématographique ordinaire dans une revue spécialisée de l’après-guerre, l’exemple de <i>L’Écran français</i> (1945-1952)",
+ "author": "Mathis Crusson",
+ "year": 2022,
+ "lang": "fr",
+ "type": "thesis",
+ "halType": "MEM",
+ "source": "https://dumas.ccsd.cnrs.fr/dumas-03854333v1",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Réception / publics"
+ ],
+ "keywords": "L'Écran français périodique -- 1945-1952; Cinéma -- Publics; Cinéphiles; Communisme et cinéma; Presse et cinéma -- France; Journalisme cinématographique; Courrier des lecteurs",
+ "summary": "La revue cinématographique la plus importante de l'après Libération fut certainement <i>L'Écran français</i>, publié entre 1945 et 1952. Composé de grandes plumes de cette période (Nino Franck, Georges Sadoul, Jean Charles Tachella, ... ) cet hebdomadaire fut primordial dans le développement de la cinéphilie. Intimement liée au Parti Communiste et très fortement impliqué dans la défense du Cinéma français, c'est une revue indissociable de cette époque. Ce mémoire de recherche interroge ainsi l'impact de cette revue sur le développement et l'expression de la culture cinématographique ordinaire de ses lecteurs. En effet, tout au long de sa parution, EF a toujours encouragé les lecteurs à prendre la plume pour partager leurs points de vue cinématographiques, leurs goûts personnels ou même leurs critiques de films. Regroupés au sein de trois rubriques : Prête-moi ta plume (le courrier des lecteurs), les référendums de EF (interrogeant le public sur une problématique lié au cinéma) et les Projections-témoins (lecteurs invités à une avant-première puis partageant leur opinion sur le film), ces témoignages sont des formidables outils historiographiques pour rendre compte de la perception du septième art par le spectateur ordinaire. Ce mémoire explore ainsi une multitude de thématiques abordées par le lectorat : les comédiens favoris, les pratiques et habitudes spectatorielles, le ressenti du cinéma après l'Occupation, ... avec comme objectif de présenter diverses cinéphilies ordinai",
+ "relevance": 48,
+ "publisher": "HAL",
+ "id": "crusson-2022-lexpression-dune-culture-cinematographique-ordi",
+ "cover": "covers/crusson-2022-lexpression-dune-culture-cinematographique-ordi.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Pages liminaires",
+   "file": "001.html",
+   "words": 7632
+  },
+  {
+   "n": 2,
+   "title": "I. « Prête-moi ta plume », favoriser un échange avec le public ?",
+   "file": "002.html",
+   "words": 284
+  },
+  {
+   "n": 3,
+   "title": "1. L’Ami Pierrot, un homme-réponse exprimant les idéologies de la revue",
+   "file": "003.html",
+   "words": 4751
+  },
+  {
+   "n": 4,
+   "title": "2. Le courrier des lecteurs, contribuer à l’équipement cognitif de la cinéphilie",
+   "file": "004.html",
+   "words": 6616
+  },
+  {
+   "n": 5,
+   "title": "3. Le « Petit courrier », comment animer un courrier des lecteurs ?",
+   "file": "005.html",
+   "words": 3733
+  },
+  {
+   "n": 6,
+   "title": "II. Référendums et projections-témoins, solliciter et promouvoir la culture cinématographique ordinaire autour de thématiques communes",
+   "file": "006.html",
+   "words": 326
+  },
+  {
+   "n": 7,
+   "title": "1. Les Référendums de L’Écran français, une tribune permettant le débat et l’échange autour de thématiques cinématographiques",
+   "file": "007.html",
+   "words": 6802
+  },
+  {
+   "n": 8,
+   "title": "2. Lecteurs de L’Écran français ou critiques de cinéma ? Solliciter l’expertise des spectateurs avec les projections-témoins.",
+   "file": "008.html",
+   "words": 5493
+  },
+  {
+   "n": 9,
+   "title": "III. Le lectorat de l’Écran français, représentant d’une multitude de cinéphilies",
+   "file": "009.html",
+   "words": 368
+  },
+  {
+   "n": 10,
+   "title": "1. La création d’une communauté cinéphile ordinaire parmi les lecteurs de l’Écran Français",
+   "file": "010.html",
+   "words": 5226
+  },
+  {
+   "n": 11,
+   "title": "2. Enseignement du cinéma et soutien de la cinéphilie, l’apport de L’Écran français pour les cinéphiles ordinaires.",
+   "file": "011.html",
+   "words": 6650
+  }
+ ],
+ "wordCount": 47881,
+ "fingerprint": "lexpression-dune-culture-cinematographique-ordinaire-dans-une-revue-specialisee-de-lapres-guerre-lexemple-de-i-lecran-francais-i-1945-1952|mathis-crusson",
+ "contentHash": "34b675521898e49c86182b03c9f8b2ee314deb8f",
+ "qa": {
+  "sourceWords": 47674,
+  "keptRatio": 1.004,
+  "log": [],
+  "pages": 124,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

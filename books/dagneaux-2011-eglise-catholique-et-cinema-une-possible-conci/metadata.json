@@ -1,0 +1,82 @@
+{
+ "title": "Église catholique et cinéma : une possible conciliation ? Étude des cinémas paroissiaux à Rennes dans l'Entre-deux-guerres",
+ "author": "Leslie Dagneaux",
+ "year": 2011,
+ "lang": "fr",
+ "type": "thesis",
+ "halType": "MEM",
+ "source": "https://dumas.ccsd.cnrs.fr/dumas-00732156v1",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "keywords": "Cinéma; Aspect religieux; Église catholique; Rennes -- France; 1900-1945",
+ "summary": "La nature de cette analyse consiste à confronter les discours tenus par le milieu clérical à propos du cinéma aux conséquences pratiques qu'ils engendrent ; autrement dit, il s'agit de mettre continuellement en corrélation les paroles et les actes du clergé concernant le cinéma, de la Grande Guerre jusqu'à la Seconde Guerre mondiale. L'effervescence qui règne durant l'entre-deux guerres rend compte des premières réflexions autour du cinéma et de son expansion au sein de l'Église. Ces initiatives contribuent ainsi à l'édification du cinéma de patronage et à son essor dans les années 1950. [...] Ce travail universitaire traite bien d'un cinéma en dehors des circuits traditionnels, un cinéma de proximité qui participe, particulièrement en Bretagne et à Rennes, à la démocratisation du 7e art. Ainsi, cette étude de terrain, à travers la question des salles, aspire à contribuer à l'écriture de l'histoire de Rennes et plus précisément à celle des pratiques culturelles rennaises via l'implication de l'autorité catholique dans la vie du quartier.",
+ "relevance": 36,
+ "publisher": "HAL",
+ "id": "dagneaux-2011-eglise-catholique-et-cinema-une-possible-conci",
+ "cover": "covers/dagneaux-2011-eglise-catholique-et-cinema-une-possible-conci.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Église catholique et cinéma : une possible conciliation ? Ét — p. 1–33 (1/6)",
+   "file": "001.html",
+   "words": 8962
+  },
+  {
+   "n": 2,
+   "title": "Église catholique et cinéma : une possible conciliation ? Ét — p. 34–60 (2/6)",
+   "file": "002.html",
+   "words": 9000
+  },
+  {
+   "n": 3,
+   "title": "Église catholique et cinéma : une possible conciliation ? Ét — p. 61–85 (3/6)",
+   "file": "003.html",
+   "words": 8991
+  },
+  {
+   "n": 4,
+   "title": "Église catholique et cinéma : une possible conciliation ? Ét — p. 86–120 (4/6)",
+   "file": "004.html",
+   "words": 8996
+  },
+  {
+   "n": 5,
+   "title": "Église catholique et cinéma : une possible conciliation ? Ét — p. 121–166 (5/6)",
+   "file": "005.html",
+   "words": 8997
+  },
+  {
+   "n": 6,
+   "title": "Église catholique et cinéma : une possible conciliation ? Ét — p. 167–218 (6/6)",
+   "file": "006.html",
+   "words": 7866
+  }
+ ],
+ "wordCount": 52812,
+ "fingerprint": "eglise-catholique-et-cinema-une-possible-conciliation-etude-des-cinemas-paroissiaux-a-rennes-dans-l-entre-deux-guerres|leslie-dagneaux",
+ "contentHash": "bb77c466d177e8beecf32f0ab39fff20bbd56f78",
+ "qa": {
+  "sourceWords": 52446,
+  "keptRatio": 1.007,
+  "log": [
+   "Page 209 is a scan but tesseract is not installed (OCR skipped).",
+   "Page 210 is a scan but tesseract is not installed (OCR skipped).",
+   "Page 211 is a scan but tesseract is not installed (OCR skipped).",
+   "Page 212 is a scan but tesseract is not installed (OCR skipped).",
+   "Page 213 is a scan but tesseract is not installed (OCR skipped).",
+   "Page 214 is a scan but tesseract is not installed (OCR skipped).",
+   "Page 215 is a scan but tesseract is not installed (OCR skipped).",
+   "Page 216 is a scan but tesseract is not installed (OCR skipped).",
+   "Page 217 is a scan but tesseract is not installed (OCR skipped).",
+   "Page 218 is a scan but tesseract is not installed (OCR skipped).",
+   "No outline found: book kept as page-ranged sections."
+  ],
+  "pages": 218,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

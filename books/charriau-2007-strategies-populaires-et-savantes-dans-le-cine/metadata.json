@@ -1,0 +1,118 @@
+{
+ "title": "Stratégies populaires et savantes dans le cinéma écossais des années 80 et 90",
+ "author": "Véronique Charriau",
+ "year": 2007,
+ "lang": "fr",
+ "type": "article",
+ "halType": "ART",
+ "source": "https://univoak.hal.science/hal-05257794v1",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "keywords": "",
+ "summary": "Résumé : Dans les années quatre-vingt, la priorité pour les réalisateurs du nouveau cinéma écossais consiste à dénoncer les clichés qui ont dominé la représentation de leur nation. Pour les auteurs des années quatre-vingt dix, il s’agira alors de se réapproprier l’image cinématographique de l’Écosse en proposant une alternative à ces stéréotypes. L’analyse du cinéma écossais en termes de champs permet de révéler les enjeux que représentent le populaire et le savant dans l’évolution de ces représentations culturelles. Chaque pôle défend sa conception du populaire. Au pôle autonome, elle se traduit par un cinéma qui, dans une logique plus savante et intellectuelle, cherche à légitimer la classe ouvrière, tandis qu’à l’autre pôle, l’argument du divertissement populaire justifie le maintien des clichés hérités de la littérature. Pourtant, le cinéma plus commercial peut permettre un renouvellement des représentations, comme le prouvent les films de Danny Boyle. Abstract : The priority for Scottish filmmakers in the eighties consists mainly in exposing past stereotypes of Scotland on screen. Consequently, Scottish directors in the nineties are more committed to redefining Scottish identity through providing alternative images. Analysing Scottish cinema in sociological terms allows us to understand the role of high and low culture in redefining Scottish identity in films. For instance, a filmmaker’s definition of the Popular varies according to which pole of the field he/she belongs",
+ "relevance": 36,
+ "publisher": "HAL",
+ "id": "charriau-2007-strategies-populaires-et-savantes-dans-le-cine",
+ "cover": "covers/charriau-2007-strategies-populaires-et-savantes-dans-le-cine.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Pages liminaires",
+   "file": "001.html",
+   "words": 557
+  },
+  {
+   "n": 2,
+   "title": "163",
+   "file": "002.html",
+   "words": 394
+  },
+  {
+   "n": 3,
+   "title": "1. Le cinéma écossais des années 80 : l'obsession de l'authenticité",
+   "file": "003.html",
+   "words": 474
+  },
+  {
+   "n": 4,
+   "title": "165",
+   "file": "004.html",
+   "words": 482
+  },
+  {
+   "n": 5,
+   "title": "166",
+   "file": "005.html",
+   "words": 518
+  },
+  {
+   "n": 6,
+   "title": "2. Le cinéma écossais des années quatre-vingt-dix",
+   "file": "006.html",
+   "words": 503
+  },
+  {
+   "n": 7,
+   "title": "168",
+   "file": "007.html",
+   "words": 463
+  },
+  {
+   "n": 8,
+   "title": "169",
+   "file": "008.html",
+   "words": 396
+  },
+  {
+   "n": 9,
+   "title": "170",
+   "file": "009.html",
+   "words": 511
+  },
+  {
+   "n": 10,
+   "title": "171",
+   "file": "010.html",
+   "words": 484
+  },
+  {
+   "n": 11,
+   "title": "3. Les films d'auteur : tradition et nouveauté dans le cinéma réaliste",
+   "file": "011.html",
+   "words": 468
+  },
+  {
+   "n": 12,
+   "title": "173",
+   "file": "012.html",
+   "words": 546
+  },
+  {
+   "n": 13,
+   "title": "Conclusion",
+   "file": "013.html",
+   "words": 396
+  },
+  {
+   "n": 14,
+   "title": "175",
+   "file": "014.html",
+   "words": 151
+  }
+ ],
+ "wordCount": 6343,
+ "fingerprint": "strategies-populaires-et-savantes-dans-le-cinema-ecossais-des-annees-80-et-90|veronique-charriau",
+ "contentHash": "fd56a001a0783fd8d2ce7707d20dcbf10451f280",
+ "qa": {
+  "sourceWords": 6387,
+  "keptRatio": 0.993,
+  "log": [],
+  "pages": 16,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

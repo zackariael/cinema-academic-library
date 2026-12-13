@@ -406,11 +406,14 @@ def process_hal(c, log):
         return inventory_add(c, "HAL: full text deposited without an open licence (HAL authorisation / copyright) — read it on HAL"), "notopen"
     pdf = c.get("pdf")
     host = urllib.parse.urlparse(pdf or "").netloc
-    if pdf and host not in ("hal.science", "theses.hal.science", "hal.archives-ouvertes.fr"):
+    try:
+        data = fetch(pdf, binary=True, delay=1.0) if pdf else None
+    except Exception as e:
+        if "403" not in str(e) and "Tunnel" not in str(e):
+            raise
         return inventory_add(c, f"Open licence ({cc_label(lic)}) but file host {host} is not reachable from the build server yet"), "blockedhost"
     if not pdf:
         return inventory_add(c, "HAL: no file"), "nofile"
-    data = fetch(pdf, binary=True, delay=1.0)
     if not data.startswith(b"%PDF"):
         return inventory_add(c, "HAL: file is not a PDF"), "notpdf"
     src = os.path.join(ROOT, "sources", "pdf")

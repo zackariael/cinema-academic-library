@@ -1,0 +1,42 @@
+{
+ "title": "Wonderstruck de Todd Haynes : Le retour aux origines d'un cinema en crise",
+ "author": "Letizia Lusuardi",
+ "year": 2022,
+ "lang": "fr",
+ "type": "article",
+ "halType": "ART",
+ "source": "https://shs.hal.science/halshs-03933285v1",
+ "license": "https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licence-Ouverte-v2.0.pdf",
+ "licenseUrl": "https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licence-Ouverte-v2.0.pdf",
+ "subjects": [
+  "Théorie / analyse filmique"
+ ],
+ "keywords": "Media archaeology; Cinema and museum; Film analysis; Metacinema; Contemporary cinema; Crisis; Archéologie des médias; Crise; Cinéma contemporain; Métacinéma; Analyse de film; Cinéma et musée",
+ "summary": "L'objectif de cet article est d'étudier la tendance du cinéma contemporain à revenir sur des formes primitives de représentation et d’exposition d'images provenant d'autres dispositifs optiques, tels que les dioramas, les panoramas, les musées d'histoire naturelle et autres attractions pré-cinématographiques. Pendant les dernières décennies, l'avènement des nouvelles technologies, la fin de la pellicule, et de l'expérience de la salle de cinéma, ont profondément transformé et mis en question la position du cinéma dans le paysage médiatique et culturel. En un siècle projeté dans le présent, certains films semblent manifester le besoin de se distancier de l'angle mort dans lequel se trouve le cinéma, comme de la contemporanéité dans laquelle celui-ci se trouve plongé, pour en retrouver lesorigines. Cette étude sera organisée autour d’une analyse du film Wonderstruck de Todd Haynes (Le musée des merveilles, 2017) où le réalisateur opère une authentique fouille archéologique du dispositif cinématographique, à travers l’évocation explicite des dioramas de l’American Museum of Natural History de New York et du Panorama de la Ville de New York situé au Queens Museum. Ce film représente ainsi un cas exemplaire de l'attitude d'un dispositif qui, en une époque de changement, entravé par la peur et le danger d'extinction, se demande à nouveau quelle expérience d'images le cinéma a pu et peut encore délivrer. Il sera démontré comment le cinéma peut aujourd'hui constituer un espace partic",
+ "relevance": 36,
+ "publisher": "HAL",
+ "id": "lusuardi-2022-wonderstruck-de-todd-haynes-le-retour-aux-orig",
+ "cover": "covers/lusuardi-2022-wonderstruck-de-todd-haynes-le-retour-aux-orig.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Wonderstruck de Todd Haynes : Le retour aux origines d'un cinema en crise",
+   "file": "001.html",
+   "words": 6587
+  }
+ ],
+ "wordCount": 6587,
+ "fingerprint": "wonderstruck-de-todd-haynes-le-retour-aux-origines-d-un-cinema-en-crise|letizia-lusuardi",
+ "contentHash": "91e651ce9f14b30516296634ce7ed3fdb0f49349",
+ "qa": {
+  "sourceWords": 6571,
+  "keptRatio": 1.002,
+  "log": [
+   "No outline found: book kept as page-ranged sections."
+  ],
+  "pages": 18,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

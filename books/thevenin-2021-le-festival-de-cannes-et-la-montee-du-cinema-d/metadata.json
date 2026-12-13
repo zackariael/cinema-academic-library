@@ -1,0 +1,47 @@
+{
+ "title": "Le Festival de Cannes et la montée du cinéma d’auteur à l’ère de la mondialisation",
+ "author": "Olivier Thévenin",
+ "year": 2021,
+ "lang": "fr",
+ "type": "article",
+ "halType": "ART",
+ "source": "https://shs.hal.science/halshs-03951240v1",
+ "license": "CC0 / Public domain",
+ "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "subjects": [
+  "Festivals",
+  "Sociologie"
+ ],
+ "keywords": "Cultural sociology; Globalization; History; Festival studies; Economy of singularities; Sociologie de la culture globalisation histoire festivals de Cannes économie du cinéma",
+ "summary": "Le festival international du film de Cannes joue un rôle important dans le processus de reconnaissance de la création cinématographique et pour l’économie des industries culturelles. Il concentre aussi l’attention en créant l’événement tout en redéfinissant au fur et à mesure de ses éditions nombre des marqueurs habituels de l’identité du cinéma « d’auteur ». Partant d’une perspective diachronique, nous détaillerons dans cet article la genèse et l’évolution structurelle de son organisation au fil du temps, d’une part en l’abordant comme un analyseur de tendances complexes sur les plans artistique, culturel, médiatique et économique, et d’autre part en centrant nos analyses sur les médiations et les dynamiques sociales de l’économie des singularités.",
+ "relevance": 54,
+ "publisher": "HAL",
+ "id": "thevenin-2021-le-festival-de-cannes-et-la-montee-du-cinema-d",
+ "cover": "covers/thevenin-2021-le-festival-de-cannes-et-la-montee-du-cinema-d.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Pages liminaires",
+   "file": "001.html",
+   "words": 170
+  },
+  {
+   "n": 2,
+   "title": "Une brève histoire du festival international du film de Cannes",
+   "file": "002.html",
+   "words": 5096
+  }
+ ],
+ "wordCount": 5266,
+ "fingerprint": "le-festival-de-cannes-et-la-montee-du-cinema-dauteur-a-lere-de-la-mondialisation|olivier-thevenin",
+ "contentHash": "40638353ee3142e7c0c3bc0bb54f8f95593b08c3",
+ "qa": {
+  "sourceWords": 5291,
+  "keptRatio": 0.995,
+  "log": [],
+  "pages": 11,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

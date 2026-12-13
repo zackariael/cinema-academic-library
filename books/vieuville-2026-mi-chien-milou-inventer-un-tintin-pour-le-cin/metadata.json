@@ -1,0 +1,78 @@
+{
+ "title": "« Mi-chien, Milou », inventer un Tintin pour le cinéma. Enjeux esthétique et économique dans la construction et l'exploitation d'un personnage de BD au travers des films <i>Tintin et le mystère de La Toison d'or</i> (1961) et <i>Tintin et les oranges bleues</i> (1964)",
+ "author": "Ethan Vieuville",
+ "year": 2026,
+ "lang": "fr",
+ "type": "thesis",
+ "halType": "MEM",
+ "source": "https://dumas.ccsd.cnrs.fr/dumas-05735588v1",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Théorie / analyse filmique"
+ ],
+ "keywords": "Hergé 1907-1983; Comic book -- Film adaptation; Walt Disney Company; French cinema of the 1960s; Commercial cinema; Hergé 1907-1983; Bande dessinée -- Adaptation cinématographique; Walt Disney Company; Cinéma français des années 1960; Cinéma commercial",
+ "summary": "À la croisée des champs du cinéma, de la bande dessinée et des cultures populaires se posent deux œuvres cinématographiques : <i>Tintin et le mystère de la Toison d'or</i> (Jean-Jacques Vierne, 1961) et <i>Tintin et les oranges bleues</i> (Philippe Condroyer, 1964) ». Des adaptations qui mettent en scène Tintin en chair et en os dans des aventures inédites. Véritables O.V.N.I. du début des années 1960, il s'agit d'un dyptique purement commercial à destination d'un public très spécifique : les lecteurs de bande dessinée. S'il s'agit en effet de produits commerciaux, il n'en reste pas moins que ces films s'inscrivent dans une optique de concurrence et de protection du cinéma français face aux productions hollywoodiennes incarnées par les studios Disney. Pour parvenir à supplanter les films Disney au box-office, tous les moyens techniques comme esthétiques sont mis en œuvre. L'intérêt de cette étude est de mettre en lumière les contextes d'émergence des deux adaptations, de comprendre comment ils se sont construits et comment ils ont été reçus. Il n'est pas question d'analyse ou de transmédialité mais bien d'un travail historique qui s'appuie sur des sources archivistiques, pour cerner la place qu'occupent ces produits dans le paysage cinématographique français, au travers de leurs différences et de leurs points commun par rapport aux autres productions. Tintin en prises de vues réelles, ce sont des super-productions portées par un producteur amateur, réalisées par des cinéastes",
+ "relevance": 48,
+ "publisher": "HAL",
+ "id": "vieuville-2026-mi-chien-milou-inventer-un-tintin-pour-le-cin",
+ "cover": "covers/vieuville-2026-mi-chien-milou-inventer-un-tintin-pour-le-cin.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "« Mi-chien, Milou », inventer un Tintin pour le cinéma. Enje — p. 1–22 (1/7)",
+   "file": "001.html",
+   "words": 8990
+  },
+  {
+   "n": 2,
+   "title": "« Mi-chien, Milou », inventer un Tintin pour le cinéma. Enje — p. 23–40 (2/7)",
+   "file": "002.html",
+   "words": 8981
+  },
+  {
+   "n": 3,
+   "title": "« Mi-chien, Milou », inventer un Tintin pour le cinéma. Enje — p. 41–59 (3/7)",
+   "file": "003.html",
+   "words": 8987
+  },
+  {
+   "n": 4,
+   "title": "« Mi-chien, Milou », inventer un Tintin pour le cinéma. Enje — p. 60–77 (4/7)",
+   "file": "004.html",
+   "words": 9000
+  },
+  {
+   "n": 5,
+   "title": "« Mi-chien, Milou », inventer un Tintin pour le cinéma. Enje — p. 78–97 (5/7)",
+   "file": "005.html",
+   "words": 8985
+  },
+  {
+   "n": 6,
+   "title": "« Mi-chien, Milou », inventer un Tintin pour le cinéma. Enje — p. 98–114 (6/7)",
+   "file": "006.html",
+   "words": 8971
+  },
+  {
+   "n": 7,
+   "title": "« Mi-chien, Milou », inventer un Tintin pour le cinéma. Enje — p. 115–135 (7/7)",
+   "file": "007.html",
+   "words": 5827
+  }
+ ],
+ "wordCount": 59741,
+ "fingerprint": "mi-chien-milou-inventer-un-tintin-pour-le-cinema-enjeux-esthetique-et-economique-dans-la-construction-et-l-exploitation-d-un-personnage-de-bd-au-travers-des-films-i-tintin-et-le-mystere-de-la-toison-d|ethan-vieuville",
+ "contentHash": "25dc72747b8d4d9899b5c0f42465ab85f8838042",
+ "qa": {
+  "sourceWords": 59619,
+  "keptRatio": 1.002,
+  "log": [
+   "No outline found: book kept as page-ranged sections."
+  ],
+  "pages": 135,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

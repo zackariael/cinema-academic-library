@@ -1,0 +1,72 @@
+{
+ "title": "Le pouvoir régressif des marionnettes au cinéma : observation d'occurrences marionnettiques dans des films en prise de vue réelle",
+ "author": "François Robic",
+ "year": 2022,
+ "lang": "fr",
+ "type": "thesis",
+ "halType": "MEM",
+ "source": "https://dumas.ccsd.cnrs.fr/dumas-03699683v1",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "keywords": "Cinéma; Marionnettes; Régression; Technique; Artisanal",
+ "summary": "Ce travail propose une étude des occurrences marionnettiques dans le cinéma en prises de vues réelles. Ainsi, y sont observés des cas de mutualisation de deux médiums artistiques pour comprendre la nature profonde des marionnettes lorsque ces dernières sont entremêlées avec la technicité du cinéma. Refusant de s’intéresser à la marionnette en tant que solution technique (animatroniques, marionnettes robotiques) ainsi qu’au cinéma d’animation (stop-motion), la présente recherche se concentre sur des films dans lesquels les marionnettes sont filmées en tant que telles. L’idée des marionnettes comme détentrices d’un pouvoir régressif lorsque elles sont filmées (elles le possèdent toujours mais nos cas d’études sont filmiques) structurera notre recherche en trois grandes parties. Dans la première, en analysant des marionnettes dans des films qui comportent un personnage de marionnettiste, nous aborderons une première typologie de régression que l’on nommera « temporelle », quand le cinéma convoque un art qui lui est antérieur. Notre réflexion s’appuiera sur <i>La double vie</i> de Véronique de K. Kieślowski ainsi que sur <i>Being John Malkovich</i> de S. Jonze. Dans une seconde partie, armés du concept d’unheimlich développé par Freud, nous étudierons des films dans lesquels les marionnettes participent à créer un trouble quant à la frontière sur ce qui est vivant, animé, et ce qui ne l’est pas, une régression que l’on nommera « psychanalytique ». Pour ce faire, nous convoquerons",
+ "relevance": 36,
+ "publisher": "HAL",
+ "id": "robic-2022-le-pouvoir-regressif-des-marionnettes-au-cinema-o",
+ "cover": "covers/robic-2022-le-pouvoir-regressif-des-marionnettes-au-cinema-o.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Le pouvoir régressif des marionnettes au cinéma : observatio — p. 1–24 (1/6)",
+   "file": "001.html",
+   "words": 8986
+  },
+  {
+   "n": 2,
+   "title": "Le pouvoir régressif des marionnettes au cinéma : observatio — p. 25–46 (2/6)",
+   "file": "002.html",
+   "words": 9000
+  },
+  {
+   "n": 3,
+   "title": "Le pouvoir régressif des marionnettes au cinéma : observatio — p. 47–67 (3/6)",
+   "file": "003.html",
+   "words": 8990
+  },
+  {
+   "n": 4,
+   "title": "Le pouvoir régressif des marionnettes au cinéma : observatio — p. 68–91 (4/6)",
+   "file": "004.html",
+   "words": 8990
+  },
+  {
+   "n": 5,
+   "title": "Le pouvoir régressif des marionnettes au cinéma : observatio — p. 92–113 (5/6)",
+   "file": "005.html",
+   "words": 8999
+  },
+  {
+   "n": 6,
+   "title": "Le pouvoir régressif des marionnettes au cinéma : observatio — p. 114–122 (6/6)",
+   "file": "006.html",
+   "words": 3457
+  }
+ ],
+ "wordCount": 48422,
+ "fingerprint": "le-pouvoir-regressif-des-marionnettes-au-cinema-observation-d-occurrences-marionnettiques-dans-des-films-en-prise-de-vue-reelle|francois-robic",
+ "contentHash": "50016df0602d3efe16caac90a5ed7c68e60fbdad",
+ "qa": {
+  "sourceWords": 48548,
+  "keptRatio": 0.997,
+  "log": [
+   "No outline found: book kept as page-ranged sections."
+  ],
+  "pages": 122,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

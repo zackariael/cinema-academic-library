@@ -1,0 +1,45 @@
+{
+ "title": "Le cinéma comme terrain : analyser les dynamiques politiques et linguistiques dans l’Algérie contemporaine",
+ "author": "Mounira Chariet",
+ "year": 2026,
+ "lang": "fr",
+ "type": "article",
+ "halType": "ART",
+ "source": "https://shs.hal.science/halshs-05752198v1",
+ "license": "CC BY-NC-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+ "subjects": [
+  "Cinéma maghrébin",
+  "Théorie / analyse filmique"
+ ],
+ "keywords": "السينما الجزائرية; منهجية العلوم الاجتماعية; الديناميات السوسيولغوية; الذاكرة والسياسة; Memory and politics; Algerian cinema; Social science method; Sociolinguistic dynamics; Dynamiques sociolinguistiques; Méthode des sciences sociales; Cinéma algérien; Mémoire et politique",
+ "summary": "Entre enquête de terrain et analyse filmique, cet article interroge la manière dont le cinéma peut devenir un matériau à part entière pour les sciences sociales. À partir d’une recherche consacrée aux dynamiques politiques, sociales et linguistiques de l’Algérie contemporaine, l’autrice montre comment les œuvres cinématographiques dépassent leur fonction illustrative pour constituer de véritables archives du présent. Dans un contexte marqué par des difficultés d’accès aux sources, des silences institutionnels et des tensions mémorielles persistantes, les films apparaissent comme des espaces privilégiés où se donnent à voir imaginaires collectifs et recompositions sociales. Le cinéma algérien devient ainsi un observatoire des rapports entre mémoire, langage et politique, permettant d’éclairer autrement les transformations de la société contemporaine.",
+ "relevance": 48,
+ "publisher": "HAL",
+ "id": "chariet-2026-le-cinema-comme-terrain-analyser-les-dynamiques",
+ "cover": "covers/chariet-2026-le-cinema-comme-terrain-analyser-les-dynamiques.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Le cinéma comme terrain : analyser les dynamiques politiques et linguistiques dans l’Algérie contemporaine",
+   "file": "001.html",
+   "words": 3459
+  }
+ ],
+ "wordCount": 3459,
+ "fingerprint": "le-cinema-comme-terrain-analyser-les-dynamiques-politiques-et-linguistiques-dans-lalgerie-contemporaine|mounira-chariet",
+ "contentHash": "e431903e5b360799dc2c73abe960624a60c7d9cb",
+ "qa": {
+  "sourceWords": 3546,
+  "keptRatio": 0.975,
+  "log": [
+   "No outline found: book kept as page-ranged sections."
+  ],
+  "pages": 5,
+  "ocr_pages": []
+ },
+ "mode": "hosted",
+ "excluded": true,
+ "excludedReason": "Arabic PDF text layer is corrupted (broken font encoding); needs OCR"
+}

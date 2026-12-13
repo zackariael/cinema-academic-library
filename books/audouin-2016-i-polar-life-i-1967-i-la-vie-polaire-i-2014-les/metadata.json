@@ -1,0 +1,85 @@
+{
+ "title": "<i>Polar life</i> (1967) / <i>La vie polaire</i> (2014) : les différents modes d’existence d’un film et de sa recréation",
+ "author": "Anatole Audouin",
+ "year": 2016,
+ "lang": "fr",
+ "type": "thesis",
+ "halType": "MEM",
+ "source": "https://dumas.ccsd.cnrs.fr/dumas-01366337v1",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "keywords": "Films documentaires -- Canada -- 1960-1990; Restauration technique",
+ "summary": "Alors que le cinéma ne cesse d’être développé, transformé et discuté depuis plus d’un siècle, au travers de ses nombreuses morts annoncées et de ses multiples renaissances, une grande partie de l’histoire du cinéma reste encore à écrire. Faire littéralement l’histoire du cinéma relève d’un travail de longue haleine qui nécessite continuellement et collectivement de nouveaux apports et découvertes, ainsi qu’une remise en question permanente des travaux qui ont précédés, le tout dans une démarche scientifique. Dans cette optique, cette étude souhaite s’inscrire principalement dans un domaine spécifique de l’histoire du cinéma, à savoir la recherche sur la restauration, la réhabilitation et la valorisation du patrimoine cinématographique. Le présent mémoire vise en effet à traiter d’un cas d’étude singulier qui a trait à la restauration de films, pour dans le même temps envisager une réflexion plus large sur cette pratique de « résurrection » des films anciens, de manière théorique et dans un cadre que nous nous efforcerons de rendre le plus pragmatico-historique possible.",
+ "relevance": 36,
+ "publisher": "HAL",
+ "id": "audouin-2016-i-polar-life-i-1967-i-la-vie-polaire-i-2014-les",
+ "cover": "covers/audouin-2016-i-polar-life-i-1967-i-la-vie-polaire-i-2014-les.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "<i>Polar life</i> (1967) / <i>La vie polaire</i> (2014) : le — p. 1–26 (1/8)",
+   "file": "001.html",
+   "words": 8990
+  },
+  {
+   "n": 2,
+   "title": "<i>Polar life</i> (1967) / <i>La vie polaire</i> (2014) : le — p. 27–42 (2/8)",
+   "file": "002.html",
+   "words": 8900
+  },
+  {
+   "n": 3,
+   "title": "<i>Polar life</i> (1967) / <i>La vie polaire</i> (2014) : le — p. 43–61 (3/8)",
+   "file": "003.html",
+   "words": 8997
+  },
+  {
+   "n": 4,
+   "title": "<i>Polar life</i> (1967) / <i>La vie polaire</i> (2014) : le — p. 62–78 (4/8)",
+   "file": "004.html",
+   "words": 8994
+  },
+  {
+   "n": 5,
+   "title": "<i>Polar life</i> (1967) / <i>La vie polaire</i> (2014) : le — p. 79–94 (5/8)",
+   "file": "005.html",
+   "words": 8937
+  },
+  {
+   "n": 6,
+   "title": "<i>Polar life</i> (1967) / <i>La vie polaire</i> (2014) : le — p. 95–113 (6/8)",
+   "file": "006.html",
+   "words": 8984
+  },
+  {
+   "n": 7,
+   "title": "<i>Polar life</i> (1967) / <i>La vie polaire</i> (2014) : le — p. 114–129 (7/8)",
+   "file": "007.html",
+   "words": 9000
+  },
+  {
+   "n": 8,
+   "title": "<i>Polar life</i> (1967) / <i>La vie polaire</i> (2014) : le — p. 130–176 (8/8)",
+   "file": "008.html",
+   "words": 8342
+  }
+ ],
+ "wordCount": 71144,
+ "fingerprint": "i-polar-life-i-1967-i-la-vie-polaire-i-2014-les-differents-modes-dexistence-dun-film-et-de-sa-recreation|anatole-audouin",
+ "contentHash": "b2b3b88e9baaa6e9912ca86e44616ce059b4b2d2",
+ "qa": {
+  "sourceWords": 70988,
+  "keptRatio": 1.002,
+  "log": [
+   "Page 171 is a scan but tesseract is not installed (OCR skipped).",
+   "No outline found: book kept as page-ranged sections."
+  ],
+  "pages": 176,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

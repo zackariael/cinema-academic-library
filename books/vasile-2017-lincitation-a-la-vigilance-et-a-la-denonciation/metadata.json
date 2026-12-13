@@ -1,0 +1,42 @@
+{
+ "title": "L’incitation à la vigilance et à la dénonciation. Mise en œuvre des directives centrales dans l’organisation du festival du film soviétique en 1950 (I)",
+ "author": "Aurelia Vasile",
+ "year": 2017,
+ "lang": "fr",
+ "type": "article",
+ "halType": "ART",
+ "source": "https://shs.hal.science/halshs-02428303v1",
+ "license": "CC BY 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "subjects": [
+  "Festivals"
+ ],
+ "keywords": "Romanian Communist Party; Sovromfilm; Soviet Films; Festival; Committee for Cinema; Cinéma roumain; Films soviétiques",
+ "summary": "The enlargement of the Romanian communist party between 1945 and 1948 by recruiting members without political activity or communist conviction creates a climate of general suspicion regarding potential enemies infiltrating the party. Besides the campaign of “verification” of the members launched by the Control Commission, the soviet film festival organized in many Romanian cities from August to December 1950 aimed to encourage the vigilance of the faithful members and the denunciation of “bad elements”. This article focused on the organization of the film festival, the purposes, the guidelines, the resources (technical and human) set up by the central authorities (director of the Committee for Cinema, director of Sovromfilm) and the way the local authorities (directors of cinema theaters, work unions, presidents of the local structures of the party, etc) respond to the directives which come from above.",
+ "relevance": 42,
+ "publisher": "HAL",
+ "id": "vasile-2017-lincitation-a-la-vigilance-et-a-la-denonciation",
+ "cover": "covers/vasile-2017-lincitation-a-la-vigilance-et-a-la-denonciation.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "L’incitation à la vigilance et à la dénonciation. Mise en œuvre des directives centrales dans l’organisation du festival du film soviétique en 1950 (I)",
+   "file": "001.html",
+   "words": 8041
+  }
+ ],
+ "wordCount": 8041,
+ "fingerprint": "lincitation-a-la-vigilance-et-a-la-denonciation-mise-en-uvre-des-directives-centrales-dans-lorganisation-du-festival-du-film-sovietique-en-1950-i|aurelia-vasile",
+ "contentHash": "333c51aaa86dcca2b5d5c6b43a7fb665e7b081b5",
+ "qa": {
+  "sourceWords": 8026,
+  "keptRatio": 1.002,
+  "log": [
+   "No outline found: book kept as page-ranged sections."
+  ],
+  "pages": 19,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

@@ -1,0 +1,153 @@
+{
+ "title": "Dépendance ou coopération ? Les festivals de cinéma latino-américains en Europe francophone",
+ "author": "Anna Carolina Sens Da Silva",
+ "year": 2025,
+ "lang": "fr",
+ "type": "thesis",
+ "halType": "MEM",
+ "source": "https://dumas.ccsd.cnrs.fr/dumas-05393214v1",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Festivals"
+ ],
+ "keywords": "Festival de cinéma; Europe francophone; Ingénierie de projets; Gestion de projets; Projets culturels; Circulations transatlantiques; Relations internationales; Europe; Amérique Latine; Cinéma",
+ "summary": "À partir de la seconde moitié du XXe siècle, plusieurs festivals dédiés au cinéma latino-américain ont émergé en Europe. Cette recherche analyse la dynamique des échanges culturels entre l’Amérique latine et l’Europe francophone à travers ces manifestations, notamment sous la perspective du rayonnement international et les asymétries historiques. Appuyée par un stage au sein d’un festival de cinéma latino-américain en Belgique, le mémoire propose également un projet visant à pérenniser ce type d'événement.",
+ "relevance": 48,
+ "publisher": "HAL",
+ "id": "silva-2025-dependance-ou-cooperation-les-festivals-de-cinema",
+ "cover": "covers/silva-2025-dependance-ou-cooperation-les-festivals-de-cinema.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Pages liminaires",
+   "file": "001.html",
+   "words": 163
+  },
+  {
+   "n": 2,
+   "title": "Description : ipeat",
+   "file": "002.html",
+   "words": 69
+  },
+  {
+   "n": 3,
+   "title": "",
+   "file": "003.html",
+   "words": 337
+  },
+  {
+   "n": 4,
+   "title": "REMERCIEMENTS",
+   "file": "004.html",
+   "words": 285
+  },
+  {
+   "n": 5,
+   "title": "INTRODUCTION",
+   "file": "005.html",
+   "words": 435
+  },
+  {
+   "n": 6,
+   "title": "1. Les festivals de cinéma latino-américains en Europe francophone",
+   "file": "006.html",
+   "words": 4932
+  },
+  {
+   "n": 7,
+   "title": "2. Rayonnement culturel du cinéma latino-américain : enjeux d’influence et de coopération",
+   "file": "007.html",
+   "words": 2379
+  },
+  {
+   "n": 8,
+   "title": "3. Problématiques et limites",
+   "file": "008.html",
+   "words": 1683
+  },
+  {
+   "n": 9,
+   "title": "1. Une coopération culturelle en pratique : immersion au Festival Kinolatino (Belgique)",
+   "file": "009.html",
+   "words": 1560
+  },
+  {
+   "n": 10,
+   "title": "2. Les enjeux de développement culturel au cœur du projet Kinolatino",
+   "file": "010.html",
+   "words": 2080
+  },
+  {
+   "n": 11,
+   "title": "3. Asymétries et rééquilibrages",
+   "file": "011.html",
+   "words": 1285
+  },
+  {
+   "n": 12,
+   "title": "1. Proposition de projet pour la pérennisation de Kinolatino",
+   "file": "012.html",
+   "words": 867
+  },
+  {
+   "n": 13,
+   "title": "CONCLUSION",
+   "file": "013.html",
+   "words": 904
+  },
+  {
+   "n": 14,
+   "title": "Annexe 1 : Panorama des festivals de cinéma latino-américain en Europe francophone",
+   "file": "014.html",
+   "words": 243
+  },
+  {
+   "n": 15,
+   "title": "",
+   "file": "015.html",
+   "words": 183
+  },
+  {
+   "n": 16,
+   "title": "Annexe 3 : Sélection de films Kinolatino 2025, par genre et pays de production",
+   "file": "016.html",
+   "words": 192
+  },
+  {
+   "n": 17,
+   "title": "BIBLIOGRAPHIE",
+   "file": "017.html",
+   "words": 1074
+  },
+  {
+   "n": 18,
+   "title": "RAPPORT DE STAGE",
+   "file": "018.html",
+   "words": 3976
+  },
+  {
+   "n": 19,
+   "title": "Annexes du rapport de stage",
+   "file": "019.html",
+   "words": 244
+  }
+ ],
+ "wordCount": 22891,
+ "fingerprint": "dependance-ou-cooperation-les-festivals-de-cinema-latino-americains-en-europe-francophone|anna-carolina-sens-da-silva",
+ "contentHash": "7c2058bb566ff13ddb0ed0bf3329c4aeb6f47e5d",
+ "qa": {
+  "sourceWords": 22814,
+  "keptRatio": 1.003,
+  "log": [
+   "Page 44 is a scan but tesseract is not installed (OCR skipped).",
+   "Page 45 is a scan but tesseract is not installed (OCR skipped).",
+   "Page 46 is a scan but tesseract is not installed (OCR skipped).",
+   "Page 49 is a scan but tesseract is not installed (OCR skipped)."
+  ],
+  "pages": 72,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

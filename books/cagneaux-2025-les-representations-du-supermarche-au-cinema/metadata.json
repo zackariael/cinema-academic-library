@@ -1,0 +1,124 @@
+{
+ "title": "Les représentations du supermarché au cinéma",
+ "author": "Antoine Cagneaux",
+ "year": 2025,
+ "lang": "fr",
+ "type": "thesis",
+ "halType": "MEM",
+ "source": "https://dumas.ccsd.cnrs.fr/dumas-05512465v1",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "keywords": "Supermarkets retail‎ -- At the cinema; Shops -- At the cinema; Consumer society -- At the cinema; Cinema and society -- 1945-; Cinema -- Themes and motifs; Magasins‎ -- Au cinéma; Société de consommation -- Au cinéma; Cinéma et société‎ -- 1945-; Cinéma -- Thèmes motifs; Grandes surfaces commerce‎ -- Au cinéma",
+ "summary": "Ce mémoire interroge la manière dont le cinéma transforme le supermarché, lieu ordinaire du quotidien, en un espace symbolique et narratif aux significations multiples. À travers un corpus varié de films, il met en évidence la puissance esthétique et sociale de ce décor en apparence banal, où la consommation prend des allures de rituel et où la circulation des corps révèle des dynamiques collectives. Le supermarché filmé oscille entre refuge et piège, anonymat et rencontre, neutralité et excès, devenant tour à tour espace sacralisé, scène comique, champ de conflits ou terrain d’errance poétique. L’analyse montre que ces représentations ne se limitent pas à reproduire un univers familier, mais en révèlent la dimension hétérotopique : un « lieu autre » où se croisent le réel et l’imaginaire, la vie et la mort, le désir et l’angoisse. De ce fait, le supermarché déborde de ses murs pour irriguer l’imaginaire cinématographique contemporain comme une véritable matrice spatiale.",
+ "relevance": 48,
+ "publisher": "HAL",
+ "id": "cagneaux-2025-les-representations-du-supermarche-au-cinema",
+ "cover": "covers/cagneaux-2025-les-representations-du-supermarche-au-cinema.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Pages liminaires",
+   "file": "001.html",
+   "words": 529
+  },
+  {
+   "n": 2,
+   "title": "Avant-propos",
+   "file": "002.html",
+   "words": 385
+  },
+  {
+   "n": 3,
+   "title": "Introduction",
+   "file": "003.html",
+   "words": 1983
+  },
+  {
+   "n": 4,
+   "title": "I.​LE SUPERMARCHÉ : UN DÉCOR SURCODIFIÉ, REFLET D’UN IMAGINAIRE COLLECTIF.",
+   "file": "004.html",
+   "words": 338
+  },
+  {
+   "n": 5,
+   "title": "A.​LA CONSTRUCTION D’UNE REPRÉSENTATION SACRÉE",
+   "file": "005.html",
+   "words": 3504
+  },
+  {
+   "n": 6,
+   "title": "B.​LE SUPERMARCHÉ FILMÉ : ESPACE, FRONTIÈRE ET CIRCULATION",
+   "file": "006.html",
+   "words": 3991
+  },
+  {
+   "n": 7,
+   "title": "C.​FIGURES SOCIALES DU SUPERMARCHÉ : ENTRE ANONYMAT ET INTERACTIONS",
+   "file": "007.html",
+   "words": 2242
+  },
+  {
+   "n": 8,
+   "title": "II.​LA DÉCONSTRUCTION DU SUPERMARCHÉ : QUAND LES NORMES SE DÉPLACENT.",
+   "file": "008.html",
+   "words": 590
+  },
+  {
+   "n": 9,
+   "title": "A.​LE SUPERMARCHÉ AU PRISME DES GENRES : DE LA COMÉDIE AU POST-APOCALYPSE",
+   "file": "009.html",
+   "words": 3699
+  },
+  {
+   "n": 10,
+   "title": "B.​ABSENCE ET SATURATION : JOUER AVEC LA PRÉSENCE DU LIEU",
+   "file": "010.html",
+   "words": 3033
+  },
+  {
+   "n": 11,
+   "title": "C.​RENVERSEMENT DES COMPORTEMENTS",
+   "file": "011.html",
+   "words": 3369
+  },
+  {
+   "n": 12,
+   "title": "III.​LE CINÉMA QUI TRANSFORME LE SUPERMARCHÉ : VERS UNE MATRICE EXPANSIVE",
+   "file": "012.html",
+   "words": 328
+  },
+  {
+   "n": 13,
+   "title": "A.​LE SUPERMARCHÉ, HÉTÉROTOPIE CONTEMPORAINE À L’ÉCRAN",
+   "file": "013.html",
+   "words": 2415
+  },
+  {
+   "n": 14,
+   "title": "B.​AU-DELÀ DU SUPERMARCHÉ : L’ESPACE DU SUPERMARCHÉ COMME UN PARADIGME CINÉMATOGRAPHIQUE",
+   "file": "014.html",
+   "words": 1987
+  },
+  {
+   "n": 15,
+   "title": "C.​L’ESPACE DE L’ENTRE-DEUX : LE SUPERMARCHÉ ENTRE VIE ET MORT",
+   "file": "015.html",
+   "words": 5883
+  }
+ ],
+ "wordCount": 34276,
+ "fingerprint": "les-representations-du-supermarche-au-cinema|antoine-cagneaux",
+ "contentHash": "dee4d93fb3360dc7c2e3b3ea57b72e749448cc98",
+ "qa": {
+  "sourceWords": 34166,
+  "keptRatio": 1.003,
+  "log": [],
+  "pages": 111,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

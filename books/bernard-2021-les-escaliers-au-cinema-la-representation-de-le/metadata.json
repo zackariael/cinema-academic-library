@@ -1,0 +1,84 @@
+{
+ "title": "Les escaliers au cinéma : la représentation de l’escalier dans le monde cinématographique, de l’élément architectural à l’acteur",
+ "author": "Laurenn Bernard",
+ "year": 2021,
+ "lang": "fr",
+ "type": "thesis",
+ "halType": "MEM",
+ "source": "https://dumas.ccsd.cnrs.fr/dumas-03479336v1",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "keywords": "Escalier; Cinéma; Film de fiction",
+ "summary": "Le mémoire s’intéresse à l’escalier dans le cinéma, à son évolution comme élément architectural servant de décor vers un rôle d’acteur et de vecteur émotionnel pour les spectateurs. L’analyse s’appuie sur l’analyse d’un corpus de films qui mettent en scène les escaliers. Comment l’escalier revêt-il un rôle symbolique et d’action lorsqu’il prend place au grand écran, transcendant ainsi sa condition d’élément architectural et de simple objet de décor, en devenant un acteur à part entière ?",
+ "relevance": 42,
+ "publisher": "HAL",
+ "id": "bernard-2021-les-escaliers-au-cinema-la-representation-de-le",
+ "cover": "covers/bernard-2021-les-escaliers-au-cinema-la-representation-de-le.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Les escaliers au cinéma : la représentation de l’escalier da — p. 1–38 (1/8)",
+   "file": "001.html",
+   "words": 8905
+  },
+  {
+   "n": 2,
+   "title": "Les escaliers au cinéma : la représentation de l’escalier da — p. 39–64 (2/8)",
+   "file": "002.html",
+   "words": 8985
+  },
+  {
+   "n": 3,
+   "title": "Les escaliers au cinéma : la représentation de l’escalier da — p. 65–93 (3/8)",
+   "file": "003.html",
+   "words": 8935
+  },
+  {
+   "n": 4,
+   "title": "Les escaliers au cinéma : la représentation de l’escalier da — p. 94–122 (4/8)",
+   "file": "004.html",
+   "words": 8978
+  },
+  {
+   "n": 5,
+   "title": "Les escaliers au cinéma : la représentation de l’escalier da — p. 123–150 (5/8)",
+   "file": "005.html",
+   "words": 8970
+  },
+  {
+   "n": 6,
+   "title": "Les escaliers au cinéma : la représentation de l’escalier da — p. 151–176 (6/8)",
+   "file": "006.html",
+   "words": 8887
+  },
+  {
+   "n": 7,
+   "title": "Les escaliers au cinéma : la représentation de l’escalier da — p. 177–207 (7/8)",
+   "file": "007.html",
+   "words": 8998
+  },
+  {
+   "n": 8,
+   "title": "Les escaliers au cinéma : la représentation de l’escalier da — p. 208–233 (8/8)",
+   "file": "008.html",
+   "words": 7427
+  }
+ ],
+ "wordCount": 70085,
+ "fingerprint": "les-escaliers-au-cinema-la-representation-de-lescalier-dans-le-monde-cinematographique-de-lelement-architectural-a-lacteur|laurenn-bernard",
+ "contentHash": "f366d8ea0287bbc1fe74d60608a4f36f6dc2a496",
+ "qa": {
+  "sourceWords": 70624,
+  "keptRatio": 0.992,
+  "log": [
+   "No outline found: book kept as page-ranged sections."
+  ],
+  "pages": 233,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

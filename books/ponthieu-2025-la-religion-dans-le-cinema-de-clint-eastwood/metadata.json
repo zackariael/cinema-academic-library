@@ -1,0 +1,66 @@
+{
+ "title": "La religion dans le cinéma de Clint Eastwood",
+ "author": "Théo Ponthieu",
+ "year": 2025,
+ "lang": "fr",
+ "type": "thesis",
+ "halType": "MEM",
+ "source": "https://dumas.ccsd.cnrs.fr/dumas-05512567v1",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "keywords": "Clint Eastwood 1930-; Cinema -- Religion -- United States -- 1945-; Violence and religion -- In cinema -- United States -- 1945-; Religion and justice -- In cinema -- United States -- 1945-; Cinema -- Themes and motifs; Cinéma -- Religion -- États-Unis‎ -- 1945-; Violence et religion‎ -- Au cinéma -- États-Unis‎ -- 1945-; Religion et justice‎ -- Au cinéma -- États-Unis‎ -- 1945-; Cinéma -- Thèmes ",
+ "summary": "Comment Eastwood utilise la religion et les représentations du sacré pour développer la tension entre violence (subie et exercée) et justice et morale ? Dans un premier temps, ce travail de recherche décrira comment les communautés déployées à l’écran dans les différents films sont confrontées à des questions de violence et comment la religion est confrontée à cette dernière, tant par l’impuissance de l’institution et de l’inutilité des prières formulées, que par la nécessité du héros eastwoodien de prendre les armes lui-même pour combattre le « mal par le mal ». De cette lutte apparait un cycle de la violence subie et alimentée par les personnages qu’il convient de stopper notamment par le sacrifice du protagoniste (I). L’irruption de la violence a aussi bouleversé l’équilibre paisible qui régnait dans la communauté, causant des injustices frappant les plus innocents. La justice humaine n’est pas capable de réparer les torts et se trompe fréquemment dans les films d’Eastwood. L’équilibre n’est restauré que par l’intervention divine (via des miracles) ou lorsqu’il n’y a pas de réponse divine à la situation, par l’intervention d’un justicier souvent tourmenté de ses erreurs passés et cherchant à se racheter soit par la vengeance soit en se repentant pour obtenir le salut et la rédemption (II). Enfin, le cas plus précis des westerns réalisés par l’acteur star du genre est intéressant à analyser. Le genre du western se distingue par le fait qu’il s’ancre dans un contexte spatio-",
+ "relevance": 36,
+ "publisher": "HAL",
+ "id": "ponthieu-2025-la-religion-dans-le-cinema-de-clint-eastwood",
+ "cover": "covers/ponthieu-2025-la-religion-dans-le-cinema-de-clint-eastwood.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "La religion dans le cinéma de Clint Eastwood — p. 1–25 (1/5)",
+   "file": "001.html",
+   "words": 8996
+  },
+  {
+   "n": 2,
+   "title": "La religion dans le cinéma de Clint Eastwood — p. 26–47 (2/5)",
+   "file": "002.html",
+   "words": 8991
+  },
+  {
+   "n": 3,
+   "title": "La religion dans le cinéma de Clint Eastwood — p. 48–66 (3/5)",
+   "file": "003.html",
+   "words": 8998
+  },
+  {
+   "n": 4,
+   "title": "La religion dans le cinéma de Clint Eastwood — p. 67–88 (4/5)",
+   "file": "004.html",
+   "words": 8993
+  },
+  {
+   "n": 5,
+   "title": "La religion dans le cinéma de Clint Eastwood — p. 89–99 (5/5)",
+   "file": "005.html",
+   "words": 3253
+  }
+ ],
+ "wordCount": 39231,
+ "fingerprint": "la-religion-dans-le-cinema-de-clint-eastwood|theo-ponthieu",
+ "contentHash": "c2d8851267810ec324d8cc35628f01601d83386d",
+ "qa": {
+  "sourceWords": 39136,
+  "keptRatio": 1.002,
+  "log": [
+   "No outline found: book kept as page-ranged sections."
+  ],
+  "pages": 99,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

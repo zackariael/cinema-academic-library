@@ -1,0 +1,66 @@
+{
+ "title": "Le motel au cinéma : portrait d'une icône américaine",
+ "author": "Félix Charbonnel",
+ "year": 2021,
+ "lang": "fr",
+ "type": "thesis",
+ "halType": "MEM",
+ "source": "https://dumas.ccsd.cnrs.fr/dumas-04287606v1",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "keywords": "États-Unis; Cinéma-art; Image de l'architecture; Motel",
+ "summary": "Le motel, aussi appelé motor-inn ou hideaway, est un hôtel de bord de route destiné aux automobilistes. Apparu aux États-Unis dès le début des années vingt, le motel est un objet architectural purement américain, tant dans son usage que dans sa forme. Il est une icône et son image cristallise à elle seule l’essence de toute la mythologie américaine contemporaine. Pour autant, l’extrême simplicité architecturale et l’uniformisation progressive du motel font rapidement de lui un lieu d’anonymat. Le motel renvoie donc également à l’isolement et à la perte de soi. Le mémoire s’intéresse à la figure du motel qui apparait dans le cinéma dès le début des années trente. Le motel devient, au cinéma, un lieu qui hante, qui investit l’écran et contamine les personnages qui y vivent. Les films dénoncent également l’ambivalence du motel, destiné à être un lieu de passage touristique mais se dénaturant progressivement en un lieu de refuge pour les laissés-pour-compte de l’Amérique. Dans quelle mesure le motel américain est-il, au cinéma, à la fois fascinant et effrayant ?",
+ "relevance": 36,
+ "publisher": "HAL",
+ "id": "charbonnel-2021-le-motel-au-cinema-portrait-d-une-icone-amer",
+ "cover": "covers/charbonnel-2021-le-motel-au-cinema-portrait-d-une-icone-amer.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Le motel au cinéma : portrait d'une icône américaine — p. 1–20 (1/5)",
+   "file": "001.html",
+   "words": 8987
+  },
+  {
+   "n": 2,
+   "title": "Le motel au cinéma : portrait d'une icône américaine — p. 21–34 (2/5)",
+   "file": "002.html",
+   "words": 8998
+  },
+  {
+   "n": 3,
+   "title": "Le motel au cinéma : portrait d'une icône américaine — p. 35–46 (3/5)",
+   "file": "003.html",
+   "words": 9000
+  },
+  {
+   "n": 4,
+   "title": "Le motel au cinéma : portrait d'une icône américaine — p. 47–57 (4/5)",
+   "file": "004.html",
+   "words": 8819
+  },
+  {
+   "n": 5,
+   "title": "Le motel au cinéma : portrait d'une icône américaine — p. 58–62 (5/5)",
+   "file": "005.html",
+   "words": 2918
+  }
+ ],
+ "wordCount": 38722,
+ "fingerprint": "le-motel-au-cinema-portrait-d-une-icone-americaine|felix-charbonnel",
+ "contentHash": "1f7562370fcac442a98c8e124468c47e19802199",
+ "qa": {
+  "sourceWords": 38668,
+  "keptRatio": 1.001,
+  "log": [
+   "No outline found: book kept as page-ranged sections."
+  ],
+  "pages": 62,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

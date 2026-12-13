@@ -1,0 +1,44 @@
+{
+ "title": "Un « film fantastique français » ? Constructions sociales et logiques professionnelles. Les enjeux de la qualification par le genre dans le champ de la cinéphilie",
+ "author": "Frédéric Gimello-Mesplomb",
+ "year": 2012,
+ "lang": "fr",
+ "type": "article",
+ "halType": "COUV",
+ "source": "https://shs.hal.science/halshs-01941688v1",
+ "license": "CC BY-NC 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "subjects": [
+  "Critique",
+  "Genre / femmes",
+  "Sociologie"
+ ],
+ "keywords": "Cinéma fantastique cinéma d'horreur; Cinéma fantastique; Cinéphiles; Cinéphilie bis; Cinéphile anonyme; Légitimation des usages; Légitimation culturelle; Légitimation artistique; Discours de légitimation; Sociologie critique; Genres cinématographiques; Cinéma de genre",
+ "summary": "Au croisement de l'histoire du cinéma et de l'étude des pratiques culturelles, cet ouvrage interroge les genres cinématographiques en tant que phénomènes instables, socialement et localement construits. Prenant comme terrain d'observation le fantastique, les auteurs ont tenté de pénétrer le sens que donnent les individus à la sérialité dans le champ de l'auteurisme cinématographique en répertoriant les outils de jugement mobilisés pour mesurer la valeur des objets. Le rejet du genre fonctionne comme une forme singulière du raffinement esthétique offrant à observer une véritable distribution sociale des goûts. Ainsi, en dépit d'un corpus relativement important allant des films de Cocteau à ceux de Ozon, en passant par les oeuvres de Cocteau, Tourneur, ou Rollin, la question de l'existence d'un \"cinéma fantastique français\" n'a jamais été tranchée par la critique savante de cinéma quand bien même des intellectuels comme Mac Orlan en proposaient dès les années vingt des définitions rigoureuses. D'abord identifié par les critiques français dans le cinéma expressionniste allemand, puis dans le cinéma d'épouvante anglais et aujourd'hui dans le cinéma horrifique américain, le genre fantastique au cinéma n'en finit pas de traîner une géographie mouvante semblant peu concerner une production française identifiée par les connaisseurs comme riche de près de quatre cents longs métrages. Cette instabilité définitionnelle permet dès lors d'enregistrer les registres de justification des com",
+ "relevance": 84,
+ "publisher": "HAL",
+ "id": "gimello-mesplomb-2012-un-film-fantastique-francais-construct",
+ "cover": "covers/gimello-mesplomb-2012-un-film-fantastique-francais-construct.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Un « film fantastique français » ? Constructions sociales et logiques professionnelles. Les enjeux de la qualification par le genre dans le champ de la cinéphilie",
+   "file": "001.html",
+   "words": 5718
+  }
+ ],
+ "wordCount": 5718,
+ "fingerprint": "un-film-fantastique-francais-constructions-sociales-et-logiques-professionnelles-les-enjeux-de-la-qualification-par-le-genre-dans-le-champ-de-la-cinephilie|frederic-gimello-mesplomb",
+ "contentHash": "f1070a3b4ae2d16d9debfba1126588f0dec09749",
+ "qa": {
+  "sourceWords": 5783,
+  "keptRatio": 0.989,
+  "log": [
+   "No outline found: book kept as page-ranged sections."
+  ],
+  "pages": 15,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

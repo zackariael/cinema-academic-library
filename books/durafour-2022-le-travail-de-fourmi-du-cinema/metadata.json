@@ -1,0 +1,42 @@
+{
+ "title": "Le travail de fourmi du cinéma",
+ "author": "Jean-Michel Durafour",
+ "year": 2022,
+ "lang": "fr",
+ "type": "article",
+ "halType": "COUV",
+ "source": "https://amu.hal.science/hal-04434284v1",
+ "license": "CC BY 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "subjects": [
+  "Théorie / analyse filmique"
+ ],
+ "keywords": "Insects; Film Aesthetics; Film Theory; Phase IV; Film Studies; Esthétique du cinéma; Théorie du cinéma; Insectes; Cinéma",
+ "summary": "",
+ "relevance": 36,
+ "publisher": "HAL",
+ "id": "durafour-2022-le-travail-de-fourmi-du-cinema",
+ "cover": "covers/durafour-2022-le-travail-de-fourmi-du-cinema.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Le travail de fourmi du cinéma",
+   "file": "001.html",
+   "words": 1975
+  }
+ ],
+ "wordCount": 1975,
+ "fingerprint": "le-travail-de-fourmi-du-cinema|jean-michel-durafour",
+ "contentHash": "1a5a01d3c464c05a2f12db5a1615dab6cf3631c5",
+ "qa": {
+  "sourceWords": 1965,
+  "keptRatio": 1.005,
+  "log": [
+   "No outline found: book kept as page-ranged sections."
+  ],
+  "pages": 7,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

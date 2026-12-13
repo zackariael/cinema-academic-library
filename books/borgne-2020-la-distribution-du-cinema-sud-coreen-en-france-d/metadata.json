@@ -1,0 +1,85 @@
+{
+ "title": "La distribution du cinéma sud-coréen en France, de l’aide à la réception : une mise à l’épreuve du principe de diversité des expressions culturelles",
+ "author": "Constance Le Borgne",
+ "year": 2020,
+ "lang": "fr",
+ "type": "thesis",
+ "halType": "MEM",
+ "source": "https://dumas.ccsd.cnrs.fr/dumas-03174711v1",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Réception / publics",
+  "Genre / femmes"
+ ],
+ "keywords": "Centre national de la cinématographie France; Films de genre; Hallyu; Cinéma indépendant -- Corée République; Industrie du cinéma – Corée République – 1960-…; Diversité culturelle – Au cinéma – France; Corée République -- Cinéma; Distribution des films – France",
+ "summary": "Un des objectifs de notre étude s’attachera donc à évaluer à quel point le cinéma coréen distribué en France est en lui-même porteur de diversité. Pour cela il faudra comprendre comment la France met en application la diversité, mais également comment elle rend compte de celle-ci à l’UNESCO. Ce qui nous importera encore plus est la façon dont ce genre de terme – diversité, culture, art, etc. –, s’épanouissant dans des dimensions davantage théoriques que concrètes, est mis en pratique. Certes, cette ambivalence suit le cinéma depuis ses premiers temps – la grande question étant « le Cinéma est-il un art ou une industrie » – mais à cette dualité inhérente s’ajoute le problème de l’application et de la mesure par une normalisation « forcées » d’une notion aussi difficilement quantifiable que celle de diversité. Une norme, souhaitée aussi impartiale que possible, ne peut l’être totalement, et comportera toujours une part de subjectivité de ses acteurs. Notre étude ambitionne donc d’éclairer en quoi le cas de la distribution du cinéma sud-coréen en France révèle la façon dont la mise en application dans le domaine cinématographique du principe de diversité des expressions culturelles contredit – sur le plan déontologique – les valeurs d’équité et d’ouverture que son fondement suppose. Nous nous interrogerons en premier lieu sur les solutions trouvées par la France pour appliquer la diversité, afin d’observer les premières limites de celles-ci, significatives notamment en observant",
+ "relevance": 72,
+ "publisher": "HAL",
+ "id": "borgne-2020-la-distribution-du-cinema-sud-coreen-en-france-d",
+ "cover": "covers/borgne-2020-la-distribution-du-cinema-sud-coreen-en-france-d.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "La distribution du cinéma sud-coréen en France, de l’aide à  — p. 1–25 (1/8)",
+   "file": "001.html",
+   "words": 8999
+  },
+  {
+   "n": 2,
+   "title": "La distribution du cinéma sud-coréen en France, de l’aide à  — p. 26–45 (2/8)",
+   "file": "002.html",
+   "words": 9000
+  },
+  {
+   "n": 3,
+   "title": "La distribution du cinéma sud-coréen en France, de l’aide à  — p. 46–67 (3/8)",
+   "file": "003.html",
+   "words": 8995
+  },
+  {
+   "n": 4,
+   "title": "La distribution du cinéma sud-coréen en France, de l’aide à  — p. 68–87 (4/8)",
+   "file": "004.html",
+   "words": 8985
+  },
+  {
+   "n": 5,
+   "title": "La distribution du cinéma sud-coréen en France, de l’aide à  — p. 88–106 (5/8)",
+   "file": "005.html",
+   "words": 8990
+  },
+  {
+   "n": 6,
+   "title": "La distribution du cinéma sud-coréen en France, de l’aide à  — p. 107–123 (6/8)",
+   "file": "006.html",
+   "words": 8996
+  },
+  {
+   "n": 7,
+   "title": "La distribution du cinéma sud-coréen en France, de l’aide à  — p. 124–139 (7/8)",
+   "file": "007.html",
+   "words": 8715
+  },
+  {
+   "n": 8,
+   "title": "La distribution du cinéma sud-coréen en France, de l’aide à  — p. 140–158 (8/8)",
+   "file": "008.html",
+   "words": 5622
+  }
+ ],
+ "wordCount": 68302,
+ "fingerprint": "la-distribution-du-cinema-sud-coreen-en-france-de-laide-a-la-reception-une-mise-a-lepreuve-du-principe-de-diversite-des-expressions-culturelles|constance-le-borgne",
+ "contentHash": "a1b747c28f352356e6551d28625ec0b8f52d219c",
+ "qa": {
+  "sourceWords": 68195,
+  "keptRatio": 1.002,
+  "log": [
+   "No outline found: book kept as page-ranged sections."
+  ],
+  "pages": 158,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

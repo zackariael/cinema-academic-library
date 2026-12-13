@@ -1,0 +1,42 @@
+{
+ "title": "Intermidialidade e remediação em Onde andará Dulce Veiga?, de Caio Fernando Abreu, e Short Movies, de Gonçalo M. Tavares",
+ "author": "Maria Angélica Amâncio",
+ "year": 2020,
+ "lang": "fr",
+ "type": "article",
+ "halType": "ART",
+ "source": "https://shs.hal.science/halshs-04007490v1",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "keywords": "Literature and cinema; Brazilian literature and cinema; Portuguese literature; Intermediality; Nouveau Roman; Littérature portugaise; Littérature et cinéma brésiliens; Littérature et cinéma; Intermédialité; Cinema e literatura brasileiros; Literatura portuguesa; Literatura e cinema; Intermidialidade",
+ "summary": "Resumo Neste trabalho, pretende-se analisar narrativas contemporâneas em que o cinema esteja presente, sob a forma de \"referência intermidiática\". Nesse sentido, são empregadas teorias provenientes dos estudos da intermidialidade para analisar as obras Onde andará Dulce Veiga? (1990), do brasileiro Caio Fernando Abreu, e Short Movies, do português Gonçalo M. Tavares. Espera-se investigar determinadas trocas entre literatura e cinema, apontando possíveis ganhos para ambas as mídias nesse processo.",
+ "relevance": 36,
+ "publisher": "HAL",
+ "id": "amancio-2020-intermidialidade-e-remediacao-em-onde-andara-du",
+ "cover": "covers/amancio-2020-intermidialidade-e-remediacao-em-onde-andara-du.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Intermidialidade e remediação em Onde andará Dulce Veiga?, de Caio Fernando Abreu, e Short Movies, de Gonçalo M. Tavares",
+   "file": "001.html",
+   "words": 5857
+  }
+ ],
+ "wordCount": 5857,
+ "fingerprint": "intermidialidade-e-remediacao-em-onde-andara-dulce-veiga-de-caio-fernando-abreu-e-short-movies-de-goncalo-m-tavares|maria-angelica-amancio",
+ "contentHash": "8ce9da8f148513f91b0183f8e551844cdaf2d029",
+ "qa": {
+  "sourceWords": 5835,
+  "keptRatio": 1.004,
+  "log": [
+   "No outline found: book kept as page-ranged sections."
+  ],
+  "pages": 14,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

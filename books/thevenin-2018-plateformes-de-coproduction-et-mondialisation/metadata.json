@@ -1,37 +1,76 @@
 {
  "title": "Plateformes de coproduction et mondialisation de l’audiovisuel : espaces stratégiques de médiation au carrefour d’enjeux industriels et créatifs",
- "author": "Timothée Euvrard; Kira Kitsopanidou; Olivier Thevenin.",
+ "author": "Timothée Euvrard; Kira Kitsopanidou; Olivier Thévenin",
  "year": 2018,
  "lang": "fr",
  "type": "article",
- "publisher": "Entrelacs. Cinéma et audiovisuel — Entrelacs, 14 | 2019  Marchés du film : évolutions, mutations et perspectives",
- "source": "https://journals.openedition.org/entrelacs/4180",
- "doi": "https://doi.org/10.4000/entrelacs.4180",
- "license": "All rights reserved",
- "licenseUrl": "",
+ "halType": "ART",
+ "source": "https://univ-sorbonne-nouvelle.hal.science/hal-03959287v1",
+ "license": "CC0 / Public domain",
+ "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
  "subjects": [
-  "Cinéma"
+  "Festivals"
  ],
- "relevance": 42,
+ "keywords": "Producer studies; Globalisation of markets; Festival; Marché du film; Plateforme SVOD/VOD",
  "summary": "Au sein du circuit international d’évènements et de rencontres professionnelles de l’industrie cinématographique et audiovisuelle, les « plateformes de coproduction » couramment associées aux festivals de séries constituent des espaces stratégiques de médiation, au carrefour d’enjeux industriels et créatifs majeurs et transnationaux. Sur la base d’une enquête menée lors du forum de coproduction de Séries Mania 2017 auprès d’un ensemble de cadres de l’industrie (producteurs, diffuseurs, distributeurs), cet article se propose d’appréhender les plateformes de coproduction comme des espaces d’observation privilégiés des dynamiques créatives et des reconfigurations socio-économiques qui traversent l’industrie cinématographique et audiovisuelle.",
- "keywords": "",
+ "relevance": 42,
+ "publisher": "HAL",
  "id": "thevenin-2018-plateformes-de-coproduction-et-mondialisation",
- "mode": "live",
  "cover": "covers/thevenin-2018-plateformes-de-coproduction-et-mondialisation.jpg",
- "coverGenerated": true,
+ "coverGenerated": false,
  "chapters": [
   {
    "n": 1,
-   "title": "Plateformes de coproduction et mondialisation de l’audiovisuel : espaces stratégiques de médiation au carrefour d’enjeux industriels et créatifs",
-   "url": "https://journals.openedition.org/entrelacs/4180",
-   "words": 5481
+   "title": "Pages liminaires",
+   "file": "001.html",
+   "words": 321
+  },
+  {
+   "n": 2,
+   "title": "Plateformes de coproduction et mondialisation de l’audiovisuel€: espaces stratégiques de médiation au carrefour d’enjeux industriels et créatifs1",
+   "file": "002.html",
+   "words": 290
+  },
+  {
+   "n": 3,
+   "title": "Le forum de coproduction de Séries Mania comme terrain d’observation des dynamiques créatives de l’industrie audiovisuelle",
+   "file": "003.html",
+   "words": 540
+  },
+  {
+   "n": 4,
+   "title": "Les séries, facteur de transformation de la filière cinématographique et audiovisuelle",
+   "file": "004.html",
+   "words": 1667
+  },
+  {
+   "n": 5,
+   "title": "Un paysage créatif restructuré à l’échelle internationale",
+   "file": "005.html",
+   "words": 1164
+  },
+  {
+   "n": 6,
+   "title": "Les festivals et plateformes de coproduction comme lieux structurants pour l’écosystème créatif des séries",
+   "file": "006.html",
+   "words": 559
+  },
+  {
+   "n": 7,
+   "title": "La collaboration au cœur des enjeux renouvelés de la mondialisation culturelle",
+   "file": "007.html",
+   "words": 2267
   }
  ],
- "wordCount": 5481,
+ "wordCount": 6808,
  "fingerprint": "plateformes-de-coproduction-et-mondialisation-de-laudiovisuel-espaces-strategiques-de-mediation-au-carrefour-denjeux-industriels-et-creatifs|timothee-euvrard-kira-kitsopanidou-olivier-thevenin",
+ "contentHash": "11d077955e375f6edaa64154867e034bd640ba95",
  "qa": {
-  "verified": "2026-12-13",
-  "chaptersWithText": 1,
-  "log": []
- }
+  "sourceWords": 6969,
+  "keptRatio": 0.977,
+  "log": [],
+  "pages": 15,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
 }

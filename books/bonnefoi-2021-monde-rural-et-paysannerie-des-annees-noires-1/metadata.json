@@ -1,0 +1,84 @@
+{
+ "title": "Monde rural et paysannerie des années noires (1940-1944) dans le cinéma",
+ "author": "Anne-Laure Bonnefoi",
+ "year": 2021,
+ "lang": "fr",
+ "type": "thesis",
+ "halType": "MEM",
+ "source": "https://dumas.ccsd.cnrs.fr/dumas-03727661v1",
+ "license": "CC BY-NC-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "keywords": "World War 1939-1945 -- Cinema and war; World War; 1939-1945--France -- Peasants -- In motion pictures; World War 1939-1945 -- France -- Underground movements -- In motion pictures; World War 1939-1945 - -France -- Country life -- In motion pictures; Guerre mondiale 1939-1945 -- Cinéma et guerre; Guerre mondiale 1939-1945 -- France -- Paysannerie -- Au cinéma; Guerre mondiale 1939-1945 -- France --",
+ "summary": "Après l'état de l'art et une réflexion sur la méthodologie, l’analyse de trois films, propose des pistes de recherches sur le comportement des Français durant l’occupation allemande, par le prisme de la ruralité. Les récits des trois films choisis, ont pour cadre les campagnes françaises : <i>Un ami viendra ce soir</i> de R. Bernard, <i>Le silence de la mer</i> de J.-P. Melville et <i>La ligne de démarcation</i> de C. Chabrol. La mémoire entend explorer l’évolution des représentations cinématographiques des campagnes en France de 1940 à 1944. Le travail de recherche s’efforce de comprendre quelle mémoire de la ruralité est véhiculée à travers le cinéma français. Il s’interroge sur les usages que le cinéma fait de son passé. Au terme de l’étude, on peut retenir quelques éléments de réflexion. Ainsi, les fictions analysées contribuent à une mise « en légende du passé » par une représentation très héroïque de la Résistance et des Résistants. Dans la mouvance d’une partie de l’historiographie résistante des lendemains de la Libération, la Résistance est perçue à travers des personnalités emblématiques des mouvements. L’esprit de dévotion transparait également à travers l’hommage aux morts dans une quasi mystique. L’usage que le cinéma fait de son passé ici, est sans doute, de servir la mémoire gaulliste. Les excès se résument à l’image d’une Résistance unie et unitaire. Au-delà du légendaire, les trois fictions ne représentent pas le mythe résistancialiste d’une France unanimemen",
+ "relevance": 42,
+ "publisher": "HAL",
+ "id": "bonnefoi-2021-monde-rural-et-paysannerie-des-annees-noires-1",
+ "cover": "covers/bonnefoi-2021-monde-rural-et-paysannerie-des-annees-noires-1.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Monde rural et paysannerie des années noires (1940-1944) dan — p. 1–26 (1/8)",
+   "file": "001.html",
+   "words": 8995
+  },
+  {
+   "n": 2,
+   "title": "Monde rural et paysannerie des années noires (1940-1944) dan — p. 27–47 (2/8)",
+   "file": "002.html",
+   "words": 8996
+  },
+  {
+   "n": 3,
+   "title": "Monde rural et paysannerie des années noires (1940-1944) dan — p. 48–67 (3/8)",
+   "file": "003.html",
+   "words": 8999
+  },
+  {
+   "n": 4,
+   "title": "Monde rural et paysannerie des années noires (1940-1944) dan — p. 68–95 (4/8)",
+   "file": "004.html",
+   "words": 8950
+  },
+  {
+   "n": 5,
+   "title": "Monde rural et paysannerie des années noires (1940-1944) dan — p. 96–120 (5/8)",
+   "file": "005.html",
+   "words": 8994
+  },
+  {
+   "n": 6,
+   "title": "Monde rural et paysannerie des années noires (1940-1944) dan — p. 121–144 (6/8)",
+   "file": "006.html",
+   "words": 8998
+  },
+  {
+   "n": 7,
+   "title": "Monde rural et paysannerie des années noires (1940-1944) dan — p. 145–167 (7/8)",
+   "file": "007.html",
+   "words": 8986
+  },
+  {
+   "n": 8,
+   "title": "Monde rural et paysannerie des années noires (1940-1944) dan — p. 168–187 (8/8)",
+   "file": "008.html",
+   "words": 6080
+  }
+ ],
+ "wordCount": 68998,
+ "fingerprint": "monde-rural-et-paysannerie-des-annees-noires-1940-1944-dans-le-cinema|anne-laure-bonnefoi",
+ "contentHash": "474f5f6a387dba6ba703a5010caba90d6d24696a",
+ "qa": {
+  "sourceWords": 68894,
+  "keptRatio": 1.002,
+  "log": [
+   "No outline found: book kept as page-ranged sections."
+  ],
+  "pages": 187,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

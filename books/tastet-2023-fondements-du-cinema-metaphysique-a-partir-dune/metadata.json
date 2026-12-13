@@ -1,0 +1,78 @@
+{
+ "title": "Fondements du cinéma métaphysique à partir d’une lecture de Merleau-Ponty",
+ "author": "Basile Tastet",
+ "year": 2023,
+ "lang": "fr",
+ "type": "thesis",
+ "halType": "MEM",
+ "source": "https://dumas.ccsd.cnrs.fr/dumas-04416022v1",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "keywords": "Phenomenology; Gestaltism; Metaphysics; Cinema; Maurice Merleau-Ponty 1908-1961; Gestaltisme; Phénoménologie; Métaphysique; Cinéma; Maurice Merleau-Ponty 1908-1961",
+ "summary": "L’existence d’un genre cinématographique communément appelé « cinéma métaphysique » témoigne d’une certaine contiguïté entre le cinéma et la philosophie. Cette proximité est relatée par de nombreuses études portant sur l’ontologie du cinéma. Maurice Merleau-Ponty est un auteur fondamental pour penser ce rapprochement au sens où il propose une nouvelle définition de la métaphysique, ancrée dans l’être-au-monde corporel de l’homme, et non pas dans des essences suprasensibles. Par ailleurs, Merleau-Ponty fournit une réflexion novatrice sur le septième art et il lui a consacré une étude particulière. Il a notamment insisté sur la nouvelle compréhension du mouvement que nous présente le cinéma : une kinesthésie qui exprime une intentionnalité subjective et incarnée, une activité de l’œil et de l’esprit qui ne se réduit pas à de simples déplacements corporels. L’analyse phénoménologique de l'expérience cinématographique a été poursuivie par Vivian Sobchack, pour laquelle le film n’est pas seulement un objet vu, mais aussi un sujet voyant, qui dispose de sa propre intentionnalité. Le spectateur n’est pas un sujet passif : il devient le co-constructeur des signes et de la signification. Par ailleurs, le corps du spectateur et le film forment une unité dialogique et dialectique, pris dans la réversibilité de la perception et de l’expression qui caractérisent l’expérience filmique. Nous nous sommes appuyé sur l’analyse de plusieurs réalisations afin de montrer que le cinéma métaphysiqu",
+ "relevance": 36,
+ "publisher": "HAL",
+ "id": "tastet-2023-fondements-du-cinema-metaphysique-a-partir-dune",
+ "cover": "covers/tastet-2023-fondements-du-cinema-metaphysique-a-partir-dune.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Fondements du cinéma métaphysique à partir d’une lecture de  — p. 1–27 (1/7)",
+   "file": "001.html",
+   "words": 8999
+  },
+  {
+   "n": 2,
+   "title": "Fondements du cinéma métaphysique à partir d’une lecture de  — p. 28–45 (2/7)",
+   "file": "002.html",
+   "words": 8988
+  },
+  {
+   "n": 3,
+   "title": "Fondements du cinéma métaphysique à partir d’une lecture de  — p. 46–64 (3/7)",
+   "file": "003.html",
+   "words": 9000
+  },
+  {
+   "n": 4,
+   "title": "Fondements du cinéma métaphysique à partir d’une lecture de  — p. 65–83 (4/7)",
+   "file": "004.html",
+   "words": 8990
+  },
+  {
+   "n": 5,
+   "title": "Fondements du cinéma métaphysique à partir d’une lecture de  — p. 84–102 (5/7)",
+   "file": "005.html",
+   "words": 8995
+  },
+  {
+   "n": 6,
+   "title": "Fondements du cinéma métaphysique à partir d’une lecture de  — p. 103–119 (6/7)",
+   "file": "006.html",
+   "words": 8990
+  },
+  {
+   "n": 7,
+   "title": "Fondements du cinéma métaphysique à partir d’une lecture de  — p. 120–134 (7/7)",
+   "file": "007.html",
+   "words": 5193
+  }
+ ],
+ "wordCount": 59155,
+ "fingerprint": "fondements-du-cinema-metaphysique-a-partir-dune-lecture-de-merleau-ponty|basile-tastet",
+ "contentHash": "6eb06048555268b46b90b147c404df166fb5981c",
+ "qa": {
+  "sourceWords": 59024,
+  "keptRatio": 1.002,
+  "log": [
+   "No outline found: book kept as page-ranged sections."
+  ],
+  "pages": 134,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

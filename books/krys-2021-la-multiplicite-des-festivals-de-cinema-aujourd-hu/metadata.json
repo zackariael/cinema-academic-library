@@ -1,0 +1,553 @@
+{
+ "title": "La multiplicité des festivals de cinéma aujourd'hui en France : complexifications d'un dispositif pluriel",
+ "author": "Cécile Krys",
+ "year": 2021,
+ "lang": "fr",
+ "type": "thesis",
+ "halType": "MEM",
+ "source": "https://dumas.ccsd.cnrs.fr/dumas-03524689v1",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Réception / publics",
+  "Festivals"
+ ],
+ "keywords": "Online film festivals; Audiences of film festivals; Festivalisation; Festival apparatus; Film Festivals; Festivals de cinéma en ligne; Publics des festivals; Festivalisation; Dispositif festivalier; Festivals de cinéma",
+ "summary": "Depuis la fin des années 1990, le nombre de festivals de cinéma a été multiplié par cinq en Europe. Cela a accéléré le développement d’un champ universitaire spécialisé dans l’étude des festivals, de leurs formes, leurs spécificités, leurs spectateurs, etc. Les festivals de cinéma cristallisent les caractéristiques propres à la projection des films en salles, notamment le rendez-vous cinématographique qui est propice aux rencontres, aux partages et qui rompt avec le temps quotidien. La participation à un festival de cinéma suspend le quotidien aussi longtemps que le spectateur prend part à l’événement dont la programmation est par définition très dense. L’attractivité d’un festival de cinéma repose sur le caractère extra-ordinaire de l’événement dans la mesure où celui-ci réunit célébrités, professionnels et amateurs durant un temps limité et unique. Un festival ne peut pas être rattrapé plus tard, le spectateur n’a pas d’autre possibilité que de faire partie de l’événement. A partir de la présentation des caractéristiques et des enjeux des festivals, ainsi que d’un recensement des événements ayant lieu en France métropolitaine, d’entretiens et d’observations de terrain, ce mémoire est l’occasion d’étudier la diversité des formes que les festivals peuvent prendre de nos jours selon différents facteurs. La forme festivalière dite « classique » peut être remise en question par sa structure associative, son fonctionnement économique, son ancrage territorial ainsi que les évoluti",
+ "relevance": 54,
+ "publisher": "HAL",
+ "id": "krys-2021-la-multiplicite-des-festivals-de-cinema-aujourd-hu",
+ "cover": "covers/krys-2021-la-multiplicite-des-festivals-de-cinema-aujourd-hu.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Pages liminaires",
+   "file": "001.html",
+   "words": 217
+  },
+  {
+   "n": 2,
+   "title": "Résumé",
+   "file": "002.html",
+   "words": 289
+  },
+  {
+   "n": 3,
+   "title": "Abstract",
+   "file": "003.html",
+   "words": 263
+  },
+  {
+   "n": 4,
+   "title": "Remerciements",
+   "file": "004.html",
+   "words": 83
+  },
+  {
+   "n": 5,
+   "title": "Table des matières",
+   "file": "005.html",
+   "words": 707
+  },
+  {
+   "n": 6,
+   "title": "Éléments historiques et difficultés définitionnelles",
+   "file": "006.html",
+   "words": 1298
+  },
+  {
+   "n": 7,
+   "title": "Un nouveau champ de recherche",
+   "file": "007.html",
+   "words": 432
+  },
+  {
+   "n": 8,
+   "title": "Présentation et délimitation du sujet",
+   "file": "008.html",
+   "words": 433
+  },
+  {
+   "n": 9,
+   "title": "Études de cas",
+   "file": "009.html",
+   "words": 949
+  },
+  {
+   "n": 10,
+   "title": "Méthodologie",
+   "file": "010.html",
+   "words": 391
+  },
+  {
+   "n": 11,
+   "title": "Questions de la recherche",
+   "file": "011.html",
+   "words": 929
+  },
+  {
+   "n": 12,
+   "title": "Enjeux artistiques et culturels",
+   "file": "012.html",
+   "words": 268
+  },
+  {
+   "n": 13,
+   "title": "Un héritage cinéphilique",
+   "file": "013.html",
+   "words": 866
+  },
+  {
+   "n": 14,
+   "title": "L’Art cinématographique",
+   "file": "014.html",
+   "words": 1281
+  },
+  {
+   "n": 15,
+   "title": "La place des festivals dans l’industrie cinématographique",
+   "file": "015.html",
+   "words": 1689
+  },
+  {
+   "n": 16,
+   "title": "Les festivals et l’industrie touristique",
+   "file": "016.html",
+   "words": 834
+  },
+  {
+   "n": 17,
+   "title": "Un investissement croissant",
+   "file": "017.html",
+   "words": 1245
+  },
+  {
+   "n": 18,
+   "title": "L’image de la collectivité locale",
+   "file": "018.html",
+   "words": 898
+  },
+  {
+   "n": 19,
+   "title": "(Re)Dynamisation d’un territoire",
+   "file": "019.html",
+   "words": 785
+  },
+  {
+   "n": 20,
+   "title": "Présentation du recensement",
+   "file": "020.html",
+   "words": 374
+  },
+  {
+   "n": 21,
+   "title": "Répartition géographique",
+   "file": "021.html",
+   "words": 1067
+  },
+  {
+   "n": 22,
+   "title": "Calendrier des festivals",
+   "file": "022.html",
+   "words": 908
+  },
+  {
+   "n": 23,
+   "title": "Durée des événements",
+   "file": "023.html",
+   "words": 330
+  },
+  {
+   "n": 24,
+   "title": "Gratuité et compétitivité",
+   "file": "024.html",
+   "words": 658
+  },
+  {
+   "n": 25,
+   "title": "Les festivals soutenus par le CNC",
+   "file": "025.html",
+   "words": 439
+  },
+  {
+   "n": 26,
+   "title": "Récurrence et marginalisation du dispositif festivalier",
+   "file": "026.html",
+   "words": 379
+  },
+  {
+   "n": 27,
+   "title": "Phénomène de festivalisation",
+   "file": "027.html",
+   "words": 383
+  },
+  {
+   "n": 28,
+   "title": "Engouement déchaîné",
+   "file": "028.html",
+   "words": 751
+  },
+  {
+   "n": 29,
+   "title": "Conséquences",
+   "file": "029.html",
+   "words": 389
+  },
+  {
+   "n": 30,
+   "title": "Rupture avec le quotidien",
+   "file": "030.html",
+   "words": 798
+  },
+  {
+   "n": 31,
+   "title": "L’instant présent et l’imprévu : une expérience extra-ordinaire",
+   "file": "031.html",
+   "words": 452
+  },
+  {
+   "n": 32,
+   "title": "L’Ordre festivalier",
+   "file": "032.html",
+   "words": 1342
+  },
+  {
+   "n": 33,
+   "title": "Un fonctionnement associatif",
+   "file": "033.html",
+   "words": 263
+  },
+  {
+   "n": 34,
+   "title": "Une économie non rentable",
+   "file": "034.html",
+   "words": 353
+  },
+  {
+   "n": 35,
+   "title": "Economie en marge",
+   "file": "035.html",
+   "words": 421
+  },
+  {
+   "n": 36,
+   "title": "Dépendance financière",
+   "file": "036.html",
+   "words": 369
+  },
+  {
+   "n": 37,
+   "title": "Paris, des logiques festivalières différentes",
+   "file": "037.html",
+   "words": 370
+  },
+  {
+   "n": 38,
+   "title": "Saturation du calendrier parisien",
+   "file": "038.html",
+   "words": 277
+  },
+  {
+   "n": 39,
+   "title": "Evénementialisation des salles Art et Essai",
+   "file": "039.html",
+   "words": 1603
+  },
+  {
+   "n": 40,
+   "title": "Les pratiques culturelles professionnelles et non-professionnelles à Paris",
+   "file": "040.html",
+   "words": 856
+  },
+  {
+   "n": 41,
+   "title": "Un calendrier différent",
+   "file": "041.html",
+   "words": 377
+  },
+  {
+   "n": 42,
+   "title": "Spécialisation des événements",
+   "file": "042.html",
+   "words": 563
+  },
+  {
+   "n": 43,
+   "title": "Des financements complexes",
+   "file": "043.html",
+   "words": 331
+  },
+  {
+   "n": 44,
+   "title": "Une politique de non-concurrence",
+   "file": "044.html",
+   "words": 370
+  },
+  {
+   "n": 45,
+   "title": "Les types de financements",
+   "file": "045.html",
+   "words": 931
+  },
+  {
+   "n": 46,
+   "title": "Les solutions adoptées par les festivals parisiens",
+   "file": "046.html",
+   "words": 413
+  },
+  {
+   "n": 47,
+   "title": "Les festivals face à la crise sanitaire",
+   "file": "047.html",
+   "words": 335
+  },
+  {
+   "n": 48,
+   "title": "Panorama des solutions adoptées",
+   "file": "048.html",
+   "words": 958
+  },
+  {
+   "n": 49,
+   "title": "Les festivals virtuels",
+   "file": "049.html",
+   "words": 376
+  },
+  {
+   "n": 50,
+   "title": "Un format antérieur à la crise sanitaire",
+   "file": "050.html",
+   "words": 438
+  },
+  {
+   "n": 51,
+   "title": "Les avantages du festival en ligne",
+   "file": "051.html",
+   "words": 396
+  },
+  {
+   "n": 52,
+   "title": "Une évolution paradoxale",
+   "file": "052.html",
+   "words": 1772
+  },
+  {
+   "n": 53,
+   "title": "Fréquenter en ligne ?",
+   "file": "053.html",
+   "words": 329
+  },
+  {
+   "n": 54,
+   "title": "Nature et intensité de la fréquentation",
+   "file": "054.html",
+   "words": 892
+  },
+  {
+   "n": 55,
+   "title": "Des communautés festivalières en ligne ?",
+   "file": "055.html",
+   "words": 875
+  },
+  {
+   "n": 56,
+   "title": "La fréquentation en ligne des professionnels",
+   "file": "056.html",
+   "words": 1064
+  },
+  {
+   "n": 57,
+   "title": "Initiatives privées",
+   "file": "057.html",
+   "words": 240
+  },
+  {
+   "n": 58,
+   "title": "Paris Courts Devant : hasards et choix de vie",
+   "file": "058.html",
+   "words": 967
+  },
+  {
+   "n": 59,
+   "title": "Champs-Elysées Film Festival : la figure de Sophie Dulac",
+   "file": "059.html",
+   "words": 490
+  },
+  {
+   "n": 60,
+   "title": "De l’embryon Paris Courts Devant à la construction d’une identité",
+   "file": "060.html",
+   "words": 1350
+  },
+  {
+   "n": 61,
+   "title": "Champs-Elysées Film Festival : un événement haut de gamme",
+   "file": "061.html",
+   "words": 1965
+  },
+  {
+   "n": 62,
+   "title": "Des rendez-vous annuels d’envergure",
+   "file": "062.html",
+   "words": 415
+  },
+  {
+   "n": 63,
+   "title": "Événements sur le modèle « classique » des grands festivals",
+   "file": "063.html",
+   "words": 897
+  },
+  {
+   "n": 64,
+   "title": "Le système d’accréditation",
+   "file": "064.html",
+   "words": 1718
+  },
+  {
+   "n": 65,
+   "title": "L’essor du Champs-Elysées Film Festival et de Paris Courts Devant",
+   "file": "065.html",
+   "words": 1390
+  },
+  {
+   "n": 66,
+   "title": "2016 - 2019 : l’instabilité des financements de Paris Courts Devant",
+   "file": "066.html",
+   "words": 883
+  },
+  {
+   "n": 67,
+   "title": "Des logiques partenariales différentes",
+   "file": "067.html",
+   "words": 416
+  },
+  {
+   "n": 68,
+   "title": "Les principales sources de financement",
+   "file": "068.html",
+   "words": 389
+  },
+  {
+   "n": 69,
+   "title": "Les médias partenaires",
+   "file": "069.html",
+   "words": 400
+  },
+  {
+   "n": 70,
+   "title": "Les partenaires alimentaires",
+   "file": "070.html",
+   "words": 424
+  },
+  {
+   "n": 71,
+   "title": "Les partenaires professionnels",
+   "file": "071.html",
+   "words": 424
+  },
+  {
+   "n": 72,
+   "title": "Les créateurs du Champs-Élysées Film Festival",
+   "file": "072.html",
+   "words": 413
+  },
+  {
+   "n": 73,
+   "title": "Les partenaires institutionnels et associatifs de Paris Courts Devant",
+   "file": "073.html",
+   "words": 906
+  },
+  {
+   "n": 74,
+   "title": "Le public",
+   "file": "074.html",
+   "words": 818
+  },
+  {
+   "n": 75,
+   "title": "L’expérience de Paris Courts Devant",
+   "file": "075.html",
+   "words": 336
+  },
+  {
+   "n": 76,
+   "title": "L’expérience du Champs-Élysées Film Festival",
+   "file": "076.html",
+   "words": 1496
+  },
+  {
+   "n": 77,
+   "title": "L’adaptation au contexte particulier",
+   "file": "077.html",
+   "words": 1280
+  },
+  {
+   "n": 78,
+   "title": "Le positionnement des organisateurs",
+   "file": "078.html",
+   "words": 754
+  },
+  {
+   "n": 79,
+   "title": "La structure des festivals en ligne",
+   "file": "079.html",
+   "words": 2144
+  },
+  {
+   "n": 80,
+   "title": "Quelle expérience festivalière ?",
+   "file": "080.html",
+   "words": 1446
+  },
+  {
+   "n": 81,
+   "title": "Les éditions à venir",
+   "file": "081.html",
+   "words": 3908
+  },
+  {
+   "n": 82,
+   "title": "1 - Les lieux investis par le Champs-Elysées Film Festival",
+   "file": "082.html",
+   "words": 91
+  },
+  {
+   "n": 83,
+   "title": "2 - Communication numérique entre le Champs-Elysées Film Festival et ses partenaires",
+   "file": "083.html",
+   "words": 66
+  },
+  {
+   "n": 84,
+   "title": "3 - Photographies des festivaliers durant le Champs-Elysées Film Festival",
+   "file": "084.html",
+   "words": 84
+  },
+  {
+   "n": 85,
+   "title": "5 - Liste des festivals de cinéma recensés",
+   "file": "085.html",
+   "words": 1161
+  },
+  {
+   "n": 86,
+   "title": "6 - Entretien avec Rémi Bernard et Nathalie Kouper, organisateurs de Paris Courts Devant",
+   "file": "086.html",
+   "words": 6274
+  }
+ ],
+ "wordCount": 70604,
+ "fingerprint": "la-multiplicite-des-festivals-de-cinema-aujourd-hui-en-france-complexifications-d-un-dispositif-pluriel|cecile-krys",
+ "contentHash": "1e9ded9f46857196a3fe4498b0b871c472bdc0de",
+ "qa": {
+  "sourceWords": 70417,
+  "keptRatio": 1.003,
+  "log": [
+   "Page 202 is a scan but tesseract is not installed (OCR skipped)."
+  ],
+  "pages": 202,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

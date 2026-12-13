@@ -1,0 +1,42 @@
+{
+ "title": "Rôles et fonctions de la nature dans le cinéma chinois",
+ "author": "Luisa Prudentino",
+ "year": 2020,
+ "lang": "fr",
+ "type": "article",
+ "halType": "ART",
+ "source": "https://nantes-universite.hal.science/hal-03998624v1",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "keywords": "Environment; Tiananmen; Sixth generation; Fifth generation; Chinese cinema; Environnement; Tiananmen; Sixième génération; Cinquième génération; Cinéma chinois",
+ "summary": "L’article propose une relecture de l’histoire du cinéma de la Chine continentale dans la perspective du lien entre les hommes et la nature. Il distingue plusieurs époques : à l’époque républicaine (années 30 et 40), la représentation de la nature est ancrée dans la tradition picturale avec laquelle le cinéma chinois n’a cessé de tisser des liens ; sous Mao (années 50 jusqu’aux années 70), la nature est soumise au prisme de l’idéologie ; pour les cinéastes de la « Cinquième », puis de la « Sixième » générations (années 80 jusqu’aux années 2000), l’individu semble se réapproprier la nature dont la représentation au cinéma est, bien souvent, soit de façon allusive, soit de façon plus ouverte et plus directe, en lien avec un discours politique.",
+ "relevance": 36,
+ "publisher": "HAL",
+ "id": "prudentino-2020-roles-et-fonctions-de-la-nature-dans-le-cine",
+ "cover": "covers/prudentino-2020-roles-et-fonctions-de-la-nature-dans-le-cine.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Rôles et fonctions de la nature dans le cinéma chinois",
+   "file": "001.html",
+   "words": 6517
+  }
+ ],
+ "wordCount": 6517,
+ "fingerprint": "roles-et-fonctions-de-la-nature-dans-le-cinema-chinois|luisa-prudentino",
+ "contentHash": "5d7c161062d518f9e53c2fb9e027487fc043362d",
+ "qa": {
+  "sourceWords": 6674,
+  "keptRatio": 0.976,
+  "log": [
+   "No outline found: book kept as page-ranged sections."
+  ],
+  "pages": 17,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

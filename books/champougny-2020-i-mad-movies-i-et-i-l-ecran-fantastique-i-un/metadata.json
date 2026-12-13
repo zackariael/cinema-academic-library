@@ -1,0 +1,80 @@
+{
+ "title": "<i>Mad movies</i> et <i>L'écran fantastique</i> : une histoire du cinéma fantastique français au prisme de la presse spécialisée (1977-1988)",
+ "author": "Bastien Champougny",
+ "year": 2020,
+ "lang": "fr",
+ "type": "thesis",
+ "halType": "MEM",
+ "source": "https://dumas.ccsd.cnrs.fr/dumas-02998311v1",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "keywords": "Cinéma fantastique français; Fanzinat; Histoire du cinéma; Presse spécialisée; Cinéma fantastique",
+ "summary": "Dans la lignée de l’histoire culturelle et des études de réception, ce mémoire questionne l’histoire du cinéma fantastique français par le biais de deux magazines spécialisés : <i>Mad Movies</i> et <i>L'écran Fantastique</i>. Alors qu’il est souvent question aujourd’hui d’un renouveau de ce cinéma, différentes périodes de son histoire demeurent méconnues et n’ont guère suscité à ce jour l’attention de la recherche universitaire, au premier rang desquelles les décennies pourtant extrêmement prolifiques pour le cinéma populaire que sont les années 1970 et 1980. À travers l’étude des deux revues de référence liées à cet univers cinéphilique, nous chercherons à en restituer l’identité en nous interrogeant plus particulièrement sur le rôle et l’influence de la presse vis-à-vis de son développement. Comment les films de nationalité française relevant de ce genre ont-ils été reçus dans <i>Mad Movies</i> et <i>L'écran Fantastique</i> et peut-on considérer ces périodiques comme des acteurs de l’histoire du cinéma fantastique hexagonal ? Tout en retraçant l’histoire de ces deux revues, cette recherche se propose de livrer une analyse de leurs contenus et des mécanismes qu’elles ont mis en place entre 1977 et 1988 vis-à-vis du cinéma fantastique français. Grâce à ce travail, nous esquisserons les contours de l’histoire de ce genre et nous chercherons à comprendre pourquoi cette dernière est finalement si peu connue.",
+ "relevance": 36,
+ "publisher": "HAL",
+ "id": "champougny-2020-i-mad-movies-i-et-i-l-ecran-fantastique-i-un",
+ "cover": "covers/champougny-2020-i-mad-movies-i-et-i-l-ecran-fantastique-i-un.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "<i>Mad movies</i> et <i>L'écran fantastique</i> : une histoi — p. 1–23 (1/7)",
+   "file": "001.html",
+   "words": 8929
+  },
+  {
+   "n": 2,
+   "title": "<i>Mad movies</i> et <i>L'écran fantastique</i> : une histoi — p. 24–44 (2/7)",
+   "file": "002.html",
+   "words": 8989
+  },
+  {
+   "n": 3,
+   "title": "<i>Mad movies</i> et <i>L'écran fantastique</i> : une histoi — p. 45–66 (3/7)",
+   "file": "003.html",
+   "words": 8985
+  },
+  {
+   "n": 4,
+   "title": "<i>Mad movies</i> et <i>L'écran fantastique</i> : une histoi — p. 67–86 (4/7)",
+   "file": "004.html",
+   "words": 8989
+  },
+  {
+   "n": 5,
+   "title": "<i>Mad movies</i> et <i>L'écran fantastique</i> : une histoi — p. 87–107 (5/7)",
+   "file": "005.html",
+   "words": 8995
+  },
+  {
+   "n": 6,
+   "title": "<i>Mad movies</i> et <i>L'écran fantastique</i> : une histoi — p. 108–140 (6/7)",
+   "file": "006.html",
+   "words": 8982
+  },
+  {
+   "n": 7,
+   "title": "<i>Mad movies</i> et <i>L'écran fantastique</i> : une histoi — p. 141–162 (7/7)",
+   "file": "007.html",
+   "words": 5291
+  }
+ ],
+ "wordCount": 59160,
+ "fingerprint": "i-mad-movies-i-et-i-l-ecran-fantastique-i-une-histoire-du-cinema-fantastique-francais-au-prisme-de-la-presse-specialisee-1977-1988|bastien-champougny",
+ "contentHash": "71e5215761b7cc29b19c7fa0206af95fb61528b3",
+ "qa": {
+  "sourceWords": 59020,
+  "keptRatio": 1.002,
+  "log": [
+   "Page 128 is a scan but tesseract is not installed (OCR skipped).",
+   "Page 129 is a scan but tesseract is not installed (OCR skipped).",
+   "No outline found: book kept as page-ranged sections."
+  ],
+  "pages": 162,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

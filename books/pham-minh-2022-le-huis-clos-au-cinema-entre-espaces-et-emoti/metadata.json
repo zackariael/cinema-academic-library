@@ -1,0 +1,66 @@
+{
+ "title": "Le huis clos au cinéma : entre espaces et émotions projetés",
+ "author": "Guillaume Pham-Minh",
+ "year": 2022,
+ "lang": "fr",
+ "type": "thesis",
+ "halType": "MEM",
+ "source": "https://dumas.ccsd.cnrs.fr/dumas-03821287v1",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "keywords": "Perception de l'espace; Cinéma-art; Perception sensible",
+ "summary": "Le huis clos est arrivé au cinéma par le biais d'adaptations théâtrales. Il est un sous-genre cinématographique qui permet d'exacerber les procédés spatiaux et architecturaux. L'architecture n'est plus au second plan, elle ajoute des émotions et de la profondeur au film. Qu'est-ce que convoque le huis clos dans sa force symbolique et émotionnelle ? Comment le huis clos au cinéma crée une expérience sensible chez le spectateur ?",
+ "relevance": 36,
+ "publisher": "HAL",
+ "id": "pham-minh-2022-le-huis-clos-au-cinema-entre-espaces-et-emoti",
+ "cover": "covers/pham-minh-2022-le-huis-clos-au-cinema-entre-espaces-et-emoti.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Le huis clos au cinéma : entre espaces et émotions projetés — p. 1–21 (1/5)",
+   "file": "001.html",
+   "words": 8840
+  },
+  {
+   "n": 2,
+   "title": "Le huis clos au cinéma : entre espaces et émotions projetés — p. 22–39 (2/5)",
+   "file": "002.html",
+   "words": 8986
+  },
+  {
+   "n": 3,
+   "title": "Le huis clos au cinéma : entre espaces et émotions projetés — p. 40–55 (3/5)",
+   "file": "003.html",
+   "words": 8690
+  },
+  {
+   "n": 4,
+   "title": "Le huis clos au cinéma : entre espaces et émotions projetés — p. 56–73 (4/5)",
+   "file": "004.html",
+   "words": 8944
+  },
+  {
+   "n": 5,
+   "title": "Le huis clos au cinéma : entre espaces et émotions projetés — p. 74–77 (5/5)",
+   "file": "005.html",
+   "words": 1387
+  }
+ ],
+ "wordCount": 36847,
+ "fingerprint": "le-huis-clos-au-cinema-entre-espaces-et-emotions-projetes|guillaume-pham-minh",
+ "contentHash": "fb7017a1de84ce446115d06936d33d1dcc5d932d",
+ "qa": {
+  "sourceWords": 36857,
+  "keptRatio": 1.0,
+  "log": [
+   "No outline found: book kept as page-ranged sections."
+  ],
+  "pages": 77,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

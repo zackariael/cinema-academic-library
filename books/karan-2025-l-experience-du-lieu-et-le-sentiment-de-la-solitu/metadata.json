@@ -1,0 +1,72 @@
+{
+ "title": "L'expérience du lieu et le sentiment de la solitude au cinéma (<i>Paris, Texas</i>, <i>Stranger Than Paradise</i>, <i>Homme sans passé</i>, <i>Oslo 31 Août</i>)",
+ "author": "Ipek Karan",
+ "year": 2025,
+ "lang": "fr",
+ "type": "thesis",
+ "halType": "MEM",
+ "source": "https://dumas.ccsd.cnrs.fr/dumas-05513242v1",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "keywords": "Mies vailla menneisyyttä film; Wim Wenders 1945-; Aki Kaurismäki 1957-; Joachim Trier 1974-; Paris Texas film; Stranger than Paradise film; Oslo 31 August film; Phenomenology of art; Cinema -- Themes and motifs; Jim Jarmusch 1953-; Solitude -- At the cinema; Jim Jarmusch 1953-; Aki Kaurismäki 1957-; Joachim Trier 1974-; Paris Texas film; Stranger than Paradise film; Mies vailla menneisyyttä film; ",
+ "summary": "Cette recherche interroge le rapport entre l’espace et sa capacité à faire percevoir le sentiment de solitude. La manière dont les personnages parcourent un lieu (urbain, désertique, imaginaire ou nostalgique) ou s’y inscrivent témoigne également de leur façon d’exister dans le monde. En adoptant une approche phénoménologique, nous nous concentrons sur cet aspect existentiel de la solitude, ainsi que sur la relation entre le personnage, en tant que corps-sujet, et le monde.",
+ "relevance": 42,
+ "publisher": "HAL",
+ "id": "karan-2025-l-experience-du-lieu-et-le-sentiment-de-la-solitu",
+ "cover": "covers/karan-2025-l-experience-du-lieu-et-le-sentiment-de-la-solitu.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "L'expérience du lieu et le sentiment de la solitude au ciném — p. 1–25 (1/6)",
+   "file": "001.html",
+   "words": 8987
+  },
+  {
+   "n": 2,
+   "title": "L'expérience du lieu et le sentiment de la solitude au ciném — p. 26–52 (2/6)",
+   "file": "002.html",
+   "words": 8997
+  },
+  {
+   "n": 3,
+   "title": "L'expérience du lieu et le sentiment de la solitude au ciném — p. 53–74 (3/6)",
+   "file": "003.html",
+   "words": 8989
+  },
+  {
+   "n": 4,
+   "title": "L'expérience du lieu et le sentiment de la solitude au ciném — p. 75–99 (4/6)",
+   "file": "004.html",
+   "words": 8990
+  },
+  {
+   "n": 5,
+   "title": "L'expérience du lieu et le sentiment de la solitude au ciném — p. 100–121 (5/6)",
+   "file": "005.html",
+   "words": 8990
+  },
+  {
+   "n": 6,
+   "title": "L'expérience du lieu et le sentiment de la solitude au ciném — p. 122–126 (6/6)",
+   "file": "006.html",
+   "words": 1056
+  }
+ ],
+ "wordCount": 46009,
+ "fingerprint": "l-experience-du-lieu-et-le-sentiment-de-la-solitude-au-cinema-i-paris-texas-i-i-stranger-than-paradise-i-i-homme-sans-passe-i-i-oslo-31-aout-i|ipek-karan",
+ "contentHash": "2ab08fcd2c039d3aeafe7be7479713f8663a8671",
+ "qa": {
+  "sourceWords": 45887,
+  "keptRatio": 1.003,
+  "log": [
+   "No outline found: book kept as page-ranged sections."
+  ],
+  "pages": 126,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

@@ -1,0 +1,84 @@
+{
+ "title": "New York au cinéma, entre déclin et vitalité : le film de fiction comme critique sociale, 1975‒1989",
+ "author": "Clément Guyot",
+ "year": 2023,
+ "lang": "fr",
+ "type": "thesis",
+ "halType": "MEM",
+ "source": "https://dumas.ccsd.cnrs.fr/dumas-04432501v1",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Critique"
+ ],
+ "keywords": "Politics; Mentalities; Urban; Minorities; 1970; 1980; Martin Scorsese 1942-…; Spike Lee 1957-…; Oliver Stone 1946-…; Daniel Petrie 1920-2004; Social; Culture; New York -- United States of America; Cinema; Contemporary history; United States of America; Daniel Petrie 1920-2004; Oliver Stone 1946-…; Spike Lee 1957-…; Martin Scorsese 1942-…; 1980; 1970; Mentalités; Minorités; Urbains; Politique; Cult",
+ "summary": "Ce mémoire de recherche propose une étude de l’histoire contemporaine de New York avec pour source historique le cinéma de fiction new-yorkais. Le corpus de recherche se constitue de cinq films :<i>Taxi Driver</i> (Martin Scorsese, 1976), <i>Fort Apache</i>: <i>the Bronx</i> (Daniel Petrie, 1981), <i>Wall Street</i> (Oliver Stone, 1987), <i>Do the Right Thing</i> (Spike Lee, 1989) et <i>Summer of Sam</i> (Spike Lee, 1999). La chronologie choisie, de 1975 à 1989, est une période de grand bouleversement dans la ville de New York. Chacun de ces films de fiction new-yorkais interroge cette époque sous différents aspects ; sociaux, politiques, urbains, culturelles. Ce mémoire propose une approche méthodologique par différents motifs de recherche : l’animalisation, l’urbain et de la culture. Entre déclin et vitalité, les représentations cinématographiques du New York des années 1975-1989 sont une source unique et originale pour l’étude historique.",
+ "relevance": 42,
+ "publisher": "HAL",
+ "id": "guyot-2023-new-york-au-cinema-entre-declin-et-vitalite-le-fi",
+ "cover": "covers/guyot-2023-new-york-au-cinema-entre-declin-et-vitalite-le-fi.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "New York au cinéma, entre déclin et vitalité : le film de fi — p. 1–26 (1/8)",
+   "file": "001.html",
+   "words": 8998
+  },
+  {
+   "n": 2,
+   "title": "New York au cinéma, entre déclin et vitalité : le film de fi — p. 27–49 (2/8)",
+   "file": "002.html",
+   "words": 8999
+  },
+  {
+   "n": 3,
+   "title": "New York au cinéma, entre déclin et vitalité : le film de fi — p. 50–75 (3/8)",
+   "file": "003.html",
+   "words": 8990
+  },
+  {
+   "n": 4,
+   "title": "New York au cinéma, entre déclin et vitalité : le film de fi — p. 76–101 (4/8)",
+   "file": "004.html",
+   "words": 8993
+  },
+  {
+   "n": 5,
+   "title": "New York au cinéma, entre déclin et vitalité : le film de fi — p. 102–128 (5/8)",
+   "file": "005.html",
+   "words": 8997
+  },
+  {
+   "n": 6,
+   "title": "New York au cinéma, entre déclin et vitalité : le film de fi — p. 129–151 (6/8)",
+   "file": "006.html",
+   "words": 8994
+  },
+  {
+   "n": 7,
+   "title": "New York au cinéma, entre déclin et vitalité : le film de fi — p. 152–176 (7/8)",
+   "file": "007.html",
+   "words": 8996
+  },
+  {
+   "n": 8,
+   "title": "New York au cinéma, entre déclin et vitalité : le film de fi — p. 177–188 (8/8)",
+   "file": "008.html",
+   "words": 3363
+  }
+ ],
+ "wordCount": 66330,
+ "fingerprint": "new-york-au-cinema-entre-declin-et-vitalite-le-film-de-fiction-comme-critique-sociale-19751989|clement-guyot",
+ "contentHash": "201f4cd7ecfa81f6078c1062cc8e33ecdb321b88",
+ "qa": {
+  "sourceWords": 66151,
+  "keptRatio": 1.003,
+  "log": [
+   "No outline found: book kept as page-ranged sections."
+  ],
+  "pages": 188,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

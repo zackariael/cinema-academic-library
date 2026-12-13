@@ -1,0 +1,42 @@
+{
+ "title": "Carthage sur grand écran (1910-2006) : la cité punique au goût des autres",
+ "author": "Gwladys Bernard",
+ "year": 2023,
+ "lang": "fr",
+ "type": "article",
+ "halType": "ART",
+ "source": "https://shs.hal.science/halshs-05021661v1",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "keywords": "",
+ "summary": "Si les Phéniciens sont quasiment absents des écrans de cinéma et de télévision, les Carthaginoises et les Carthaginois ont fait leur apparition dès les débuts du cinéma. En 1910, soit douze ans après le premier film d’Antiquité, Didon, la reine de Carthage, surgit sur les écrans italiens, suivie par diverses relectures de Salam(m)bô : l’opéra et la littérature du xixe siècle, sources d’inspiration essentielle du cinéma européen naissant, fournissent au 7e art les premières images et archétypes concernant Carthage, partenaire passionnelle de Rome. Le cinéma italien construit progressivement un mythe cinématographique de l’étrange et terrifiante Carthage, utile pour fasciner et édifier le spectateur européen en le convaincant de la supériorité nécessaire de la cité romaine et de la justification du destin tragique de la cité punique. Le contexte évolue progressivement après la Seconde Guerre mondiale, avec la multiplication des films américains et anglais mettant en scène la figure renouvelée d’Hannibal, et le développement d’un intérêt progressif pour la représentation des Puniques à l’écran, dans un contexte artistique et technique qui évolue jusqu’au « Nouveau Péplum » du xxie siècle.",
+ "relevance": 36,
+ "publisher": "HAL",
+ "id": "bernard-2023-carthage-sur-grand-ecran-1910-2006-la-cite-puni",
+ "cover": "covers/bernard-2023-carthage-sur-grand-ecran-1910-2006-la-cite-puni.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Carthage sur grand écran (1910-2006) : la cité punique au goût des autres",
+   "file": "001.html",
+   "words": 7256
+  }
+ ],
+ "wordCount": 7256,
+ "fingerprint": "carthage-sur-grand-ecran-1910-2006-la-cite-punique-au-gout-des-autres|gwladys-bernard",
+ "contentHash": "9cd06b0130a2c60c986ed08b528c2dd1f3700dd8",
+ "qa": {
+  "sourceWords": 7230,
+  "keptRatio": 1.004,
+  "log": [
+   "No outline found: book kept as page-ranged sections."
+  ],
+  "pages": 18,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}
