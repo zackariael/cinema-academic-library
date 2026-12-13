@@ -1,0 +1,37 @@
+{
+ "title": "Numérique : vers un nouvel âge de la médiation culturelle des sciences ?",
+ "author": "Laurent Chicoineau",
+ "year": 2015,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "La Lettre de l’OCIM. Musées, Patrimoine et Culture scientifiques et techniques — La Lettre de l’OCIM, 162 | 2015  novembre-décembre 2015",
+ "source": "https://journals.openedition.org/ocim/1606",
+ "doi": "https://doi.org/10.4000/ocim.1606",
+ "license": "All rights reserved",
+ "licenseUrl": "",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 36,
+ "summary": "L’auteur, rédacteur d’un rapport sur les pratiques numériques dans le champ de la CSTI, dresse un panorama de ces pratiques, qui, en pleine évolution, apparaissent moins orientées aujourd’hui vers la vulgarisation des sciences que vers la mise en réseau de personnes et de communautés et permettent ainsi de renouer avec cette pratique ancienne de contribution des citoyens à la recherche scientifique.",
+ "keywords": "numérique; médiation culturelle; sciences",
+ "id": "chicoineau-2015-numerique-vers-un-nouvel-age-de-la-mediation",
+ "mode": "live",
+ "cover": "covers/chicoineau-2015-numerique-vers-un-nouvel-age-de-la-mediation.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Numérique : vers un nouvel âge de la médiation culturelle des sciences ?",
+   "url": "https://journals.openedition.org/ocim/1606",
+   "words": 2842
+  }
+ ],
+ "wordCount": 2842,
+ "fingerprint": "numerique-vers-un-nouvel-age-de-la-mediation-culturelle-des-sciences|laurent-chicoineau",
+ "qa": {
+  "verified": "2026-12-13",
+  "chaptersWithText": 1,
+  "log": []
+ }
+}

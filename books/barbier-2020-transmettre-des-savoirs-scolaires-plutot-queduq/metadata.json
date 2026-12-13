@@ -1,0 +1,46 @@
+{
+ "title": "Transmettre des savoirs scolaires plutôt qu’éduquer des spectateurs ? Usages différenciés des films proposés par Lycéens et apprentis au cinéma",
+ "author": "Cédric Barbier",
+ "year": 2020,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Revue française de pédagogie. Recherches en éducation — Revue française de pédagogie, 208 | 2020  Varia",
+ "source": "https://journals.openedition.org/rfp/9426",
+ "doi": "https://doi.org/10.4000/rfp.9426",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Réception / publics"
+ ],
+ "relevance": 42,
+ "summary": "L’objectif principal des concepteurs du dispositif d’éducation à l’image Lycéens et apprentis au cinéma est de réorienter les pratiques et les préférences cinématographiques d’adolescents déjà consommateurs de films vers le modèle du spectateur cinéphile (au sens « savant » du terme). Cependant, il se trouve que, plus que des « experts » du cinéma, ce sont le plus souvent des enseignants qui prennent en charge cette éducation au cinéma. Dès lors, on se demandera si ces derniers, engagés dans des routines scolaires et disciplinaires, tiennent véritablement le cap d’une formation qui soit d’abord celle d’un spectateur avant d’être celle d’un élève. Ce texte propose plus largement de mettre en question l’idée que les arts à l’école renouvelleraient forcément la forme scolaire habituelle. À partir d’observations des reprises enseignantes des films, nous montrerons que les logiques artistiques ne modifient qu’à la marge les manières d’enseigner.",
+ "keywords": "savoir; pratique pédagogique; cinéma; éducation artistique; enseignement et apprentissage (processus et méthodologie); teaching practice; knowledge; teaching and learning (processes and methodology); art education",
+ "id": "barbier-2020-transmettre-des-savoirs-scolaires-plutot-queduq",
+ "cover": "covers/barbier-2020-transmettre-des-savoirs-scolaires-plutot-queduq.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Transmettre des savoirs scolaires plutôt qu’éduquer des spectateurs ? Usages différenciés des films proposés par Lycéens et apprentis au cinéma (1/2)",
+   "file": "001.html",
+   "words": 8995
+  },
+  {
+   "n": 2,
+   "title": "Transmettre des savoirs scolaires plutôt qu’éduquer des spectateurs ? Usages différenciés des films proposés par Lycéens et apprentis au cinéma (2/2)",
+   "file": "002.html",
+   "words": 530
+  }
+ ],
+ "wordCount": 9525,
+ "fingerprint": "transmettre-des-savoirs-scolaires-plutot-queduquer-des-spectateurs-usages-differencies-des-films-proposes-par-lyceens-et-apprentis-au-cinema|cedric-barbier",
+ "contentHash": "e361f1c49e31e058d46c6420880a85cba21bebad",
+ "qa": {
+  "sourceWords": 9525,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

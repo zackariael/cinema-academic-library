@@ -1,0 +1,40 @@
+{
+ "title": "Pascal Laborderie, Le Cinéma éducateur laïque. Paris, Éd. L’Harmattan, coll. Champs visuels, 2015, 278 pages",
+ "author": "Michel Cadé",
+ "year": 2016,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Questions de communication — Questions de communication, 29 | 2016  L'antibiorésistance, un problème en quête de publics",
+ "source": "https://journals.openedition.org/questionsdecommunication/10612",
+ "doi": "https://doi.org/10.4000/questionsdecommunication.10612",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 36,
+ "summary": "Issu d’une thèse en études cinématographiques, l’ouvrage vient à propos rappeler, comme le souligne son préfacier Roger Odin, qu’il « existe encore des pans du cinéma français dont l’histoire n’est pas écrite » (p. 11). Divisé en deux parties un peu inégales, 141 pages pour la première, 88 pour la seconde, chacune subdivisée en trois « titres » – appellation juridique peu à sa place dans une œuvre au statut littéraire qu’il eût été plus pertinent de nommer chapitres – Le Cinéma éducateur laïq...",
+ "keywords": "",
+ "id": "cade-2016-pascal-laborderie-le-cinema-educateur-laique-paris",
+ "cover": "covers/cade-2016-pascal-laborderie-le-cinema-educateur-laique-paris.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Pascal Laborderie, Le Cinéma éducateur laïque. Paris, Éd. L’Harmattan, coll. Champs visuels, 2015, 278 pages",
+   "file": "001.html",
+   "words": 2908
+  }
+ ],
+ "wordCount": 2908,
+ "fingerprint": "pascal-laborderie-le-cinema-educateur-laique-paris-ed-lharmattan-coll-champs-visuels-2015-278-pages|michel-cade",
+ "contentHash": "c0663454f3b5e1d31b589bdbd07b0c3a6258e8a6",
+ "qa": {
+  "sourceWords": 2908,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

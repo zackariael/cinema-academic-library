@@ -1,0 +1,40 @@
+{
+ "title": "Genre & écrans. L’intersectionnalité dans les séries télévisées et le cinéma anglophones. Université Le Havre Normandie, 5-6 March 2020",
+ "author": "Jordan White",
+ "year": 2019,
+ "lang": "en",
+ "type": "article",
+ "publisher": "Transatlantica. Revue d’études américaines. American Studies Journal — Transatlantica, 1 | 2020  Gone With the Wind after Gone With the Wind",
+ "source": "https://journals.openedition.org/transatlantica/13908",
+ "doi": "https://doi.org/10.4000/transatlantica.13908",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Genre / femmes"
+ ],
+ "relevance": 42,
+ "summary": "Continuing the RIN project “Genre & écrans,” l’Université Le Havre Normandie welcomed speakers from various disciplines to discuss notions of intersectionality in a plethora of British and American television series and films. These talks analyse the multi-layered representations of gender, race and class in the audiovisual fictions presented, as well as the real-world ideological implications anchored in British and American culture that these reflect. To begin the conference, first keynote ...",
+ "keywords": "Actualité de la recherche",
+ "id": "white-2019-genre-ecrans-lintersectionnalite-dans-les-series",
+ "cover": "covers/white-2019-genre-ecrans-lintersectionnalite-dans-les-series.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Genre & écrans. L’intersectionnalité dans les séries télévisées et le cinéma anglophones. Université Le Havre Normandie, 5-6 March 2020",
+   "file": "001.html",
+   "words": 3656
+  }
+ ],
+ "wordCount": 3656,
+ "fingerprint": "genre-ecrans-lintersectionnalite-dans-les-series-televisees-et-le-cinema-anglophones-universite-le-havre-normandie-5-6-march-2020|jordan-white",
+ "contentHash": "c1042e926738711931b55bbe3f198a5b59c1ca0d",
+ "qa": {
+  "sourceWords": 3656,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

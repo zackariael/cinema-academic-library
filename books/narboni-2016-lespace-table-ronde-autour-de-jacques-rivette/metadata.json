@@ -1,0 +1,46 @@
+{
+ "title": "L’espace : table ronde autour de Jacques Rivette",
+ "author": "Jacques Aumont; Pascal Bonitzer; Pascal Kané; Jean Narboni",
+ "year": 2016,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 79 | 2016  Varia",
+ "source": "https://journals.openedition.org/1895/5173",
+ "doi": "https://doi.org/10.4000/1895.5173",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 36,
+ "summary": "Le texte reproduit la transcription d’une table ronde de 1969 consacrée au sujet de « “L’espace” au cinéma », à laquelle participaient les rédacteurs des Cahiers du cinéma (Jacques Aumont, Pascal Bonitzer, Pascal Kané, Jean Narboni, Sylvie Pierre et Jacques Rivette), restée inédite, accompagnée d’une présentation donnant le contexte historique du document. Le dactylogramme a été retrouvé dans le Fonds Jacques Rivette (déposé à la Cinémathèque française), et atteste du rôle joué par Rivette au sein de la revue dans les années 1968-1969, bien après avoir démissionné de sa position de rédacteur en chef. Le débat sur l’espace cinématographique constitue un complément à celui sur « le montage » paru en mars 1969, et, en s’inspirant des théories de Barthes, Althusser et Lacan parmi d’autres, il comprend des points de discussion tels que la scène primitive, l’espace mythique du western, le couple fiction/lieu et le motif de la clôture dans le cinéma moderne. De plus, il nous fournit un document précieux sur le processus de travail intellectuel collectif pratiqué par les Cahiers pendant la période politisée de la revue.",
+ "keywords": "",
+ "id": "narboni-2016-lespace-table-ronde-autour-de-jacques-rivette",
+ "cover": "covers/narboni-2016-lespace-table-ronde-autour-de-jacques-rivette.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "L’espace : table ronde autour de Jacques Rivette (1/2)",
+   "file": "001.html",
+   "words": 8997
+  },
+  {
+   "n": 2,
+   "title": "L’espace : table ronde autour de Jacques Rivette (2/2)",
+   "file": "002.html",
+   "words": 3152
+  }
+ ],
+ "wordCount": 12149,
+ "fingerprint": "lespace-table-ronde-autour-de-jacques-rivette|jacques-aumont-pascal-bonitzer-pascal-kane-jean-narboni",
+ "contentHash": "d4be5b88d9ad7af1b405a3373a2c1cfda36a445d",
+ "qa": {
+  "sourceWords": 12149,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

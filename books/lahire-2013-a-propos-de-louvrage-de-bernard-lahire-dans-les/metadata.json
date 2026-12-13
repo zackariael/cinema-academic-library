@@ -1,0 +1,40 @@
+{
+ "title": "À propos de l’ouvrage de Bernard Lahire, Dans les plis singuliers du social. Individus, institutions, socialisations et d’autres aspects de son œuvre",
+ "author": "Felice Dassetto; Bernard Lahire",
+ "year": 2013,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Recherches sociologiques et anthropologiques — Recherches sociologiques et anthropologiques, 44-2 | 2013  Transgresser le genre au travail : des hommes dans des domaines professionnels “féminins”‎",
+ "source": "https://journals.openedition.org/rsa/1084",
+ "doi": "https://doi.org/10.4000/rsa.1084",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 36,
+ "summary": "Avec son ouvrage Dans les plis singuliers du social. Individus, institutions, socialisations (Paris, La Découverte, 2013), Bernard Lahire, professeur de sociologie à l’École normale supérieure de Lyon, pose les jalons du travail théorique qu’il a initié au milieu des années 1990 avec Tableau de familles. Heurs et malheurs scolaires en milieux populaires (Paris, Gallimard/Seuil, 1995), qui suivait l’ouvrage issu de sa thèse de doctorat Culture écrite et inégalités scolaires. Sociologie de l’ “...",
+ "keywords": "",
+ "id": "lahire-2013-a-propos-de-louvrage-de-bernard-lahire-dans-les",
+ "cover": "covers/lahire-2013-a-propos-de-louvrage-de-bernard-lahire-dans-les.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "À propos de l’ouvrage de Bernard Lahire, Dans les plis singuliers du social. Individus, institutions, socialisations et d’autres aspects de son œuvre",
+   "file": "001.html",
+   "words": 6252
+  }
+ ],
+ "wordCount": 6252,
+ "fingerprint": "a-propos-de-louvrage-de-bernard-lahire-dans-les-plis-singuliers-du-social-individus-institutions-socialisations-et-dautres-aspects-de-son-uvre|felice-dassetto-bernard-lahire",
+ "contentHash": "daf4269eaabf7d2fcc0395e140305ee64901748a",
+ "qa": {
+  "sourceWords": 6252,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

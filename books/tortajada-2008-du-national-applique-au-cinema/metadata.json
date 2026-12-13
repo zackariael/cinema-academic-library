@@ -1,0 +1,46 @@
+{
+ "title": "Du « national » appliqué au cinéma",
+ "author": "Maria Tortajada",
+ "year": 2008,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 54 | 2008  Varia",
+ "source": "https://journals.openedition.org/1895/2722",
+ "doi": "https://doi.org/10.4000/1895.2722",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 36,
+ "summary": "La parution de l’Histoire du cinéma suisse, 1966-2000, dont l’auteur est co-éditrice avec Hervé Dumont, est l’occasion de reposer la question du « cinéma national » pour la confronter à celle « d’identité ». L’ambition encyclopédique de l’ouvrage qui recense tous les longs-métrages sortis en salle pour la période donnée, impose des limites au « national », en opérant certains choix de corpus. À partir de quels critères ? D’autre part ce corpus se révèle particulièrement hétérogène dès qu’il s’agit de questions d’identité. Or dans la définition d’un cinéma national, la question de l’identité paraît incontournable. Comment intervient-elle dans le concept de « national » ? Et comment articuler ensemble « cinéma national » et « identité nationale » ? C’est bien parce que l’on fabrique l’identité du cinéma suisse, identité définie comme nationale, que se voient légitimés les critiques ou considérations sur l’identité suisse que peuvent avancer les films, comme les discours qui les entourent. Dans la mesure où le cinéma se construit par les discours, le schème fondamental de l’identité est utilisé pour permettre l’avènement d’un cinéma national, condition de possibilité d’un débat sur l’identité nationale au sein du cinéma.",
+ "keywords": "",
+ "id": "tortajada-2008-du-national-applique-au-cinema",
+ "cover": "covers/tortajada-2008-du-national-applique-au-cinema.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Du « national » appliqué au cinéma (1/2)",
+   "file": "001.html",
+   "words": 8997
+  },
+  {
+   "n": 2,
+   "title": "Du « national » appliqué au cinéma (2/2)",
+   "file": "002.html",
+   "words": 1497
+  }
+ ],
+ "wordCount": 10494,
+ "fingerprint": "du-national-applique-au-cinema|maria-tortajada",
+ "contentHash": "79f3e3e4d2c96068291916dc7e89d5dbf44f451e",
+ "qa": {
+  "sourceWords": 10494,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

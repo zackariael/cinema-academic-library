@@ -1,0 +1,43 @@
+{
+ "title": "African Cinema Returns. Tracing Guinean Film Heritage in Eastern European Archives",
+ "author": "Gabrielle Chomentowski",
+ "year": 2026,
+ "lang": "en",
+ "type": "article",
+ "halType": "COUV",
+ "source": "https://hal.science/hal-05678612v1",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma africain"
+ ],
+ "keywords": "African History; Eastern Europe countries; Cultural Circulation; Cold War; Cinema; Guinea Conakry; Film heritage",
+ "summary": "This chapter, drawing on the author's ongoing archival research, explores the complex dynamics of African film heritage preservation through the case of Guinea. Following filmmaker Sékoumar Barry's search for his own work, the chapter outlines challenges in locating and preserving Guinean post-independence films. Despite Guinea's early investment in cinema, political upheaval has led to the neglect of film preservation. Considering the role played by former socialist countries in Eastern Europe in training and providing technical assistance to African filmmakers, the article reflects on how state cooperation complicates debates around the restitution of moving images. Through meticulous historical analysis, the text advocates new avenues for reclaiming and preserving Africa's transnational cinematic legacy.",
+ "relevance": 42,
+ "publisher": "HAL",
+ "id": "chomentowski-2026-african-cinema-returns-tracing-guinean-fil",
+ "cover": "covers/chomentowski-2026-african-cinema-returns-tracing-guinean-fil.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "African Cinema Returns. Tracing Guinean Film Heritage in Eastern European Archives",
+   "file": "001.html",
+   "words": 4495
+  }
+ ],
+ "wordCount": 4495,
+ "fingerprint": "african-cinema-returns-tracing-guinean-film-heritage-in-eastern-european-archives|gabrielle-chomentowski",
+ "contentHash": "9c3cc709ee287317bcd11c67d140f31067a29fdb",
+ "qa": {
+  "sourceWords": 4519,
+  "keptRatio": 0.995,
+  "log": [
+   "Page 12 is a scan but tesseract is not installed (OCR skipped).",
+   "No outline found: book kept as page-ranged sections."
+  ],
+  "pages": 12,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

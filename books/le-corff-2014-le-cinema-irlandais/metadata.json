@@ -1,0 +1,175 @@
+{
+ "title": "Le cinéma irlandais",
+ "author": "Isabelle Le Corff",
+ "year": 2014,
+ "lang": "fr",
+ "type": "book",
+ "publisher": "Presses universitaires de Rennes",
+ "source": "https://books.openedition.org/pur/276339",
+ "doi": "10.4000/14n8h",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "access": "accès ouvert freemium",
+ "subjects": [
+  "Cinéma"
+ ],
+ "keywords": "cinéma ; histoire de l'art ; histoire culturelle; Représentations ; Histoire de l'Art ; Îles Britanniques et Irlandaises",
+ "relevance": 54,
+ "summary": "Combinant une approche contextuelle, historique avec une vision synthétique et analytique, ce livre vise à développer le champ de recherche sur le cinéma irlandais auprès d’un lectorat français. L’Irlande a cette particularité européenne d’être restée une colonie britannique jusque bien après l’invention du cinéma. La (re)construction culturelle du pays s’est par conséquent exprimée tant par des représentations filmiques postcoloniales, en particulier sur le conflit anglo-irlandais, que par une réception des films témoignant de préoccupations identitaires issues du postcolonialisme. Cet ouvrage propose donc une définition élargie du cinéma irlandais. L’organisation en douze chapitres procure une vue d’ensemble de l’histoire culturelle et cinématographique irlandaise en lien avec les cinématographies britannique et américaine, tandis que l’analyse approfondie d’une sélection de films éclaire sur la formation progressive d’une esthétique singulière. L’étude des stratégies discursives des chercheurs irlandais, dont de nombreux films ont fait l’objet, permet de revenir sur le contexte politique et culturel de la production cinématographique et débouche sur de nouvelles réflexions, où les représentations subjectives font partie intégrante d’une approche constructiviste selon laquelle l’évolution des films et de leur réception participe de l’identité collective fluctuante de la société qui les produit.",
+ "isbn": "979-10-413-0590-2",
+ "id": "le-corff-2014-le-cinema-irlandais",
+ "cover": "covers/le-corff-2014-le-cinema-irlandais.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Remerciements",
+   "file": "001.html",
+   "words": 121
+  },
+  {
+   "n": 2,
+   "title": "Introduction",
+   "file": "002.html",
+   "words": 6622
+  },
+  {
+   "n": 3,
+   "title": "Chapitre I. Le film documentaire : Man of Aran, Robert Flaherty (1934) (1/2)",
+   "file": "003.html",
+   "words": 8997
+  },
+  {
+   "n": 4,
+   "title": "Chapitre I. Le film documentaire : Man of Aran, Robert Flaherty (1934) (2/2)",
+   "file": "004.html",
+   "words": 500
+  },
+  {
+   "n": 5,
+   "title": "Chapitre II. Le cinéma irlandais hollywoodien : The Quiet Man, John Ford (1952)",
+   "file": "005.html",
+   "words": 6834
+  },
+  {
+   "n": 6,
+   "title": "Chapitre III. L’Irlande gaélique : Poitín (1977) et quelques autres films de Bob Quinn (1/2)",
+   "file": "006.html",
+   "words": 8969
+  },
+  {
+   "n": 7,
+   "title": "Chapitre III. L’Irlande gaélique : Poitín (1977) et quelques autres films de Bob Quinn (2/2)",
+   "file": "007.html",
+   "words": 331
+  },
+  {
+   "n": 8,
+   "title": "Chapitre IV. Un cinéma de femmes : de Maeve à Nora, Pat Murphy",
+   "file": "008.html",
+   "words": 6368
+  },
+  {
+   "n": 9,
+   "title": "Chapitre V. Héroïnes d’un film : Ryans’s Daughter (1970) et December Bride (1990) (1/2)",
+   "file": "009.html",
+   "words": 8993
+  },
+  {
+   "n": 10,
+   "title": "Chapitre V. Héroïnes d’un film : Ryans’s Daughter (1970) et December Bride (1990) (2/2)",
+   "file": "010.html",
+   "words": 389
+  },
+  {
+   "n": 11,
+   "title": "Chapitre VI. La famille irlandaise à l’écran : The Field, Jim Sheridan (1990)",
+   "file": "011.html",
+   "words": 7956
+  },
+  {
+   "n": 12,
+   "title": "Chapitre VII. Le conflit nord-irlandais par Neil Jordan : Angel (1982) & The Crying Game (1992) (1/2)",
+   "file": "012.html",
+   "words": 8927
+  },
+  {
+   "n": 13,
+   "title": "Chapitre VII. Le conflit nord-irlandais par Neil Jordan : Angel (1982) & The Crying Game (1992) (2/2)",
+   "file": "013.html",
+   "words": 867
+  },
+  {
+   "n": 14,
+   "title": "Chapitre VIII. L’approche britannique du conflit nord-irlandais : Hunger, Steve McQueen (2008)",
+   "file": "014.html",
+   "words": 7907
+  },
+  {
+   "n": 15,
+   "title": "Chapitre IX. Le biopic historique : Michael Collins, Neil Jordan (1996)",
+   "file": "015.html",
+   "words": 8371
+  },
+  {
+   "n": 16,
+   "title": "Chapitre X. L’adaptation : The Dead, John Huston (1987)",
+   "file": "016.html",
+   "words": 8605
+  },
+  {
+   "n": 17,
+   "title": "Chapitre XI. Les films du Tigre celtique : Adam and Paul (2004), Garage (2007), Lenny Abrahamson",
+   "file": "017.html",
+   "words": 6477
+  },
+  {
+   "n": 18,
+   "title": "Chapitre XII. La comédie irlandaise : The Guard, John Michael McDonagh (2011)",
+   "file": "018.html",
+   "words": 6087
+  },
+  {
+   "n": 19,
+   "title": "Conclusion",
+   "file": "019.html",
+   "words": 1538
+  },
+  {
+   "n": 20,
+   "title": "Bibliographie",
+   "file": "020.html",
+   "words": 2186
+  },
+  {
+   "n": 21,
+   "title": "Index",
+   "file": "021.html",
+   "words": 2954
+  },
+  {
+   "n": 22,
+   "title": "Crédits des illustrations",
+   "file": "022.html",
+   "words": 406
+  },
+  {
+   "n": 23,
+   "title": "Cahier d’illustrations",
+   "file": "023.html",
+   "words": 889
+  }
+ ],
+ "wordCount": 111294,
+ "fingerprint": "le-cinema-irlandais|isabelle-le-corff",
+ "contentHash": "5963882e13d99104b0bf100a8104eee39c590875",
+ "qa": {
+  "sourceWords": 111294,
+  "keptRatio": 1.0,
+  "log": [
+   "Cover download failed (HTTP Error 404: Not Found); using extracted cover.",
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

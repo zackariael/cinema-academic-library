@@ -1,0 +1,40 @@
+{
+ "title": "Marion Demonteil, Inspecter la culture. Une sociologie de l’écriture administrative",
+ "author": "Valère Zysman-Singer",
+ "year": 2024,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Lectures — Lectures, Les comptes rendus",
+ "source": "https://journals.openedition.org/lectures/65342",
+ "doi": "https://doi.org/10.4000/129dk",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Sociologie"
+ ],
+ "relevance": 36,
+ "summary": "L’enquête de Marion Demonteil prend pour objet le rapport d’inspection tel qu’il se commande et se rédige au ministère de la Culture, et notamment à l’Inspection générale des affaires culturelles (IGAC). Outil d’analyse et de contrôle de la politique culturelle, il est le fruit du travail d’inspecteurs a priori guidés par la neutralité et l’autonomie, deux principes que la sociologue vise à déconstruire en identifiant les logiques de pouvoir à l’œuvre au sein de l’administration. S’appuyant s...",
+ "keywords": "",
+ "id": "zysman-singer-2024-marion-demonteil-inspecter-la-culture-une",
+ "cover": "covers/zysman-singer-2024-marion-demonteil-inspecter-la-culture-une.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Marion Demonteil, Inspecter la culture. Une sociologie de l’écriture administrative",
+   "file": "001.html",
+   "words": 1637
+  }
+ ],
+ "wordCount": 1637,
+ "fingerprint": "marion-demonteil-inspecter-la-culture-une-sociologie-de-lecriture-administrative|valere-zysman-singer",
+ "contentHash": "31361f0fcb01559297d89b1f6021a2dc2ff687a8",
+ "qa": {
+  "sourceWords": 1637,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

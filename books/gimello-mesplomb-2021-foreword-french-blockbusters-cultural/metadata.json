@@ -1,0 +1,42 @@
+{
+ "title": "Foreword: French Blockbusters. Cultural Politics of a Transnational Cinema",
+ "author": "Frédéric Gimello-Mesplomb",
+ "year": 2021,
+ "lang": "en",
+ "type": "article",
+ "halType": "COUV",
+ "source": "https://hal.science/hal-04464754v1",
+ "license": "CC BY-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nd/4.0/",
+ "subjects": [
+  "Transnational / migrations"
+ ],
+ "keywords": "Blockbuster Products; French Cinema; Entertainment economy; Entertainment Industry; Film economics; Film industry; French film industry; Transnational Cinema; European Cinema; Blockbusters",
+ "summary": "Rethinks the transnational dimensions of the contemporary French film industry The digitised spectacles conjured by a word like ‘blockbuster’ may create a certain cognitive dissonance with received ideas about French cinema – long celebrated as a model for philosophical, economic and aesthetic resistance to globalised popular culture. While the Gallic ‘cultural exception’ remains a forceful current to this day, this book shows how the onslaught of Hollywood mega-franchises and new media platforms since the 1980s has also provoked an overtly commercialised response from French producers eager to redefine the stakes and scope of their own traditions. Cutting a swath through recent French-produced cinema, French Blockbusters offers the first book-length consideration of the theoretical implications, historical impact and cultural consequences of recent popular films that are rapidly changing what it means to make – or to see – a ‘French’ film today. From English-language action vehicles like Valerian and the City of a Thousand Planets (Besson, 2017) to revisionist historical films like Of Gods and Men (Beauvois, 2011) and crowd-pleasing comedies like Intouchables (Toledano & Nakache, 2011), the variously filiated ‘local blockbusters’ from contemporary France brim with the seeds of cultural contradiction, but also with the energy of a counter-history.",
+ "relevance": 84,
+ "publisher": "HAL",
+ "id": "gimello-mesplomb-2021-foreword-french-blockbusters-cultural",
+ "cover": "covers/gimello-mesplomb-2021-foreword-french-blockbusters-cultural.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Foreword: French Blockbusters. Cultural Politics of a Transnational Cinema",
+   "file": "001.html",
+   "words": 2317
+  }
+ ],
+ "wordCount": 2317,
+ "fingerprint": "foreword-french-blockbusters-cultural-politics-of-a-transnational-cinema|frederic-gimello-mesplomb",
+ "contentHash": "255f30e635f25d3ebe840e8e2fb1f89e713f4271",
+ "qa": {
+  "sourceWords": 2309,
+  "keptRatio": 1.003,
+  "log": [
+   "No outline found: book kept as page-ranged sections."
+  ],
+  "pages": 11,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

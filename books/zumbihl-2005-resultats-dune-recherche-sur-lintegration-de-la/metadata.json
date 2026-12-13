@@ -1,0 +1,42 @@
+{
+ "title": "Résultats d’une recherche sur l’intégration de l’apprentissage expérientiel en vue de l’acquisition de la compétence de médiation culturelle en milieu universitaire",
+ "author": "Hélène Zumbihl",
+ "year": 2005,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "ASp. la revue du GERAS — ASp, 47-48 | 2005  Varia",
+ "source": "https://journals.openedition.org/asp/1023",
+ "doi": "https://doi.org/10.4000/asp.1023",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 36,
+ "summary": "L’article présente des résultats obtenus dans le cadre d’une recherche-action visant à définir le processus d’acquisition de la compétence de médiation culturelle en milieu universitaire. Cette recherche s’inscrit dans le cadre de la préparation des étudiants à la mobilité sur le plan linguistique et sur le plan culturel. Une réflexion didactique intervient également ici pour comprendre le processus d’acquisition de cette compétence de médiation culturelle. Une analyse de données recueillies au moyen de différents outils, questionnaires et entretiens, a été menée sur le terrain en IUP de gestion intégrant un stage en entreprise à l’étranger de six mois. Certaines hypothèses ont pu être validées quant à l’intégration de l’apprentissage expérientiel dans l’enseignement d’une langue de spécialité, à la nécessité d’une formation transdisciplinaire intégrant des domaines tels que l’anthropologie, l’ethnologie, la psychologie, ainsi qu’au rôle de facilitateur que doit jouer l’enseignant dans ce processus.",
+ "keywords": "apprentissage expérientiel; constructivisme; humanisme; médiation culturelle; recherche-action; rôle de l’enseignant; transdisciplinarité; constructivism; cultural mediation; experiential learning; interdisciplinarity; humanism; teacher’s role; action research",
+ "id": "zumbihl-2005-resultats-dune-recherche-sur-lintegration-de-la",
+ "cover": "covers/zumbihl-2005-resultats-dune-recherche-sur-lintegration-de-la.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Résultats d’une recherche sur l’intégration de l’apprentissage expérientiel en vue de l’acquisition de la compétence de médiation culturelle en milieu universitaire",
+   "file": "001.html",
+   "words": 6021
+  }
+ ],
+ "wordCount": 6021,
+ "fingerprint": "resultats-dune-recherche-sur-lintegration-de-lapprentissage-experientiel-en-vue-de-lacquisition-de-la-competence-de-mediation-culturelle-en-milieu-universitaire|helene-zumbihl",
+ "contentHash": "b2e77dd4d45127e970e44ac970578a205315935f",
+ "qa": {
+  "sourceWords": 6021,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted",
+ "excluded": true,
+ "excludedReason": "off-topic for the thesis"
+}

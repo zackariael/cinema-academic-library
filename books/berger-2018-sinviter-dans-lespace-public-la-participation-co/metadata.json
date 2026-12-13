@@ -1,0 +1,46 @@
+{
+ "title": "S’inviter dans l’espace public. La participation comme épreuve de venue et de réception",
+ "author": "Mathieu Berger",
+ "year": 2018,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "SociologieS — SociologieS, Dossiers",
+ "source": "https://journals.openedition.org/sociologies/6865",
+ "doi": "https://doi.org/10.4000/sociologies.6865",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Réception / publics"
+ ],
+ "relevance": 36,
+ "summary": "Ce texte invite à approcher la participation à partir d’une « perspective de l’hospitalité » inspirée par les travaux de Joan Stavo-Debauge. Selon l’auteur, les sciences sociales de la citoyenneté et de la démocratie gagneraient à concevoir qu’une démocratie participative ne peut s’accomplir qu’à travers des épreuves de réception ; des épreuves engageant simultanément la réceptivité de l’ensemble social ou politique auquel on prend part et la recevabilité de celui qui vient prendre part, ou de ce qu’il avance. L’auteur ouvre alors deux champs d’enquête : le premier consiste en l’élaboration théorique du concept éco-sémiotique de « milieu de réception » ; le second consiste à repenser la sociologie de l’engagement à travers une phénoménologie de la venue et de l’arrivée.",
+ "keywords": "Bourdieu; participation; démocratie; hospitalité; écologie; sémiotique; Habermas; democracy; reception; ecology; semiotics; participación; democracia; recepción; ecología; hospitalidad; semiótica",
+ "id": "berger-2018-sinviter-dans-lespace-public-la-participation-co",
+ "cover": "covers/berger-2018-sinviter-dans-lespace-public-la-participation-co.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "S’inviter dans l’espace public. La participation comme épreuve de venue et de réception (1/2)",
+   "file": "001.html",
+   "words": 8874
+  },
+  {
+   "n": 2,
+   "title": "S’inviter dans l’espace public. La participation comme épreuve de venue et de réception (2/2)",
+   "file": "002.html",
+   "words": 6460
+  }
+ ],
+ "wordCount": 15334,
+ "fingerprint": "sinviter-dans-lespace-public-la-participation-comme-epreuve-de-venue-et-de-reception|mathieu-berger",
+ "contentHash": "2209eb592c9f88647aa1f516b4ed2a4de2960a72",
+ "qa": {
+  "sourceWords": 15334,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

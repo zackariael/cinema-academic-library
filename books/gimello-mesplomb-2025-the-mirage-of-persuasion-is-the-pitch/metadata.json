@@ -1,0 +1,44 @@
+{
+ "title": "The Mirage of Persuasion: Is the Pitch Truly Reducing Market Uncertainty?",
+ "author": "Frédéric Gimello-Mesplomb",
+ "year": 2025,
+ "lang": "en",
+ "type": "article",
+ "halType": "COUV",
+ "source": "https://hal.science/hal-05748370v1",
+ "license": "CC BY 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "subjects": [
+  "Réception / publics",
+  "Festivals",
+  "Sociologie"
+ ],
+ "keywords": "Pitch; Pitching; Audiovisuelle Industrie; Filmproduktion; Animationsfilm; Informationsasymmetrie; Marktunsicherheit; Adverse Selektion; Beredsamkeit; Rhetorik; Persuasive Kommunikation; Sozialpsychologie; Market for Lemons; George Akerlof; Öffentliche Rede; Filmfestival; Koproduktionsmarkt; Cartoon Forum; MIFA Annecy; Cartoon Movie; Visuelle Inszenierung; Teamzusammenhalt; Theatralische Aufführung",
+ "summary": "This chapter offers a compelling and critical analysis of the modern phenomenon of pitching within the audiovisual and film industries. Far from being a mere business tool, the author dissects the pitch as a profound social mechanism that has revitalized the ancestral art of eloquence. Opening with a reflection by Philippe Bilger on the supposed death of public speaking, the text traces the surprising resurgence of rhetoric in the early 21st century. This revival has permeated various sectors, from academia with contests like \"My thesis in 180 seconds\", to the entrepreneurial world of start-up incubators, and the standardized formats of TED conferences. The study highlights how this renewed appetite for oral performance is also mirrored in mainstream culture through reality TV talent shows, emphasizing the public's fascination with individuals facing extraordinary pressure live on stage. At its core, the essay examines the pitch through the lens of economic theory and social psychology. Drawing on George Akerlof's concept of information asymmetry in \"The Market for Lemons\", Gimello-Mesplomb posits that pitching serves primarily as a mechanism to reduce market uncertainty. In an environment where buyers lack complete knowledge of a project's quality, the pitch provides an adverse selection filter. It allows juries and decision-makers to evaluate not only the substance of a proposal but also the speaker's delivery, body language, and formatting. However, the author does not shy",
+ "relevance": 42,
+ "publisher": "HAL",
+ "id": "gimello-mesplomb-2025-the-mirage-of-persuasion-is-the-pitch",
+ "cover": "covers/gimello-mesplomb-2025-the-mirage-of-persuasion-is-the-pitch.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "The Mirage of Persuasion: Is the Pitch Truly Reducing Market Uncertainty?",
+   "file": "001.html",
+   "words": 4515
+  }
+ ],
+ "wordCount": 4515,
+ "fingerprint": "the-mirage-of-persuasion-is-the-pitch-truly-reducing-market-uncertainty|frederic-gimello-mesplomb",
+ "contentHash": "f05204936457ec45e831dde892650e68e46dcdd3",
+ "qa": {
+  "sourceWords": 4489,
+  "keptRatio": 1.006,
+  "log": [
+   "No outline found: book kept as page-ranged sections."
+  ],
+  "pages": 18,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

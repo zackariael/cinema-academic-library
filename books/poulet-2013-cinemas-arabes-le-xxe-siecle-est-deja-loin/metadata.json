@@ -1,0 +1,40 @@
+{
+ "title": "« Cinémas arabes » : le xxe siècle est déjà loin ?",
+ "author": "Solange Poulet",
+ "year": 2013,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Revue des mondes musulmans et de la Méditerranée — Revue des mondes musulmans et de la Méditerranée, 134 | 2013  Cinémas arabes du XXIe siècle. Nouveaux territoires, nouveaux enjeux",
+ "source": "https://journals.openedition.org/remmm/8182",
+ "doi": "https://doi.org/10.4000/remmm.8182",
+ "license": "CC BY-NC-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+ "subjects": [
+  "Cinéma arabe"
+ ],
+ "relevance": 42,
+ "summary": "Au début, il y a eu « le » cinéma arabe, et il était égyptien... C'est en effet en Égypte que commence la production et la réalisation de films en langue arabe dans les années 1920, curieux mélange de culture hollywoodienne et locale qui va constituer la culture cinématographique de la plupart des spectateurs arabes du Proche-Orient et du Maghreb, ainsi que celle des réalisateurs arabes d'aujourd'hui qui ont tous regardé ou regardent encore les films égyptiens en famille, au cinéma, et mainte...",
+ "keywords": "",
+ "id": "poulet-2013-cinemas-arabes-le-xxe-siecle-est-deja-loin",
+ "cover": "covers/poulet-2013-cinemas-arabes-le-xxe-siecle-est-deja-loin.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "« Cinémas arabes » : le xxe siècle est déjà loin ?",
+   "file": "001.html",
+   "words": 1943
+  }
+ ],
+ "wordCount": 1943,
+ "fingerprint": "cinemas-arabes-le-xxe-siecle-est-deja-loin|solange-poulet",
+ "contentHash": "9f474d530c8df5fd15c60dd83285650886952cf5",
+ "qa": {
+  "sourceWords": 1943,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

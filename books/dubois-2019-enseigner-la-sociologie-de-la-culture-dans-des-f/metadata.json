@@ -1,0 +1,40 @@
+{
+ "title": "Enseigner la sociologie de la culture dans des formations professionnalisantes. Entretien avec Lionel Arnaud et Vincent Dubois",
+ "author": "Frédéric Chateigner; Jérémy Sinigaglia; Lionel Arnaud; Vincent Dubois",
+ "year": 2019,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Biens Symboliques / Symbolic Goods. Revue de sciences sociales sur les arts, la culture et les idées — Biens Symboliques / Symbolic Goods, 4 | 2019  Autonomies des arts et de la culture",
+ "source": "https://journals.openedition.org/bssg/345",
+ "doi": "https://doi.org/10.4000/bssg.345",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Sociologie"
+ ],
+ "relevance": 36,
+ "summary": "Les sociologues Lionel Arnaud (Université Paul-Sabatier de Toulouse) et Vincent Dubois (Institut d’études politiques de Strasbourg) ont tous deux une expérience importante dans le montage et l’animation de formations universitaires professionnalisantes dans le domaine du management culturel, de l’animation socioculturelle et du management sportif. Ils sont ici interrogés sur les enjeux pédagogiques de celles-ci : rapport aux professionnel·le·s, aux étudiant·e·s, choix des méthodes et position globale des sciences sociales de la culture.",
+ "keywords": "Transmettre / In the Classroom and Beyond",
+ "id": "dubois-2019-enseigner-la-sociologie-de-la-culture-dans-des-f",
+ "cover": "covers/dubois-2019-enseigner-la-sociologie-de-la-culture-dans-des-f.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Enseigner la sociologie de la culture dans des formations professionnalisantes. Entretien avec Lionel Arnaud et Vincent Dubois",
+   "file": "001.html",
+   "words": 7341
+  }
+ ],
+ "wordCount": 7341,
+ "fingerprint": "enseigner-la-sociologie-de-la-culture-dans-des-formations-professionnalisantes-entretien-avec-lionel-arnaud-et-vincent-dubois|frederic-chateigner-jeremy-sinigaglia-lionel-arnaud-vincent-dubois",
+ "contentHash": "e6326177eec5827bb94f5ffb279bdcbde2f9d202",
+ "qa": {
+  "sourceWords": 7341,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

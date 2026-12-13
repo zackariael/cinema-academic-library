@@ -1,0 +1,40 @@
+{
+ "title": "Tadeusz Lubelski, Histoire du cinéma polonais",
+ "author": "Ania Szczepanska",
+ "year": 2017,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 82 | 2017  Varia",
+ "source": "https://journals.openedition.org/1895/5494",
+ "doi": "https://doi.org/10.4000/1895.5494",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 36,
+ "summary": "Il aura donc fallu attendre la mort du grand maître du cinéma polonais Andrzej Wajda en 2016 pour voir éditer enfin, en langue française, une Histoire du cinéma polonais digne de ce nom. Le fossé à combler était grand : les quelques ouvrages généraux disponibles en langue française (Fuksiewicz, Michaek et Turaj, Liehm) dataient tous de la fin du bloc socialiste et donnaient une vision très sélective de la production cinématographique, centrée sur la Pologne communiste. Fondées sur une approch...",
+ "keywords": "",
+ "id": "szczepanska-2017-tadeusz-lubelski-histoire-du-cinema-polonai",
+ "cover": "covers/szczepanska-2017-tadeusz-lubelski-histoire-du-cinema-polonai.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Tadeusz Lubelski, Histoire du cinéma polonais",
+   "file": "001.html",
+   "words": 1995
+  }
+ ],
+ "wordCount": 1995,
+ "fingerprint": "tadeusz-lubelski-histoire-du-cinema-polonais|ania-szczepanska",
+ "contentHash": "35c4b39817a04cf94649609c76a6fc030982ff96",
+ "qa": {
+  "sourceWords": 1995,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

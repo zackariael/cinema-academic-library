@@ -1,0 +1,77 @@
+{
+ "title": "The Invention of the Spectator: How has Early film Spectatorship shaped Audience and Reception Theory. Selected Writings (1900s-1910s)",
+ "author": "Frédéric Gimello-Mesplomb",
+ "year": 2024,
+ "lang": "en",
+ "type": "book",
+ "halType": "OUV",
+ "source": "https://hal.science/hal-04826096v1",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Réception / publics",
+  "Critique",
+  "Genre / femmes",
+  "Censure / controverses",
+  "Sociologie",
+  "Théorie / analyse filmique"
+ ],
+ "keywords": "سينما; جمهور; متفرج; فيلم; علمالنفس; علمالاجتماع; بدايات; تاريخ; نظرية; استقبال; حشد; تنظيم; رقابة; تعليم; ترفيه; تسلية; مسرح; معنى; عاطفة; عقل; مجتمع; ثقافة; بصري; حركة; صورة; شاشة; جهازعرض; أكشن; حبكة; سرد; شخصية; ممثل; أداء; دراما; كوميديا; تشويق; إثارة; ضحك; دموع; تعاطف; تماهي; وهم; واقع; انتباه; ذاكرة; إدراك; تجربة; إحساس; جماهير; عامة; رأي; دولة; قانون; طفل; شباب; طبقة; فراغ; وقت; صناعة; إنت",
+ "summary": "Unveiling the Roots of Audience Theory: A Groundbreaking Exploration of Early Cinema Spectatorship (1900s-1910s) This volume unveils the forgotten intellectual landscape of early cinema audience research, challenging conventional narratives that dismiss pre-1920s investigations as mere socio-demographic cataloging. Instead, the book reveals these initial studies as crucial foundational works that shaped our understanding of spectatorship, media reception, and cultural meaning-making. Set against the transformative backdrop of industrial capitalism, urbanization, and technological innovation, the book traces how scholars across disciplines explored cinema as a revolutionary social phenomenon. It illuminates pioneering researchers who moved beyond simplistic views of audiences as passive consumers, instead recognizing cinema as a complex site of cultural negotiation. By recuperating these marginalized proto-theoretical sources, this book reveals how early researchers recognized movies as powerful mechanisms for social interaction, psychological engagement, and cultural transformation. It reconstructs an intellectual genealogy that shows how scattered, uncoordinated interdisciplinary inquiries coalesced into foundational theories of audience studies. A vital read for media studies, cultural theory, and film history scholars, this volume illuminates the sophisticated approaches that emerged during cinema's formative years, offering an understanding of how audiences became active ",
+ "relevance": 90,
+ "publisher": "HAL",
+ "id": "gimello-mesplomb-2024-the-invention-of-the-spectator-how-has",
+ "cover": "covers/gimello-mesplomb-2024-the-invention-of-the-spectator-how-has.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "NATIONAL COUNCIL OF PUBLIC MORAL (1) — p. 1–49 (1/6)",
+   "file": "001.html",
+   "words": 8841
+  },
+  {
+   "n": 2,
+   "title": "NATIONAL COUNCIL OF PUBLIC MORAL (1) — p. 50–84 (2/6)",
+   "file": "002.html",
+   "words": 8994
+  },
+  {
+   "n": 3,
+   "title": "NATIONAL COUNCIL OF PUBLIC MORAL (1) — p. 85–122 (3/6)",
+   "file": "003.html",
+   "words": 8932
+  },
+  {
+   "n": 4,
+   "title": "NATIONAL COUNCIL OF PUBLIC MORAL (1) — p. 123–165 (4/6)",
+   "file": "004.html",
+   "words": 8981
+  },
+  {
+   "n": 5,
+   "title": "NATIONAL COUNCIL OF PUBLIC MORAL (1) — p. 166–203 (5/6)",
+   "file": "005.html",
+   "words": 8790
+  },
+  {
+   "n": 6,
+   "title": "NATIONAL COUNCIL OF PUBLIC MORAL (1) — p. 204–230 (6/6)",
+   "file": "006.html",
+   "words": 7845
+  }
+ ],
+ "wordCount": 52383,
+ "fingerprint": "the-invention-of-the-spectator-how-has-early-film-spectatorship-shaped-audience-and-reception-theory-selected-writings-1900s-1910s|frederic-gimello-mesplomb",
+ "contentHash": "cd327b94dc4adaef8fa3f7225d46b73804ae43d5",
+ "qa": {
+  "sourceWords": 52876,
+  "keptRatio": 0.991,
+  "log": [
+   "Page 1 is a scan but tesseract is not installed (OCR skipped)."
+  ],
+  "pages": 230,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

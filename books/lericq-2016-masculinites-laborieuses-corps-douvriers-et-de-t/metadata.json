@@ -1,0 +1,40 @@
+{
+ "title": "Masculinités laborieuses. Corps d’ouvriers et de travailleurs face au trouble du genre dans le cinéma polonais (1953-2010)",
+ "author": "Mathieu Lericq",
+ "year": 2016,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Genre en séries. Cinéma, télévision, médias — Genre en séries, 4 | 2016  Masculinités imag(in)ées 1",
+ "source": "https://journals.openedition.org/ges/2438",
+ "doi": "https://doi.org/10.4000/ges.2438",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Genre / femmes"
+ ],
+ "relevance": 42,
+ "summary": "Cet article invite à percevoir les spécificités des approches cinématographiques du corps ouvrier en Pologne sur la période allant de 1945 à aujourd’hui. Analysant la présence de ces corps ainsi que leur valeur dans la formation de l’identité masculine, il retrace plus précisément des négociations, à la fois dans le documentaire et la fiction. Andrzej Wajda, Krzysztof Kieślowski et Jerzy Skolimowski sont quelques-uns des cinéastes à avoir fabriqué des images inédites des ouvriers. Tantôt modèle vivant, tantôt mythe abstrait, l’ouvrier dans le cinéma fait désormais plutôt office de cliché pesant. Il s’agit, en outre, de comprendre comment ces figures font écho au contexte politique en mutation. Comment l’ouvrier stakhanoviste de 1956 est-il devenu le révolutionnaire engagé de 1981 ? Comment les formes de masculinité sont-elles prolongées ou infléchies dans les années 1990 et 2000 ? Inscrites dans le sillage scientifique de Michel Foucault, ces analyses donnent ainsi l’occasion d’éclairer la généalogie de la présence des corps ouvriers au cinéma et de préciser comment ces figures forgent, invalident, unifient ou discréditent des modèles installés et prétendument inébranlables.",
+ "keywords": "genre; corps; histoire du communisme; cinéma polonais; Andrzej Wajda; Krzysztof Kieślowski; Jerzy Skolimowski; ouvriers; gender; bodies; history of communism; polish cinema; workers",
+ "id": "lericq-2016-masculinites-laborieuses-corps-douvriers-et-de-t",
+ "cover": "covers/lericq-2016-masculinites-laborieuses-corps-douvriers-et-de-t.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Masculinités laborieuses. Corps d’ouvriers et de travailleurs face au trouble du genre dans le cinéma polonais (1953-2010)",
+   "file": "001.html",
+   "words": 8411
+  }
+ ],
+ "wordCount": 8411,
+ "fingerprint": "masculinites-laborieuses-corps-douvriers-et-de-travailleurs-face-au-trouble-du-genre-dans-le-cinema-polonais-1953-2010|mathieu-lericq",
+ "contentHash": "d013a51bd1aec7df359c045e8e29ca51097808f6",
+ "qa": {
+  "sourceWords": 8411,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

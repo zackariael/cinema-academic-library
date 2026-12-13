@@ -1,0 +1,40 @@
+{
+ "title": "Les publics des musées et institutions culturelles à l’ère du numérique",
+ "author": "Cristina Badulescu; Jessica de Bideran",
+ "year": 2023,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Revue française des sciences de l’information et de la communication — Revue française des sciences de l’information et de la communication, 27 | 2023  Les publics des musées et institutions culturelles à l’ère du numérique",
+ "source": "https://journals.openedition.org/rfsic/14721",
+ "doi": "https://doi.org/10.4000/rfsic.14721",
+ "license": "CC BY-NC-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+ "subjects": [
+  "Réception / publics"
+ ],
+ "relevance": 36,
+ "summary": "L’étude des publics de la culture, terme protéiforme traduisant la pluralité des phénomènes étudiés ainsi que la diversité des méthodologies mobilisées, regroupent l’ensemble des travaux portant sur la réception des expériences culturelles. À cet égard, les réflexions développées par Frédéric Gimello-Mesplomb (2015) placent les études de publics à la croisée des Sciences Humaines et Sociales (SHS) et proposent différentes approches : l’études des collectifs d’individus ou de communautés et le...",
+ "keywords": "",
+ "id": "bideran-2023-les-publics-des-musees-et-institutions-culturel",
+ "cover": "covers/bideran-2023-les-publics-des-musees-et-institutions-culturel.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Les publics des musées et institutions culturelles à l’ère du numérique",
+   "file": "001.html",
+   "words": 4906
+  }
+ ],
+ "wordCount": 4906,
+ "fingerprint": "les-publics-des-musees-et-institutions-culturelles-a-lere-du-numerique|cristina-badulescu-jessica-de-bideran",
+ "contentHash": "fc312b303bee471d70b7728640d3702416b2101f",
+ "qa": {
+  "sourceWords": 4906,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

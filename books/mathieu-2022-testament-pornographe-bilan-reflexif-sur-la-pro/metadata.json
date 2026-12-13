@@ -1,0 +1,41 @@
+{
+ "title": "Testament pornographe. Bilan réflexif sur la production et la réception d’une sociologie de la prostitution",
+ "author": "Lilian Mathieu",
+ "year": 2022,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "SociologieS — SociologieS, La recherche en actes",
+ "source": "https://journals.openedition.org/sociologies/18120",
+ "doi": "https://doi.org/10.4000/sociologies.18120",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Réception / publics",
+  "Sociologie"
+ ],
+ "relevance": 36,
+ "summary": "L’article opère un bilan réflexif d’une trentaine d’années consacrées à l’étude de différents aspects de la prostitution en France. Il s’attache principalement aux logiques de production et de réception d’une analyse sociologique élaborée dans un contexte de vives controverses sur le statut à réserver à cette activité. Revenant sur les étapes de son parcours de recherche, l’auteur insiste sur l’équilibre entre engagement normatif et distanciation scientifique qui doit guider l’approche d’une réalité aussi sensible que celle de la prostitution. Il insiste également sur les décalages et incompréhensions qui découlent des confusions entre jeux de langage respectivement sociologique et militant, d’autant plus fréquents et propices aux controverses que le public des écrits sociologiques est imprégné de schèmes de perception normatifs.",
+ "keywords": "prostitution; neutralité axiologique; épistémologie sociologique; jeux de langage; abolitionnisme; sociological epistemology; axiological neutrality; language games; abolitionism; neutralidad axiológica; prostitución; epistemologia sociologíca; juegos de lenguaje; abolicionismo",
+ "id": "mathieu-2022-testament-pornographe-bilan-reflexif-sur-la-pro",
+ "cover": "covers/mathieu-2022-testament-pornographe-bilan-reflexif-sur-la-pro.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Testament pornographe. Bilan réflexif sur la production et la réception d’une sociologie de la prostitution",
+   "file": "001.html",
+   "words": 8201
+  }
+ ],
+ "wordCount": 8201,
+ "fingerprint": "testament-pornographe-bilan-reflexif-sur-la-production-et-la-reception-dune-sociologie-de-la-prostitution|lilian-mathieu",
+ "contentHash": "232cfe3567eb36bcaa0413006140a274c8a2de53",
+ "qa": {
+  "sourceWords": 8201,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

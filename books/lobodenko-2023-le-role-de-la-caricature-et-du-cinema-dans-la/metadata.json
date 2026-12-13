@@ -1,0 +1,42 @@
+{
+ "title": "Le rôle de la caricature et du cinéma dans la construction de la mémoire collective de l'émigration russe après la Révolution de 1917",
+ "author": "Kateryna Lobodenko",
+ "year": 2023,
+ "lang": "fr",
+ "type": "article",
+ "halType": "ART",
+ "source": "https://hal.science/hal-04093590v1",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Transnational / migrations"
+ ],
+ "keywords": "Emigration; Visual representations; Exile; Drawing; Caricature; Cinema; Cinéma; Caricature; Émigration; Représentations visuelles; Exil; Dessin",
+ "summary": "Cet article aborde le problème de la préservation de la mémoire des émigrés russes de la première vague installés en France pendant l’entre-deux-guerres. L’autrice s’intéresse au patrimoine visuel et audiovisuel des exilés, notamment à la caricature de presse et au cinéma, dont l’une des fonctions était de transmettre non seulement l’actualité, mais aussi le vécu des Russes sous toutes ses formes (divers émotions et sensations, sublimations des traumatismes, souvenirs du passé). L’autrice propose d’étudier quelques exemples de représentations visuelles de l’exil et des émigrés dans le cinéma et la caricature, sélectionnés parmi un corpus large de près de 1 000 dessins et 50 films conservés aujourd’hui dans des fonds de bibliothèques et d’archives audiovisuelles en France.",
+ "relevance": 48,
+ "publisher": "HAL",
+ "id": "lobodenko-2023-le-role-de-la-caricature-et-du-cinema-dans-la",
+ "cover": "covers/lobodenko-2023-le-role-de-la-caricature-et-du-cinema-dans-la.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Le rôle de la caricature et du cinéma dans la construction de la mémoire collective de l'émigration russe après la Révolution de 1917",
+   "file": "001.html",
+   "words": 3992
+  }
+ ],
+ "wordCount": 3992,
+ "fingerprint": "le-role-de-la-caricature-et-du-cinema-dans-la-construction-de-la-memoire-collective-de-l-emigration-russe-apres-la-revolution-de-1917|kateryna-lobodenko",
+ "contentHash": "7c286ef0c8873c5acbd10e381f313c60b6ee019c",
+ "qa": {
+  "sourceWords": 4031,
+  "keptRatio": 0.99,
+  "log": [
+   "No outline found: book kept as page-ranged sections."
+  ],
+  "pages": 11,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

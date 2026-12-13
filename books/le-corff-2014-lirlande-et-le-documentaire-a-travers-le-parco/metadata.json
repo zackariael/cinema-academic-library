@@ -1,0 +1,40 @@
+{
+ "title": "L’Irlande et le documentaire à travers le parcours controversé de L’Homme d’Aran",
+ "author": "Isabelle Le Corff",
+ "year": 2014,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Revue LISA/LISA e-journal. Littératures, Histoire des Idées, Images, Sociétés du Monde Anglophone – Literature, History of Ideas, Images and Societies of the English-speaking World — Revue LISA/LISA e-journal, vol. XII-n° 1 | 2013  Documentary Filmmaking Practices: from Propaganda to Dissent",
+ "source": "https://journals.openedition.org/lisa/5571",
+ "doi": "https://doi.org/10.4000/lisa.5571",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Censure / controverses"
+ ],
+ "relevance": 42,
+ "summary": "Cet article explore les représentations de l’Irlande dans le documentaire L’Homme d’Aran (Robert Flaherty, 1934). Il existe une littérature abondante sur le film qui est à l’origine de nombreuses controverses depuis sa sortie. Nous examinerons les conditions de production dans lesquelles Flaherty a réalisé son film. Nous interrogerons l’opposition entre fiction et documentaire à travers l’étude de sa réception non seulement au moment de sa sortie, mais également dans les années qui ont suivi. Nous analyserons la construction formelle de l’œuvre afin de mieux comprendre pourquoi les universitaires irlandais dénoncent de manière unanime les effets négatifs du film sur la perception du paysage irlandais.",
+ "keywords": "Irlande; documentaire; cinéma irlandais; Flaherty Robert; documentary; Irish cinema; Ireland (Republic of)",
+ "id": "le-corff-2014-lirlande-et-le-documentaire-a-travers-le-parco",
+ "cover": "covers/le-corff-2014-lirlande-et-le-documentaire-a-travers-le-parco.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "L’Irlande et le documentaire à travers le parcours controversé de L’Homme d’Aran",
+   "file": "001.html",
+   "words": 7806
+  }
+ ],
+ "wordCount": 7806,
+ "fingerprint": "lirlande-et-le-documentaire-a-travers-le-parcours-controverse-de-lhomme-daran|isabelle-le-corff",
+ "contentHash": "fbe9aceac2c6b47181f0b01c00c5ce2bf8479149",
+ "qa": {
+  "sourceWords": 7806,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

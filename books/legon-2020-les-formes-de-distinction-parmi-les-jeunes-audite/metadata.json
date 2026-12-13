@@ -1,0 +1,41 @@
+{
+ "title": "Les formes de distinction parmi les jeunes auditeurs de rap et de r‘n’b : d’une sociologie de la consommation à une sociologie de la réception",
+ "author": "Florence Eloy; Tomas Legon",
+ "year": 2020,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Volume !. Recherches sur les musiques populaires — Volume !, 17 : 2 | 2020  Le monde ou rien ?",
+ "source": "https://journals.openedition.org/volume/8603",
+ "doi": "https://doi.org/10.4000/volume.8603",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Réception / publics",
+  "Sociologie"
+ ],
+ "relevance": 36,
+ "summary": "Cet article a deux ambitions : observer le rap et le r‘n’b à travers le prisme du public adolescent des années 2000, et construire cette observation autant par une étude de la consommation (à l’aide de données quantitatives) que par une analyse des modes d’appréhensions mobilisés (via entretiens et observations). On se donne ainsi les moyens de vérifier dans quelle mesure les musiques hip-hop et leurs auditeurs sont pris dans des logiques « classiques » de légitimité culturelle, y compris chez les plus jeunes générations et pour ces genres musicaux associés au populaire. Notre approche permet également de s’intéresser aux « prises » (ou « déprises ») spécifiquement liées à ces esthétiques musicales et dont se saisissent plus ou moins les différents adolescents.Suivant les dispositions culturelles intériorisées dans leur passé, les mêmes caractéristiques esthétiques peuvent constituer aussi bien des supports du goût que des « déprises » chez les différents auditeurs. En outre, nous montrerons que toutes les prises potentielles du rap et du r‘n’b ne bénéficient pas de la même légitimité culturelle au début des années 2010 en s’intéressant à la valeur symbolique attribuée par l’instance de légitimation que constitue l’École aux diverses franges de ces genres et à leurs différents modes d’écoute.",
+ "keywords": "consumérisme / culture de masse; réception; âge / génération; canonisation / institutionnalisation / légitimation / hiérarchies; capital / habitus; consumerism / mass culture; canonization / institutionalization / legitimization / hierarchies; France; 2000-2009; rap / hip-hop",
+ "id": "legon-2020-les-formes-de-distinction-parmi-les-jeunes-audite",
+ "cover": "covers/legon-2020-les-formes-de-distinction-parmi-les-jeunes-audite.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Les formes de distinction parmi les jeunes auditeurs de rap et de r‘n’b : d’une sociologie de la consommation à une sociologie de la réception",
+   "file": "001.html",
+   "words": 8594
+  }
+ ],
+ "wordCount": 8594,
+ "fingerprint": "les-formes-de-distinction-parmi-les-jeunes-auditeurs-de-rap-et-de-rnb-dune-sociologie-de-la-consommation-a-une-sociologie-de-la-reception|florence-eloy-tomas-legon",
+ "contentHash": "69aa852a0fd878ef9b54aed4ada7f755f8ad12c4",
+ "qa": {
+  "sourceWords": 8594,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

@@ -1,0 +1,37 @@
+{
+ "title": "Les sous-bois du cinéma",
+ "author": "Caroline Renard",
+ "year": 2007,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Entrelacs. Cinéma et audiovisuel — Entrelacs, 6 | 2007  L’Arbre",
+ "source": "https://journals.openedition.org/entrelacs/333",
+ "doi": "https://doi.org/10.4000/entrelacs.333",
+ "license": "All rights reserved",
+ "licenseUrl": "",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 36,
+ "summary": "L’histoire du cinéma est riche de représentations d’arbres privés de ramure. Plans rapprochés d’un arbre seul ou plans de sous-bois, il n’est pas rare que le cadre cinématographique ne s’intéresse finalement qu’au tronc. Le cinéma joue du cadre pour se débarrasser des branchages et nous offrir des images qui coupent les troncs à mi-hauteur et laissent l’ensemble des ramures hors champ. Je ne me pencherai donc ici ni sur les branches légères ni sur les racines, ces deux pôles d’attraction de l...",
+ "keywords": "",
+ "id": "renard-2007-les-sous-bois-du-cinema",
+ "mode": "live",
+ "cover": "covers/renard-2007-les-sous-bois-du-cinema.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Les sous-bois du cinéma",
+   "url": "https://journals.openedition.org/entrelacs/333",
+   "words": 5314
+  }
+ ],
+ "wordCount": 5314,
+ "fingerprint": "les-sous-bois-du-cinema|caroline-renard",
+ "qa": {
+  "verified": "2026-12-13",
+  "chaptersWithText": 1,
+  "log": []
+ }
+}

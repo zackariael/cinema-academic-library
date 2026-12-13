@@ -1,0 +1,46 @@
+{
+ "title": "Du vernaculaire comme genre cinématographique",
+ "author": "Gala Hernández López",
+ "year": 2020,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Interfaces. Image Texte Language — Interfaces, 44 | 2020  Les manières de faire vernaculaires",
+ "source": "https://journals.openedition.org/interfaces/1767",
+ "doi": "https://doi.org/10.4000/interfaces.1767",
+ "license": "CC BY 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "subjects": [
+  "Genre / femmes"
+ ],
+ "relevance": 42,
+ "summary": "Le présent article propose une (re)définition du qualificatif « vernaculaire » appliqué à la vidéo. En premier lieu, nous dessinons une brève généalogie de l’utilisation de l’expression « vidéo vernaculaire » dans la littérature scientifique anglophone et francophone. Ensuite, nous tentons d’énumérer les caractéristiques essentielles de la vidéo vernaculaire tout en constatant la « vernacularisation » subie par le media vidéographique dans la première décennie de notre siècle. Par la suite, nous lançons l’hypothèse d’un progressif processus d’institutionnalisation ou canonisation de la vidéo vernaculaire, qui aurait eu lieu depuis les années 2010. Finalement, nous exposons trois exemples de réemploi cinématographique de vidéos vernaculaires qui montrent la réappropriation du vernaculaire par l’autorité artistique et nous en révélons les enjeux politiques et esth-éthiques.",
+ "keywords": "vidéo vernaculaire; YouTube; web participatif; réseaux sociaux; médias sociaux; Contenus Générés par les Utilisateurs; vernacularisation; appropriation; vernacular video; participative web; social networks; social media; User-Generated Content",
+ "id": "hernandez-lopez-2020-du-vernaculaire-comme-genre-cinematogra",
+ "cover": "covers/hernandez-lopez-2020-du-vernaculaire-comme-genre-cinematogra.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Du vernaculaire comme genre cinématographique (1/2)",
+   "file": "001.html",
+   "words": 8957
+  },
+  {
+   "n": 2,
+   "title": "Du vernaculaire comme genre cinématographique (2/2)",
+   "file": "002.html",
+   "words": 377
+  }
+ ],
+ "wordCount": 9334,
+ "fingerprint": "du-vernaculaire-comme-genre-cinematographique|gala-hernandez-lopez",
+ "contentHash": "5fa266926a98f40da9c14189ee87353fdf92da2e",
+ "qa": {
+  "sourceWords": 9334,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

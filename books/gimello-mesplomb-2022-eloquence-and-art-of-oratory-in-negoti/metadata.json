@@ -1,0 +1,45 @@
+{
+ "title": "Eloquence and Art of Oratory in Negotiating Film Projects: Necessary Step or Imposed Formatting?",
+ "author": "Frédéric Gimello-Mesplomb",
+ "year": 2022,
+ "lang": "en",
+ "type": "article",
+ "halType": "COUV",
+ "source": "https://hal.science/hal-04482931v1",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Réception / publics",
+  "Critique",
+  "Sociologie",
+  "Théorie / analyse filmique"
+ ],
+ "keywords": "Pitch Analysis; Public speaking; Rhetorical strategies; Prosody; Vocal performance; Audience engagement; Oratory; Scoring criteria; Eloquence contest; Pitch presentation; Sociologie des médias; Pitch; Anthropologie; Sémiotique; Analyse sémio-discursive; Pratiques informationnelles; Sociologie des usages; Médiatisation; Construction discursive; Cadre sociotechnique; Rhétorique de l’innovation; Crit",
+ "summary": "This chapter discusses the renewed interest in the art of eloquence, specifically in the form of pitches, during the 2010s and 2020s. Efficient pitching involves convincing others while minimizing uncertainty during negotiations. Pitches have become a popular format in film and TV festivals and markets due to their brevity and clarity. However, their usefulness in artistic fields that prioritize authenticity and originality is questionable. This chapter examines the potential risks of overemphasizing speaking performance during film project negotiations. It encourages reflection on the value of oratory art in artistic exchanges within the economics of singularities. Using the animated film market as an example, the chapter proposes alternative approaches for valuing uniqueness that better align with audience expectations.",
+ "relevance": 54,
+ "publisher": "HAL",
+ "id": "gimello-mesplomb-2022-eloquence-and-art-of-oratory-in-negoti",
+ "cover": "covers/gimello-mesplomb-2022-eloquence-and-art-of-oratory-in-negoti.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Eloquence and Art of Oratory in Negotiating Film Projects: Necessary Step or Imposed Formatting?",
+   "file": "001.html",
+   "words": 4774
+  }
+ ],
+ "wordCount": 4774,
+ "fingerprint": "eloquence-and-art-of-oratory-in-negotiating-film-projects-necessary-step-or-imposed-formatting|frederic-gimello-mesplomb",
+ "contentHash": "b041b0a9a1a4b9b584b45212415962b303300d6b",
+ "qa": {
+  "sourceWords": 4754,
+  "keptRatio": 1.004,
+  "log": [
+   "No outline found: book kept as page-ranged sections."
+  ],
+  "pages": 24,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

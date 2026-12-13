@@ -1,0 +1,46 @@
+{
+ "title": "Houses Without Foundations: On Belonging in Palestinian Women’s Cinema",
+ "author": "Colleen Jankovic",
+ "year": 2014,
+ "lang": "en",
+ "type": "article",
+ "publisher": "e-cadernos CES — e-cadernos CES, 22 | 2014  Reflexões sobre mulheres palestinianas e cinema",
+ "source": "https://journals.openedition.org/eces/1827",
+ "doi": "https://doi.org/10.4000/eces.1827",
+ "license": "CC BY 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "subjects": [
+  "Genre / femmes"
+ ],
+ "relevance": 42,
+ "summary": "This article analyzes several Palestinian women’s films, in which damaged or compromised (occupied, besieged) houses nevertheless serve as the grounds for building a sense of home, claiming belonging, and fostering collectivity. Using the house as both a figural and a material frame for exploring how Palestinian women filmmakers posit questions of sociality and collectivity in constrained contexts of dispossession, dispersion, and siege, this article argues that films such as Annemarie Jacir’s 2008 Salt of This Sea and Alia Arasoughly’s 2006 short The Clothesline envision forms of belonging that defy conventional national modes. To account for these alternative forms of belonging and unbelonging, the article draws from queer diasporic, queer of color, and women of color feminist critiques, ultimately arguing that these films posit neither a clear politics of resistance nor a hopeful vision of future possibilities, but rather compel a persistent internal critique of community-building, nation/home, and solidarity.",
+ "keywords": "nação; cinema de mulheres palestinianas; lar; pertença; Palestinian women’s cinema; home; nation; belonging",
+ "id": "jankovic-2014-houses-without-foundations-on-belonging-in-pal",
+ "cover": "covers/jankovic-2014-houses-without-foundations-on-belonging-in-pal.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Houses Without Foundations: On Belonging in Palestinian Women’s Cinema (1/2)",
+   "file": "001.html",
+   "words": 8990
+  },
+  {
+   "n": 2,
+   "title": "Houses Without Foundations: On Belonging in Palestinian Women’s Cinema (2/2)",
+   "file": "002.html",
+   "words": 1580
+  }
+ ],
+ "wordCount": 10570,
+ "fingerprint": "houses-without-foundations-on-belonging-in-palestinian-womens-cinema|colleen-jankovic",
+ "contentHash": "94c7d0bf546af779b26e354ca25e8ff64ba2f3d7",
+ "qa": {
+  "sourceWords": 10570,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

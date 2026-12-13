@@ -1,0 +1,52 @@
+{
+ "title": "Communauté, culture et indigénisation. Histoires imbriquées de la sociologie et de l’anthropologie en Chine continentale, à Taïwan et à Hong Kong",
+ "author": "Hon-Fai Chen",
+ "year": 2022,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Revue d’histoire des sciences humaines — Revue d’histoire des sciences humaines, 41 | 2022  Le Sud des sciences sociales",
+ "source": "https://journals.openedition.org/rhsh/7470",
+ "doi": "https://doi.org/10.4000/rhsh.7470",
+ "license": "CC BY 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "subjects": [
+  "Sociologie"
+ ],
+ "relevance": 36,
+ "summary": "S’appuyant sur une synthèse originale de sociologie et d’anthropologie, les études de communautés ont représenté une première tentative d’indigénisation des sciences sociales dans des contextes non occidentaux. Cet article examine le développement historique de ce genre d’études en Chine continentale, à Taïwan et à Hong Kong. Dans les années 1930 et 1940, l’école de sociologie de Yenching a activement encouragé les études de terrain des communautés locales comme un moyen adapté de comprendre la société et la culture chinoises. Après le coup d’arrêt imposé à la sociologie en Chine continentale, la tradition des études de communautés a été poursuivie à Taïwan et à Hong Kong, tout en s’y voyant considérablement transformée. Les sociologues et anthropologues ont utilisé ces deux terrains urbains comme substituts de la société chinoise traditionnelle et comme laboratoires d’étude de la modernisation et des changements sociaux. Alors que les études de communautés dans la sphère chinoise se focalisaient sur l’enjeu plus vaste de l’indigénisation ou de la sinisation, la construction institutionnelle et les percées théoriques dépendaient souvent de contacts occidentaux plutôt que d’initiatives anti-hégémoniques de sociologues non occidentaux.",
+ "keywords": "société et culture chinoises; études de communauté; indigénisation; sociologie et anthropologie; connexions transnationales; Chinese society and culture; community studies; indigenization; sociology and anthropology; transnational connections",
+ "id": "chen-2022-communaute-culture-et-indigenisation-histoires-imb",
+ "cover": "covers/chen-2022-communaute-culture-et-indigenisation-histoires-imb.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Communauté, culture et indigénisation. Histoires imbriquées de la sociologie et de l’anthropologie en Chine continentale, à Taïwan et à Hong Kong (1/3)",
+   "file": "001.html",
+   "words": 8715
+  },
+  {
+   "n": 2,
+   "title": "Communauté, culture et indigénisation. Histoires imbriquées de la sociologie et de l’anthropologie en Chine continentale, à Taïwan et à Hong Kong (2/3)",
+   "file": "002.html",
+   "words": 8743
+  },
+  {
+   "n": 3,
+   "title": "Communauté, culture et indigénisation. Histoires imbriquées de la sociologie et de l’anthropologie en Chine continentale, à Taïwan et à Hong Kong (3/3)",
+   "file": "003.html",
+   "words": 4751
+  }
+ ],
+ "wordCount": 22209,
+ "fingerprint": "communaute-culture-et-indigenisation-histoires-imbriquees-de-la-sociologie-et-de-lanthropologie-en-chine-continentale-a-taiwan-et-a-hong-kong|hon-fai-chen",
+ "contentHash": "379e995f9dd9eca0b93577bc61622a6a4bf51ecf",
+ "qa": {
+  "sourceWords": 22209,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

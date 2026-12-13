@@ -1,0 +1,40 @@
+{
+ "title": "Histoire culturelle et analyse filmique . Pascal Ory face à La Marseillaise",
+ "author": "Myriam Tsikounas",
+ "year": 2022,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Revue d’histoire culturelle. XVIIIe-XXIe siècles — Revue d’histoire culturelle, 4 | 2022  Quand le sexe s’expose",
+ "source": "https://journals.openedition.org/rhc/1403",
+ "doi": "https://doi.org/10.4000/rhc.1403",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Théorie / analyse filmique"
+ ],
+ "relevance": 42,
+ "summary": "Au mitan des années 1970, Pascal Ory, dans un article dévolu à La Marseillaise de Jean Renoir et publié dans Le Mouvement social, démontre que l’étude d’un film historique ne saurait se limiter à l’observation des images et des sons qui le composent mais nécessite d’en comprendre les conditions de production, de diffusion et de réception Dans le champ du cinéma, cette approche culturaliste, exigeante mais indispensable pour éviter les mésinterprétations, finira par s’imposer, mais seulement vingt ans plus tard, quand la réforme du dépôt légal des œuvres audiovisuelles (1992) obligera les producteurs à confier à des centres dédiés l’ensemble de la documentation écrite afférente à leurs créations. Cette plus grande accessibilité aux archives, de plus en plus massivement numérisées, facilite grandement le travail de l’historien.",
+ "keywords": "cinéma; histoire; culture; dépôt légal; documentation écrite; history; legal deposit; written documentation",
+ "id": "tsikounas-2022-histoire-culturelle-et-analyse-filmique-pasca",
+ "cover": "covers/tsikounas-2022-histoire-culturelle-et-analyse-filmique-pasca.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Histoire culturelle et analyse filmique . Pascal Ory face à La Marseillaise",
+   "file": "001.html",
+   "words": 3764
+  }
+ ],
+ "wordCount": 3764,
+ "fingerprint": "histoire-culturelle-et-analyse-filmique-pascal-ory-face-a-la-marseillaise|myriam-tsikounas",
+ "contentHash": "65a05401964a8c96ed3e8b33a62d3a19a55c5464",
+ "qa": {
+  "sourceWords": 3764,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

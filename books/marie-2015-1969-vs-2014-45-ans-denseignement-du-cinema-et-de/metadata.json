@@ -1,0 +1,40 @@
+{
+ "title": "1969 vs 2014 : 45 ans d’enseignement du cinéma et de l’audiovisuel sur trois générations",
+ "author": "Michel Marie",
+ "year": 2015,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Mise au point. Cahiers de l’association française des enseignants et chercheurs en cinéma et audiovisuel — Mise au point, 7 | 2015  Les enjeux didactiques des études cinématographiques et audiovisuelles",
+ "source": "https://journals.openedition.org/map/1997",
+ "doi": "https://doi.org/10.4000/map.1997",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 36,
+ "summary": "Cet article a pour ambition de parcourir près d’un demi-siècle d’enseignements universitaires sur le cinéma et l’audiovisuel de manière la plus exhaustive possible et sans exclusive. Les contenus de cet enseignement ont été liés aux activités de la recherche universitaire et aux grands secteurs disciplinaires. Les modèles de références ont évolué de décennie en décennie et concernent maintenant trois générations successives d’enseignants-chercheurs. Si la période émergente a pu sembler dominée par quelques disciplines ou modes de pensée alors en vogue, comme le structuralisme et la sémiologie, celles qui ont suivi ont vu apparaître d’autres modèles, comme la philosophie, le cognitivisme ou l’analyse figurale. Mais la plupart des sciences humaines, telles l’histoire, l’économie, la sociologie, les études culturelles et quelques autres ont également apporté leurs méthodologies et leurs cadres disciplinaires permettant d’enrichir et de compléter les connaissances tant de l’art du cinéma, de sa sociologie et de son histoire, que des médias audiovisuels à l’heure du numérique.",
+ "keywords": "histoire; disciplines; pluridisciplinarité; théories du cinéma; institutionnalisation; diplômes; history; multi-disciplinary; cinema theory; diploma; institutionalization",
+ "id": "marie-2015-1969-vs-2014-45-ans-denseignement-du-cinema-et-de",
+ "cover": "covers/marie-2015-1969-vs-2014-45-ans-denseignement-du-cinema-et-de.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "1969 vs 2014 : 45 ans d’enseignement du cinéma et de l’audiovisuel sur trois générations",
+   "file": "001.html",
+   "words": 6645
+  }
+ ],
+ "wordCount": 6645,
+ "fingerprint": "1969-vs-2014-45-ans-denseignement-du-cinema-et-de-laudiovisuel-sur-trois-generations|michel-marie",
+ "contentHash": "4cd08d7925f6cf0c428b36eaf5e19465e442074a",
+ "qa": {
+  "sourceWords": 6645,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

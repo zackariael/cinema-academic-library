@@ -1,0 +1,44 @@
+{
+ "title": "Généraliser l'art oratoire dans la négociation des projets de films : passage obligé ou formatage imposé ? Une analyse discursive de la rhétorique de la communication par projet.",
+ "author": "Frédéric Gimello-Mesplomb",
+ "year": 2022,
+ "lang": "fr",
+ "type": "article",
+ "halType": "COUV",
+ "source": "https://hal.science/hal-04466434v1",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Théorie / analyse filmique"
+ ],
+ "keywords": "Pitch presentation; Rethoric Analysis; Rhethorics; Eloquent; Eloquence; Pitch Analysis; Discours - analyse discursive; Eloquence contest; Oralité - transmission; Oratoire",
+ "summary": "Ce chapitre se penche sur le regain d’intérêt pour l'art de l'éloquence au cours des années 2010 et 2020, en mettant l'accent sur ces formats concis connus aujourd'hui sous le terme de \"pitchs\". La compétence à bien \"pitcher\" consiste à démontrer son efficacité à persuader tout en réduisant l'incertitude de l'auditoire lors des processus de négociation. Il explore la manière dont les pitchs répondent aux impératifs communicationnels contemporains dans les marchés de l'audiovisuel et des festivals, en accordant une primauté à la concision et à la clarté. Ce chapitre questionne toutefois la pertinence de ce format dans des domaines artistiques qui relèvent d'une économie des singularités, mettant ainsi en évidence la tension observable entre performance, authenticité, originalité et émotion. En mettant en lumière les risques associés à une surenchère dans la performance locutoire lors des situations de négociations de projets de films, ce chapitre invite plus largement à une réflexion sur les vertus de l'art oratoire dans les échanges artistiques. En prenant pour exemple le marché du cinéma d'animation, nous montrons qu'il est encore possible de promouvoir des projets audiovisuels en mobilisant d'autres approches, qui se présentent comme davantage adaptées aux valeurs et aux attentes des publics.",
+ "relevance": 54,
+ "publisher": "HAL",
+ "id": "gimello-mesplomb-2022-generaliser-l-art-oratoire-dans-la-neg",
+ "cover": "covers/gimello-mesplomb-2022-generaliser-l-art-oratoire-dans-la-neg.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Généraliser l'art oratoire dans la négociation des projets de films : passage obligé ou formatage imposé ? Une analyse discursive de la rhétorique de la communication par projet.",
+   "file": "001.html",
+   "words": 5217
+  }
+ ],
+ "wordCount": 5217,
+ "fingerprint": "generaliser-l-art-oratoire-dans-la-negociation-des-projets-de-films-passage-oblige-ou-formatage-impose-une-analyse-discursive-de-la-rhetorique-de-la-communication-par-projet|frederic-gimello-mesplomb",
+ "contentHash": "0d02f55ec1323929f4853370fd1dd60b62b4aef4",
+ "qa": {
+  "sourceWords": 5255,
+  "keptRatio": 0.993,
+  "log": [
+   "Page 23 is a scan but tesseract is not installed (OCR skipped).",
+   "Page 24 is a scan but tesseract is not installed (OCR skipped).",
+   "No outline found: book kept as page-ranged sections."
+  ],
+  "pages": 24,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

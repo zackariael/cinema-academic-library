@@ -1,0 +1,42 @@
+{
+ "title": "Vivre avec les algorithmes. Dépasser les craintes, rendre intelligibles les enjeux",
+ "author": "Frédéric Gimello-Mesplomb; Brigitte Simonnot; Bénédicte Toullec",
+ "year": 2022,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Questions de communication — Questions de communication, 41 | 2022  20 ans, 10 questions, 20 réponses",
+ "source": "https://journals.openedition.org/questionsdecommunication/28275",
+ "doi": "https://doi.org/10.4000/questionsdecommunication.28275",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 36,
+ "summary": "Au rythme de la numérisation croissante de nos activités, les algorithmes – ces suites d’instructions traduisibles en code informatique pour réaliser une action – s’imposent dans nos vies quotidiennes pour collecter et traiter les données générées. Dans les secteurs de l’information et de la communication, leur usage conduit à mobiliser deux techniques complémentaires voire indissociables dans le cas des algorithmes apprenants : collecter des jeux de données et concevoir des processus qui en ...",
+ "keywords": "communication; régulation; information; contexte; algorithmes; aide à la décision; information and communication sciences; context; algorithms; decision support",
+ "id": "toullec-2022-vivre-avec-les-algorithmes-depasser-les-crainte",
+ "cover": "covers/toullec-2022-vivre-avec-les-algorithmes-depasser-les-crainte.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Vivre avec les algorithmes. Dépasser les craintes, rendre intelligibles les enjeux",
+   "file": "001.html",
+   "words": 2606
+  }
+ ],
+ "wordCount": 2606,
+ "fingerprint": "vivre-avec-les-algorithmes-depasser-les-craintes-rendre-intelligibles-les-enjeux|frederic-gimello-mesplomb-brigitte-simonnot-benedicte-toullec",
+ "contentHash": "23fef6c70151345c7059537ce8693e8ea383e9e7",
+ "qa": {
+  "sourceWords": 2606,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted",
+ "excluded": true,
+ "excludedReason": "off-topic for the thesis"
+}

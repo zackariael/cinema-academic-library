@@ -1,0 +1,76 @@
+{
+ "title": "Création, transmission et réception : le cinéma durant la guerre civile libanaise (1975-1990)",
+ "author": "Hala Habache; Michael Issa El Helou",
+ "year": 2025,
+ "lang": "fr",
+ "type": "article",
+ "halType": "ART",
+ "source": "https://hal.science/hal-05247089v1",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Réception / publics"
+ ],
+ "keywords": "Memory; War; Lebanon; History; Cinema; Guerre; Mémoire; Liban; Histoire; Cinéma; Asie; Moyen-Orient",
+ "summary": "Comment évoquer, et parler, de la guerre civile libanaise sans aborder frontalement la question de l’écriture historique ? La journée d’études « Création, transmission et réception : le cinéma durant la guerre civile libanaise (1975-1990) » propose une réponse : à travers le cinéma. Face à l’absence d’une histoire nationale libanaise sur la guerre de 1975-1990 qui a ravagé le pays, les films constituent une mémoire alternative. La journée fut ponctuée par trois grandes interrogations, soulevées chacune dans un panel dédié. Tout d’abord, la reconsidération de la chronologie officielle du conflit, certains films attestant d’une guerre débutée avant 1975. Ensuite, la contribution des femmes cinéastes, dont le regard permet de déconstruire une vision patriarcale de l’histoire. Enfin, l’analyse du rôle de la censure et l’esthétique décoloniale qui a émergé durant cette époque. Pour finir, une table ronde ouvrit sur des enjeux contemporains de conservation et de diffusion du cinéma libanais par des associations privées, faute d’action gouvernementale, pour maintenir vivante cette mémoire visuelle essentielle à la compréhension de l’histoire libanaise. <b>Plan</b> L’impossible écriture de l’histoire du Liban ? Le cinéma libanais : d’un cinéma de divertissement à un cinéma engagé Vers un cinéma de guerre : l’histoire du Liban « en direct » Histoire de luttes : un cinéma au féminin ? Esthétique militante du cinéma libanais Le cinéma libanais aujourd’hui",
+ "relevance": 48,
+ "publisher": "HAL",
+ "id": "helou-2025-creation-transmission-et-reception-le-cinema-dura",
+ "cover": "covers/helou-2025-creation-transmission-et-reception-le-cinema-dura.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Pages liminaires",
+   "file": "001.html",
+   "words": 359
+  },
+  {
+   "n": 2,
+   "title": "L’impossible écriture de l’histoire du Liban ?",
+   "file": "002.html",
+   "words": 293
+  },
+  {
+   "n": 3,
+   "title": "Le cinéma libanais : d’un cinéma de divertissement à un cinéma engagé",
+   "file": "003.html",
+   "words": 546
+  },
+  {
+   "n": 4,
+   "title": "Vers un cinéma de guerre : l’histoire du Liban « en direct »",
+   "file": "004.html",
+   "words": 1093
+  },
+  {
+   "n": 5,
+   "title": "Histoire de luttes : un cinéma au féminin ?",
+   "file": "005.html",
+   "words": 121
+  },
+  {
+   "n": 6,
+   "title": "Esthétique militante du cinéma libanais",
+   "file": "006.html",
+   "words": 574
+  },
+  {
+   "n": 7,
+   "title": "Le cinéma libanais aujourd’hui",
+   "file": "007.html",
+   "words": 2367
+  }
+ ],
+ "wordCount": 5353,
+ "fingerprint": "creation-transmission-et-reception-le-cinema-durant-la-guerre-civile-libanaise-1975-1990|hala-habache-michael-issa-el-helou",
+ "contentHash": "bd82035a1be7582f2303f8dd46a0674d41bd9289",
+ "qa": {
+  "sourceWords": 5520,
+  "keptRatio": 0.97,
+  "log": [],
+  "pages": 13,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

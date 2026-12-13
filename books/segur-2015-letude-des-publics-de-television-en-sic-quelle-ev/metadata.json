@@ -1,0 +1,40 @@
+{
+ "title": "L’étude des publics de télévision en SIC. Quelle évolution conceptuelle ?",
+ "author": "Céline Ségur",
+ "year": 2015,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Revue française des sciences de l’information et de la communication — Revue française des sciences de l’information et de la communication, 7 | 2015  Les recherches sur les publics en Sciences de l’Information et de la Communication",
+ "source": "https://journals.openedition.org/rfsic/1470",
+ "doi": "https://doi.org/10.4000/rfsic.1470",
+ "license": "CC BY-NC-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+ "subjects": [
+  "Réception / publics"
+ ],
+ "relevance": 42,
+ "summary": "À quoi correspond l’étude des publics de télévision en sciences de l’information et de la communication ? Dans ce domaine disciplinaire, les terminologies « audience », « réception », « influence », « publics » voire « téléspectateurs » sont utilisées pour qualifier les recherches sur « ceux qui regardent la télévision ». Elles correspondent à des approches voisines, complémentaires, mais toujours différenciées. À l’heure actuelle, l’usage de la terminologie « publics » tend à définir les contours d’une méthode d’approche relativement précise, celle qui s’intéresse à des collectifs identifiés, actifs, plus ou moins circonscrits. Nous nous intéressons dans cet article à la manière dont cette acception est devenue consensuelle en SIC, et à ses évolutions possibles. Il s’agit de se demander comment la prise en charge de l’objet par une discipline, en l’occurrence les SIC, influence le concept même de « public ». Autrement dit, le positionnement académique et scientifique d’un objet de recherche est analysé.",
+ "keywords": "épistémologie des SIC; télévision; sciences de l’information et de la communication; sociologie des publics; publics; audiences; performative audiences; reception studies; sociology of publics",
+ "id": "segur-2015-letude-des-publics-de-television-en-sic-quelle-ev",
+ "cover": "covers/segur-2015-letude-des-publics-de-television-en-sic-quelle-ev.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "L’étude des publics de télévision en SIC. Quelle évolution conceptuelle ?",
+   "file": "001.html",
+   "words": 6775
+  }
+ ],
+ "wordCount": 6775,
+ "fingerprint": "letude-des-publics-de-television-en-sic-quelle-evolution-conceptuelle|celine-segur",
+ "contentHash": "e6d7f0b21e1e106a80d45adf22847be6297896a6",
+ "qa": {
+  "sourceWords": 6775,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

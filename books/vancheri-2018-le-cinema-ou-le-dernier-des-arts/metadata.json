@@ -1,0 +1,205 @@
+{
+ "title": "Le cinéma ou le dernier des arts",
+ "author": "Luc Vancheri",
+ "year": 2018,
+ "lang": "fr",
+ "type": "book",
+ "publisher": "Presses universitaires de Rennes",
+ "source": "https://books.openedition.org/pur/87745",
+ "doi": "10.4000/books.pur.87745",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "access": "accès ouvert",
+ "subjects": [
+  "Cinéma"
+ ],
+ "keywords": "cinéma ; histoire du cinéma ; histoire culturelle ; culture visuelle ; art et industrie; Histoire culturelle ; Études visuelles ; Époque contemporaine",
+ "relevance": 54,
+ "summary": "Du cinéma qui naît à la fin du xixe siècle à celui qui s’expose aujourd’hui au musée s’est jouée une histoire en trois temps, dont chacun est venu décrire un usage théorique et social du signifiant « cinéma ». Le premier consacre un appareil d’enregistrement et de projection des images en mouvement qui, parmi d’autres, a réussi à imposer un modèle technique et industriel de production des films. Point d’arrivée d’une culture visuelle façonnée par les panoramas, la photographie, le chemin de fer, la lanterne magique et les jouets optiques, le cinématographe consigne une vaste iconographie documentaire avant de s’ouvrir aux formes divertissantes du spectacle. C’est le moment Lumière. Pourtant, dès le début des années 1910, ce premier moment historique est contrarié par une demande d’art qui va profondément modifier son profil culturel et social. Si les avant-gardes ont été divisées sur ce que devait être le cinéma, partagées entre ceux qui y voyaient le moyen d’une révolution de l’art et ceux qui le comprenaient comme le réformateur du système des Beaux-Arts, l’art s’est toutefois imposé comme sa nouvelle condition historique. C’est le moment Canudo. Le troisième moment cinématographique, lui, coïncide avec l’expansion technologique de la cybernétique qui l’impose sous la forme quasi illimitée de l’expanded cinema. Le cinéma cessait d’être le nom d’un art singulier pour devenir celui d’une utopie politique et esthétique. C’est le moment Youngblood. Cet essai se propose de reprendre l’histoire de ces moments cinématographiques et fait l’hypothèse que le cinéma ne s’est maintenu septième dans la suite des arts qu’au prix d’un conflit de définitions qui ne s’est pas achevé avec la généralisation de son modèle économique.",
+ "isbn": "978-2-7535-7747-3",
+ "id": "vancheri-2018-le-cinema-ou-le-dernier-des-arts",
+ "cover": "covers/vancheri-2018-le-cinema-ou-le-dernier-des-arts.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Financement de l’ouvrage",
+   "file": "001.html",
+   "words": 150
+  },
+  {
+   "n": 2,
+   "title": "Remerciements",
+   "file": "002.html",
+   "words": 43
+  },
+  {
+   "n": 3,
+   "title": "Avertissement",
+   "file": "003.html",
+   "words": 130
+  },
+  {
+   "n": 4,
+   "title": "Introduction",
+   "file": "004.html",
+   "words": 5759
+  },
+  {
+   "n": 5,
+   "title": "Chapitre I. Entre deux mondes",
+   "file": "005.html",
+   "words": 4680
+  },
+  {
+   "n": 6,
+   "title": "Chapitre I. Entre deux mondes",
+   "file": "006.html",
+   "words": 4680
+  },
+  {
+   "n": 7,
+   "title": "Chapitre II. Théories du cinéma (1/9)",
+   "file": "007.html",
+   "words": 8121
+  },
+  {
+   "n": 8,
+   "title": "Chapitre II. Théories du cinéma (2/9)",
+   "file": "008.html",
+   "words": 8922
+  },
+  {
+   "n": 9,
+   "title": "Chapitre II. Théories du cinéma (3/9)",
+   "file": "009.html",
+   "words": 8966
+  },
+  {
+   "n": 10,
+   "title": "Chapitre II. Théories du cinéma (4/9)",
+   "file": "010.html",
+   "words": 8756
+  },
+  {
+   "n": 11,
+   "title": "Chapitre II. Théories du cinéma (5/9)",
+   "file": "011.html",
+   "words": 8301
+  },
+  {
+   "n": 12,
+   "title": "Chapitre II. Théories du cinéma (6/9)",
+   "file": "012.html",
+   "words": 8933
+  },
+  {
+   "n": 13,
+   "title": "Chapitre II. Théories du cinéma (7/9)",
+   "file": "013.html",
+   "words": 8977
+  },
+  {
+   "n": 14,
+   "title": "Chapitre II. Théories du cinéma (8/9)",
+   "file": "014.html",
+   "words": 8986
+  },
+  {
+   "n": 15,
+   "title": "Chapitre II. Théories du cinéma (9/9)",
+   "file": "015.html",
+   "words": 8783
+  },
+  {
+   "n": 16,
+   "title": "Chapitre III. Moments cinématographiques",
+   "file": "016.html",
+   "words": 5866
+  },
+  {
+   "n": 17,
+   "title": "Chapitre III. Moments cinématographiques",
+   "file": "017.html",
+   "words": 5866
+  },
+  {
+   "n": 18,
+   "title": "Chapitre IV. Le cinéma et le temps des machines",
+   "file": "018.html",
+   "words": 3078
+  },
+  {
+   "n": 19,
+   "title": "Chapitre V. Le moment Lumière (1/3)",
+   "file": "019.html",
+   "words": 8910
+  },
+  {
+   "n": 20,
+   "title": "Chapitre V. Le moment Lumière (2/3)",
+   "file": "020.html",
+   "words": 8996
+  },
+  {
+   "n": 21,
+   "title": "Chapitre V. Le moment Lumière (3/3)",
+   "file": "021.html",
+   "words": 337
+  },
+  {
+   "n": 22,
+   "title": "Chapitre VI. Le moment Canudo (1/2)",
+   "file": "022.html",
+   "words": 8659
+  },
+  {
+   "n": 23,
+   "title": "Chapitre VI. Le moment Canudo (2/2)",
+   "file": "023.html",
+   "words": 3721
+  },
+  {
+   "n": 24,
+   "title": "Chapitre VII. Le moment Youngblood (1/2)",
+   "file": "024.html",
+   "words": 8990
+  },
+  {
+   "n": 25,
+   "title": "Chapitre VII. Le moment Youngblood (2/2)",
+   "file": "025.html",
+   "words": 4395
+  },
+  {
+   "n": 26,
+   "title": "Conclusion",
+   "file": "026.html",
+   "words": 2448
+  },
+  {
+   "n": 27,
+   "title": "Bibliographie",
+   "file": "027.html",
+   "words": 3457
+  },
+  {
+   "n": 28,
+   "title": "Index nominum",
+   "file": "028.html",
+   "words": 1342
+  }
+ ],
+ "wordCount": 160252,
+ "fingerprint": "le-cinema-ou-le-dernier-des-arts|luc-vancheri",
+ "contentHash": "3a6f0fcb88969448b5591a64849bdd2e3b912be1",
+ "qa": {
+  "sourceWords": 160252,
+  "keptRatio": 1.0,
+  "log": [
+   "Cover download failed (HTTP Error 404: Not Found); using extracted cover.",
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

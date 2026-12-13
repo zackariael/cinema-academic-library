@@ -1,0 +1,40 @@
+{
+ "title": "Médiation culturelle : patrimoine et éthique muséale",
+ "author": "Corinne Baujard",
+ "year": 2023,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Communication, technologies et développement — Communication, technologies et développement, 14 | 2023  L’éthique de l’information et de l’organisation des connaissances",
+ "source": "https://journals.openedition.org/ctd/9575",
+ "doi": "https://doi.org/10.4000/ctd.9575",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 36,
+ "summary": "Depuis une vingtaine d’années, les musées sont marqués par de profondes mutations. Le recul des financements publics les contraint à développer de nouvelles ressources afin de diversifier la dimension participative auprès des visiteurs nationaux et internationaux. Les expositions patrimoniales encouragent de nouvelles logiques territoriales qui entraînent une interrogation sur la médiation culturelle dans l’accessibilité du patrimoine. En quoi l’éthique muséale peut-elle encourager la démocratisation culturelle auprès des visiteurs ? Une exploration compréhensive menée auprès de cinq grands musées français, complétée par des matériaux documentaires, révèle que l’éthique muséale n’est jamais aisée à déceler dans les musées soucieux de préserver la conception humaniste issue du siècle des Lumières.",
+ "keywords": "espace public; éthique; médiation culturelle; patrimoine; valeurs muséales; intérêt général; ethics; cultural mediation; heritage; museum values; general interest; public space; ética; mediación cultural; patrimonio; valores museísticos; interés general; espacio público",
+ "id": "baujard-2023-mediation-culturelle-patrimoine-et-ethique-muse",
+ "cover": "covers/baujard-2023-mediation-culturelle-patrimoine-et-ethique-muse.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Médiation culturelle : patrimoine et éthique muséale",
+   "file": "001.html",
+   "words": 5804
+  }
+ ],
+ "wordCount": 5804,
+ "fingerprint": "mediation-culturelle-patrimoine-et-ethique-museale|corinne-baujard",
+ "contentHash": "29cadcf540e747beaeb0527d4959be8e670764ce",
+ "qa": {
+  "sourceWords": 5804,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

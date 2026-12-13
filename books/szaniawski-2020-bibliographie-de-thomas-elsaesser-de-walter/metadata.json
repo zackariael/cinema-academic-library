@@ -1,0 +1,40 @@
+{
+ "title": "Bibliographie de Thomas Elsaesser : de Walter Scott à la philosophie du cinéma",
+ "author": "Jeremi Szaniawski",
+ "year": 2020,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 90 | 2020  Varia",
+ "source": "https://journals.openedition.org/1895/7852",
+ "doi": "https://doi.org/10.4000/1895.7852",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 36,
+ "summary": "Professeur et chercheur de renom dans le domaine des études de cinéma, Thomas Elsaesser s’est éteint soudainement, le 4 décembre 2019, alors qu’il était en déplacement en Chine pour donner une série de cours. Bien que retraité de son poste de professeur de l’Université d’Amsterdam depuis 2008, Elsaesser était demeuré d’une activité débordante, voire prodigieuse – sa curiosité intellectuelle n’ayant eu d’égal que son ambition à sans cesse se positionner à la pointe des débats en vogue dans les...",
+ "keywords": "",
+ "id": "szaniawski-2020-bibliographie-de-thomas-elsaesser-de-walter",
+ "cover": "covers/szaniawski-2020-bibliographie-de-thomas-elsaesser-de-walter.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Bibliographie de Thomas Elsaesser : de Walter Scott à la philosophie du cinéma",
+   "file": "001.html",
+   "words": 4102
+  }
+ ],
+ "wordCount": 4102,
+ "fingerprint": "bibliographie-de-thomas-elsaesser-de-walter-scott-a-la-philosophie-du-cinema|jeremi-szaniawski",
+ "contentHash": "35d6709fdbc96e1930a79793458ee4b0016beff0",
+ "qa": {
+  "sourceWords": 4102,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

@@ -1,0 +1,40 @@
+{
+ "title": "Un chantier multiforme. État des lieux de la sociologie de la culture dans l’espace germanophone",
+ "author": "Winfried Gebhardt",
+ "year": 2012,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Trivium. Revue franco-allemande de sciences humaines et sociales - Deutsch-französische Zeitschrift für Geistes- und Sozialwissenschaften — Trivium, 12 | 2012 La sociologie de la culture en Allemagne",
+ "source": "https://journals.openedition.org/trivium/4378",
+ "doi": "https://doi.org/10.4000/trivium.4378",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Sociologie"
+ ],
+ "relevance": 36,
+ "summary": "Nous remercions M. Winfried Gebhardt ainsi que la revue Soziologie de nous avoir accordé l’autorisation de traduire ce texte pour le présent numéro. Wir danken Herrn Winfried Gebhardt und der Zeitschrift Soziologie für die freundliche Genehmigung, diesen Artikel in französischer Übersetzung zu publizieren. La sociologie a entretenu et entretient aujourd’hui encore une relation ambivalente avec ce domaine de la vie humaine qu’on a coutume d’appeler la « culture ». Cette dernière s’est révélée...",
+ "keywords": "sociologie de la culture; ; Kultursoziologie",
+ "id": "gebhardt-2012-un-chantier-multiforme-etat-des-lieux-de-la-so",
+ "cover": "covers/gebhardt-2012-un-chantier-multiforme-etat-des-lieux-de-la-so.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Un chantier multiforme. État des lieux de la sociologie de la culture dans l’espace germanophone",
+   "file": "001.html",
+   "words": 6882
+  }
+ ],
+ "wordCount": 6882,
+ "fingerprint": "un-chantier-multiforme-etat-des-lieux-de-la-sociologie-de-la-culture-dans-lespace-germanophone|winfried-gebhardt",
+ "contentHash": "beab16416018ec52f92031ff2d5df12b7ed689c3",
+ "qa": {
+  "sourceWords": 6882,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

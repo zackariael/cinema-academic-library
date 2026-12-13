@@ -1,0 +1,40 @@
+{
+ "title": "Thomas Elsaesser. German Cinema – Terror and Trauma: Cultural Memory since 1945",
+ "author": "Dario Marchiori",
+ "year": 2015,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Mise au point. Cahiers de l’association française des enseignants et chercheurs en cinéma et audiovisuel — Mise au point, 7 | 2015  Les enjeux didactiques des études cinématographiques et audiovisuelles",
+ "source": "https://journals.openedition.org/map/1831",
+ "doi": "https://doi.org/10.4000/map.1831",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 42,
+ "summary": "Depuis plusieurs décennies, Thomas Elsaesser travaille sur le cinéma allemand, sur son rapport à la société et à l'Histoire, sur son contexte économique et idéologique, sur le traitement de la mémoire et le maniement des émotions, avec une attention particulière pour les contextes de réception. Le lecteur français connaît seulement une petite partie de son œuvre, notamment son livre sur Fassbinder (traduit à l'occasion de la rétrospective du Centre Pompidou en 2005), un ouvrage collectif qu...",
+ "keywords": "",
+ "id": "marchiori-2015-thomas-elsaesser-german-cinema-terror-and-tra",
+ "cover": "covers/marchiori-2015-thomas-elsaesser-german-cinema-terror-and-tra.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Thomas Elsaesser. German Cinema – Terror and Trauma: Cultural Memory since 1945",
+   "file": "001.html",
+   "words": 1847
+  }
+ ],
+ "wordCount": 1847,
+ "fingerprint": "thomas-elsaesser-german-cinema-terror-and-trauma-cultural-memory-since-1945|dario-marchiori",
+ "contentHash": "443aee85fcf3cc25dfae7f75667629625484cb28",
+ "qa": {
+  "sourceWords": 1847,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

@@ -1,0 +1,41 @@
+{
+ "title": "Le sociologue en globe-trotter. Réceptions, apports et difficultés de la sociologie de l’international d’Yves Dezalay",
+ "author": "Grégory Daho; Antoine Vauchez",
+ "year": 2020,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Cultures & Conflits — Cultures & Conflits, 119-120 | 2020  Quelle sociologie politique pour l'enquête globale ?",
+ "source": "https://journals.openedition.org/conflits/22058",
+ "doi": "https://doi.org/10.4000/conflits.22058",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Réception / publics",
+  "Sociologie"
+ ],
+ "relevance": 36,
+ "summary": "Au fil de nombreuses enquêtes et de plusieurs centaines d’entretiens conduits depuis les années 1980, Yves Dezalay – seul ou accompagné́ de son acolyte Bryant Garth – a tracé une voie originale au cœur des sciences sociales de l’international. Ancré dans la sociologie des champs et des capitaux, mais maintenant une posture toujours éclectique sur le plan théorique, il a construit une sociologie incarnée de la mondialisation saisie au prisme des stratégies d’internationalisation et de reprodu...",
+ "keywords": "",
+ "id": "vauchez-2020-le-sociologue-en-globe-trotter-receptions-appor",
+ "cover": "covers/vauchez-2020-le-sociologue-en-globe-trotter-receptions-appor.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Le sociologue en globe-trotter. Réceptions, apports et difficultés de la sociologie de l’international d’Yves Dezalay",
+   "file": "001.html",
+   "words": 5149
+  }
+ ],
+ "wordCount": 5149,
+ "fingerprint": "le-sociologue-en-globe-trotter-receptions-apports-et-difficultes-de-la-sociologie-de-linternational-dyves-dezalay|gregory-daho-antoine-vauchez",
+ "contentHash": "dd4a59b43d61fa787838cac9ca16e4b316f97bcc",
+ "qa": {
+  "sourceWords": 5149,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

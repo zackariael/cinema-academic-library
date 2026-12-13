@@ -1,0 +1,40 @@
+{
+ "title": "Georges Meyer, Censure d’État. Cinéma, mœurs et politique autour de 1968.. Préface de Violaine Roussel. Saint-Denis, Presses universitaires de Vincennes, coll. Culture et société, 2019, 267 pages",
+ "author": "Frédérique Brisset",
+ "year": 2020,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Questions de communication — Questions de communication, 38 | 2020  La communication politique négative en campagne présidentielle",
+ "source": "https://journals.openedition.org/questionsdecommunication/24560",
+ "doi": "https://doi.org/10.4000/questionsdecommunication.24560",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Censure / controverses"
+ ],
+ "relevance": 54,
+ "summary": "Le titre de cet ouvrage peut prêter à confusion : il ne s’agit pas tant ici de considérer la censure liée aux « évènements » de mai que son évolution dans le champ de l’industrie cinématographique française durant les années péri-1968. En effet, celles-ci ont connu un foisonnement sociétal, politique et artistique, dont témoigne, et que reflète, le cinéma de l’époque (1968 correspond d’ailleurs à la fin du Code de production Hays, qui organisa l’autocensure des studios aux États-Unis à partir...",
+ "keywords": "",
+ "id": "brisset-2020-georges-meyer-censure-detat-cinema-murs-et-poli",
+ "cover": "covers/brisset-2020-georges-meyer-censure-detat-cinema-murs-et-poli.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Georges Meyer, Censure d’État. Cinéma, mœurs et politique autour de 1968.. Préface de Violaine Roussel. Saint-Denis, Presses universitaires de Vincennes, coll. Culture et société, 2019, 267 pages",
+   "file": "001.html",
+   "words": 1551
+  }
+ ],
+ "wordCount": 1551,
+ "fingerprint": "georges-meyer-censure-detat-cinema-murs-et-politique-autour-de-1968-preface-de-violaine-roussel-saint-denis-presses-universitaires-de-vincennes-coll-culture-et-societe-2019-267-pages|frederique-brisset",
+ "contentHash": "ab499e76f015417a9c773b5764c5346d2f1c08e5",
+ "qa": {
+  "sourceWords": 1551,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

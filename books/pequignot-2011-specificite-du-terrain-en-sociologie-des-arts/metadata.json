@@ -1,0 +1,40 @@
+{
+ "title": "Spécificité du terrain en sociologie des arts et de la culture",
+ "author": "Bruno Péquignot",
+ "year": 2011,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "SociologieS — SociologieS, La recherche en actes",
+ "source": "https://journals.openedition.org/sociologies/3487",
+ "doi": "https://doi.org/10.4000/sociologies.3487",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Sociologie"
+ ],
+ "relevance": 36,
+ "summary": "L’article s’interroge sur la spécificité du terrain en sociologie des arts et de la culture. Il s’agit de montrer que la sur-valorisation sociale de ces activités a des conséquences sur les rapports entre chercheurs et acteurs ou consommateurs d’art et de culture. Activités de distinction sociale, elles provoquent autant de sur-déclaration que de sous-déclaration. Du coté des acteurs, l’intégration de certains discours sociologiques sur les arts fait que les entretiens sont biaisés par une sorte d’hyper-correction savante ; du côté des consommateurs, l’intégration des codes sociaux de distinction, notamment liés à l’école, mais aussi aux médias dominants, impose une échelle de valeur qui écrase certaines pratiques et en souligne d’autres. L’article s’appuie sur quelques exemples d’enquêtes auprès des artistes, comme des consommateurs, pour illustrer cette question.",
+ "keywords": "consommateurs culturels; acteurs culturels; distinction sociale; cultural actors; consumers of art and culture; social distinction",
+ "id": "pequignot-2011-specificite-du-terrain-en-sociologie-des-arts",
+ "cover": "covers/pequignot-2011-specificite-du-terrain-en-sociologie-des-arts.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Spécificité du terrain en sociologie des arts et de la culture",
+   "file": "001.html",
+   "words": 4351
+  }
+ ],
+ "wordCount": 4351,
+ "fingerprint": "specificite-du-terrain-en-sociologie-des-arts-et-de-la-culture|bruno-pequignot",
+ "contentHash": "1a73fb195d11e7dabd7b316db0b2486789720230",
+ "qa": {
+  "sourceWords": 4351,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

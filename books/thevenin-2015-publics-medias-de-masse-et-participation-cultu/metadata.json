@@ -1,0 +1,40 @@
+{
+ "title": "Publics, médias de masse et participation culturelle. Trois concepts interdépendants",
+ "author": "Olivier Thévenin",
+ "year": 2015,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Revue française des sciences de l’information et de la communication — Revue française des sciences de l’information et de la communication, 7 | 2015  Les recherches sur les publics en Sciences de l’Information et de la Communication",
+ "source": "https://journals.openedition.org/rfsic/1541",
+ "doi": "https://doi.org/10.4000/rfsic.1541",
+ "license": "CC BY-NC-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+ "subjects": [
+  "Réception / publics"
+ ],
+ "relevance": 36,
+ "summary": "La notion de « public » dans ses acceptions multiples suscite encore de nombreux discours des acteurs sociaux impliqués dans son usage. Ce thème de recherche est aussi au centre d’un questionnement des sciences de l’information et de la communication qui porte plus spécifiquement sur des phénomènes sociaux à travers la dimension communicationnelle des médias, des industries de l’information et de la culture. Pour saisir ce que les problématisations du public recèlent de singularité par rapport à leurs représentations, cet article développe successivement, en trois temps, cette relation entre analyse des médias et des pratiques culturelles. Il aborde, tout d’abord, l’adossement théorique de ces approches en dressant un rapide tour d’horizon afin de définir la notion de « public » comme objet d’étude et comme terrain de recherche, puis passe en revue les principales formes de sociographie réalisées à partir de mesures d’audience et de la participation culturelle. Enfin, il pose la question spécifique des sociabilités et des logiques sociales à l’œuvre dans les pratiques médiatiques et culturelles pour rendre compte des perspectives de recherche contemporaine dans les sciences de l’information et de la communication.",
+ "keywords": "médias; publics; pratiques culturelles; sociabilités; convergences; théorie des industries culturelles et informationnelles; theory of cultural and informational industries; media; audiences; cultural practices; sociabilities",
+ "id": "thevenin-2015-publics-medias-de-masse-et-participation-cultu",
+ "cover": "covers/thevenin-2015-publics-medias-de-masse-et-participation-cultu.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Publics, médias de masse et participation culturelle. Trois concepts interdépendants",
+   "file": "001.html",
+   "words": 8261
+  }
+ ],
+ "wordCount": 8261,
+ "fingerprint": "publics-medias-de-masse-et-participation-culturelle-trois-concepts-interdependants|olivier-thevenin",
+ "contentHash": "036abdad84ba864b4747021a77be17dd6b9f6d9c",
+ "qa": {
+  "sourceWords": 8261,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

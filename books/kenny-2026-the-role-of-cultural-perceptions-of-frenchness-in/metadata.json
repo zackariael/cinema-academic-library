@@ -1,0 +1,88 @@
+{
+ "title": "The Role of Cultural Perceptions of Frenchness in British Film Censorship of Sexual Imagery",
+ "author": "Oliver Kenny",
+ "year": 2026,
+ "lang": "en",
+ "type": "article",
+ "halType": "ART",
+ "source": "https://hal.science/hal-05532918v1",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "keywords": "Sexual imagery; French cinema; Arthouse cinema; Frenchness; Film censorship; British Board of Film Classification BBFC",
+ "summary": "Critics of film censorship in the United Kingdom often claim that the British Board of Film Classification (BBFC) is biased in favour of foreign arthouse films, especially regarding depictions of sex. This article explores that claim by examining how ideas of ‘Frenchness’ – understood in Britain as a signifier of cinematic quality and of a serious approach to eroticism – have interfaced with the censorship of sexual imagery from the BBFC’s establishment in 1913 to the present day. I argue that the extent to which Frenchness played a role in BBFC censorship decisions evolved over time, and was determined by a confluence of factors, such as: parliamentary legislation, central and local government priorities, the personalities of individual BBFC secretaries and changing public attitudes to sex. I discuss the trajectory of the BBFC’s approach to sexual imagery by distinguishing four main periods: a period of political and moral propaganda, the post-WWII period during which film censorship was a balancing act, a brief period of crisis and the post-1977 period characterised by censorship decisions being guided by a statutory framework. Analysing censorship trends across historical periods, and drawing on the BBFC’s own explanations (found in internal as well as published documents), this article traces the evolution of approaches to censoring sexual imagery in the UK, and the extent to which claims of leniency towards French films can be evidenced throughout the BBFC’s history.",
+ "relevance": 54,
+ "publisher": "HAL",
+ "id": "kenny-2026-the-role-of-cultural-perceptions-of-frenchness-in",
+ "cover": "covers/kenny-2026-the-role-of-cultural-perceptions-of-frenchness-in.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Pages liminaires",
+   "file": "001.html",
+   "words": 172
+  },
+  {
+   "n": 2,
+   "title": "Abstract",
+   "file": "002.html",
+   "words": 250
+  },
+  {
+   "n": 3,
+   "title": "Introduction",
+   "file": "003.html",
+   "words": 1478
+  },
+  {
+   "n": 4,
+   "title": "The early years: political and moral propaganda",
+   "file": "004.html",
+   "words": 1180
+  },
+  {
+   "n": 5,
+   "title": "The post-war period: censorship as a balancing act",
+   "file": "005.html",
+   "words": 2140
+  },
+  {
+   "n": 6,
+   "title": "Period of crisis",
+   "file": "006.html",
+   "words": 1168
+  },
+  {
+   "n": 7,
+   "title": "The post-1977 period: censorship guided by a statutory framework",
+   "file": "007.html",
+   "words": 1895
+  },
+  {
+   "n": 8,
+   "title": "Conclusion",
+   "file": "008.html",
+   "words": 628
+  },
+  {
+   "n": 9,
+   "title": "References",
+   "file": "009.html",
+   "words": 4085
+  }
+ ],
+ "wordCount": 12996,
+ "fingerprint": "the-role-of-cultural-perceptions-of-frenchness-in-british-film-censorship-of-sexual-imagery|oliver-kenny",
+ "contentHash": "c2c2f12844188f2f216287f9bb94d836f1719596",
+ "qa": {
+  "sourceWords": 12965,
+  "keptRatio": 1.002,
+  "log": [],
+  "pages": 41,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

@@ -1,0 +1,42 @@
+{
+ "title": "Pratiques culturelles et conservation de la biodiversité en Guinée",
+ "author": "Marcel Sow",
+ "year": 2003,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Éducation relative à l'environnement. Regards - Recherches - Réflexions — Éducation relative à l'environnement, Volume 4 | 2003  Environnements, cultures et développements",
+ "source": "https://journals.openedition.org/ere/5324",
+ "doi": "https://doi.org/10.4000/ere.5324",
+ "license": "CC BY-NC 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 36,
+ "summary": "Les questions de conservation et de développement, de normes culturelles et de valorisation des ressources naturelles sont liées et ne peuvent être comprises isolément. Dans le contexte actuel de la Guinée, la compréhension de telles relations passe nécessairement par une meilleure connaissance des différents systèmes de gestion des ressources naturelles en place. Dans sa recherche, Condé (1997, p. 6) souligne que : l’implication des populations locales est depuis une décennie à la base des s...",
+ "keywords": "éducation relative à l’environnement; culture; biodiversité; savoirs locaux; lieux sacrés; environmental education; biodiversity; local knowledge; sacred places; République de Guinée",
+ "id": "sow-2003-pratiques-culturelles-et-conservation-de-la-biodive",
+ "cover": "covers/sow-2003-pratiques-culturelles-et-conservation-de-la-biodive.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Pratiques culturelles et conservation de la biodiversité en Guinée",
+   "file": "001.html",
+   "words": 2953
+  }
+ ],
+ "wordCount": 2953,
+ "fingerprint": "pratiques-culturelles-et-conservation-de-la-biodiversite-en-guinee|marcel-sow",
+ "contentHash": "c86ed506ab0af38d5365adea58983ebc23b2761b",
+ "qa": {
+  "sourceWords": 2953,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted",
+ "excluded": true,
+ "excludedReason": "off-topic for the thesis"
+}

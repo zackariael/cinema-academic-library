@@ -1,0 +1,41 @@
+{
+ "title": "De la sociologie critique à la sociologie de la critique. Dialogue avec Dominique Bertelli",
+ "author": "Pierre Verdrager",
+ "year": 2007,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Questions de communication — Questions de communication, 12 | 2007  Crises rhétoriques, crises démocratiques",
+ "source": "https://journals.openedition.org/questionsdecommunication/2347",
+ "doi": "https://doi.org/10.4000/questionsdecommunication.2347",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Critique",
+  "Sociologie"
+ ],
+ "relevance": 36,
+ "summary": "Dans un article paru dans Questions de communication (8, 2005), Dominique Bertelli a voulu démontrer combien le travail de Joseph Jurt et de Pierre Verdrager sur la réception journalistique de la littérature par la presse était dépassé. Pierre Verdrager entre en controverse avec son discutant et répond dans cet article point par point aux critiques dont il a fait l’objet L’auteur défend sa démarche en montrant que la posture a-critique n’est peut-être jamais si utile et nécessaire que lorsqu’elle prend le sens critique pour objet",
+ "keywords": "sociologie critique; sociologie de la critique; controverse; dénonciation; critical sociology; sociology of criticism; controversy; denunciation",
+ "id": "verdrager-2007-de-la-sociologie-critique-a-la-sociologie-de",
+ "cover": "covers/verdrager-2007-de-la-sociologie-critique-a-la-sociologie-de.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "De la sociologie critique à la sociologie de la critique. Dialogue avec Dominique Bertelli",
+   "file": "001.html",
+   "words": 4954
+  }
+ ],
+ "wordCount": 4954,
+ "fingerprint": "de-la-sociologie-critique-a-la-sociologie-de-la-critique-dialogue-avec-dominique-bertelli|pierre-verdrager",
+ "contentHash": "f4abedb0acea672ba0da0b1532fc04ed42273420",
+ "qa": {
+  "sourceWords": 4954,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

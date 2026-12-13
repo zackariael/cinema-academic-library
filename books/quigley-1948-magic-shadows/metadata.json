@@ -19,170 +19,164 @@
  "chapters": [
   {
    "n": 1,
-   "title": "Magic Shadows: The Story of the Origin of Motion Pictures",
+   "title": "MAGIC SHADOWS",
    "file": "001.html",
-   "words": 31
+   "words": 104
   },
   {
    "n": 2,
-   "title": "MAGIC SHADOWS",
-   "file": "002.html",
-   "words": 73
-  },
-  {
-   "n": 3,
    "title": "CONTENTS",
-   "file": "003.html",
+   "file": "002.html",
    "words": 107
   },
   {
-   "n": 4,
+   "n": 3,
    "title": "ILLUSTRATIONS",
-   "file": "004.html",
+   "file": "003.html",
    "words": 110
   },
   {
-   "n": 5,
+   "n": 4,
    "title": "FOREWORD",
-   "file": "005.html",
+   "file": "004.html",
    "words": 280
   },
   {
-   "n": 6,
+   "n": 5,
    "title": "INTRODUCTION",
-   "file": "006.html",
+   "file": "005.html",
    "words": 1411
   },
   {
-   "n": 7,
+   "n": 6,
    "title": "IT STARTED WITH “A”",
-   "file": "007.html",
+   "file": "006.html",
    "words": 4276
   },
   {
-   "n": 8,
+   "n": 7,
    "title": "II FRIAR BACON’S MAGIC",
-   "file": "008.html",
+   "file": "007.html",
    "words": 1854
   },
   {
-   "n": 9,
+   "n": 8,
    "title": "III DA VINCI’S CAMERA",
-   "file": "009.html",
+   "file": "008.html",
    "words": 2445
   },
   {
-   "n": 10,
+   "n": 9,
    "title": "IV PORTA, FIRST SCREEN SHOWMAN",
-   "file": "010.html",
+   "file": "009.html",
    "words": 2479
   },
   {
-   "n": 11,
+   "n": 10,
    "title": "V KEPLER AND THE STARS",
-   "file": "011.html",
+   "file": "010.html",
    "words": 1716
   },
   {
-   "n": 12,
+   "n": 11,
    "title": "VI KIRCHER’S 100th ART",
-   "file": "012.html",
+   "file": "011.html",
    "words": 5395
   },
   {
-   "n": 13,
+   "n": 12,
    "title": "VII POPULARIZING KIRCHER’S PROJECTOR",
-   "file": "013.html",
+   "file": "012.html",
    "words": 3202
   },
   {
-   "n": 14,
+   "n": 13,
    "title": "VIII MUSSCHENBROEK AND MOTION",
-   "file": "014.html",
+   "file": "013.html",
    "words": 1686
   },
   {
-   "n": 15,
+   "n": 14,
    "title": "IX PHANTASMAGORIA",
-   "file": "015.html",
+   "file": "014.html",
    "words": 1701
   },
   {
-   "n": 16,
+   "n": 15,
    "title": "X DR. PARIS’ TOY",
-   "file": "016.html",
+   "file": "015.html",
    "words": 1691
   },
   {
-   "n": 17,
+   "n": 16,
    "title": "XI PLATEAU CREATES MOTION PICTURES",
-   "file": "017.html",
+   "file": "016.html",
    "words": 5055
   },
   {
-   "n": 18,
+   "n": 17,
    "title": "XII THE BARON’S PROJECTOR",
-   "file": "018.html",
+   "file": "017.html",
    "words": 2810
   },
   {
-   "n": 19,
+   "n": 18,
    "title": "XIII THE LANGENHEIMS OF PHILADELPHIA",
-   "file": "019.html",
+   "file": "018.html",
    "words": 3368
   },
   {
-   "n": 20,
+   "n": 19,
    "title": "XIV MAREY AND MOVEMENT",
-   "file": "020.html",
+   "file": "019.html",
    "words": 5803
   },
   {
-   "n": 21,
+   "n": 20,
    "title": "XV EDISON’S PEEP-SHOW",
-   "file": "021.html",
+   "file": "020.html",
    "words": 3362
   },
   {
-   "n": 22,
+   "n": 21,
    "title": "XVI FIRST STEPS",
-   "file": "022.html",
+   "file": "021.html",
    "words": 3786
   },
   {
-   "n": 23,
+   "n": 22,
    "title": "XVII WORLD PREMIERES",
-   "file": "023.html",
+   "file": "022.html",
    "words": 4818
   },
   {
-   "n": 24,
+   "n": 23,
    "title": "Appendix I MAGIC SHADOWS A Descriptive Chronology",
-   "file": "024.html",
+   "file": "023.html",
    "words": 3881
   },
   {
-   "n": 25,
+   "n": 24,
    "title": "Appendix II BIBLIOGRAPHY and Acknowledgements",
-   "file": "025.html",
+   "file": "024.html",
    "words": 2101
   },
   {
-   "n": 26,
+   "n": 25,
    "title": "Index",
-   "file": "026.html",
+   "file": "025.html",
    "words": 2800
   },
   {
-   "n": 27,
+   "n": 26,
    "title": "Transcriber’s Notes",
-   "file": "027.html",
+   "file": "026.html",
    "words": 134
   }
  ],
  "wordCount": 66375,
  "fingerprint": "magic-shadows-the-story-of-the-origin-of-motion-pictures|martin-quigley-jr",
- "contentHash": "033e779b9476905d69ff9e0404e65df64456892f",
+ "contentHash": "5071b4a3eba1a4030e76d1b0b1974d1121236dfa",
  "qa": {
   "sourceWords": 66375,
   "keptRatio": 1.0,

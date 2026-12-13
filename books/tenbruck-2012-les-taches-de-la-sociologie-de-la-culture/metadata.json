@@ -1,0 +1,46 @@
+{
+ "title": "Les tâches de la sociologie de la culture",
+ "author": "Friedrich H. Tenbruck",
+ "year": 2012,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Trivium. Revue franco-allemande de sciences humaines et sociales - Deutsch-französische Zeitschrift für Geistes- und Sozialwissenschaften — Trivium, 12 | 2012 La sociologie de la culture en Allemagne",
+ "source": "https://journals.openedition.org/trivium/4386",
+ "doi": "https://doi.org/10.4000/trivium.4386",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Sociologie"
+ ],
+ "relevance": 36,
+ "summary": "Les tâches d’une sociologie de la culture ne peuvent être définies sans prendre en considération la situation générale de la discipline. La conception dominante veut que la société puisse être définie par son organisation extérieure, par les divisions qui sont partout manifestes dans la vie sociale et qui sont aujourd’hui désignées sommairement comme sa structure. Ce concept de société, nous aurons à le montrer, est davantage le produit de différentes circonstances contingentes qu’il ne se fo...",
+ "keywords": "sociologie de la culture; Kultursoziologie",
+ "id": "tenbruck-2012-les-taches-de-la-sociologie-de-la-culture",
+ "cover": "covers/tenbruck-2012-les-taches-de-la-sociologie-de-la-culture.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Les tâches de la sociologie de la culture (1/2)",
+   "file": "001.html",
+   "words": 8991
+  },
+  {
+   "n": 2,
+   "title": "Les tâches de la sociologie de la culture (2/2)",
+   "file": "002.html",
+   "words": 5910
+  }
+ ],
+ "wordCount": 14901,
+ "fingerprint": "les-taches-de-la-sociologie-de-la-culture|friedrich-h-tenbruck",
+ "contentHash": "26ec87e5cccd85706a6456767a63ae67c26fb522",
+ "qa": {
+  "sourceWords": 14901,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

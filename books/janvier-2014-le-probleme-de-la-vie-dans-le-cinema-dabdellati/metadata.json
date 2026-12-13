@@ -1,0 +1,46 @@
+{
+ "title": "Le problème de la vie dans le cinéma d’Abdellatif Kechiche. Vie, langage, matérialité : les stratégies de civilité du cinéma de Kechiche / Vie et intériorité dans La Vie d’Adèle : le parti pris de l’extériorité.",
+ "author": "Maud Hagelstein; Antoine Janvier",
+ "year": 2014,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Cahiers du GRM. publiés par le Groupe de Recherches Matérialistes – Association — Cahiers du GRM, 5 | 2014  Les temps et les formes. Sur la dialectique entre esthétique et politique",
+ "source": "https://journals.openedition.org/grm/416",
+ "doi": "https://doi.org/10.4000/grm.416",
+ "license": "CC BY-NC 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 36,
+ "summary": "On présente ici deux textes sur le cinéma d’Abdellatif Kechiche. Le premier porte sur les quatre premiers films de Kechiche, en particulier La faute à Voltaire, L’esquive et La graine et le mulet. Le second s’attache spécifiquement à La Vie d’Adèle. Ils s’efforcent tous deux de penser les modalités et les conséquences du traitement cinématographique proposé par Kechiche de la vie ou de l’existence humaine depuis le problème que pose leur limite. On verra qu’il y va d’une certaine conception et perception de la violence, et d’une exploration soutenue et attentive de l’épaisseur affective, proto- ou para-politique, de nos formations sociales.",
+ "keywords": "violence; Kechiche; vie; existence; affectivité; désir; civilité; extériorité/intériorité; philosophie politique; anthropologie; éthique; esthétique",
+ "id": "janvier-2014-le-probleme-de-la-vie-dans-le-cinema-dabdellati",
+ "cover": "covers/janvier-2014-le-probleme-de-la-vie-dans-le-cinema-dabdellati.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Le problème de la vie dans le cinéma d’Abdellatif Kechiche. Vie, langage, matérialité : les stratégies de civilité du cinéma de Kechiche / Vie et intériorité dans La Vie d’Adèle : le parti pris de l’e",
+   "file": "001.html",
+   "words": 8830
+  },
+  {
+   "n": 2,
+   "title": "Le problème de la vie dans le cinéma d’Abdellatif Kechiche. Vie, langage, matérialité : les stratégies de civilité du cinéma de Kechiche / Vie et intériorité dans La Vie d’Adèle : le parti pris de l’e",
+   "file": "002.html",
+   "words": 5145
+  }
+ ],
+ "wordCount": 13975,
+ "fingerprint": "le-probleme-de-la-vie-dans-le-cinema-dabdellatif-kechiche-vie-langage-materialite-les-strategies-de-civilite-du-cinema-de-kechiche-vie-et-interiorite-dans-la-vie-dadele-le-parti-pris-de-lexteriorite|maud-hagelstein-antoine-janvier",
+ "contentHash": "aabd82ab2b1b9296b8f43c78e597429e45d34af4",
+ "qa": {
+  "sourceWords": 13975,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

@@ -1,0 +1,40 @@
+{
+ "title": "Genre, corps et politique : le cinéma sur le sport féminin à l’époque de Mao Zedong (1949-1976)",
+ "author": "Miao Chi",
+ "year": 2023,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Genre en séries. Cinéma, télévision, médias — Genre en séries, 14 | 2023  Images de sport : le jeu du genre",
+ "source": "https://journals.openedition.org/ges/3661",
+ "doi": "https://doi.org/10.4000/ges.3661",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Genre / femmes"
+ ],
+ "relevance": 42,
+ "summary": "Cette étude a pour objet de recherche les quatre uniques films traitant du sport féminin réalisés à l’époque de Mao Zedong (1949-1976). Elle met en évidence les conditions sociopolitiques dans lesquelles ils ont été créés, et analyse la construction des images du sport féminin et la discipline du corps de l’athlète féminine imposée par la politique dans ces films. Cette recherche met également en lumière que, durant l’ère maoïste, la mise en scène de l’héroïne sportive communiste reflète le caractère distinctif de l’époque : elle est le produit du collectivisme et de l’idéologie du Parti communiste chinois, ce qui souligne l’importance pour la nation et la société des qualités morales individuelles des athlètes féminines dotées d’excellentes aptitudes sportives.",
+ "keywords": "film sur le sport féminin; l’ère maoïste; les politiques cinématographiques socialistes; l’héroïne sportive communiste; women’s sports film; the Maoist era; socialist film policies; the Communist sports heroine",
+ "id": "chi-2023-genre-corps-et-politique-le-cinema-sur-le-sport-fem",
+ "cover": "covers/chi-2023-genre-corps-et-politique-le-cinema-sur-le-sport-fem.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Genre, corps et politique : le cinéma sur le sport féminin à l’époque de Mao Zedong (1949-1976)",
+   "file": "001.html",
+   "words": 7979
+  }
+ ],
+ "wordCount": 7979,
+ "fingerprint": "genre-corps-et-politique-le-cinema-sur-le-sport-feminin-a-lepoque-de-mao-zedong-1949-1976|miao-chi",
+ "contentHash": "d39ab3c88329db94768bf78f83c70b3040d6112d",
+ "qa": {
+  "sourceWords": 7979,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

@@ -1,0 +1,46 @@
+{
+ "title": "L’affaire Dreyfus sur la scène internationale : cinéma et censure",
+ "author": "Marie Duval",
+ "year": 2020,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Double jeu. Théâtre / Cinéma — Double jeu, 17 | 2020  L’œuvre et les institutions : approches internationales",
+ "source": "https://journals.openedition.org/doublejeu/2715",
+ "doi": "https://doi.org/10.4000/doublejeu.2715",
+ "license": "CC BY-NC 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "subjects": [
+  "Censure / controverses"
+ ],
+ "relevance": 42,
+ "summary": "Très tôt, le cinéma, nouveau médium populaire de la Belle Époque, porte un intérêt vif à l’affaire Dreyfus, qui éclate un an avant sa naissance. Se dessine alors en France et plus encore à l’étranger une filmographie exclusivement dreyfusarde. Si le pays de Dreyfus interdit ces films jusque dans les années 1950, en raison principalement de l’image de l’Armée française qu’ils véhiculent, ils circulent plus librement dans le reste de l’Europe et aux États-Unis.",
+ "keywords": "",
+ "id": "duval-2020-laffaire-dreyfus-sur-la-scene-internationale-cine",
+ "cover": "covers/duval-2020-laffaire-dreyfus-sur-la-scene-internationale-cine.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "L’affaire Dreyfus sur la scène internationale : cinéma et censure (1/2)",
+   "file": "001.html",
+   "words": 8992
+  },
+  {
+   "n": 2,
+   "title": "L’affaire Dreyfus sur la scène internationale : cinéma et censure (2/2)",
+   "file": "002.html",
+   "words": 2498
+  }
+ ],
+ "wordCount": 11490,
+ "fingerprint": "laffaire-dreyfus-sur-la-scene-internationale-cinema-et-censure|marie-duval",
+ "contentHash": "8f913a7aa2573d8a7f68e19990aba623b05333dd",
+ "qa": {
+  "sourceWords": 11490,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

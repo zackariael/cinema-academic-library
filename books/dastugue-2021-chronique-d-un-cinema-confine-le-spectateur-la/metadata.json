@@ -1,0 +1,44 @@
+{
+ "title": "Chronique d'un cinéma confiné : le spectateur, la salle et la plateforme",
+ "author": "Gérard Dastugue",
+ "year": 2021,
+ "lang": "fr",
+ "type": "article",
+ "halType": "ART",
+ "source": "https://hal.science/hal-03309021v1",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Réception / publics",
+  "Sociologie",
+  "Théorie / analyse filmique"
+ ],
+ "keywords": "Spectateur Cinématographique; Cinéma; Confinement; Covid; Plateforme; Salle de cinéma; Spectateur; Consommation Culturelle; Réception; Consommation; Sociologie; Analyse; Film; Voir; Perception; Smartphone",
+ "summary": "En 2020, la situation pandémique et la fermeture pendant plusieurs semaines des salles de cinéma ont vu la fréquentation des cinémas français chuter de 70 %. Si l'on fait abstraction de 1917 de Sam Mendes et de Sonic de Jeff Fowler, sortis avant le confinement, c'est à Tenet de Christopher Nolan qu'est revenu l'honneur de raviver la fréquentation à la fin de l'été, avant que les salles ne soient de nouveaux fermées à l'automne. Peu de prises de risque de la part des producteurs dans un marché incertain, peu de films porteurs projetés à même de faire revenir le public. Lorsque les restrictions sanitaires ont poussé les lieux culturels à fermer leurs portes, la question du maintien de l'activité s'est effectivement posée. Si le secteur est artificiellement maintenu sous perfusion depuis un an, avec une réouverture de quelques moins le temps d'un été et qui n'a pas vraiment permis de voir l'ensemble des spectateurs revenir en salles (et ce malgré la garantie de mesures sanitaires adaptées et sécurisées donc sécurisantes), cette situation draconienne tend à dessiner un nouveau paysage cinématographique des habitudes de consommation des spectateurs. S'il n'est pas des plus heureux, le terme « consommation » est adapté à cette mutation des comportements vis-à-vis des images, accélérée par la situation pandémique mais qui s'était déjà installée depuis un certain temps. Nous souhaitons apporter dans les quelques lignes qui suivent une réflexion sur le cinéma en temps de crise sanitai",
+ "relevance": 60,
+ "publisher": "HAL",
+ "id": "dastugue-2021-chronique-d-un-cinema-confine-le-spectateur-la",
+ "cover": "covers/dastugue-2021-chronique-d-un-cinema-confine-le-spectateur-la.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Chronique d'un cinéma confiné : le spectateur, la salle et la plateforme",
+   "file": "001.html",
+   "words": 2750
+  }
+ ],
+ "wordCount": 2750,
+ "fingerprint": "chronique-d-un-cinema-confine-le-spectateur-la-salle-et-la-plateforme|gerard-dastugue",
+ "contentHash": "0364b87463127fd1b7935b3713b5233310dc4b63",
+ "qa": {
+  "sourceWords": 2747,
+  "keptRatio": 1.001,
+  "log": [
+   "No outline found: book kept as page-ranged sections."
+  ],
+  "pages": 5,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

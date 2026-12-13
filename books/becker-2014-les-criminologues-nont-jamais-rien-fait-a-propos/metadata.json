@@ -1,0 +1,42 @@
+{
+ "title": "« Les criminologues n’ont jamais rien fait à propos du problème du crime ». Entretien de Howard S. Becker avec Didier Bigo, Laurent Bonelli et Fabienne Brion (1er octobre 2012)",
+ "author": "Howard S. Becker",
+ "year": 2014,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Cultures & Conflits — Cultures & Conflits, 94-95-96 | 2014  Critique de la raison criminologique",
+ "source": "https://journals.openedition.org/conflits/18880",
+ "doi": "https://doi.org/10.4000/13y0b",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 36,
+ "summary": "Cultures & Conflits (C&C) : Vous êtes considéré comme l’un des pères de la sociologie interactionniste de la déviance et on aimerait savoir comment vous avez croisé la criminologie dans votre vie intellectuelle, c’est-à-dire comment, par exemple, les criminologues américains ont-ils reçu vos travaux. Quel type de commentaires, de critiques ont-ils formulés ? Et qu’avez-vous à leur répondre ? Howard S. Becker (H.B.) : La situation de la criminologie aux États-Unis diffère quelque peu, je pens...",
+ "keywords": "",
+ "id": "becker-2014-les-criminologues-nont-jamais-rien-fait-a-propos",
+ "cover": "covers/becker-2014-les-criminologues-nont-jamais-rien-fait-a-propos.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "« Les criminologues n’ont jamais rien fait à propos du problème du crime ». Entretien de Howard S. Becker avec Didier Bigo, Laurent Bonelli et Fabienne Brion (1er octobre 2012)",
+   "file": "001.html",
+   "words": 8473
+  }
+ ],
+ "wordCount": 8473,
+ "fingerprint": "les-criminologues-nont-jamais-rien-fait-a-propos-du-probleme-du-crime-entretien-de-howard-s-becker-avec-didier-bigo-laurent-bonelli-et-fabienne-brion-1er-octobre-2012|howard-s-becker",
+ "contentHash": "56bf729d7539b861b7723a501f48fc20233bf0b5",
+ "qa": {
+  "sourceWords": 8473,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted",
+ "excluded": true,
+ "excludedReason": "off-topic for the thesis"
+}

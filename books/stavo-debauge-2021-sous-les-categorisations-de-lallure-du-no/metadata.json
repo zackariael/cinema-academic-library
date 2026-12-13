@@ -1,0 +1,46 @@
+{
+ "title": "Sous les catégorisations, de l’allure du nouveau venu à la « culture » de l’étranger. Éléments d’une sociologie pragmatique de la phénoménalité de l’arrivant",
+ "author": "Joan Stavo-Debauge",
+ "year": 2021,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "SociologieS — SociologieS, Dossiers",
+ "source": "https://journals.openedition.org/sociologies/17828",
+ "doi": "https://doi.org/10.4000/sociologies.17828",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Sociologie"
+ ],
+ "relevance": 36,
+ "summary": "Afin de mieux décrire l’acuité perceptive à l’œuvre dans l’hospitalité, ce papier introduit le concept d’« allure », qui vise à saisir les modes d’apparition du nouveau venu au sein d’un environnement équipé et parmi une communauté d’usagers dont il n’est pas familier. Le site d’investigation est fourni par une coopérative de logements pour étudiants à Genève, proche du mouvement squat qui fut très actif dans cette ville. En décrivant les embarras sensori-moteurs qui criblent les mouvements de l’étranger qui vient à la communauté, le présent texte invite à aller en deçà des catégorisations de sa provenance afin de mieux comprendre à quelles occasions elles sont mobilisées.",
+ "keywords": "sociologie pragmatique; phénoménologie; hospitalité; étranger; catégorisations; phenomenology; pragmatic sociology; hospitality; stranger; categorizations; fenomenología; sociología pragmática; hospitalidad; extranjero; categorizaciones",
+ "id": "stavo-debauge-2021-sous-les-categorisations-de-lallure-du-no",
+ "cover": "covers/stavo-debauge-2021-sous-les-categorisations-de-lallure-du-no.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Sous les catégorisations, de l’allure du nouveau venu à la « culture » de l’étranger. Éléments d’une sociologie pragmatique de la phénoménalité de l’arrivant (1/2)",
+   "file": "001.html",
+   "words": 8990
+  },
+  {
+   "n": 2,
+   "title": "Sous les catégorisations, de l’allure du nouveau venu à la « culture » de l’étranger. Éléments d’une sociologie pragmatique de la phénoménalité de l’arrivant (2/2)",
+   "file": "002.html",
+   "words": 2008
+  }
+ ],
+ "wordCount": 10998,
+ "fingerprint": "sous-les-categorisations-de-lallure-du-nouveau-venu-a-la-culture-de-letranger-elements-dune-sociologie-pragmatique-de-la-phenomenalite-de-larrivant|joan-stavo-debauge",
+ "contentHash": "e1a764b2db04dde10b85d03c68a900385124a495",
+ "qa": {
+  "sourceWords": 10998,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

@@ -1,0 +1,40 @@
+{
+ "title": "L’enseignement pour les sourds au Maroc : langue(s), surdité et représentation(s)",
+ "author": "Saïda Belkadi",
+ "year": 2023,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Revue des mondes musulmans et de la Méditerranée — Revue des mondes musulmans et de la Méditerranée, 154 | 2023  Vivre l’école : Dynamiques plurielles de construction des savoirs et des identités",
+ "source": "https://journals.openedition.org/remmm/20453",
+ "doi": "https://doi.org/10.4000/remmm.20453",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma marocain"
+ ],
+ "relevance": 36,
+ "summary": "Cette contribution a pour ambition de présenter les réalités sociolinguistiques des situations d’enseignement de l’arabe standard moderne (ASM) aux enfants sourds marocains, à travers le prisme de la surdité. Plusieurs langues vocales ou langues des signes s’articulent autour de l’apprentissage de l’ASM écrit aux sourds, qui comprend trois modalités : orale, signée et écrite. Les structures associatives qui font office d’école pour les enfants sourds marocains se retrouvent dans une position éducative ambivalente, entre adaptation et uniformisation. Doivent-elles s’adapter aux spécificités du public sourd ou répondre aux exigences du programme de l’Éducation nationale ? Comment l’école compose-t-elle avec cette communauté spécifique, dont la différence organique représente un vecteur d’identification ? Le poids idéologique et identitaire associé à l’ASM influence-t-il les représentations que ces jeunes sourds ont des autres langues vocales et langues des signes ?",
+ "keywords": "Maroc; enseignement; langue des signes marocaine; bilinguisme bimodal; surdité; arabe standard moderne; représentation linguistique; Morocco; teaching; Moroccan sign language; bimodal bilingualism; deafness; Modern Standard Arabic (MSA); linguistic representation; لغة الإشارة المغربية، التعليم، الازدواجية اللغوية ثنائية الصيغة (bilinguisme bimodal)، الصمم، العربية المعيارية الحديثة، التمثل اللغوي،",
+ "id": "belkadi-2023-lenseignement-pour-les-sourds-au-maroc-langue-s",
+ "cover": "covers/belkadi-2023-lenseignement-pour-les-sourds-au-maroc-langue-s.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "L’enseignement pour les sourds au Maroc : langue(s), surdité et représentation(s)",
+   "file": "001.html",
+   "words": 8403
+  }
+ ],
+ "wordCount": 8403,
+ "fingerprint": "lenseignement-pour-les-sourds-au-maroc-langue-s-surdite-et-representation-s|saida-belkadi",
+ "contentHash": "893f525a924b65f854a693a2dbced62a285e7999",
+ "qa": {
+  "sourceWords": 8403,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

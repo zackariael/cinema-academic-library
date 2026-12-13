@@ -1,0 +1,46 @@
+{
+ "title": "Les appareils cinématographiques Lumière",
+ "author": "Laurent Mannoni",
+ "year": 2017,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 82 | 2017  Varia",
+ "source": "https://journals.openedition.org/1895/5368",
+ "doi": "https://doi.org/10.4000/1895.5368",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 36,
+ "summary": "Malgré la littérature abondante publiée sur Auguste et Louis Lumière depuis le début du xxe siècle, aucune étude sérieuse n'a été consacrée jusqu'ici aux appareils cinématographiques produits par les deux frères. En attendant un travail plus étendu qui pourra permettre, on l'espère, d'éclaircir encore bien des mystères, cet inventaire chronologique des machines cinématographiques Lumière recense ici les prototypes et appareils fabriqués en série, avec leurs principales caractéristiques. Des deux premiers prototypes d'« appareil servant à l'obtention et à la vision des épreuves chronophotographiques » datant de fin 1894 et début 1895 au Cinématographe-type de décembre 1895, jusqu'aux appareils afférents comme la tireuse, le défileur Carpentier-Lumière, le Kinora, la caméra 50 mm puis 75 mm et aux appareils proposant le relief qui sont mis au point jusqu'au milieu des années 1930 mais ne seront jamais exploités.",
+ "keywords": "",
+ "id": "mannoni-2017-les-appareils-cinematographiques-lumiere",
+ "cover": "covers/mannoni-2017-les-appareils-cinematographiques-lumiere.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Les appareils cinématographiques Lumière (1/2)",
+   "file": "001.html",
+   "words": 8994
+  },
+  {
+   "n": 2,
+   "title": "Les appareils cinématographiques Lumière (2/2)",
+   "file": "002.html",
+   "words": 5163
+  }
+ ],
+ "wordCount": 14157,
+ "fingerprint": "les-appareils-cinematographiques-lumiere|laurent-mannoni",
+ "contentHash": "9bc8c6e7ce04e39e8d580fc46a1cde42c68ac723",
+ "qa": {
+  "sourceWords": 14157,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

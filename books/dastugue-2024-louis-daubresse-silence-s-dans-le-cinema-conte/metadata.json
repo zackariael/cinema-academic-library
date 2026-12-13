@@ -1,0 +1,40 @@
+{
+ "title": "Louis Daubresse, Silence(s) dans le cinéma contemporain. Histoire et esthétique. Villeneuve-d’Ascq, Éditions du Septentrion, 2024, 321 p.",
+ "author": "Gérard Dastugue",
+ "year": 2024,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Transposition. Musique et Sciences Sociales — Transposition, 12 | 2024  Pop française et féminisation",
+ "source": "https://journals.openedition.org/transposition/8847",
+ "doi": "https://doi.org/10.4000/12fq0",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Théorie / analyse filmique"
+ ],
+ "relevance": 36,
+ "summary": "« Comment le silence agit-il au cinéma ? » interroge la quatrième de couverture, « Qu’est-ce qui permet d’identifier ce phénomène ? Implique-t-il la disparition intégrale de la matière sonore ou seulement sa minimalisation à l’intérieur d’un film ? Son intervention, ponctuelle ou durable, tend à engager une raréfaction, voire une suppression, des paroles et de la musique, mais pas forcément de tout bruit. Des lieux particulièrement silencieux, ainsi que le mutisme ou la surdité d’un personnag...",
+ "keywords": "",
+ "id": "dastugue-2024-louis-daubresse-silence-s-dans-le-cinema-conte",
+ "cover": "covers/dastugue-2024-louis-daubresse-silence-s-dans-le-cinema-conte.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Louis Daubresse, Silence(s) dans le cinéma contemporain. Histoire et esthétique. Villeneuve-d’Ascq, Éditions du Septentrion, 2024, 321 p.",
+   "file": "001.html",
+   "words": 1563
+  }
+ ],
+ "wordCount": 1563,
+ "fingerprint": "louis-daubresse-silence-s-dans-le-cinema-contemporain-histoire-et-esthetique-villeneuve-dascq-editions-du-septentrion-2024-321-p|gerard-dastugue",
+ "contentHash": "2617d4b5f505c20aa6bebefdc0eb4628b3c8491e",
+ "qa": {
+  "sourceWords": 1563,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

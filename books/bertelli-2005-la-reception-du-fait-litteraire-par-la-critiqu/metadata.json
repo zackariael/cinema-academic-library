@@ -1,0 +1,41 @@
+{
+ "title": "La réception du fait littéraire par la critique journalistique",
+ "author": "Dominique Bertelli",
+ "year": 2005,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Questions de communication — Questions de communication, 8 | 2005  Mondes arabophones et médias",
+ "source": "https://journals.openedition.org/questionsdecommunication/4800",
+ "doi": "https://doi.org/10.4000/questionsdecommunication.4800",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Réception / publics",
+  "Critique"
+ ],
+ "relevance": 36,
+ "summary": "On se propose de définir un cadre théorique de références et quelques pistes de recherche pour situer les études de réception du fait littéraire par la critique journalistique dans le champ des sciences de l’information et de la communication. Après avoir mis en évidence les limites de deux importantes études en la matière – la première, due à Joseph Jurt (1980), d’orientation littéraire, positiviste et critique ; la seconde due à Pierre Verdrager (2001), d’orientation sociologique, constructiviste et a-critique –, on établira les fondements d’une approche contextualiste et non essentialiste, apte à appréhender notamment le double impact des interférences de l’organe-support et des effets structurants du contexte et de la fonction économique sur le discours critique.",
+ "keywords": "approche contextualiste; fait littéraire; critique journalistique; approche positiviste; approche constructiviste; reception; contextualist approach; literary fact; journalistic critic; positivist approach; constructivist approach",
+ "id": "bertelli-2005-la-reception-du-fait-litteraire-par-la-critiqu",
+ "cover": "covers/bertelli-2005-la-reception-du-fait-litteraire-par-la-critiqu.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "La réception du fait littéraire par la critique journalistique",
+   "file": "001.html",
+   "words": 5408
+  }
+ ],
+ "wordCount": 5408,
+ "fingerprint": "la-reception-du-fait-litteraire-par-la-critique-journalistique|dominique-bertelli",
+ "contentHash": "b293ef55dfcfd69f45f515c21a79488f6ed81bdc",
+ "qa": {
+  "sourceWords": 5408,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

@@ -1,0 +1,40 @@
+{
+ "title": "Des femmes en représentation. Le politique et le féminin dans la presse",
+ "author": "Pierre Leroux; Cécile Sourd",
+ "year": 2005,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Questions de communication — Questions de communication, 7 | 2005  Espaces politiques au féminin",
+ "source": "https://journals.openedition.org/questionsdecommunication/4076",
+ "doi": "https://doi.org/10.4000/questionsdecommunication.4076",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Genre / femmes"
+ ],
+ "relevance": 36,
+ "summary": "La représentation des femmes politiques dans la presse relève d’un ensemble de principes naturalisés. L’univers politique dominé par des hommes associe à la figure de l’entrepreneur politique des qualités « masculines » et la représentation des femmes tend à se référer à leur rôle traditionnel au sein de l’univers domestique. Encore relativement peu nombreuses aux postes de premier plan, les femmes politiques françaises ont bénéficié de l’intérêt de la presse dans le contexte de la mise en place de la parité. Cependant, la représentation des femmes, quel que soit leur type d’investissement dans l’univers politique, relève pour une large part de la convocation de stéréotypes de genre et de la mise en scène du « féminin ».",
+ "keywords": "genre; femmes; politique; représentation; presse; ritualisation; parité; gender; women; politics; newspapers; ritualization; parity",
+ "id": "sourd-2005-des-femmes-en-representation-le-politique-et-le-f",
+ "cover": "covers/sourd-2005-des-femmes-en-representation-le-politique-et-le-f.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Des femmes en représentation. Le politique et le féminin dans la presse",
+   "file": "001.html",
+   "words": 5872
+  }
+ ],
+ "wordCount": 5872,
+ "fingerprint": "des-femmes-en-representation-le-politique-et-le-feminin-dans-la-presse|pierre-leroux-cecile-sourd",
+ "contentHash": "a0d378eedb19095a7f5c74dc3df1f6cf5082f267",
+ "qa": {
+  "sourceWords": 5872,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

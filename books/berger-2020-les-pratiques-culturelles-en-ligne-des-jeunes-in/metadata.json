@@ -1,0 +1,37 @@
+{
+ "title": "Les pratiques culturelles en ligne des jeunes internautes",
+ "author": "Raphaël Berger",
+ "year": 2020,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Terminal. Technologie de l'information, culture & société — Terminal, 128 | 2020  La société numérique",
+ "source": "https://journals.openedition.org/terminal/6511",
+ "doi": "https://doi.org/10.4000/terminal.6511",
+ "license": "All rights reserved",
+ "licenseUrl": "",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 36,
+ "summary": "Cet article présente un panorama des pratiques culturelles dématérialisées des jeunes internautes âgés de 8 à 24 ans, à partir de différentes études quantitatives et qualitatives réalisées par l’Hadopi. En comparant les pratiques des 8 à 14 ans et des 15 à 24 ans à celles de l’ensemble de la population ou des internautes de plus 25 ans, cet article dévoile les spécificités des usages de ces jeunes internautes et les effets de complément ou de substitution avec des pratiques non numériques. Enfin, en analysant les pratiques illicites de ces populations, il soulève la question de l’éducation au numérique et l’importance de la sensibilisation des jeunes internautes à des pratiques culturelles responsables.",
+ "keywords": "Internet; jeunes; Hadopi; pratiques culturelles; cultural practices; young people",
+ "id": "berger-2020-les-pratiques-culturelles-en-ligne-des-jeunes-in",
+ "mode": "live",
+ "cover": "covers/berger-2020-les-pratiques-culturelles-en-ligne-des-jeunes-in.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Les pratiques culturelles en ligne des jeunes internautes",
+   "url": "https://journals.openedition.org/terminal/6511",
+   "words": 6685
+  }
+ ],
+ "wordCount": 6685,
+ "fingerprint": "les-pratiques-culturelles-en-ligne-des-jeunes-internautes|raphael-berger",
+ "qa": {
+  "verified": "2026-12-13",
+  "chaptersWithText": 1,
+  "log": []
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "title": "La diffusion des documentaires sur l’Algérie coloniale en France métropolitaine (1945-1962)",
+ "author": "Sébastien Denis",
+ "year": 2006,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Questions de communication — Questions de communication, 9 | 2006  Rôles et identités dans les interactions conflictuelles",
+ "source": "https://journals.openedition.org/questionsdecommunication/7940",
+ "doi": "https://doi.org/10.4000/questionsdecommunication.7940",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma maghrébin",
+  "Postcolonial"
+ ],
+ "relevance": 42,
+ "summary": "La diffusion et la réception des films de propagande restent méconnues, car en grande partie non documentées. Dans le cas de l’Algérie coloniale, comme dans d’autres temps historiques déterminés, se pose le problème de la logique de diffusion de ces films dans le corps social, en France et en Algérie. Pour les projections en métropole – analysées ici – si un public restreint a bénéficié de projections non commerciales, il ressort qu’à ces documentaires de propagande sur l’Algérie, le « grand public » a préféré des longs métrages de fiction des années 30, déjà anciens et véhiculant des clichés sur l’Algérie coloniale. D’autre part, dans un contexte de guerre non déclarée, l’armée a choisi de montrer aux spectateurs métropolitains des documentaires militaires généraux, fuyant les références au conflit colonial en cours.",
+ "keywords": "réception; diffusion; cinéma documentaire; cinéma militaire; propagande coloniale; Algérie française; production; documentary film; military film; colonial propaganda; French Algeria",
+ "id": "denis-2006-la-diffusion-des-documentaires-sur-lalgerie-colon",
+ "cover": "covers/denis-2006-la-diffusion-des-documentaires-sur-lalgerie-colon.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "La diffusion des documentaires sur l’Algérie coloniale en France métropolitaine (1945-1962)",
+   "file": "001.html",
+   "words": 8481
+  }
+ ],
+ "wordCount": 8481,
+ "fingerprint": "la-diffusion-des-documentaires-sur-lalgerie-coloniale-en-france-metropolitaine-1945-1962|sebastien-denis",
+ "contentHash": "9532fe81cad2e0af2cbe24cb88f134271bdfada0",
+ "qa": {
+  "sourceWords": 8481,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

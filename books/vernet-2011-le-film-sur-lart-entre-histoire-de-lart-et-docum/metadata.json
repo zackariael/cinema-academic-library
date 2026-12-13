@@ -1,0 +1,40 @@
+{
+ "title": "« Le Film sur l’art, entre histoire de l’art et documentaire de création ». Colloque international, Université de Lausanne, 14-16 avril 2011",
+ "author": "Guillaume Vernet",
+ "year": 2011,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 64 | 2011  Varia",
+ "source": "https://journals.openedition.org/1895/4382",
+ "doi": "https://doi.org/10.4000/1895.4382",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 36,
+ "summary": "Du 14 au 16 avril 2011 a eu lieu, à la section d’Histoire et esthétique du cinéma de l’Université de Lausanne, un colloque international intitulé « Le film sur l’art, entre histoire de l’art et documentaire de création ». Ce colloque, dirigé par François Albera, Kornelia Imesch, Laurent Le Forestier, Mario Lüscher et Valentine Robert, était coorganisé par trois sections de l’Université de Lausanne (Sciences historiques de la culture, Histoire de l’art, Histoire et esthétique du cinéma) et par...",
+ "keywords": "",
+ "id": "vernet-2011-le-film-sur-lart-entre-histoire-de-lart-et-docum",
+ "cover": "covers/vernet-2011-le-film-sur-lart-entre-histoire-de-lart-et-docum.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "« Le Film sur l’art, entre histoire de l’art et documentaire de création ». Colloque international, Université de Lausanne, 14-16 avril 2011",
+   "file": "001.html",
+   "words": 4310
+  }
+ ],
+ "wordCount": 4310,
+ "fingerprint": "le-film-sur-lart-entre-histoire-de-lart-et-documentaire-de-creation-colloque-international-universite-de-lausanne-14-16-avril-2011|guillaume-vernet",
+ "contentHash": "f7bb8f5e1f2974a21ff5382d602e3fcd21312299",
+ "qa": {
+  "sourceWords": 4310,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

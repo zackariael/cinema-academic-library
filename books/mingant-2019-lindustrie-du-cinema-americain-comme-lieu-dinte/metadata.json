@@ -1,0 +1,78 @@
+{
+ "title": "L’industrie du cinéma américain comme lieu d’interaction culturelle",
+ "author": "Nolwenn Mingant",
+ "year": 2019,
+ "lang": "fr",
+ "type": "thesis",
+ "halType": "HDR",
+ "source": "https://hal.science/tel-05725113v1",
+ "license": "CC BY 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "keywords": "Interdisciplinarité; Cinéma; Interculturalité; Économie du cinéma; Hollywood",
+ "summary": "Chapitre*1*:*Structure*:*Cartographier*les*caractéristiques*de*l’industrie* cinématographique*hollywoodienne* Chapitre*2*:*Représentations*:*Interroger*la*dimension*idéologique*de*l’industrie* du*cinéma* Chapitre*3*:*Intersections*:*Penser*les*relations*au*sein*de*l’industrie* cinématographique*hollywoodienne* Chapitre*4*:*Perspectives*:*Les*cultures*professionnelles*de*cinéma Postface*:*Pour*une*écologie*de*l’enseignant(e)Jchercheur(e)**",
+ "relevance": 48,
+ "publisher": "HAL",
+ "id": "mingant-2019-lindustrie-du-cinema-americain-comme-lieu-dinte",
+ "cover": "covers/mingant-2019-lindustrie-du-cinema-americain-comme-lieu-dinte.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "L’industrie du cinéma américain comme lieu d’interaction cul — p. 1–32 (1/7)",
+   "file": "001.html",
+   "words": 8992
+  },
+  {
+   "n": 2,
+   "title": "L’industrie du cinéma américain comme lieu d’interaction cul — p. 33–56 (2/7)",
+   "file": "002.html",
+   "words": 8990
+  },
+  {
+   "n": 3,
+   "title": "L’industrie du cinéma américain comme lieu d’interaction cul — p. 57–77 (3/7)",
+   "file": "003.html",
+   "words": 8970
+  },
+  {
+   "n": 4,
+   "title": "L’industrie du cinéma américain comme lieu d’interaction cul — p. 78–100 (4/7)",
+   "file": "004.html",
+   "words": 8993
+  },
+  {
+   "n": 5,
+   "title": "L’industrie du cinéma américain comme lieu d’interaction cul — p. 101–124 (5/7)",
+   "file": "005.html",
+   "words": 8961
+  },
+  {
+   "n": 6,
+   "title": "L’industrie du cinéma américain comme lieu d’interaction cul — p. 125–152 (6/7)",
+   "file": "006.html",
+   "words": 8992
+  },
+  {
+   "n": 7,
+   "title": "L’industrie du cinéma américain comme lieu d’interaction cul — p. 153–168 (7/7)",
+   "file": "007.html",
+   "words": 4990
+  }
+ ],
+ "wordCount": 58888,
+ "fingerprint": "lindustrie-du-cinema-americain-comme-lieu-dinteraction-culturelle|nolwenn-mingant",
+ "contentHash": "14328481c6e5b2564413fdad847bb338afd6e302",
+ "qa": {
+  "sourceWords": 58569,
+  "keptRatio": 1.005,
+  "log": [
+   "No outline found: book kept as page-ranged sections."
+  ],
+  "pages": 168,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

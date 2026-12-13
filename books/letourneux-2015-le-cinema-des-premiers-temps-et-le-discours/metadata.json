@@ -1,0 +1,40 @@
+{
+ "title": "Le cinéma des premiers temps et le « discours médiatique » du crime",
+ "author": "Alain Carou; Matthieu Letourneux",
+ "year": 2015,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 75 | 2015  Varia",
+ "source": "https://journals.openedition.org/1895/4953",
+ "doi": "https://doi.org/10.4000/1895.4953",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 36,
+ "summary": "En apparence hétérogènes, les représentations du crime dans le cinéma des premiers temps sont à resituer dans un discours médiatique complexe, principalement porté par le journal à cinq sous, entre fiction et actualité, texte et image, culture de l’imprimé et du spectacle, visions de terreur et pratiques du rire. C’est de cet imaginaire sédimenté, qui s’invente durant tout le xxe siècle, qu’hérite le cinéma. Suivant une logique de synthèse et d’exemplarité, il absorbe les stéréotypes produits par le discours médiatique. Pour le public familier de cette culture, le film est enrichi de l’imaginaire des séries architextuelles qu’il convoque. Les scénarios intertextuels du feuilleton, les scènes types des gravures, les postures théâtrales, le souvenir de fait divers récents sont autant de fils bien identifiables par le public. Les trois pôles qu’investit le cinéma criminel, attraction, actualité et fiction, sont en prise directe avec le discours médiatique et ses héritages. Autrement dit, les productions du temps n’influencent pas seulement les thèmes du cinéma, elles en déterminent largement les logiques de représentation et la relation qu’il entretient avec ses référents réels et fictifs.",
+ "keywords": "",
+ "id": "letourneux-2015-le-cinema-des-premiers-temps-et-le-discours",
+ "cover": "covers/letourneux-2015-le-cinema-des-premiers-temps-et-le-discours.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Le cinéma des premiers temps et le « discours médiatique » du crime",
+   "file": "001.html",
+   "words": 8508
+  }
+ ],
+ "wordCount": 8508,
+ "fingerprint": "le-cinema-des-premiers-temps-et-le-discours-mediatique-du-crime|alain-carou-matthieu-letourneux",
+ "contentHash": "904a73a52d6a160f7d35bbfb6622f96388f7a1b6",
+ "qa": {
+  "sourceWords": 8508,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

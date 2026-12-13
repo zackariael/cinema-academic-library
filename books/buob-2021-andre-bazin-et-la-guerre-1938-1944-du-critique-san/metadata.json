@@ -1,0 +1,46 @@
+{
+ "title": "André Bazin et la guerre (1938-1944). Du critique sans cinéma au cinéma avant la critique",
+ "author": "Baptiste Buob",
+ "year": 2021,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Revue d’histoire des sciences humaines — Revue d’histoire des sciences humaines, 39 | 2021  Savant cinéma",
+ "source": "https://journals.openedition.org/rhsh/6552",
+ "doi": "https://doi.org/10.4000/rhsh.6552",
+ "license": "CC BY 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "subjects": [
+  "Critique"
+ ],
+ "relevance": 42,
+ "summary": "Quelles furent les convictions politiques du célèbre critique de cinéma André Bazin avant et pendant la Seconde Guerre mondiale ? La lecture d’un texte passé inaperçu et la relecture de ses écrits de jeunesse brossent le portrait d’un homme désemparé qui, comme nombre de ses contemporains, hésite quant à l’attitude à adopter. D’abord convaincu de la nécessité de faire table rase d’un système politique défaillant, il pense que la défaite sera l’occasion de « conquêtes positives ». Délaissant ensuite progressivement ses premières certitudes, il rejoint la Maison des lettres et son groupe de cinéma, composés de personnes favorables à la Résistance, où il noue les relations humaines et intellectuelles grâce auxquelles il se fera, après la guerre, une place dans le monde du cinéma. Cette période fait ainsi état d’une maturation graduelle de la pensée de Bazin dont la prise en compte pourrait permettre de considérer ses activités ultérieures d’homme de cinéma selon de nouvelles perspectives.",
+ "keywords": "histoire du cinéma; André Bazin; Seconde Guerre mondiale; Maison des lettres; personnalisme; film history; Second World War; personalism",
+ "id": "buob-2021-andre-bazin-et-la-guerre-1938-1944-du-critique-san",
+ "cover": "covers/buob-2021-andre-bazin-et-la-guerre-1938-1944-du-critique-san.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "André Bazin et la guerre (1938-1944). Du critique sans cinéma au cinéma avant la critique (1/2)",
+   "file": "001.html",
+   "words": 8958
+  },
+  {
+   "n": 2,
+   "title": "André Bazin et la guerre (1938-1944). Du critique sans cinéma au cinéma avant la critique (2/2)",
+   "file": "002.html",
+   "words": 8250
+  }
+ ],
+ "wordCount": 17208,
+ "fingerprint": "andre-bazin-et-la-guerre-1938-1944-du-critique-sans-cinema-au-cinema-avant-la-critique|baptiste-buob",
+ "contentHash": "7b569bd168c3c1d03b7d72f1deb9c83395997298",
+ "qa": {
+  "sourceWords": 17208,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

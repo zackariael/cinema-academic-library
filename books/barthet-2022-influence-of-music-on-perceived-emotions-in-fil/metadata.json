@@ -1,0 +1,118 @@
+{
+ "title": "Influence of Music on Perceived Emotions in Film",
+ "author": "Chaoyang Wei; Thomas Kronland-Martinet; Yann Frachi; Mathieu Barthet",
+ "year": 2022,
+ "lang": "en",
+ "type": "article",
+ "halType": "ART",
+ "source": "https://hal.science/hal-04114230v2",
+ "license": "CC BY 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "keywords": "Music perception; Valence/arousal; Online time-based emotion annotation; Audiovisual production; Emotions; Film music",
+ "summary": "Film music plays a core role in film production and reception as it not only contributes to the film aesthetics and creativity, but it also affects viewers’ experience and enjoyment. Film music composers often aim to serve the film narrative, immerse viewers into the setting and story, convey clues, and importantly, act on their emotions. Yet, how film music influences viewers is still misunderstood. We conducted a perceptual study to analyse the impact of music on the perception of emotions in film. We developed an online interface for time-based emotion annotation of audio/video media clips based on the Valence/Arousal (VA) two-dimensional model. Participants reported their perceived emotions over time in the VA space for three media conditions: film scene presented without sound (video only), film music presented without video (audio only), and film scene with accompanying music and sound effects (both video and audio modalities). 16 film clips were selected covering four clips for each of four genres (action & drama, romance, comedy, and horror). 38 participants completed the study (12 females and 26 males from many countries, average age: 28.9). Density scatter plots are used to visualise the spread of emotion ratings in the VA space and differences across media conditions and film clips. Results from linear mixed effect models show significant effects of the audiovisual media condition and film genre on VA ratings, in line with previous results by Parke et al. [1]. Perc",
+ "relevance": 36,
+ "publisher": "HAL",
+ "id": "barthet-2022-influence-of-music-on-perceived-emotions-in-fil",
+ "cover": "covers/barthet-2022-influence-of-music-on-perceived-emotions-in-fil.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Pages liminaires",
+   "file": "001.html",
+   "words": 653
+  },
+  {
+   "n": 2,
+   "title": "Music emotion models",
+   "file": "002.html",
+   "words": 472
+  },
+  {
+   "n": 3,
+   "title": "Film music and emotion",
+   "file": "003.html",
+   "words": 998
+  },
+  {
+   "n": 4,
+   "title": "Online emotion annotation interface",
+   "file": "004.html",
+   "words": 435
+  },
+  {
+   "n": 5,
+   "title": "Procedure",
+   "file": "005.html",
+   "words": 428
+  },
+  {
+   "n": 6,
+   "title": "Inter-rater reliability (IRR)",
+   "file": "006.html",
+   "words": 427
+  },
+  {
+   "n": 7,
+   "title": "Emotion distribution analysis",
+   "file": "007.html",
+   "words": 334
+  },
+  {
+   "n": 8,
+   "title": "Centre of mass plots",
+   "file": "008.html",
+   "words": 367
+  },
+  {
+   "n": 9,
+   "title": "Effects of individual factors: linear mixed effects model",
+   "file": "009.html",
+   "words": 305
+  },
+  {
+   "n": 10,
+   "title": "Evaluation of emotion annotation interface",
+   "file": "010.html",
+   "words": 208
+  },
+  {
+   "n": 11,
+   "title": "Discussion and limitations",
+   "file": "011.html",
+   "words": 432
+  },
+  {
+   "n": 12,
+   "title": "Conclusion",
+   "file": "012.html",
+   "words": 534
+  },
+  {
+   "n": 13,
+   "title": "Acknowledgements",
+   "file": "013.html",
+   "words": 1252
+  },
+  {
+   "n": 14,
+   "title": "Emotion distribution and center of mass",
+   "file": "014.html",
+   "words": 520
+  }
+ ],
+ "wordCount": 7365,
+ "fingerprint": "influence-of-music-on-perceived-emotions-in-film|chaoyang-wei-thomas-kronland-martinet-yann-frachi-mathieu-barthet",
+ "contentHash": "6d825ece02fae2311ea7c3af551c0e376af05645",
+ "qa": {
+  "sourceWords": 7549,
+  "keptRatio": 0.976,
+  "log": [],
+  "pages": 22,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

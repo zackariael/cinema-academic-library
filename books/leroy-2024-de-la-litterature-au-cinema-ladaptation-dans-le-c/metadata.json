@@ -1,0 +1,42 @@
+{
+ "title": "De la littérature au cinéma : l’adaptation dans le cinéma de Jean-Pierre Melville",
+ "author": "Vincent Leroy",
+ "year": 2024,
+ "lang": "fr",
+ "type": "article",
+ "halType": "ART",
+ "source": "https://hal.science/hal-05663144v1",
+ "license": "CC BY-NC-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "keywords": "Roman historique; Roman policier; Jean-Pierre Melville; Cinéma français; Adaptation; Adaptation cinéma français Jean-Pierre Melville roman historique roman policier",
+ "summary": "Jean-Pierre Melville a réalisé treize longs-métrages dans sa carrière cinématographique. Parmi ces treize films réalisés entre 1946 et 1972, sept sont des adaptations. Le réalisateur et scénariste, à travers ces films tirés de classiques de la littérature française, aborde deux genres littéraires : le roman historique et le roman policier. C’est en conjuguant ses souvenirs autobiographiques de guerre et de Résistance à la fiction littéraire, que Melville s’intéresse au roman historique dans son premier film Le Silence de la mer (1949). Dans les années 60, il reprend le genre historique afin d’adapter Léon Morin, prêtre (1961) puis L’Armée des ombres (1969). En parallèle, Melville développe une passion immodérée pour le cinéma américain qui l’entraîne tout naturellement vers l’adaptation du roman policier. Melville en adaptant Le Doulos (1962), L’Aîné des Ferchaux (1963) puis Le Deuxième Souffle (1967), devient un véritable maître dans le genre du film noir. Cet article s’intéresse ainsi à l’adaptation dans le cinéma de Melville, à travers ces deux genres littéraires, ainsi qu’à l’évolution de la pratique de l’adaptation au fil de sa carrière cinématographique mais également à ses choix de mise en scène.",
+ "relevance": 36,
+ "publisher": "HAL",
+ "id": "leroy-2024-de-la-litterature-au-cinema-ladaptation-dans-le-c",
+ "cover": "covers/leroy-2024-de-la-litterature-au-cinema-ladaptation-dans-le-c.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "De la littérature au cinéma : l’adaptation dans le cinéma de Jean-Pierre Melville",
+   "file": "001.html",
+   "words": 8116
+  }
+ ],
+ "wordCount": 8116,
+ "fingerprint": "de-la-litterature-au-cinema-ladaptation-dans-le-cinema-de-jean-pierre-melville|vincent-leroy",
+ "contentHash": "d41747d4c429e8fa70d67f17cbabcf01eb97a76b",
+ "qa": {
+  "sourceWords": 8079,
+  "keptRatio": 1.005,
+  "log": [
+   "No outline found: book kept as page-ranged sections."
+  ],
+  "pages": 21,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

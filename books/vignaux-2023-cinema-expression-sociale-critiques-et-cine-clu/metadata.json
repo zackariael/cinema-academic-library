@@ -1,0 +1,49 @@
+{
+ "title": "Cinéma expression sociale”. Critiques et ciné-clubs, ou interprétations et usages sociaux du film en France (1920-1950)",
+ "author": "Valérie Vignaux",
+ "year": 2023,
+ "lang": "fr",
+ "type": "article",
+ "halType": "ART",
+ "source": "https://hal.science/hal-04901903v1",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Critique",
+  "Théorie / analyse filmique"
+ ],
+ "keywords": "Critique; Social uses of film; Film analysis; Non-profit cinema; Aesthetic experience; Artistic legitimacy; Critical vocabulary; Usages sociaux du film; Analyse de film; Cinéma non commercial; Expérience esthétique; Critique; Vocabulaire critique; Légitimité artistique",
+ "summary": "L’étude s’attache à restituer l’apport théorique d’une compréhension sociale du cinéma en France, tel qu’elle s’est déployée des années 1920 à 1950. Conception qui aura contribué à la vulgarisation d’un vocabulaire dédié à l’analyse filmique, par l’entremise de la critique, mais aussi d’un panthéon d’œuvres et d’auteurs, grâce à des séances de projection relevant du « non-commercial ». Or paradoxalement, alors que le cinéma était enfin reconnu comme un objet culturel à part entière, grâce à leurs actions, leur apport était dénié au profit d’une conception intéressée à la seule expérience esthétique suscitée par le film. <B>Plan</B> Compréhension esthétique vs sociale du cinéma dans l’entre-deux-guerres De la Libération aux années 1950 ou retour d’une cinéphilie d’esthètes",
+ "relevance": 54,
+ "publisher": "HAL",
+ "id": "vignaux-2023-cinema-expression-sociale-critiques-et-cine-clu",
+ "cover": "covers/vignaux-2023-cinema-expression-sociale-critiques-et-cine-clu.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Cinéma expression sociale”. Critiques et ciné-clubs, ou inte — p. 1–20 (1/2)",
+   "file": "001.html",
+   "words": 8979
+  },
+  {
+   "n": 2,
+   "title": "Cinéma expression sociale”. Critiques et ciné-clubs, ou inte — p. 21–22 (2/2)",
+   "file": "002.html",
+   "words": 862
+  }
+ ],
+ "wordCount": 9841,
+ "fingerprint": "cinema-expression-sociale-critiques-et-cine-clubs-ou-interpretations-et-usages-sociaux-du-film-en-france-1920-1950|valerie-vignaux",
+ "contentHash": "10b0007041fa0cb9c72d87fe5d5f34ac74eeb41c",
+ "qa": {
+  "sourceWords": 9978,
+  "keptRatio": 0.986,
+  "log": [
+   "No outline found: book kept as page-ranged sections."
+  ],
+  "pages": 22,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

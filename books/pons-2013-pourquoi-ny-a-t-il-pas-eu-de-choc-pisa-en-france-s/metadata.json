@@ -1,0 +1,41 @@
+{
+ "title": "Pourquoi n’y a-t-il pas eu de « choc PISA » en France ? Sociologie de la réception d’une enquête internationale (2001-2008)",
+ "author": "Nathalie Mons; Xavier Pons",
+ "year": 2013,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Revue française de pédagogie. Recherches en éducation — Revue française de pédagogie, 182 | 2013  Connaissances et politiques d’éducation : quelles interactions ?",
+ "source": "https://journals.openedition.org/rfp/3981",
+ "doi": "https://doi.org/10.4000/rfp.3981",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Réception / publics",
+  "Sociologie"
+ ],
+ "relevance": 36,
+ "summary": "Cet article analyse la réception de l’enquête PISA dans le débat public national en France entre 2001 et 2008. Croisant la sociologie de la traduction et la notion de configuration, il met en évidence que les connaissances énoncées dans le débat public au nom de PISA sont les produits plus ou moins durables des configurations d’action publique à l’oeuvre au moment de leur publication. La première partie, fondée sur une enquête qualitative conduite par les auteurs dans le cadre du projet européen Knowlege and Policy(Know&Pol), analyse deux configurations et leur pouvoir de structuration du débat public. La seconde mobilise les études de cas effectuées dans d’autres pays européens dans le cadre de ce projet pour interroger les éventuelles spécificités du débat public français sur PISA.",
+ "keywords": "évaluation internationale; évaluation du système éducatif; PISA; politique en matière d'éducation; discours; education policy; international evalutation; speech; evaluatiion of the education system",
+ "id": "pons-2013-pourquoi-ny-a-t-il-pas-eu-de-choc-pisa-en-france-s",
+ "cover": "covers/pons-2013-pourquoi-ny-a-t-il-pas-eu-de-choc-pisa-en-france-s.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Pourquoi n’y a-t-il pas eu de « choc PISA » en France ? Sociologie de la réception d’une enquête internationale (2001-2008)",
+   "file": "001.html",
+   "words": 6809
+  }
+ ],
+ "wordCount": 6809,
+ "fingerprint": "pourquoi-ny-a-t-il-pas-eu-de-choc-pisa-en-france-sociologie-de-la-reception-dune-enquete-internationale-2001-2008|nathalie-mons-xavier-pons",
+ "contentHash": "3485c9b4e8d16665357449a58f8df5ddcf2cac4e",
+ "qa": {
+  "sourceWords": 6809,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

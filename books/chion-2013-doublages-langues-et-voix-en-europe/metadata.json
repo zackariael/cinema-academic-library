@@ -1,0 +1,40 @@
+{
+ "title": "Doublages, langues et voix en Europe",
+ "author": "Michel Chion",
+ "year": 2013,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Mise au point. Cahiers de l’association française des enseignants et chercheurs en cinéma et audiovisuel — Mise au point, 5 | 2013  Le cinéma européen et les langues",
+ "source": "https://journals.openedition.org/map/1345",
+ "doi": "https://doi.org/10.4000/map.1345",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 36,
+ "summary": "Il est impossible de déterminer l’évolution précise du doublage, car il faudrait un énorme travail d’écoute, d’enquête… Michel Chion donne des exemples tirés de divers films en co-production franco-italiens et parle de l’importance des échanges d’acteurs d’un pays à un autre. La question des accents, la signification des nuances qu’ils impliquent dans la signification d’un film est soulevée. Le doublage n’est pas une solution idéale, pas plus que le sous-titrage. Mais le doublage peut avoir du charme, même si certains considèrent comme désuets des doublages anciens. Tous les doublages sont affaire de convention, de même que les connotations sociales liées aux accents. Pour étudier la réception des films, doublés ou en VO il faudrait interroger de nombreux spectateurs. Michel Chion cite le cas du Scarface de De Palma pour parler d’un doublage devenu extrêmement populaire.",
+ "keywords": "doublage; sous-titrage; accents; co-productions franco-italiennes; réception des films; convention; dubbing; sub-titles; franco-italian co-productions; film reception; conventions",
+ "id": "chion-2013-doublages-langues-et-voix-en-europe",
+ "cover": "covers/chion-2013-doublages-langues-et-voix-en-europe.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Doublages, langues et voix en Europe",
+   "file": "001.html",
+   "words": 2382
+  }
+ ],
+ "wordCount": 2382,
+ "fingerprint": "doublages-langues-et-voix-en-europe|michel-chion",
+ "contentHash": "53b05fc4d9d8dbebe6c39e8e86a1c169aef3c46b",
+ "qa": {
+  "sourceWords": 2382,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

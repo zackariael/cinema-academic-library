@@ -1,0 +1,42 @@
+{
+ "title": "O Simbolismo da música do teatro kabuki e o cinema de fantasma no Japão",
+ "author": "Demian Garcia",
+ "year": 2019,
+ "lang": "fr",
+ "type": "article",
+ "halType": "COUV",
+ "source": "https://hal.science/hal-05160078v1",
+ "license": "CC BY-NC-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "keywords": "Cinéma japonais; Design sonore; Écriture sonore; Kabuki; J-horror",
+ "summary": "Este capítulo explora a influência do teatro kabuki na escritura sonora do cinema de fantasma japonês. Destaca as correspondências entre os motivos sonoros tradicionais (narimono) e sua adaptação em filmes clássicos e contemporâneos. O estudo mostra como esses elementos sonoros foram reinterpretados no J-Horror, notadamente em Ring (Nakata, 1998), onde efeitos sonoros modernos estendem uma tradição sonora codificada.",
+ "relevance": 36,
+ "publisher": "HAL",
+ "id": "garcia-2019-o-simbolismo-da-musica-do-teatro-kabuki-e-o-cine",
+ "cover": "covers/garcia-2019-o-simbolismo-da-musica-do-teatro-kabuki-e-o-cine.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "O Simbolismo da música do teatro kabuki e o cinema de fantasma no Japão",
+   "file": "001.html",
+   "words": 5005
+  }
+ ],
+ "wordCount": 5005,
+ "fingerprint": "o-simbolismo-da-musica-do-teatro-kabuki-e-o-cinema-de-fantasma-no-japao|demian-garcia",
+ "contentHash": "ec535a22c4a15c677b136b605947803d880a5454",
+ "qa": {
+  "sourceWords": 5207,
+  "keptRatio": 0.961,
+  "log": [
+   "No outline found: book kept as page-ranged sections."
+  ],
+  "pages": 21,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

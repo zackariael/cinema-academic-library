@@ -1,0 +1,59 @@
+{
+ "title": "Entretien avec David Raksin : un demi-siècle de musique de film à Hollywood",
+ "author": "Frédéric Gimello-Mesplomb",
+ "year": 1993,
+ "lang": "fr",
+ "type": "article",
+ "halType": "ART",
+ "source": "https://hal.science/hal-05776305v1",
+ "license": "CC BY 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "subjects": [
+  "Réception / publics",
+  "Théorie / analyse filmique"
+ ],
+ "keywords": "David Raksin; Frédéric Gimello-Mesplomb; Interview mit David Raksin; Oral History; Filmmusik; Hollywood-Filmmusik; Hollywood; Filmkomponist; Fernsehkomponist; Orchestrierung; Musikarrangement; Komposition; Komposition für audiovisuelle Medien; Filmkomposition; Fernsehkomposition; Symphonische Musik; Konzertmusik; Zeitgenössische Musik; Amerikanisches Kino; Geschichte des amerikanischen Kinos; Phil",
+ "summary": "Cet entretien avec le compositeur, arrangeur et chef d’orchestre américain David Raksin (1912-2004), réalisé par Frédéric Gimello-Mesplomb au Festival Écrans Sonores de Biarritz le 18 novembre 1993, constitue un témoignage de première main sur plusieurs décennies de pratiques musicales à Hollywood, au tournant du parlant et lors de l'Age d'Or. Raksin revient sur son apprentissage musical à Philadelphie, l’influence de son père, chef d’orchestre accompagnant les films muets, ses débuts comme pianiste, saxophoniste et arrangeur, puis son passage dans l’orchestre de Benny Goodman et ses travaux d’orchestration pour George Gershwin. Une partie importante de l’entretien est consacrée à sa collaboration avec Charlie Chaplin sur Les Temps modernes (1936). Raksin décrit le développement des thèmes au piano, le travail de synchronisation, les esquisses orchestrales, l’orchestration avec Eddie Powell et les désaccords artistiques qui conduisirent brièvement à son renvoi avant l’intervention d’Alfred Newman. Il évoque ensuite le fonctionnement du système des studios, notamment la production en série de musiques pour films de série B à Universal, où les compositeurs se partageaient chaque semaine les scènes d’action, de suspense et d’amour. L’entretien revient également sur la genèse de Laura et sur la collaboration de Raksin avec Otto Preminger, notamment son refus d’utiliser Sophisticated Lady de Duke Ellington en raison des associations préexistantes que cette musique pouvait susciter",
+ "relevance": 60,
+ "publisher": "HAL",
+ "id": "gimello-mesplomb-1993-entretien-avec-david-raksin-un-demi-si",
+ "cover": "covers/gimello-mesplomb-1993-entretien-avec-david-raksin-un-demi-si.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Pages liminaires",
+   "file": "001.html",
+   "words": 167
+  },
+  {
+   "n": 2,
+   "title": "Formation musicale : de Philadelphie à New York",
+   "file": "002.html",
+   "words": 723
+  },
+  {
+   "n": 3,
+   "title": "L'École de Vienne et l'influence d'Arnold Schoenberg",
+   "file": "003.html",
+   "words": 975
+  },
+  {
+   "n": 4,
+   "title": "La Society for the Preservation of Film Music",
+   "file": "004.html",
+   "words": 272
+  }
+ ],
+ "wordCount": 2137,
+ "fingerprint": "entretien-avec-david-raksin-un-demi-siecle-de-musique-de-film-a-hollywood|frederic-gimello-mesplomb",
+ "contentHash": "2fb34ea3e7e548ad8bbc070de04191572f342952",
+ "qa": {
+  "sourceWords": 2201,
+  "keptRatio": 0.971,
+  "log": [],
+  "pages": 4,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

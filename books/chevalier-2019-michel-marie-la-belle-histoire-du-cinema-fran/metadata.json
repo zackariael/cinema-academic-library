@@ -1,0 +1,40 @@
+{
+ "title": "Michel Marie, La Belle Histoire du cinéma français en 101 films",
+ "author": "Léa Chevalier",
+ "year": 2019,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 88 | 2019  Varia",
+ "source": "https://journals.openedition.org/1895/7456",
+ "doi": "https://doi.org/10.4000/1895.7456",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 36,
+ "summary": "Après le Guide des études cinématographiques et audiovisuelles (2006), les Grands Pervers au cinéma (2009) ou encore les Films maudits (2010), Michel Marie propose une sélection commentée de chefs-d’œuvre dans son nouvel ouvrage, la Belle Histoire du cinéma français en 101 films. Historien du cinéma, professeur émérite à l’Université Paris 3, il démontre une nouvelle fois, son attachement au patrimoine cinématographique français. Dans un souci de transmission et de préservation, il met en lum...",
+ "keywords": "",
+ "id": "chevalier-2019-michel-marie-la-belle-histoire-du-cinema-fran",
+ "cover": "covers/chevalier-2019-michel-marie-la-belle-histoire-du-cinema-fran.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Michel Marie, La Belle Histoire du cinéma français en 101 films",
+   "file": "001.html",
+   "words": 2820
+  }
+ ],
+ "wordCount": 2820,
+ "fingerprint": "michel-marie-la-belle-histoire-du-cinema-francais-en-101-films|lea-chevalier",
+ "contentHash": "3dfe1e76ac61c8f4b195c23967ab85c429304e73",
+ "qa": {
+  "sourceWords": 2820,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

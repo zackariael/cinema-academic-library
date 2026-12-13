@@ -1,0 +1,40 @@
+{
+ "title": "L’enseignement du cinéma dans le Précis d’initiation au cinéma (Agel H. et G., 1956)",
+ "author": "Pascal Laborderie",
+ "year": 2015,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Mise au point. Cahiers de l’association française des enseignants et chercheurs en cinéma et audiovisuel — Mise au point, 7 | 2015  Les enjeux didactiques des études cinématographiques et audiovisuelles",
+ "source": "https://journals.openedition.org/map/1860",
+ "doi": "https://doi.org/10.4000/map.1860",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 36,
+ "summary": "Henri Agel est une de ces figures pionnières qui a introduit l’éducation cinématographique dans les collèges et les lycées. Son Précis d’initiation au cinéma, qu’il a coécrit avec sa femme Geneviève, se présente comme le premier manuel d’initiation au langage cinématographique dans le cadre de l’enseignement du second degré. C’est pourquoi l’étude des choix pédagogiques, didactiques et idéologiques de ce manuel nous parait pertinente quand il s’agit d’envisager l’essor de l’éducation cinématographique et de la cinéphilie catholique. Afin d’éclairer l’émergence en France d’une des grandes conceptions de l’enseignement du cinéma, nous proposons d’étudier le Précis d’initiation au cinéma selon trois axes : historique, didactique et idéologique.",
+ "keywords": "Ciné-club; cinéma éducateur; cinéphilie; didactique du cinéma; éducation cinématographique; éducation populaire; enseignement catholique; laïcité; film studies; film club; film teacher; cinephilia; didactics of the cinema; film education; second level edcuation; popular education; Catholic education; secularism",
+ "id": "laborderie-2015-lenseignement-du-cinema-dans-le-precis-dinit",
+ "cover": "covers/laborderie-2015-lenseignement-du-cinema-dans-le-precis-dinit.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "L’enseignement du cinéma dans le Précis d’initiation au cinéma (Agel H. et G., 1956)",
+   "file": "001.html",
+   "words": 6511
+  }
+ ],
+ "wordCount": 6511,
+ "fingerprint": "lenseignement-du-cinema-dans-le-precis-dinitiation-au-cinema-agel-h-et-g-1956|pascal-laborderie",
+ "contentHash": "adff3f67ae825e2ba91ac883b06546c6d801dcca",
+ "qa": {
+  "sourceWords": 6511,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

@@ -1,0 +1,46 @@
+{
+ "title": "Internet et les pratiques culturelles au Québec. Effet d’ouverture ou de confinement ?",
+ "author": "Marie-Claude Lapointe; Jacques Lemieux",
+ "year": 2013,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Communication. Information médias théories pratiques — Communication, Vol. 31/2 | 2013",
+ "source": "https://journals.openedition.org/communication/4469",
+ "doi": "https://doi.org/10.4000/communication.4469",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 36,
+ "summary": "L’utilisation d’Internet est-elle associée à une ouverture aux pratiques culturelles ou à un confinement ? Les analyses menées par les auteurs révèlent que dans les différentes régions du Québec, l’âge, la scolarité et les usages culturels que l’on fait d’Internet prédisent une diversité et une intensité plus grandes des visites de lieux culturels et des sorties au spectacle. Les modèles de prédiction qui comprennent des variables sur Internet s’avèrent plus performants que ceux qui incluent uniquement des variables sociodémographiques, suggérant qu’Internet constitue une variable prédictive des pratiques culturelles.",
+ "keywords": "Québec; pratique culturelle; omnivorisme culturel; lieu culturel; cultural practice; cultural omnivorism; cultural space; Internet; prácticas culturales; omnivorismo cultural; lugares culturales",
+ "id": "lemieux-2013-internet-et-les-pratiques-culturelles-au-quebec",
+ "cover": "covers/lemieux-2013-internet-et-les-pratiques-culturelles-au-quebec.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Internet et les pratiques culturelles au Québec. Effet d’ouverture ou de confinement ? (1/2)",
+   "file": "001.html",
+   "words": 8974
+  },
+  {
+   "n": 2,
+   "title": "Internet et les pratiques culturelles au Québec. Effet d’ouverture ou de confinement ? (2/2)",
+   "file": "002.html",
+   "words": 2878
+  }
+ ],
+ "wordCount": 11852,
+ "fingerprint": "internet-et-les-pratiques-culturelles-au-quebec-effet-douverture-ou-de-confinement|marie-claude-lapointe-jacques-lemieux",
+ "contentHash": "073e960bf74746a818cbbf8acb7c2a2dffc36dbd",
+ "qa": {
+  "sourceWords": 11852,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

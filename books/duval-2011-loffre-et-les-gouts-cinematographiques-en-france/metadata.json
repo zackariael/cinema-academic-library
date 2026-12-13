@@ -1,0 +1,37 @@
+{
+ "title": "L’offre et les goûts cinématographiques en France",
+ "author": "Julien Duval",
+ "year": 2011,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Sociologie — Sociologie, N°1, vol. 2 | 2011",
+ "source": "https://journals.openedition.org/sociologie/832",
+ "doi": "https://doi.org/10.3917/socio.021.0001",
+ "license": "All rights reserved",
+ "licenseUrl": "",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 36,
+ "summary": "Cet article propose une analyse du cinéma en France et de ses transformations contemporaines en s’inscrivant dans le débat qui sous-tend beaucoup des travaux sociologiques récents autour des évolutions contemporaines des pratiques culturelles. Dans ces travaux, l’attention se focalise souvent sur la montée de l’éclectisme culturel dans les catégories supérieures et les analyses développées par Pierre Bourdieu dans les années soixante et soixante-dix sont souvent présentées comme dépassées. Cet article étudie le domaine du cinéma qui est peu couvert par ces travaux et il essaie d’éviter deux limites que présentent souvent les travaux sur l’éclectisme : centrées sur les pratiques, elles sont coupées des transformations des industries culturelles ; elles usent souvent de catégories assez grossières pour appréhender les consommateurs et les produits. D’un point de vue empirique, l’analyse présentée s’appuie principalement sur une exploitation de l’enquête sur les pratiques culturelles réalisée en France en 2008 par le ministère de la Culture. Cette étude est complétée par une analyse de grandes transformations qui ont affecté l’offre et l’espace de production cinématographique au cours des trente dernières années et elle se prolonge par une mise en perspective temporelle qui entreprend de saisir, pour la même période, les transformations intervenues en matière de consommations. Au total, l’article établit que la relation d’homologie mise en évidence par Pierre Bourdieu reste largement vérifiée, tout en soulignant des changements qui se sont produits dans l’espace cinématographique d’une part, dans l’espace social où se situent les consommateurs d’autre part. Ces changements ne recoupent que partiellement la thèse de la progression de l’éclectisme et quelques remarques sont formulées, pour finir, sur les limites de la notion et de la thèse de l’omnivorité.",
+ "keywords": "Cinéma; Eclectisme; Pratiques culturelles; Analyse des correspondances multiples; Omnivorousness; Cultural participation; Multiple correspondence analysis",
+ "id": "duval-2011-loffre-et-les-gouts-cinematographiques-en-france",
+ "mode": "live",
+ "cover": "covers/duval-2011-loffre-et-les-gouts-cinematographiques-en-france.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "L’offre et les goûts cinématographiques en France",
+   "url": "https://journals.openedition.org/sociologie/832",
+   "words": 12838
+  }
+ ],
+ "wordCount": 12838,
+ "fingerprint": "loffre-et-les-gouts-cinematographiques-en-france|julien-duval",
+ "qa": {
+  "verified": "2026-12-13",
+  "chaptersWithText": 1,
+  "log": []
+ }
+}

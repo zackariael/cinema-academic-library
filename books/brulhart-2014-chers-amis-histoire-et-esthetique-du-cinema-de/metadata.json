@@ -1,0 +1,46 @@
+{
+ "title": "Chers amis…, histoire et esthétique du cinéma, de Marcel Broodthaers",
+ "author": "Nicolas Brulhart",
+ "year": 2014,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Décadrages. Cinéma, à travers champs — Décadrages, 26-27 | 2014  Drones, cartographie et images automatisées",
+ "source": "https://journals.openedition.org/decadrages/751",
+ "doi": "https://doi.org/10.4000/decadrages.751",
+ "license": "CC BY-NC-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+ "subjects": [
+  "Théorie / analyse filmique"
+ ],
+ "relevance": 42,
+ "summary": "La 12e édition du LUFF (Lausanne Underground Film Festival), qui s’est tenue du 16 au 20 octobre 2013, a consacré une de ses rétrospectives au cinéma de Marcel Broodthaers. En élargissant sa programmation à des films que la réception inscrit de manière dominante dans le champ des arts plastiques, cette rétrospective donne une certaine assise intellectuelle à un événement culturel partagé entre l’esthétique du choc et la réactivation d’objets historiques d’horizons multiples. Cet article enten...",
+ "keywords": "",
+ "id": "brulhart-2014-chers-amis-histoire-et-esthetique-du-cinema-de",
+ "cover": "covers/brulhart-2014-chers-amis-histoire-et-esthetique-du-cinema-de.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Chers amis…, histoire et esthétique du cinéma, de Marcel Broodthaers (1/2)",
+   "file": "001.html",
+   "words": 8987
+  },
+  {
+   "n": 2,
+   "title": "Chers amis…, histoire et esthétique du cinéma, de Marcel Broodthaers (2/2)",
+   "file": "002.html",
+   "words": 750
+  }
+ ],
+ "wordCount": 9737,
+ "fingerprint": "chers-amis-histoire-et-esthetique-du-cinema-de-marcel-broodthaers|nicolas-brulhart",
+ "contentHash": "ab5a953419b1b3fca0cff7aaf4759153b1617f7a",
+ "qa": {
+  "sourceWords": 9737,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

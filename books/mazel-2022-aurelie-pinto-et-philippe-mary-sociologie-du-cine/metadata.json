@@ -1,0 +1,40 @@
+{
+ "title": "Aurélie Pinto et Philippe Mary, Sociologie du cinéma. Paris, Éd. La Découverte, coll. Repères, 2021, 128 pages",
+ "author": "Quentin Mazel",
+ "year": 2022,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Questions de communication — Questions de communication, 42 | 2022  Explorations, nouvelles frontières ?",
+ "source": "https://journals.openedition.org/questionsdecommunication/30546",
+ "doi": "https://doi.org/10.4000/questionsdecommunication.30546",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Sociologie"
+ ],
+ "relevance": 42,
+ "summary": "Longtemps délaissé par les sociologues au profit d’autres domaines artistiques, comme la littérature, les arts plastiques ou la musique (Alexandre Olivier, « La sociologie du cinéma. Essai de compréhension d’une carence disciplinaire », CinémAction, 147, 2013, p. 22-32), le cinéma constitue désormais un terrain d’investigation particulièrement dynamique. Défriché par les premiers travaux d’Edgar Morin à la fin des années 1950 lors de son entrée au CNRS – Centre national de la recherche scient...",
+ "keywords": "",
+ "id": "mazel-2022-aurelie-pinto-et-philippe-mary-sociologie-du-cine",
+ "cover": "covers/mazel-2022-aurelie-pinto-et-philippe-mary-sociologie-du-cine.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Aurélie Pinto et Philippe Mary, Sociologie du cinéma. Paris, Éd. La Découverte, coll. Repères, 2021, 128 pages",
+   "file": "001.html",
+   "words": 1584
+  }
+ ],
+ "wordCount": 1584,
+ "fingerprint": "aurelie-pinto-et-philippe-mary-sociologie-du-cinema-paris-ed-la-decouverte-coll-reperes-2021-128-pages|quentin-mazel",
+ "contentHash": "3aec9f2a5f1cfca7e87bf335b538efc5d1c60d6f",
+ "qa": {
+  "sourceWords": 1584,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

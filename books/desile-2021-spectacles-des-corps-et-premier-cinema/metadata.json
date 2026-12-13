@@ -1,0 +1,40 @@
+{
+ "title": "Spectacles des corps et premier cinéma",
+ "author": "Patrick Désile",
+ "year": 2021,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Arts et Savoirs — Arts et Savoirs, 16 | 2021  Des corps dans la ville : norme et écart au XIXe siècle",
+ "source": "https://journals.openedition.org/aes/4339",
+ "doi": "https://doi.org/10.4000/aes.4339",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 36,
+ "summary": "Les relations entre le cinéma et d’autres spectacles des corps, contemporains de son émergence, ont fait l’objet d’un certain nombre de travaux, parfois teintés de téléologie, souvent simplement continuistes, en tout cas limités à quelques spectacles. Cet article propose au contraire d’envisager l’ensemble des très nombreux spectacles de la fin du XIXe siècle dans lesquels le corps est le principal objet de l’attention (sans considération de possibles liens avec le cinéma), de discerner, dans cette vaste entreprise de monstration, des cohérences, de repérer des lignes d’évolution, et de voir, dès lors, quelle place y prend le cinéma.",
+ "keywords": "spectacles des corps; spectacles de la mort; spectacles de la nudité; premier cinéma; régime de visibilité",
+ "id": "desile-2021-spectacles-des-corps-et-premier-cinema",
+ "cover": "covers/desile-2021-spectacles-des-corps-et-premier-cinema.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Spectacles des corps et premier cinéma",
+   "file": "001.html",
+   "words": 8580
+  }
+ ],
+ "wordCount": 8580,
+ "fingerprint": "spectacles-des-corps-et-premier-cinema|patrick-desile",
+ "contentHash": "7b18afb187c840f776f7adad5f151123dc319ad6",
+ "qa": {
+  "sourceWords": 8580,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

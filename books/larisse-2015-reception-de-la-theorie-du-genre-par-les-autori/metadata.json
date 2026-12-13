@@ -1,0 +1,42 @@
+{
+ "title": "Réception de la « théorie du genre » par les autorités religieuses musulmanes en France : alliances, dissidences, silences et (non) débats en interne",
+ "author": "Agathe Larisse",
+ "year": 2015,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Sextant. Revue de recherche interdisciplinaire sur le genre et la sexualité — Sextant, 31 | 2015  Habemus gender ! Déconstruction d’une riposte religieuse",
+ "source": "https://journals.openedition.org/sextant/3069",
+ "doi": "https://doi.org/10.4000/sextant.3069",
+ "license": "CC BY-NC-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+ "subjects": [
+  "Réception / publics",
+  "Genre / femmes",
+  "Théorie / analyse filmique"
+ ],
+ "relevance": 36,
+ "summary": "La « théorie du genre » est une controverse qui a animé de manière intense les débats publics français entre 2012 et 2014. Ce texte vise à analyser la réception de cette controverse auprès de certaines autorités religieuses musulmanes françaises. Notre hypothèse est qu’elle permet d’éclairer à la fois la place minorisée de l’islam en France et les rapports de force entre différents courants de pensée en son sein.",
+ "keywords": "France; théorie du genre; autorités religieuses musulmanes; islam; islam en France; autorités religieuses; religion; gender theory; Muslim religious authorities; Islam in France; religious authorities",
+ "id": "larisse-2015-reception-de-la-theorie-du-genre-par-les-autori",
+ "cover": "covers/larisse-2015-reception-de-la-theorie-du-genre-par-les-autori.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Réception de la « théorie du genre » par les autorités religieuses musulmanes en France : alliances, dissidences, silences et (non) débats en interne",
+   "file": "001.html",
+   "words": 8760
+  }
+ ],
+ "wordCount": 8760,
+ "fingerprint": "reception-de-la-theorie-du-genre-par-les-autorites-religieuses-musulmanes-en-france-alliances-dissidences-silences-et-non-debats-en-interne|agathe-larisse",
+ "contentHash": "1e07483b13174ebda6d8bcdfa730a9d46b45ab39",
+ "qa": {
+  "sourceWords": 8760,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

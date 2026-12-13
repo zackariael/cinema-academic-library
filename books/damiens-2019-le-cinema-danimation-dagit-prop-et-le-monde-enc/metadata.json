@@ -1,0 +1,48 @@
+{
+ "title": "Le cinéma d’animation d’agit-prop et le monde enchanté de la modernité : projeter Le Petit Samoyède aux confins du Nord de l’URSS",
+ "author": "Caroline Damiens",
+ "year": 2019,
+ "lang": "fr",
+ "type": "article",
+ "halType": "ART",
+ "source": "https://hal.science/hal-02053223v1",
+ "license": "CC BY-NC-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+ "subjects": [
+  "Réception / publics"
+ ],
+ "keywords": "Film screening; Cinematographic apparatus; Peoples of the North in motion pictures; Indigenous reception; Magic; Technology; Technologie; Peuples du Nord au cinéma; Dispositif cinématographique; Magie; Projection cinématographique; Réception autochtone; Коренная аудитория; Народы Севера в кино; Кинемографический инструментарий; Кинопоказ; Технологичность; Магия",
+ "summary": "À la fin des années 1920 en Union soviétique, le film d’animation remplit une fonction d’agit-prop, à l’instar d’autres genres cinématographiques. Adhérant au mouvement soviétique pour le fait cinématographique, l’animation refuse l’illusion du « magique » et ce que les animateurs nomment alors le « ciné-truc ». Cependant, dans ses usages, le film d’animation, et le dispositif cinématographique tout entier, sont aussi utilisés pour leur pouvoir d’émerveillement. La technologie, dont le cinéma est l’une des manifestations, est envisagée comme un instrument privilégié de la modernisation et de la lutte contre les croyances du passé que le régime souhaite voir disparaître. Cette étude entend démontrer que la dimension magique du cinéma rattrape les « soviétisateurs », notamment en contexte sibérien où le cinéma est appelé à remplacer la séance chamanique, vue par les administrateurs comme un spectacle à concurrencer. Prenant comme cas d’étude la projection du film Le Petit Samoyède (1928) à un public autochtone, cet article replace le cinéma d’animation sur les peuples du Nord dans son contexte de diffusion à l’aide de divers documents d’archives (presse, édition, documents de production), afin d’interroger la dimension modernisatrice du cinéma, à la fois dans ses représentations et son dispositif. In fine, il montre que la « magie » de la projection cinématographique est investie comme l’espace enchanté de la soviétisation du pays.",
+ "relevance": 42,
+ "publisher": "HAL",
+ "id": "damiens-2019-le-cinema-danimation-dagit-prop-et-le-monde-enc",
+ "cover": "covers/damiens-2019-le-cinema-danimation-dagit-prop-et-le-monde-enc.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Le cinéma d’animation d’agit-prop et le monde enchanté de la — p. 1–22 (1/2)",
+   "file": "001.html",
+   "words": 8989
+  },
+  {
+   "n": 2,
+   "title": "Le cinéma d’animation d’agit-prop et le monde enchanté de la — p. 23–29 (2/2)",
+   "file": "002.html",
+   "words": 2217
+  }
+ ],
+ "wordCount": 11206,
+ "fingerprint": "le-cinema-danimation-dagit-prop-et-le-monde-enchante-de-la-modernite-projeter-le-petit-samoyede-aux-confins-du-nord-de-lurss|caroline-damiens",
+ "contentHash": "8559a9d1b273ddd2ccba7f4805764a66f393843e",
+ "qa": {
+  "sourceWords": 11158,
+  "keptRatio": 1.004,
+  "log": [
+   "No outline found: book kept as page-ranged sections."
+  ],
+  "pages": 29,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

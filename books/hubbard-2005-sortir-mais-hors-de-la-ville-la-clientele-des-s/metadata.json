@@ -1,0 +1,40 @@
+{
+ "title": "Sortir, mais hors de la ville ?. La clientèle des salles de cinéma multiplexes au Royaume-Uni",
+ "author": "Phil Hubbard",
+ "year": 2005,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Géographie et cultures — Géographie et cultures, 53 | 2005  Les cinémas multiplexes",
+ "source": "https://journals.openedition.org/gc/11464",
+ "doi": "https://doi.org/10.4000/gc.11464",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 42,
+ "summary": "Aller au cinéma est plus populaire au Royaume-Uni que cela n’a jamais été le cas depuis quarante ans. Le facteur-clé de cette résurrection dans la fréquentation des cinémas est l’émergence du multiplexe. Le premier multiplexe a été ouvert au Royaume-Uni en 1985 et aujourd’hui ce type de salle regroupe la majorité des sièges et des écrans. Mais, étant donné que la majorité des multiplexes est installée dans les périphéries urbaines (en dépit de la politique du gouvernement britannique qui est faite pour prévenir les développements extra-urbains), on estime que la croissance de la fréquentation cinématographique ne concerne que la clientèle plus aisée, jeune et mobile, alors que les gens plus modestes n’ont accès qu’à un petit nombre de salles situées en ville. Les enquêtes empiriques menées à Leicester confirment cette hypothèse et montrent le rôle des multiplexes dans la création d’importantes ségrégations sociospatiales en matière de loisir urbain. L’article conclut que la migration des cinémas vers des sites extra-urbains est une des facettes du processus qui dévalue le centre des villes du Royaume-Uni et conduit à le considérer comme un espace dangereux et marginal de vie nocturne.",
+ "keywords": "cinéma; Royaume-Uni; multiplexe; centre-ville; banlieue; fracture sociale; exclusion; U. K.; multiplex cinema; city centre; suburbs; Grande-Bretagne",
+ "id": "hubbard-2005-sortir-mais-hors-de-la-ville-la-clientele-des-s",
+ "cover": "covers/hubbard-2005-sortir-mais-hors-de-la-ville-la-clientele-des-s.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Sortir, mais hors de la ville ?. La clientèle des salles de cinéma multiplexes au Royaume-Uni",
+   "file": "001.html",
+   "words": 6881
+  }
+ ],
+ "wordCount": 6881,
+ "fingerprint": "sortir-mais-hors-de-la-ville-la-clientele-des-salles-de-cinema-multiplexes-au-royaume-uni|phil-hubbard",
+ "contentHash": "d437605946f0a977c729f11c74f6009a5771dd7f",
+ "qa": {
+  "sourceWords": 6881,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

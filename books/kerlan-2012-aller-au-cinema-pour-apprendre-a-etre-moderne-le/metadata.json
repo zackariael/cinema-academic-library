@@ -1,0 +1,46 @@
+{
+ "title": "Aller au cinéma pour apprendre à être « moderne » ?. L’expérience de la salle de cinéma à Pékin, fin des années 1910 – début des années 1920",
+ "author": "Anne Kerlan",
+ "year": 2012,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Conserveries mémorielles. Revue transdisciplinaire — Conserveries mémorielles, # 12 | 2012  Publics de cinéma. Pour une histoire des pratiques sociales",
+ "source": "https://journals.openedition.org/cm/1108",
+ "doi": "",
+ "license": "CC BY-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 42,
+ "summary": "Si le cinéma des premiers temps, en Chine, a investi des lieux traditionnels de la culture chinoise (maisons de thé, jardins, salles de théâtre et d’opéra), l’idée s’est rapidement imposée que le spectacle cinématographique devait se dérouler en un lieu susceptible de refléter son entière nouveauté, tant dans l’architecture et l’aménagement intérieur de la salle, que dans les règles de conduite édictées pour le personnel comme pour les spectateurs. Ceci était particulièrement vrai des salles de cinéma projetant des films occidentaux, comme si aller voir un film américain, allemand ou français, était perçu comme un forme d’apprentissage global à la modernité occidentale que ces films exposaient. Cet article se propose d’étudier la façon dont le public de Pékin a adopté les nouveaux rites du spectacle cinématographique en étudiant l’histoire d’une salle très particulière, le théâtre Lumière véritable (Zhenguang xiyuan), lieu de mise en pratique de règles de conduite inspirées de celles supposées en vigueur dans les salles occidentales. Mais on verra aussi que si le spectacle cinématographique permettait une certaine expérience de la modernité occidentale, il n’en fut pas moins adapté localement par les spectateurs pékinois en fonction d’exigences propres aux milieux sociaux concernés.",
+ "keywords": "modernité; Chine; histoire du cinéma; salles de théâtre; spectacle cinématographique; modernity; China; history of cinema; movie theater; movie-going and movie-goers; Chine républicaine (1911-1949)",
+ "id": "kerlan-2012-aller-au-cinema-pour-apprendre-a-etre-moderne-le",
+ "cover": "covers/kerlan-2012-aller-au-cinema-pour-apprendre-a-etre-moderne-le.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Aller au cinéma pour apprendre à être « moderne » ?. L’expérience de la salle de cinéma à Pékin, fin des années 1910 – début des années 1920 (1/2)",
+   "file": "001.html",
+   "words": 8975
+  },
+  {
+   "n": 2,
+   "title": "Aller au cinéma pour apprendre à être « moderne » ?. L’expérience de la salle de cinéma à Pékin, fin des années 1910 – début des années 1920 (2/2)",
+   "file": "002.html",
+   "words": 1725
+  }
+ ],
+ "wordCount": 10700,
+ "fingerprint": "aller-au-cinema-pour-apprendre-a-etre-moderne-lexperience-de-la-salle-de-cinema-a-pekin-fin-des-annees-1910-debut-des-annees-1920|anne-kerlan",
+ "contentHash": "8eee2bddc1c1c3e836c08c10b4bfb2dbcaf73b68",
+ "qa": {
+  "sourceWords": 10700,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

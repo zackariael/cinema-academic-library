@@ -1,0 +1,98 @@
+{
+ "title": "Cinemateca modo educativo: cinema, cineclube e crianças",
+ "author": "Thais Lara Lhermite",
+ "year": 2022,
+ "lang": "fr",
+ "type": "thesis",
+ "halType": "THESE",
+ "source": "https://hal.science/tel-05610687v1",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Genre / femmes"
+ ],
+ "keywords": "Muséologie; Études de genre; Patrimoine audiovisuel; Cinémathèque brésilienne; Ilka Brunhilde Laurito",
+ "summary": "Conceived by the poet, writer, and professor Ilka Brunhilde Laurito (1925–2012), the Children's Department (1961–1966) of the Brazilian Cinematheque introduced cinema to young audiences — in the spheres of entertainment, formal education, and specialized programming alike — departing from and transforming the paradigms of educational cinema. This project, organized as an internal program of the institution, brought into the Brazilian context discussions about children's film clubs and film as an artistic and aesthetic space of childhood, moving beyond its purely didactic function. Far more than a transitory initiative, these activities shed light on the role of cinematheques in bringing young audiences into closer contact with cinema. Drawing on reflections on cinema as heritage and on spaces of film preservation, this thesis examines the intermediary space occupied by educational departments within cinematheques. It traces the trajectory of Ilka Laurito and examines the proposals for children's cinema developed by the Children's Department. The primary sources consulted include drafts, letters, and diaries from Laurito's personal collection and from the Children's Department holdings, held under the custody of the Cinemateca Brasileira, together with socio-historical bibliographic references that informed the program's formulation. This research aims to contribute to scholarship on the educational role of cinematheques, filling a gap in the historiography of the Children's D",
+ "relevance": 36,
+ "publisher": "HAL",
+ "id": "lhermite-2022-cinemateca-modo-educativo-cinema-cineclube-e-c",
+ "cover": "covers/lhermite-2022-cinemateca-modo-educativo-cinema-cineclube-e-c.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Cinemateca modo educativo: cinema, cineclube e crianças — p. 1–32 (1/10)",
+   "file": "001.html",
+   "words": 8993
+  },
+  {
+   "n": 2,
+   "title": "Cinemateca modo educativo: cinema, cineclube e crianças — p. 33–57 (2/10)",
+   "file": "002.html",
+   "words": 8925
+  },
+  {
+   "n": 3,
+   "title": "Cinemateca modo educativo: cinema, cineclube e crianças — p. 58–81 (3/10)",
+   "file": "003.html",
+   "words": 8992
+  },
+  {
+   "n": 4,
+   "title": "Cinemateca modo educativo: cinema, cineclube e crianças — p. 82–106 (4/10)",
+   "file": "004.html",
+   "words": 8989
+  },
+  {
+   "n": 5,
+   "title": "Cinemateca modo educativo: cinema, cineclube e crianças — p. 107–130 (5/10)",
+   "file": "005.html",
+   "words": 9000
+  },
+  {
+   "n": 6,
+   "title": "Cinemateca modo educativo: cinema, cineclube e crianças — p. 131–153 (6/10)",
+   "file": "006.html",
+   "words": 8999
+  },
+  {
+   "n": 7,
+   "title": "Cinemateca modo educativo: cinema, cineclube e crianças — p. 154–180 (7/10)",
+   "file": "007.html",
+   "words": 8998
+  },
+  {
+   "n": 8,
+   "title": "Cinemateca modo educativo: cinema, cineclube e crianças — p. 181–206 (8/10)",
+   "file": "008.html",
+   "words": 8991
+  },
+  {
+   "n": 9,
+   "title": "Cinemateca modo educativo: cinema, cineclube e crianças — p. 207–234 (9/10)",
+   "file": "009.html",
+   "words": 8994
+  },
+  {
+   "n": 10,
+   "title": "Cinemateca modo educativo: cinema, cineclube e crianças — p. 235–249 (10/10)",
+   "file": "010.html",
+   "words": 5307
+  }
+ ],
+ "wordCount": 86188,
+ "fingerprint": "cinemateca-modo-educativo-cinema-cineclube-e-criancas|thais-lara-lhermite",
+ "contentHash": "c2d1ab2d5658d4e7c1533eed7076586874e0c713",
+ "qa": {
+  "sourceWords": 85697,
+  "keptRatio": 1.006,
+  "log": [
+   "Page 4 is a scan but tesseract is not installed (OCR skipped).",
+   "Page 6 is a scan but tesseract is not installed (OCR skipped).",
+   "No outline found: book kept as page-ranged sections."
+  ],
+  "pages": 249,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

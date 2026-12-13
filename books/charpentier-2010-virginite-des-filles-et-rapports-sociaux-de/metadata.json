@@ -1,0 +1,52 @@
+{
+ "title": "Virginité des filles et rapports sociaux de sexe dans quelques récits d’écrivaines marocaines contemporaines",
+ "author": "Isabelle Charpentier",
+ "year": 2010,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Genre, sexualité & société — Genre, sexualité & société, 3 | 2010  Révolution/Libération",
+ "source": "https://journals.openedition.org/gss/1413",
+ "doi": "https://doi.org/10.4000/gss.1413",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma marocain"
+ ],
+ "relevance": 36,
+ "summary": "Depuis une quinzaine d’années, nombreuses sont les écrivaines marocaines à briser le silence sur le tabou rémanent pesant sur la virginité des filles dans la société patriarcale traditionnelle. En l’absence d’études sociologiques menées au Maroc sur les pratiques sexuelles, elles contribuent ainsi à mettre en lumière les formes souvent violentes, matérielles ou symboliques, de la socialisation genrée traditionnelle et des dominations qui ont pesé ou pèsent encore sur la sexualité des femmes, notamment des plus jeunes, dans une société androcentrée. Dans un pays où l’islam, religion d’Etat, est à la fois dogme et institution, culture et histoire, elles participent plus largement à déconstruire et à remettre en question les rapports sociaux de pouvoir au fondement des relations de genre, projetant ainsi le débat au cœur de l’espace public marocain contemporain. S’appuyant sur les œuvres souvent autofictionnelles de quelques-unes de ces auteures ainsi que sur des entretiens inédits avec certaines d’entre elles, l’article cherche à éclairer les stratégies de prise de parole, de résistance et de transgression des assignations genrées traditionnelles que ces écrivaines – et leurs personnages – mettent en œuvre (parfois dans l’ambivalence et sans toujours éviter la reproduction de stéréotypes) en s’exprimant publiquement sur ce thème relevant de l’intime.",
+ "keywords": "genre; domination masculine; littérature; virginité; Maroc; gender; literature; virginity; masculine hegemony; Morocco",
+ "id": "charpentier-2010-virginite-des-filles-et-rapports-sociaux-de",
+ "cover": "covers/charpentier-2010-virginite-des-filles-et-rapports-sociaux-de.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Virginité des filles et rapports sociaux de sexe dans quelques récits d’écrivaines marocaines contemporaines (1/3)",
+   "file": "001.html",
+   "words": 8889
+  },
+  {
+   "n": 2,
+   "title": "Virginité des filles et rapports sociaux de sexe dans quelques récits d’écrivaines marocaines contemporaines (2/3)",
+   "file": "002.html",
+   "words": 8988
+  },
+  {
+   "n": 3,
+   "title": "Virginité des filles et rapports sociaux de sexe dans quelques récits d’écrivaines marocaines contemporaines (3/3)",
+   "file": "003.html",
+   "words": 2484
+  }
+ ],
+ "wordCount": 20361,
+ "fingerprint": "virginite-des-filles-et-rapports-sociaux-de-sexe-dans-quelques-recits-decrivaines-marocaines-contemporaines|isabelle-charpentier",
+ "contentHash": "c6950cc36a03f315d02592a7fa5b3074708402d0",
+ "qa": {
+  "sourceWords": 20361,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

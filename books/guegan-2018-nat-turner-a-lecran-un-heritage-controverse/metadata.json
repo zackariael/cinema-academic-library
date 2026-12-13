@@ -1,0 +1,40 @@
+{
+ "title": "Nat Turner à l’écran : un héritage controversé",
+ "author": "Antoine Guégan",
+ "year": 2018,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Transatlantica. Revue d’études américaines. American Studies Journal — Transatlantica, 1 | 2019  Slavery on Screen / American Women Writers Abroad: 1849-1976",
+ "source": "https://journals.openedition.org/transatlantica/12401",
+ "doi": "https://doi.org/10.4000/transatlantica.12401",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Censure / controverses"
+ ],
+ "relevance": 42,
+ "summary": "Depuis la sanglante révolte du 21 août 1831 dans le comté de Southampton en Virginie, le mythe de Nat Turner occupe une place de choix dans la culture américaine. De Thomas R. Gray à William Styron en passant par Harriet Beecher Stowe et William Wells Brown, de nombreux auteurs se sont inspirés de l’histoire de l’esclave rebelle. La publication des Confessions de Nat Turner (The Confessions of Nat Turner) par Styron en 1967 inscrit définitivement Nat Turner dans l’imaginaire national. Nommé d...",
+ "keywords": "Perspectives",
+ "id": "guegan-2018-nat-turner-a-lecran-un-heritage-controverse",
+ "cover": "covers/guegan-2018-nat-turner-a-lecran-un-heritage-controverse.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Nat Turner à l’écran : un héritage controversé",
+   "file": "001.html",
+   "words": 3225
+  }
+ ],
+ "wordCount": 3225,
+ "fingerprint": "nat-turner-a-lecran-un-heritage-controverse|antoine-guegan",
+ "contentHash": "d2e65e027fa234c3303e8d5ea772db32d783f16d",
+ "qa": {
+  "sourceWords": 3225,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

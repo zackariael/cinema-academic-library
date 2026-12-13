@@ -1,0 +1,40 @@
+{
+ "title": "Dheepan, un film postcolonial",
+ "author": "Anthony Goreau-Ponceaud; Paul Veyret",
+ "year": 2016,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "EchoGéo — EchoGéo, Sur le Vif",
+ "source": "https://journals.openedition.org/echogeo/14456",
+ "doi": "https://doi.org/10.4000/echogeo.14456",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Postcolonial"
+ ],
+ "relevance": 42,
+ "summary": "Dheepan interroge un trope contemporain, celui du migrant issu d’un État déchiré par une guerre intestine – celle opposant de juillet 1983 à mai 2009 l’armée sri-lankaise aux militants séparatistes tamouls des Tigres de libération de l’Eelam Tamoul (LTTE) – en le plaçant dans la perspective de la banlieue parisienne, univers urbain où se déploie une autre problématique. Ainsi se trouvent décrits les trois moments de la migration du diasporique : le déplacement pour survivre, l’emplacement dans une marge urbaine et enfin le replacement dans un territoire idyllique.",
+ "keywords": "diaspora; France; banlieue; Audiard; cinéma; Tamouls; Sri-Lankais; postcolonial.; immigration; French inner cities; Tamils; Sri-Lankan",
+ "id": "veyret-2016-dheepan-un-film-postcolonial",
+ "cover": "covers/veyret-2016-dheepan-un-film-postcolonial.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Dheepan, un film postcolonial",
+   "file": "001.html",
+   "words": 8292
+  }
+ ],
+ "wordCount": 8292,
+ "fingerprint": "dheepan-un-film-postcolonial|anthony-goreau-ponceaud-paul-veyret",
+ "contentHash": "40dcbd9f60204db3c3f2e1345536c886ad647f54",
+ "qa": {
+  "sourceWords": 8292,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

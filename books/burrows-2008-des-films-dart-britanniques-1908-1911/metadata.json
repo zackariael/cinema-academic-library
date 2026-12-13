@@ -1,0 +1,46 @@
+{
+ "title": "Des films d’art britanniques, 1908-1911",
+ "author": "Jon Burrows",
+ "year": 2008,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 56 | 2008  Le film d'Art & les films d'art en Europe (1908-1911)",
+ "source": "https://journals.openedition.org/1895/4074",
+ "doi": "https://doi.org/10.4000/1895.4074",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 36,
+ "summary": "L’article discute l’impact des films d’art français sur la cinématographie britannique et examine deux tentatives d’imitation de cette forme de production, Henry VIII (1911) et Richard III (1910/1911). Il développe l’idée que les films d’art continentaux furent regardés comme des exemples d’une forme d’interprétation expressive que les acteurs britanniques devaient suivre. Il montre également que les films d’art britanniques représentèrent un moment d’expérimentation de nouveaux types de discours adaptés aux publics émergeant avec le développement considérable de l’exploitation en Grande-Bretagne dans les années 1908-1911.",
+ "keywords": "",
+ "id": "burrows-2008-des-films-dart-britanniques-1908-1911",
+ "cover": "covers/burrows-2008-des-films-dart-britanniques-1908-1911.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Des films d’art britanniques, 1908-1911 (1/2)",
+   "file": "001.html",
+   "words": 8966
+  },
+  {
+   "n": 2,
+   "title": "Des films d’art britanniques, 1908-1911 (2/2)",
+   "file": "002.html",
+   "words": 5641
+  }
+ ],
+ "wordCount": 14607,
+ "fingerprint": "des-films-dart-britanniques-1908-1911|jon-burrows",
+ "contentHash": "10aa638476c4a9def504c774bf2be6bb51e9fe1b",
+ "qa": {
+  "sourceWords": 14607,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

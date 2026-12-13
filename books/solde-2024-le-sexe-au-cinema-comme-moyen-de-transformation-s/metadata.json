@@ -1,0 +1,42 @@
+{
+ "title": "Le sexe au cinéma comme moyen de transformation sociale",
+ "author": "Vivien Soldé",
+ "year": 2024,
+ "lang": "fr",
+ "type": "article",
+ "halType": "COUV",
+ "source": "https://hal.science/hal-05357633v1",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "keywords": "Confessional; Social transformation; Emancipation; Popular education; Representation; Sex; Eroticism; Pornography; Association; Secular; Magazines; Cinema; Revues; Cinéma; Confessionnels; Laïques; Association; Pornographie; Érotisme; Sexe; Représentation; Éducation populaire; Émancipation; Transformation sociale",
+ "summary": "Cet article analyse la manière dont les fédérations de ciné-clubs françaises, tant laïques que confessionnelles, ont abordé le cinéma érotico-pornographique dans les années 1970. À travers l’étude de leurs revues (La Revue du cinéma, Cinéma et Téléciné), il met en lumière les débats idéologiques, moraux et politiques suscités par l’explosion du genre dans un contexte de libéralisation des mœurs. Si certaines fédérations y voient un possible outil d’émancipation et de transformation sociale, la majorité déplore une production commerciale et sexiste, incapable de réelle subversion. Le cinéma pornographique, perçu comme une ultime limite à la liberté d’expression, révèle ainsi les tensions entre éducation populaire, morale et culture dans la France post-68.",
+ "relevance": 36,
+ "publisher": "HAL",
+ "id": "solde-2024-le-sexe-au-cinema-comme-moyen-de-transformation-s",
+ "cover": "covers/solde-2024-le-sexe-au-cinema-comme-moyen-de-transformation-s.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Le sexe au cinéma comme moyen de transformation sociale",
+   "file": "001.html",
+   "words": 7861
+  }
+ ],
+ "wordCount": 7861,
+ "fingerprint": "le-sexe-au-cinema-comme-moyen-de-transformation-sociale|vivien-solde",
+ "contentHash": "92bd07773b79deec8c849b1e1061da46f1f90c43",
+ "qa": {
+  "sourceWords": 7833,
+  "keptRatio": 1.004,
+  "log": [
+   "No outline found: book kept as page-ranged sections."
+  ],
+  "pages": 18,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

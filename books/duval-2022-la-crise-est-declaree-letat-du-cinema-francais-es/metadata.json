@@ -1,0 +1,40 @@
+{
+ "title": "La crise est déclarée. L’état du cinéma français est-il (encore) une affaire d’État ?",
+ "author": "Julien Duval",
+ "year": 2022,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Théorème — Théorème, 34 | 2022  Crise, quelle crise ?",
+ "source": "https://journals.openedition.org/theoreme/627",
+ "doi": "https://doi.org/10.4000/11t0i",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 36,
+ "summary": "Pour illustrer quelques aspects d’une contribution de la sociologie à une réflexion interdisciplinaire sur la crise du cinéma, cet article s’attache à un type particulier de discours sur la crise du cinéma français : dans le contexte d’après-guerre, des organisations professionnelles cherchaient à imposer dans l’espace public, et notamment à des pouvoirs publics alors très attentifs aux évolutions du secteur, des diagnostics de crise. L’article met en valeur certaines caractéristiques de ces discours, avec l’idée que celles-ci renvoient à des spécificités du cinéma français et qu’elles invitent à réfléchir à des transformations qui se sont produites ces toutes dernières décennies.",
+ "keywords": "",
+ "id": "duval-2022-la-crise-est-declaree-letat-du-cinema-francais-es",
+ "cover": "covers/duval-2022-la-crise-est-declaree-letat-du-cinema-francais-es.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "La crise est déclarée. L’état du cinéma français est-il (encore) une affaire d’État ?",
+   "file": "001.html",
+   "words": 6328
+  }
+ ],
+ "wordCount": 6328,
+ "fingerprint": "la-crise-est-declaree-letat-du-cinema-francais-est-il-encore-une-affaire-detat|julien-duval",
+ "contentHash": "36d86d5b955827b4a2affb14d7c1764a422d99fc",
+ "qa": {
+  "sourceWords": 6328,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

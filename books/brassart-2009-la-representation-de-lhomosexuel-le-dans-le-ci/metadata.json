@@ -1,0 +1,40 @@
+{
+ "title": "La représentation de l’homosexuel(le) dans le cinéma français. Quelques pistes de réflexion",
+ "author": "Alain Brassart",
+ "year": 2009,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Double jeu. Théâtre / Cinéma — Double jeu, 5 | 2009  Représentations de l’Autre au théâtre et au cinéma",
+ "source": "https://journals.openedition.org/doublejeu/1570",
+ "doi": "https://doi.org/10.4000/doublejeu.1570",
+ "license": "CC BY-NC 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 42,
+ "summary": "Malgré une plus grande visibilité des homosexuel-le-s, à la télévision comme au cinéma, notamment depuis l’adoption du PACS (1999), les gays et les lesbiennes sont aujourd’hui encore très souvent stigmatisés comme en témoignent les nombreux actes homophobes, parfois violents, dont ils sont régulièrement victimes. L’homosexuel-le est cet Autre dont l’étrangeté peut susciter l’angoisse de la différence comme l’ont montré les auteurs de La ...",
+ "keywords": "",
+ "id": "brassart-2009-la-representation-de-lhomosexuel-le-dans-le-ci",
+ "cover": "covers/brassart-2009-la-representation-de-lhomosexuel-le-dans-le-ci.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "La représentation de l’homosexuel(le) dans le cinéma français. Quelques pistes de réflexion",
+   "file": "001.html",
+   "words": 7635
+  }
+ ],
+ "wordCount": 7635,
+ "fingerprint": "la-representation-de-lhomosexuel-le-dans-le-cinema-francais-quelques-pistes-de-reflexion|alain-brassart",
+ "contentHash": "ce82ef3c2c19792aaa7a1b8f1c9532afa1425d8c",
+ "qa": {
+  "sourceWords": 7635,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

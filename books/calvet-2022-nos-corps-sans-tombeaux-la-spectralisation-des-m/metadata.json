@@ -1,0 +1,40 @@
+{
+ "title": "Nos corps sans tombeaux… La spectralisation des migrants au cinéma",
+ "author": "Yann Calvet",
+ "year": 2022,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Double jeu. Théâtre / Cinéma — Double jeu, 19 | 2022  Exils",
+ "source": "https://journals.openedition.org/doublejeu/2978",
+ "doi": "https://doi.org/10.4000/doublejeu.2978",
+ "license": "CC BY 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "subjects": [
+  "Transnational / migrations"
+ ],
+ "relevance": 42,
+ "summary": "Depuis quelques années, nous voyons apparaître, sur les écrans de cinéma, des documentaires et des films qui traitent la question migratoire de manière fantastique, ouvrant la représentation du réel sur l’invisible et le fantomatique, composant une dialectique de l’absence. Cette spectralisation des images cinématographiques a une histoire, européenne d’abord, avec la production culturelle qui suit les deux guerres mondiales du XXe siècle, américaine surtout, car les États-Unis sont, par leur propension à exhumer en littérature et au cinéma tous les morts de l’Histoire, fascinés par le retour des spectres et des fantômes. À partir de quelques films contemporains, le documentaire La Mécanique des flux (2016) de Nathalie Loubeyre, les films de fiction L’Ordre des choses (2017) d’Andrea Segre et Atlantique (2019) de Mati Diop, nous nous proposons d’interroger cette nouvelle « poétique » de la « hantise » dans des œuvres concernant les crises migratoires contemporaines.",
+ "keywords": "",
+ "id": "calvet-2022-nos-corps-sans-tombeaux-la-spectralisation-des-m",
+ "cover": "covers/calvet-2022-nos-corps-sans-tombeaux-la-spectralisation-des-m.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Nos corps sans tombeaux… La spectralisation des migrants au cinéma",
+   "file": "001.html",
+   "words": 4471
+  }
+ ],
+ "wordCount": 4471,
+ "fingerprint": "nos-corps-sans-tombeaux-la-spectralisation-des-migrants-au-cinema|yann-calvet",
+ "contentHash": "e8f5b89ca573e4a8bae79838b84bfcaf276de7fd",
+ "qa": {
+  "sourceWords": 4471,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

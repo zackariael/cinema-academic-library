@@ -1,0 +1,47 @@
+{
+ "title": "Edgar Morin et les théories sociales du cinéma en France. Anthropologie sociologique et humanisme",
+ "author": "Valérie Vignaux",
+ "year": 2021,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Revue d’histoire des sciences humaines — Revue d’histoire des sciences humaines, 39 | 2021  Savant cinéma",
+ "source": "https://journals.openedition.org/rhsh/6338",
+ "doi": "https://doi.org/10.4000/rhsh.6338",
+ "license": "CC BY 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "subjects": [
+  "Sociologie",
+  "Théorie / analyse filmique"
+ ],
+ "relevance": 42,
+ "summary": "Les propositions d’Edgar Morin quant au cinéma, principalement développées au cours des années 1950, ont longtemps été considérées comme singulières. Pour en restituer les spécificités, l’étude s’attache à retracer son parcours, depuis sa découverte du cinéma dans l’entre-deux-guerres, ses activités résistantes, jusqu’à sa rencontre avec Georges Friedmann et son intégration au groupe de recherche qu’il dirige à l’Institut de filmologie. Trajectoire qui rend manifeste l’existence d’une école française du cinéma comme fait social, active depuis les années 1920 et comprenant entre autres Henri Wallon, Léon Moussinac ou Georges Sadoul. Ainsi replacée dans son contexte intellectuel et institutionnel, l’œuvre d’Edgar Morin trouve place dans une histoire des théories françaises du cinéma.",
+ "keywords": "filmologie; Edgar Morin; théorie du cinéma; histoire du cinéma; sociologie du cinéma; filmology; film theory; film history; sociology of cinema",
+ "id": "vignaux-2021-edgar-morin-et-les-theories-sociales-du-cinema",
+ "cover": "covers/vignaux-2021-edgar-morin-et-les-theories-sociales-du-cinema.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Edgar Morin et les théories sociales du cinéma en France. Anthropologie sociologique et humanisme (1/2)",
+   "file": "001.html",
+   "words": 8957
+  },
+  {
+   "n": 2,
+   "title": "Edgar Morin et les théories sociales du cinéma en France. Anthropologie sociologique et humanisme (2/2)",
+   "file": "002.html",
+   "words": 512
+  }
+ ],
+ "wordCount": 9469,
+ "fingerprint": "edgar-morin-et-les-theories-sociales-du-cinema-en-france-anthropologie-sociologique-et-humanisme|valerie-vignaux",
+ "contentHash": "880cd252f0d03fc3d3bed0ceb3ab06b89ff25ec3",
+ "qa": {
+  "sourceWords": 9469,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

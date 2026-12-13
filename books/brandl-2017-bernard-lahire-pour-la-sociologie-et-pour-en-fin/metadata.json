@@ -1,0 +1,40 @@
+{
+ "title": "Bernard Lahire, Pour la sociologie. Et pour en finir avec une prétendue « culture de l’excuse ». Paris, Éd. La Découverte, coll. Cahiers libres, 2016, 183 pages",
+ "author": "Emmanuel Brandl",
+ "year": 2017,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Questions de communication — Questions de communication, 31 | 2017  Humanités numériques, corpus et sens",
+ "source": "https://journals.openedition.org/questionsdecommunication/11376",
+ "doi": "https://doi.org/10.4000/questionsdecommunication.11376",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Sociologie"
+ ],
+ "relevance": 42,
+ "summary": "Bernard Lahire nous propose un ouvrage clair, accessible et cependant précis, visant à déconstruire les présupposés qu’une certaine intelligentsia française semble porter sur la sociologie en s’appuyant sur une analyse de l’ouvrage pamphlétaire de Philippe Val, Malaise dans l’inculture (Paris, Grasset, 2015). L’hypothèse défendue par Philippe Val consiste à dire qu’en analysant les systèmes de contraintes qui pèsent sur les individus, la sociologie nourrie une « culture de l’excuse ». C’est c...",
+ "keywords": "",
+ "id": "brandl-2017-bernard-lahire-pour-la-sociologie-et-pour-en-fin",
+ "cover": "covers/brandl-2017-bernard-lahire-pour-la-sociologie-et-pour-en-fin.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Bernard Lahire, Pour la sociologie. Et pour en finir avec une prétendue « culture de l’excuse ». Paris, Éd. La Découverte, coll. Cahiers libres, 2016, 183 pages",
+   "file": "001.html",
+   "words": 1646
+  }
+ ],
+ "wordCount": 1646,
+ "fingerprint": "bernard-lahire-pour-la-sociologie-et-pour-en-finir-avec-une-pretendue-culture-de-lexcuse-paris-ed-la-decouverte-coll-cahiers-libres-2016-183-pages|emmanuel-brandl",
+ "contentHash": "60500a2cc82d4316fc9ac12526fbc307b1f9a40e",
+ "qa": {
+  "sourceWords": 1646,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

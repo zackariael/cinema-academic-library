@@ -1,0 +1,52 @@
+{
+ "title": "D’une sociologie de la médiation à une pragmatique des attachements. Retour sur un parcours sociologique au sein du CSI",
+ "author": "Antoine Hennion",
+ "year": 2013,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "SociologieS — SociologieS, Théories et recherches",
+ "source": "https://journals.openedition.org/sociologies/4353",
+ "doi": "https://doi.org/10.4000/sociologies.4353",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Sociologie"
+ ],
+ "relevance": 36,
+ "summary": "Cet article a été rédigé à partir d’un entretien réalisé avec Antoine Hennion par Alexandre Monnin, jeune philosophe intéressé par les relations entre le développement actuel du Web et l’approche en termes d’acteur-réseau, d’association et de médiation défendue au CSI (Centre de sociologie de l’innovation) dans les années 1980. Le texte a été repris en mettant l’accent sur un retour réflexif du chercheur sur son propre parcours, moins pour figer l’histoire qu’au contraire pour la relire en fonction de questions actuelles. L’auteur montre la préoccupation de Lucien Karpik, dès les origines du CSI, de développer une sociologie sensible aux objets dont elle parle (droit, science et technique, entreprise, culture) et discute les points communs et les différences entre les travaux conduits alors au CSI sur les sciences et les techniques (STS) et sur la culture : choix de termes comme traduction ou médiation, par exemple, ou rapport différent à la sociologie critique de Pierre Bourdieu, dont l’influence dépendait des domaines. L’article revient ensuite sur la lente émergence des thèmes pragmatistes en France et les conceptions diverses auxquelles ils ont donné lieu, notamment à l’occasion de débats avec le GSPM (Groupe de sociologie politique et morale) et le CEMS (Centre d’étude des mouvements sociaux) autour de la question des objets, ou des théories de l’action venues des USA. Enfin, partant de cette généalogie, l’auteur explicite la façon dont il conçoit une possible réappropriation du pragmatisme depuis ses propres travaux sur les amateurs et les attachements.",
+ "keywords": "culture; acteur-réseau; pragmatisme; attachement; médiation; traduction; Centre de sociologie de l’innovation; William James; pragmatism; attachment; translation; actor-network; William James; Center for the Sociology of Innovation",
+ "id": "hennion-2013-dune-sociologie-de-la-mediation-a-une-pragmatiq",
+ "cover": "covers/hennion-2013-dune-sociologie-de-la-mediation-a-une-pragmatiq.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "D’une sociologie de la médiation à une pragmatique des attachements. Retour sur un parcours sociologique au sein du CSI (1/3)",
+   "file": "001.html",
+   "words": 8891
+  },
+  {
+   "n": 2,
+   "title": "D’une sociologie de la médiation à une pragmatique des attachements. Retour sur un parcours sociologique au sein du CSI (2/3)",
+   "file": "002.html",
+   "words": 8968
+  },
+  {
+   "n": 3,
+   "title": "D’une sociologie de la médiation à une pragmatique des attachements. Retour sur un parcours sociologique au sein du CSI (3/3)",
+   "file": "003.html",
+   "words": 715
+  }
+ ],
+ "wordCount": 18574,
+ "fingerprint": "dune-sociologie-de-la-mediation-a-une-pragmatique-des-attachements-retour-sur-un-parcours-sociologique-au-sein-du-csi|antoine-hennion",
+ "contentHash": "c152d16bbe7b8d7a1056cd890eb1ea1798f93bdd",
+ "qa": {
+  "sourceWords": 18574,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

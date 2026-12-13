@@ -1,0 +1,46 @@
+{
+ "title": "W+B Hein, XSCREEN et la réception impossible du cinéma élargi en Allemagne",
+ "author": "Nicolas Brulhart",
+ "year": 2012,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Décadrages. Cinéma, à travers champs — Décadrages, 21-22 | 2012  Cinéma élargi",
+ "source": "https://journals.openedition.org/decadrages/677",
+ "doi": "https://doi.org/10.4000/decadrages.677",
+ "license": "CC BY-NC-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+ "subjects": [
+  "Réception / publics"
+ ],
+ "relevance": 42,
+ "summary": "Cette étude s’intéresse aux implications de Wilhelm et Birgit Hein dans la scène du cinéma élargi en Allemagne, en se concentrant sur la programmation de la salle indépendante XSCREEN. Elle met ainsi au jour une tension entre les expérimentations underground et la scène plus institutionnalisée de l’art, à l’époque où se manifeste une volonté d’intégrer le film au sein des musées et des galeries.",
+ "keywords": "",
+ "id": "brulhart-2012-w-b-hein-xscreen-et-la-reception-impossible-du",
+ "cover": "covers/brulhart-2012-w-b-hein-xscreen-et-la-reception-impossible-du.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "W+B Hein, XSCREEN et la réception impossible du cinéma élargi en Allemagne (1/2)",
+   "file": "001.html",
+   "words": 8996
+  },
+  {
+   "n": 2,
+   "title": "W+B Hein, XSCREEN et la réception impossible du cinéma élargi en Allemagne (2/2)",
+   "file": "002.html",
+   "words": 1657
+  }
+ ],
+ "wordCount": 10653,
+ "fingerprint": "w-b-hein-xscreen-et-la-reception-impossible-du-cinema-elargi-en-allemagne|nicolas-brulhart",
+ "contentHash": "5067ef560a5531a2cc0466c5ab9d3fdac5d2f7f3",
+ "qa": {
+  "sourceWords": 10653,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

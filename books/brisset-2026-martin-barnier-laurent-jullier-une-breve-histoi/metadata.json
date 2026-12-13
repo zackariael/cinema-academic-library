@@ -1,0 +1,40 @@
+{
+ "title": "Martin Barnier, Laurent Jullier, Une brève histoire du cinéma, 1895-2025",
+ "author": "Frédérique Brisset",
+ "year": 2026,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Lectures — Lectures, Les comptes rendus",
+ "source": "https://journals.openedition.org/lectures/72133",
+ "doi": "https://doi.org/10.4000/16mg3",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 36,
+ "summary": "Raconter l’histoire du cinéma, c’est un peu concurrencer Sisyphe ou Pénélope : remettre sur le métier tout ce qui a déjà été écrit, tant les transformations du septième art questionnent continûment ce que l’on pensait savoir et avoir compris. On ne tentera donc pas de résumer Une Brève histoire du cinéma, l’ouvrage de Martin Barnier et Laurent Jullier, tous deux professeurs d’études cinématographiques, le premier à l’université de Lorraine et le second à l’université Lumière-Lyon 2, dont ils ...",
+ "keywords": "",
+ "id": "brisset-2026-martin-barnier-laurent-jullier-une-breve-histoi",
+ "cover": "covers/brisset-2026-martin-barnier-laurent-jullier-une-breve-histoi.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Martin Barnier, Laurent Jullier, Une brève histoire du cinéma, 1895-2025",
+   "file": "001.html",
+   "words": 1644
+  }
+ ],
+ "wordCount": 1644,
+ "fingerprint": "martin-barnier-laurent-jullier-une-breve-histoire-du-cinema-1895-2025|frederique-brisset",
+ "contentHash": "175fc1029b92a635cae7e4850c132f89ae360d97",
+ "qa": {
+  "sourceWords": 1644,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

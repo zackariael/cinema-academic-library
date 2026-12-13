@@ -1,0 +1,42 @@
+{
+ "title": "Dismédiations cinématographiques : commutations poétiques",
+ "author": "Gabriele Stera",
+ "year": 2025,
+ "lang": "fr",
+ "type": "article",
+ "halType": "ART",
+ "source": "https://hal.science/hal-05483543v1",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Théorie / analyse filmique"
+ ],
+ "keywords": "Media aesthetics; Accessibility technologies Blind and Low Vision; Film studies; Media theory; Disability studies; Technologies d'accessibilité; Esthétique des médias; Archéologie des Média; Théorie des média; Handicap - Accessibilité; Cinéma aveugle",
+ "summary": "À partir du concept de dismédiation, issu des disability studies anglophones, cet article propose une mise en relation entre les théories des médias et les études du handicap dans le champ du cinéma. Il explore la manière dont les technologies d’accessibilité peuvent être envisagées non seulement comme des dispositifs techniques, mais aussi comme des opérateurs esthétiques et poétiques. En interrogeant et en renversant les hiérarchies phénoménologiques dominantes, les habitudes rhétoriques et les conceptions médiatiques qui les sous-tendent, l’article esquisse les contours d’un cinéma aveugle pensé comme une pratique cinématographique à part entière. En adoptant une perspective dismédiatique, il invite à repenser les relations entre perception, médium et accessibilité, et à considérer le cinéma aveugle non comme un oxymore, mais comme un horizon critique et créatif pour les études cinématographiques contemporaines.",
+ "relevance": 48,
+ "publisher": "HAL",
+ "id": "stera-2025-dismediations-cinematographiques-commutations-poe",
+ "cover": "covers/stera-2025-dismediations-cinematographiques-commutations-poe.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Dismédiations cinématographiques : commutations poétiques",
+   "file": "001.html",
+   "words": 3674
+  }
+ ],
+ "wordCount": 3674,
+ "fingerprint": "dismediations-cinematographiques-commutations-poetiques|gabriele-stera",
+ "contentHash": "08df3b13a1f6d2c3a4cac3f9a183077764530177",
+ "qa": {
+  "sourceWords": 3719,
+  "keptRatio": 0.988,
+  "log": [
+   "No outline found: book kept as page-ranged sections."
+  ],
+  "pages": 10,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

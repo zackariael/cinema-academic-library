@@ -1,0 +1,40 @@
+{
+ "title": "Le cinéma en Afrique : l’impossible industrie",
+ "author": "Claude Forest",
+ "year": 2012,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Mise au point. Cahiers de l’association française des enseignants et chercheurs en cinéma et audiovisuel — Mise au point, 4 | 2012  Tribulations numériques du Cinéma et de l’Audiovisuel à l’amorce du 21e siècle",
+ "source": "https://journals.openedition.org/map/800",
+ "doi": "https://doi.org/10.4000/map.800",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma africain"
+ ],
+ "relevance": 42,
+ "summary": "Les complaintes sont nombreuses face aux difficultés de la production cinématographique comme à la fermeture des salles sur un continent africain aux évolutions hétérogènes. Une analyse des causes qui ont mené à cette situation et un état des lieux de cette industrie constituent un préalable indispensable à l’éventuelle adoption de remèdes appropriés. Si quelques pays comme le Nigéria ou l’Afrique du Sud font figure d’exceptions sans pour autant pouvoir devenir des modèles, il n’est pas certain que la numérisation contemporaine de la filière aide à surmonter radicalement ses difficultés structurelles. Au-delà des discours convenus d’apitoiement ou de déploration, il conviendra d’étudier les principaux symptômes et leurs multiples causes, à commencer par les attentes et comportements des publics, mais également les dysfonctionnements politiques et économiques beaucoup plus larges qui touchent une majorité de ces nations et interdisent la structuration pérenne d’une industrie du cinéma, sans empêcher l’émergence d’autres formes de partage collectif d’images diffusées qui retiennent peu l’attention des nations occidentales bien que massivement pratiquées.",
+ "keywords": "distribution; salles de cinéma; économie du cinéma; industrie cinématographique; Afrique; production; exploitation; piratage; régulation du marché; economy of the cinema; film industry; Africa; cinemas; hacking; market’s regulation",
+ "id": "forest-2012-le-cinema-en-afrique-limpossible-industrie",
+ "cover": "covers/forest-2012-le-cinema-en-afrique-limpossible-industrie.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Le cinéma en Afrique : l’impossible industrie",
+   "file": "001.html",
+   "words": 7552
+  }
+ ],
+ "wordCount": 7552,
+ "fingerprint": "le-cinema-en-afrique-limpossible-industrie|claude-forest",
+ "contentHash": "626f0af115e7151042de682d1ba908b0b797e6a9",
+ "qa": {
+  "sourceWords": 7552,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

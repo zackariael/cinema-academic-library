@@ -1,0 +1,42 @@
+{
+ "title": "Corpus-based Cultivation of Critical Language Awareness: A Case Study on English Film Subtitles",
+ "author": "Tingting Su; Mohamed Abdou Moindjie; Manjet Kaur Mehar Singh",
+ "year": 2024,
+ "lang": "en",
+ "type": "article",
+ "halType": "ART",
+ "source": "https://hal.science/hal-05728723v1",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Critique"
+ ],
+ "keywords": "Critical Language Awareness; Film Subtitles; Language Education",
+ "summary": "This study examines the use of English film subtitles to cultivate critical language awareness (CLA) and enhance language skills via a corpus-based approach. Creating and analyzing a specialized corpus of film subtitles reveals the cultural, social, and ideological dimensions of language usage. The findings show that filmsubtitles provide an authentic context for language learning, improving the comprehension of diverse linguistic expressions. This approach fosters cultural awareness and critical thinking, bridging linguistic proficiency and cultural understanding. While focusing on English, the methodology is adaptable to various languages. This research offers novel insights into language education, particularly in applying corpus-based methods for CLA and practical language skill enhancement.",
+ "relevance": 42,
+ "publisher": "HAL",
+ "id": "singh-2024-corpus-based-cultivation-of-critical-language-awa",
+ "cover": "covers/singh-2024-corpus-based-cultivation-of-critical-language-awa.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Corpus-based Cultivation of Critical Language Awareness: A Case Study on English Film Subtitles",
+   "file": "001.html",
+   "words": 5379
+  }
+ ],
+ "wordCount": 5379,
+ "fingerprint": "corpus-based-cultivation-of-critical-language-awareness-a-case-study-on-english-film-subtitles|tingting-su-mohamed-abdou-moindjie-manjet-kaur-mehar-singh",
+ "contentHash": "ea28db2da645356319bfbd9abf6f1a73e674a675",
+ "qa": {
+  "sourceWords": 5353,
+  "keptRatio": 1.005,
+  "log": [
+   "No outline found: book kept as page-ranged sections."
+  ],
+  "pages": 16,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

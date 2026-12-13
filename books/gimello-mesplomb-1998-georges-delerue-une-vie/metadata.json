@@ -1,0 +1,89 @@
+{
+ "title": "Georges Delerue. Une vie",
+ "author": "Frédéric Gimello-Mesplomb",
+ "year": 1998,
+ "lang": "fr",
+ "type": "book",
+ "halType": "OUV",
+ "source": "https://hal.science/hal-01859106v1",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Réception / publics",
+  "Critique",
+  "Festivals",
+  "Sociologie",
+  "Transnational / migrations",
+  "Théorie / analyse filmique"
+ ],
+ "keywords": "Georges Delerue; Frédéric Gimello-Mesplomb; OpenCulture; Biografi; Filmmusik; Soundtrack; Partitur; Fransk komponist; Musik fra det 20 århundrede; Filmhistorie; Nouvelle Vague; Fransk nybølge; Hollywood; François Truffaut; Philippe de Broca; Jean-Luc Godard; Alain Resnais; Henri Colpi; Oliver Stone; Fred Zinnemann; Jean Vilar; Raymond Hermantier; Boris Vian; Alfred Desenclos; Darius Milhaud; Den s",
+ "summary": "Nous avons tous en mémoire les accords bouleversants du \"Mépris\" ou la ritournelle enjouée de \"Jules et Jim\". Derrière ces mélodies iconiques se cache le destin exceptionnel d'un créateur hors norme. L'ouvrage de Frédéric Gimello-Mesplomb, \"Georges Delerue, Une vie\", dresse le portrait intime de l'un des plus grands compositeurs du vingtième siècle. Couronné par trois Césars et un Oscar, Georges Delerue a façonné le paysage sonore de plus de quatre cents films. Cette biographie richement documentée retrace le parcours de l'artiste, de ses racines ouvrières à Roubaix jusqu'à la consécration d'Hollywood. L'histoire débute par une épreuve : un accident à la colonne vertébrale contraint le jeune métallurgiste de quatorze ans à l'immobilité. La musique devient son refuge. Vocation tardive mais fulgurante, il intègre le Conservatoire de Roubaix puis le Conservatoire National Supérieur de Musique de Paris. Dans l'effervescence de l'après-guerre, il étudie auprès de maîtres comme Darius Milhaud, qui le pousse vers la scène et l'\"Art Total\". Ses premières armes se forgent au théâtre. Régisseur de la Musique au T.N.P., il accompagne Jean Vilar lors des premiers Festivals d'Avignon et collabore avec Raymond Hermantier à Nîmes. Explorateur sonore, il conçoit des spectacles \"son et lumière\" et crée l'opéra \"Le Chevalier de Neige\" avec Boris Vian. Mais c'est l'avènement de la Nouvelle Vague qui scelle sa véritable rencontre avec le cinéma. Rejetant le traditionalisme, il invente un nouveau",
+ "relevance": 36,
+ "publisher": "HAL",
+ "id": "gimello-mesplomb-1998-georges-delerue-une-vie",
+ "cover": "covers/gimello-mesplomb-1998-georges-delerue-une-vie.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Georges Delerue. Une vie — p. 1–20 (1/8)",
+   "file": "001.html",
+   "words": 8739
+  },
+  {
+   "n": 2,
+   "title": "Georges Delerue. Une vie — p. 21–35 (2/8)",
+   "file": "002.html",
+   "words": 8601
+  },
+  {
+   "n": 3,
+   "title": "Georges Delerue. Une vie — p. 36–52 (3/8)",
+   "file": "003.html",
+   "words": 8795
+  },
+  {
+   "n": 4,
+   "title": "Georges Delerue. Une vie — p. 53–67 (4/8)",
+   "file": "004.html",
+   "words": 8596
+  },
+  {
+   "n": 5,
+   "title": "Georges Delerue. Une vie — p. 68–85 (5/8)",
+   "file": "005.html",
+   "words": 8945
+  },
+  {
+   "n": 6,
+   "title": "Georges Delerue. Une vie — p. 86–99 (6/8)",
+   "file": "006.html",
+   "words": 8520
+  },
+  {
+   "n": 7,
+   "title": "Georges Delerue. Une vie — p. 100–120 (7/8)",
+   "file": "007.html",
+   "words": 8910
+  },
+  {
+   "n": 8,
+   "title": "Georges Delerue. Une vie — p. 121–149 (8/8)",
+   "file": "008.html",
+   "words": 7064
+  }
+ ],
+ "wordCount": 68170,
+ "fingerprint": "georges-delerue-une-vie|frederic-gimello-mesplomb",
+ "contentHash": "454f562cfbd45aaf9c201d31e59774b7386d7832",
+ "qa": {
+  "sourceWords": 67898,
+  "keptRatio": 1.004,
+  "log": [
+   "No outline found: book kept as page-ranged sections."
+  ],
+  "pages": 149,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

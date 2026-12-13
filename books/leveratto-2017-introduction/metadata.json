@@ -1,0 +1,37 @@
+{
+ "title": "Introduction",
+ "author": "Jean-Marc Leveratto",
+ "year": 2017,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Culture & Musées. Muséologie et recherches sur la culture — Culture & Musées, 29 | 2017  Conserver et transmettre la performance artistique",
+ "source": "https://journals.openedition.org/culturemusees/1057",
+ "doi": "https://doi.org/10.4000/culturemusees.1057",
+ "license": "All rights reserved",
+ "licenseUrl": "",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 36,
+ "summary": "S’il peut sembler spontanément, à la lecture de son titre, que l’objet de ce numéro a déjà donné lieu à une lit­térature scientifique abondante, c’est du fait de la place prise aujourd’hui dans l’espace public français par l’art contemporain. Tel un trou noir, il exerce une attraction esthétique si forte qu’il absorbe toute la matière artistique de la « performance », faisant oublier qu’elle est constitutive des arts du spectacle vivant, comme le rappelle leur dénomination académique – Perfor...",
+ "keywords": "",
+ "id": "leveratto-2017-introduction",
+ "mode": "live",
+ "cover": "covers/leveratto-2017-introduction.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Introduction",
+   "url": "https://journals.openedition.org/culturemusees/1057",
+   "words": 4667
+  }
+ ],
+ "wordCount": 4667,
+ "fingerprint": "introduction|jean-marc-leveratto",
+ "qa": {
+  "verified": "2026-12-13",
+  "chaptersWithText": 1,
+  "log": []
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "title": "Filmic Analogies : the Trojan War in the Present. Notes toward an African Oresteia (Pier Paolo Pasolini, 1969), Troy (Wolfgang Petersen, 2004)",
+ "author": "Anne-Violaine Houcke",
+ "year": 2017,
+ "lang": "en",
+ "type": "article",
+ "halType": "ART",
+ "source": "https://hal.science/hal-03986259v1",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma africain"
+ ],
+ "keywords": "Star; Myth; Invention; Analogy; Antiquity-contemporaneity; Cinema; Mythe; Star; Invention; Analogie; Antiquité-contemporain; Cinéma",
+ "summary": "The comparison, a priori senseless, between Pasolini’s Notes Toward an African Oresteia (1969) and Wolfgang Petersen’s Troy (2004) allows us to identify the ideology that underlies each of the two poetics implemented in these films : two conceptions of the relationship between the Antiquity and the present, between History and myth, and two very different understandings of what cinema is and how it relates to the world. In Pasolini’s film, the explicit analogy between the Trojan War and the Biafran War is simultaneously a moment of the political analogical discourse structuring the whole movie – seeing the Third World as a place of resistance, seen as still possible, to neocapitalistic “homologation” – and the expression of the capacity of the cinematic medium to put itself in the service of the reality, in so far as it can bring to light the myth still present in the reality, in the bodies of the humbles in particular, and to fictionalize from there. In Troy, the rather loose analogy between the Trojan War and the War in Iraq contributes to the historicization and rationalization of the ancient episode, authorizing a shift from the ancient myth to a new cinematic myth. In this process, the cinema is no longer an archaeological tool allowing to “invent” (to discover and bring to light) the mythical dimension of reality : it creates and supplies myths, beginning with the stars.",
+ "relevance": 48,
+ "publisher": "HAL",
+ "id": "houcke-2017-filmic-analogies-the-trojan-war-in-the-present-n",
+ "cover": "covers/houcke-2017-filmic-analogies-the-trojan-war-in-the-present-n.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Filmic Analogies : the Trojan War in the Present. Notes toward an African Oresteia (Pier Paolo Pasolini, 1969), Troy (Wolfgang Petersen, 2004)",
+   "file": "001.html",
+   "words": 5672
+  }
+ ],
+ "wordCount": 5672,
+ "fingerprint": "filmic-analogies-the-trojan-war-in-the-present-notes-toward-an-african-oresteia-pier-paolo-pasolini-1969-troy-wolfgang-petersen-2004|anne-violaine-houcke",
+ "contentHash": "aa67b9e6df351ebb869aea8b2a0e3bb5d748ec4c",
+ "qa": {
+  "sourceWords": 5729,
+  "keptRatio": 0.99,
+  "log": [
+   "No outline found: book kept as page-ranged sections."
+  ],
+  "pages": 14,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

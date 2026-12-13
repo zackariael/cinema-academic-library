@@ -1,0 +1,46 @@
+{
+ "title": "Éthique et création dans la Chine contemporaine : du cinéma indépendant au cinéma d’auteur",
+ "author": "Flora Lichaa",
+ "year": 2018,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Les Cahiers d’Outre-Mer. Revue de géographie de Bordeaux — Les Cahiers d’Outre-Mer, 277 | 2018  Industries culturelles dans les Suds à l'heure de l'internet",
+ "source": "https://journals.openedition.org/com/8988",
+ "doi": "https://doi.org/10.4000/com.8988",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 36,
+ "summary": "Cet article se propose de réfléchir au rôle d’internet et du numérique dans l’émergence du « cinéma indépendant » (duli dianying) chinois à la fin des années 1990, et son intégration partielle au sein du marché domestique sous le terme « cinéma d’auteur » (zuozhe dianying) dans les années 2010. Nous montrons qu’avant l’avènement du numérique, le cinéma indépendant se fonde sur une éthique visant à éviter toute manipulation à l’égard des personnes filmées et du public. Les caméras digitales permettent aux indépendants de s’engager pleinement dans cette orientation, mais elles leur offrent surtout une autonomie structurelle, grâce à laquelle ils construisent un cadre professionnel alternatif à l’industrie du cinéma et de l’audiovisuel, régi par un ensemble de normes définies et acceptées collectivement. Ils élaborent ainsi une éthique professionnelle qui se démarque de celle, privilégiant la rationalité technique et la rentabilité économique, en vigueur dans l’industrie. Partant, nous soutenons que le tournant opéré par le numérique entraîne une transformation du mode de légitimation du cinéma indépendant : on passe de la revendication d’idées humanistes mises en œuvre à travers l’esthétique, à l’inscription de l’éthique au cœur même de la notion de profession. L’enjeu est toujours le même – favoriser l’écoute et le respect mutuel avec l’autre, mais il acquiert une légitimité renforcée en sortant du cadre idéologique pour s’insérer dans un cadre professionnel. En conclusion, nous interrogeons la possibilité de transférer cette éthique professionnelle dans l’industrie, à l’heure où des films indépendants parviennent à intégrer le marché, soutenus par les sources de financement et les espaces de diffusion fournis par le secteur des TIC.",
+ "keywords": "cinéma indépendant; internet et numérique; éthique professionnelle; art et marché; independent cinema; internet and digital technologies; professional ethic; art and the market; the ICT sector",
+ "id": "lichaa-2018-ethique-et-creation-dans-la-chine-contemporaine",
+ "cover": "covers/lichaa-2018-ethique-et-creation-dans-la-chine-contemporaine.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Éthique et création dans la Chine contemporaine : du cinéma indépendant au cinéma d’auteur (1/2)",
+   "file": "001.html",
+   "words": 8987
+  },
+  {
+   "n": 2,
+   "title": "Éthique et création dans la Chine contemporaine : du cinéma indépendant au cinéma d’auteur (2/2)",
+   "file": "002.html",
+   "words": 850
+  }
+ ],
+ "wordCount": 9837,
+ "fingerprint": "ethique-et-creation-dans-la-chine-contemporaine-du-cinema-independant-au-cinema-dauteur|flora-lichaa",
+ "contentHash": "2ae6686078e89dc0bb7bbb1700bcf056bf3155fc",
+ "qa": {
+  "sourceWords": 9837,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

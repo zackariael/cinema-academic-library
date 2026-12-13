@@ -1,0 +1,37 @@
+{
+ "title": "Les outils numériques au service de la diffusion cinématographique. Le cas du transport dématérialisé des films vers la salle de cinéma",
+ "author": "Clémence Allamand",
+ "year": 2019,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Terminal. Technologie de l'information, culture & société — Terminal, 124 | 2019  Vivre dans un monde sous algorithmes",
+ "source": "https://journals.openedition.org/terminal/4261",
+ "doi": "https://doi.org/10.4000/terminal.4261",
+ "license": "All rights reserved",
+ "licenseUrl": "",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 42,
+ "summary": "Le basculement des salles de cinéma vers la projection numérique à partir de 2009 a permis l’émergence ou l’entrée de nouveaux acteurs au sein du secteur de la diffusion cinématographique offrant des services liés à leurs compétences dans le domaine des TIC, et répondant ainsi à l’évolution des pratiques et usages des professionnels de la filière traditionnelle. Cet article se propose, à partir d’une enquête de terrain effectuée auprès des différents acteurs du secteur du transport dématérialisé des films vers la salle de cinéma, et de professionnels amenés à utiliser ces outils, de mener une réflexion sur l’identité, le rôle et l’insertion de ces acteurs dans la filière traditionnelle, et plus particulièrement au prisme d’une indépendance supposée – plus ou moins large –, souvent revendiquée, ou au contraire d’une appartenance à un groupe. Il s’agit de s’interroger sur les différentes stratégies développées par ces acteurs ainsi que sur les enjeux socio-économiques et politiques qui en découlent.",
+ "keywords": "cinéma; diffusion numérique; dématérialisation",
+ "id": "allamand-2019-les-outils-numeriques-au-service-de-la-diffusi",
+ "mode": "live",
+ "cover": "covers/allamand-2019-les-outils-numeriques-au-service-de-la-diffusi.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Les outils numériques au service de la diffusion cinématographique. Le cas du transport dématérialisé des films vers la salle de cinéma",
+   "url": "https://journals.openedition.org/terminal/4261",
+   "words": 5610
+  }
+ ],
+ "wordCount": 5610,
+ "fingerprint": "les-outils-numeriques-au-service-de-la-diffusion-cinematographique-le-cas-du-transport-dematerialise-des-films-vers-la-salle-de-cinema|clemence-allamand",
+ "qa": {
+  "verified": "2026-12-13",
+  "chaptersWithText": 1,
+  "log": []
+ }
+}

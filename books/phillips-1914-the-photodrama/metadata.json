@@ -19,164 +19,158 @@
  "chapters": [
   {
    "n": 1,
-   "title": "The Photodrama",
+   "title": "THE PHOTODRAMA",
    "file": "001.html",
-   "words": 5
+   "words": 677
   },
   {
    "n": 2,
-   "title": "THE PHOTODRAMA",
-   "file": "002.html",
-   "words": 672
-  },
-  {
-   "n": 3,
    "title": "INTRODUCTION",
-   "file": "003.html",
+   "file": "002.html",
    "words": 1081
   },
   {
-   "n": 4,
+   "n": 3,
    "title": "FOREWORD",
-   "file": "004.html",
+   "file": "003.html",
    "words": 1951
   },
   {
-   "n": 5,
+   "n": 4,
    "title": "CHAPTER I",
-   "file": "005.html",
+   "file": "004.html",
    "words": 764
   },
   {
-   "n": 6,
+   "n": 5,
    "title": "CHAPTER II",
-   "file": "006.html",
+   "file": "005.html",
    "words": 1303
   },
   {
-   "n": 7,
+   "n": 6,
    "title": "CHAPTER III",
-   "file": "007.html",
+   "file": "006.html",
    "words": 1669
   },
   {
-   "n": 8,
+   "n": 7,
    "title": "CHAPTER IV",
-   "file": "008.html",
+   "file": "007.html",
    "words": 3232
   },
   {
-   "n": 9,
+   "n": 8,
    "title": "CHAPTER V",
-   "file": "009.html",
+   "file": "008.html",
    "words": 1817
   },
   {
-   "n": 10,
+   "n": 9,
    "title": "CHAPTER VI",
-   "file": "010.html",
+   "file": "009.html",
    "words": 2068
   },
   {
-   "n": 11,
+   "n": 10,
    "title": "CHAPTER VII",
-   "file": "011.html",
+   "file": "010.html",
    "words": 1923
   },
   {
-   "n": 12,
+   "n": 11,
    "title": "CHAPTER VIII",
-   "file": "012.html",
+   "file": "011.html",
    "words": 1978
   },
   {
-   "n": 13,
+   "n": 12,
    "title": "CHAPTER IX",
-   "file": "013.html",
+   "file": "012.html",
    "words": 2229
   },
   {
-   "n": 14,
+   "n": 13,
    "title": "CHAPTER I",
-   "file": "014.html",
+   "file": "013.html",
    "words": 780
   },
   {
-   "n": 15,
+   "n": 14,
    "title": "CHAPTER II",
-   "file": "015.html",
+   "file": "014.html",
    "words": 1521
   },
   {
-   "n": 16,
+   "n": 15,
    "title": "CHAPTER III",
-   "file": "016.html",
+   "file": "015.html",
    "words": 1071
   },
   {
-   "n": 17,
+   "n": 16,
    "title": "CHAPTER IV",
-   "file": "017.html",
+   "file": "016.html",
    "words": 1534
   },
   {
-   "n": 18,
+   "n": 17,
    "title": "CHAPTER V",
-   "file": "018.html",
+   "file": "017.html",
    "words": 658
   },
   {
-   "n": 19,
+   "n": 18,
    "title": "CHAPTER I",
-   "file": "019.html",
+   "file": "018.html",
    "words": 854
   },
   {
-   "n": 20,
+   "n": 19,
    "title": "CHAPTER II",
-   "file": "020.html",
+   "file": "019.html",
    "words": 1121
   },
   {
-   "n": 21,
+   "n": 20,
    "title": "CHAPTER III",
-   "file": "021.html",
+   "file": "020.html",
    "words": 884
   },
   {
-   "n": 22,
+   "n": 21,
    "title": "CHAPTER IV",
-   "file": "022.html",
+   "file": "021.html",
    "words": 1838
   },
   {
-   "n": 23,
+   "n": 22,
    "title": "CHAPTER V",
-   "file": "023.html",
+   "file": "022.html",
    "words": 1913
   },
   {
-   "n": 24,
+   "n": 23,
    "title": "CHAPTER I",
-   "file": "024.html",
+   "file": "023.html",
    "words": 1264
   },
   {
-   "n": 25,
+   "n": 24,
    "title": "CHAPTER II",
-   "file": "025.html",
+   "file": "024.html",
    "words": 3424
   },
   {
-   "n": 26,
+   "n": 25,
    "title": "GLOSSARY",
-   "file": "026.html",
+   "file": "025.html",
    "words": 2206
   }
  ],
  "wordCount": 39760,
  "fingerprint": "the-photodrama|henry-albert-phillips",
- "contentHash": "6d705a53d8007550d22cd1ad6a141d6eff998761",
+ "contentHash": "cd5651012ff656a97b40a790ff14293a1ffd5d9e",
  "qa": {
   "sourceWords": 39760,
   "keptRatio": 1.0,

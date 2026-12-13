@@ -371,7 +371,12 @@ def split_large(sections, max_words):
         if cur:
             chunks.append("\n".join(cur))
         for i, c in enumerate(chunks, 1):
-            out.append({"title": f"{s['title']} ({i}/{len(chunks)})", "html": c})
+            pages = re.findall(r"\[p\. (\d+)\]", c)
+            title = s["title"]
+            if pages:  # long untitled PDF parts: show the page range so the TOC is navigable
+                rng = pages[0] if pages[0] == pages[-1] else f"{pages[0]}–{pages[-1]}"
+                title = f"{title[:60]} — p. {rng}"
+            out.append({"title": f"{title} ({i}/{len(chunks)})", "html": c})
     return out
 
 
@@ -491,7 +496,20 @@ def main():
     sections = [s for s in sections if words(strip_tags(s["html"])) >= 5]
     if not sections:
         raise SystemExit("No readable text extracted (scanned document without OCR?).")
-    sections = split_large(sections, a.max_words)
+    # Fold title pages / dedications (< 60 words) into the following section.
+    merged = []
+    carry = ""
+    for s_ in sections:
+        if words(strip_tags(s_["html"])) < 60 and len(sections) > 1:
+            carry += s_["html"] + "\n"
+            continue
+        if carry:
+            s_ = dict(s_, html=carry + s_["html"])
+            carry = ""
+        merged.append(s_)
+    if carry and merged:
+        merged[-1]["html"] += "\n" + carry
+    sections = split_large(merged or sections, a.max_words)
 
     # Completeness: extracted words vs words found in source.
     out_words = sum(words(strip_tags(s["html"])) for s in sections)

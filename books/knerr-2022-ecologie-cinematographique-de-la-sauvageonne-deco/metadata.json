@@ -1,0 +1,40 @@
+{
+ "title": "« Écologie cinématographique de la “sauvageonne” : décoloniser les rapports environnementaux et genrés dans Lac aux dames (Marc Allégret, 1933-1934) »",
+ "author": "Roman Knerr",
+ "year": 2022,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Les chantiers de la création. Revue pluridisciplinaire en Lettres, Langues, Arts et Civilisations — Les chantiers de la création, 15 | 2022  Décoloniser le regard écologique?",
+ "source": "https://journals.openedition.org/lcc/6114",
+ "doi": "https://doi.org/10.4000/lcc.6114",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 36,
+ "summary": "En séparant par un lac une riche héritière et une « sauvageonne » (Puck), et en les reliant par un ingénieur déclassé, Lac aux dames (1934) exemplifie l’articulation des oppositions homme-femme et nature-culture. Ce film invite alors à questionner le regard andro/anthropocentré ainsi que l’entretien ou la subversion de l’« ordre écologique » par l’œuvre et par l'historien·ne. Lors du tournage, les hiérarchies naturalistes sont remises en cause par les agentivités non-humaines et les hybridations technico-environnementales, trouvant un écho au sein du récit par une symétrisation des points de vue et le mode d’être au monde alternatif de Puck. Pourtant, l’exotisation et l’altérisation de cette dernière en tant que personnification de la femme et de la nature « pures » répondent aux standards du cinéma colonial et encouragent la déresponsabilisation écologique, tandis que son interprète (Simone Simon) est essentialisée par la cinéphilie.",
+ "keywords": "cinéma; histoire; environnement; genre; exotisme; history; environment; gender; film; exotism",
+ "id": "knerr-2022-ecologie-cinematographique-de-la-sauvageonne-deco",
+ "cover": "covers/knerr-2022-ecologie-cinematographique-de-la-sauvageonne-deco.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "« Écologie cinématographique de la “sauvageonne” : décoloniser les rapports environnementaux et genrés dans Lac aux dames (Marc Allégret, 1933-1934) »",
+   "file": "001.html",
+   "words": 6683
+  }
+ ],
+ "wordCount": 6683,
+ "fingerprint": "ecologie-cinematographique-de-la-sauvageonne-decoloniser-les-rapports-environnementaux-et-genres-dans-lac-aux-dames-marc-allegret-1933-1934|roman-knerr",
+ "contentHash": "ef6b09ad7a19e6f1ea7d0b26b0c81926a8c4e29c",
+ "qa": {
+  "sourceWords": 6683,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

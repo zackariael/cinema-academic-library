@@ -1,0 +1,46 @@
+{
+ "title": "Souplesse et permanence de la médiation culturelle. Le cas de la visite découverte du musée du Louvre",
+ "author": "Delphine Saurier; Sarah Ghlamallah",
+ "year": 2015,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Questions de communication — Questions de communication, 28 | 2015  Plasticité des dispositifs numériques",
+ "source": "https://journals.openedition.org/questionsdecommunication/10124",
+ "doi": "https://doi.org/10.4000/questionsdecommunication.10124",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 36,
+ "summary": "À l’heure de la politique des publics, de la segmentation d’une partie de l’offre de médiation culturelle et de la montée en puissance d’usages plus individualisés, comment le principe d’une médiation culturelle grand public est-il envisagé et appréhendé au musée ? L’article propose une réflexion sur le sujet à partir de l’analyse de données issues d’un travail de recherche empirique mené au musée du Louvre, explorant un dispositif de médiation culturelle en particulier : la visite découverte. En identifiant un triple cadre (de l’institution, des conférenciers et des pratiques de réception des visiteurs), il montre comment, pour certains de ses acteurs (conférencier et visiteurs), les usages et les enjeux de la visite découverte aboutissent à un phénomène de concrétion, assurant la stabilité du dispositif muséal dans un contexte pourtant en forte évolution.",
+ "keywords": "public; médiation culturelle; visite guidée; musée du Louvre; polychrésie; audiences; outreach strategies; guided tour; Louvre Museum; visitor studies",
+ "id": "ghlamallah-2015-souplesse-et-permanence-de-la-mediation-cult",
+ "cover": "covers/ghlamallah-2015-souplesse-et-permanence-de-la-mediation-cult.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Souplesse et permanence de la médiation culturelle. Le cas de la visite découverte du musée du Louvre (1/2)",
+   "file": "001.html",
+   "words": 8964
+  },
+  {
+   "n": 2,
+   "title": "Souplesse et permanence de la médiation culturelle. Le cas de la visite découverte du musée du Louvre (2/2)",
+   "file": "002.html",
+   "words": 2308
+  }
+ ],
+ "wordCount": 11272,
+ "fingerprint": "souplesse-et-permanence-de-la-mediation-culturelle-le-cas-de-la-visite-decouverte-du-musee-du-louvre|delphine-saurier-sarah-ghlamallah",
+ "contentHash": "efb8779cf0f210cbec4c61ba4d7eafe297db125d",
+ "qa": {
+  "sourceWords": 11272,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

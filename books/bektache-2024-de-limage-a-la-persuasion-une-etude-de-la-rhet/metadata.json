@@ -1,0 +1,43 @@
+{
+ "title": "De l’image à la persuasion : une étude de la rhétorique publicitaire du lait 1001 selon la sémiologie",
+ "author": "Mohamed Ali Berkane; Mourad Bektache",
+ "year": 2024,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Multilinguales — Multilinguales, 21 | 2024  Le choix anthroponymique à la croisée des sciences humaines et sociales",
+ "source": "https://journals.openedition.org/multilinguales/13402",
+ "doi": "https://doi.org/10.4000/1272j",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Réception / publics",
+  "Théorie / analyse filmique"
+ ],
+ "relevance": 36,
+ "summary": "Notre étude vise à éclaircir le rôle de la rhétorique dans la construction du sens des messages publicitaires, en se concentrant particulièrement sur les techniques d’analyse sémiotique appliquées aux affiches publicitaires. Nous démontrerons que la publicité déploie un discours argumentatif spécifique qui exploite les aspects culturels et sociaux des consommateurs afin d’influencer leurs désirs et comportements d’achat. Cette analyse se focalise sur les symboles utilisés dans la publicité pour susciter une acceptation psychosociale chez les publics cibles. Elle s’appuie sur une approche sémiolinguistique, examinant un corpus constitué d’une publicité diffusée sur YouTube, afin de comprendre comment les éléments visuels et textuels captent l’attention et incitent les consommateurs à agir.",
+ "keywords": "image; communication; sémiologie; publicité; rhétorique; sociology; advertising; rhetoric",
+ "id": "bektache-2024-de-limage-a-la-persuasion-une-etude-de-la-rhet",
+ "cover": "covers/bektache-2024-de-limage-a-la-persuasion-une-etude-de-la-rhet.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "De l’image à la persuasion : une étude de la rhétorique publicitaire du lait 1001 selon la sémiologie",
+   "file": "001.html",
+   "words": 4839
+  }
+ ],
+ "wordCount": 4839,
+ "fingerprint": "de-limage-a-la-persuasion-une-etude-de-la-rhetorique-publicitaire-du-lait-1001-selon-la-semiologie|mohamed-ali-berkane-mourad-bektache",
+ "contentHash": "c4da200f443d1b0ab7ed5ede9883f472eb797365",
+ "qa": {
+  "sourceWords": 4839,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted",
+ "excluded": true,
+ "excludedReason": "off-topic for the thesis"
+}

@@ -1,0 +1,40 @@
+{
+ "title": "Jean Caune, La Médiation culturelle. Expérience esthétique et construction du Vivre-ensemble. Grenoble, Presses universitaires de Grenoble, coll. Communication médias et sociétés, 2017, 276 pages",
+ "author": "Jean-Charles Chabanne",
+ "year": 2018,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Questions de communication — Questions de communication, 33 | 2018  Le genre des controverses",
+ "source": "https://journals.openedition.org/questionsdecommunication/12856",
+ "doi": "https://doi.org/10.4000/questionsdecommunication.12856",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Théorie / analyse filmique"
+ ],
+ "relevance": 36,
+ "summary": "Dans une édition revue et augmentée, Jean Caune reprend sa réflexion sur la notion de « médiation » (l’expression devient ici systématiquement : « médiation culturelle »), initiée en 1999 dans Pour une éthique de la médiation. Le sens des pratiques culturelles (Grenoble, Presses universitaires de Grenoble). Il lui adjoint une expression susceptible de connaître le même processus d’affadissement et de dénaturation, et qu’il écrit avec un trait d’union symbolique, de son point de vue, de la méd...",
+ "keywords": "",
+ "id": "chabanne-2018-jean-caune-la-mediation-culturelle-experience",
+ "cover": "covers/chabanne-2018-jean-caune-la-mediation-culturelle-experience.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Jean Caune, La Médiation culturelle. Expérience esthétique et construction du Vivre-ensemble. Grenoble, Presses universitaires de Grenoble, coll. Communication médias et sociétés, 2017, 276 pages",
+   "file": "001.html",
+   "words": 1724
+  }
+ ],
+ "wordCount": 1724,
+ "fingerprint": "jean-caune-la-mediation-culturelle-experience-esthetique-et-construction-du-vivre-ensemble-grenoble-presses-universitaires-de-grenoble-coll-communication-medias-et-societes-2017-276-pages|jean-charles-chabanne",
+ "contentHash": "de31d68def1c9cc2987ddda5a1d18c5c8e3518fe",
+ "qa": {
+  "sourceWords": 1724,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

@@ -1,0 +1,40 @@
+{
+ "title": "La polémique autour du concept de culture en sociologie",
+ "author": "Klaus Lichtblau",
+ "year": 2012,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Trivium. Revue franco-allemande de sciences humaines et sociales - Deutsch-französische Zeitschrift für Geistes- und Sozialwissenschaften — Trivium, 12 | 2012 La sociologie de la culture en Allemagne",
+ "source": "https://journals.openedition.org/trivium/4360",
+ "doi": "https://doi.org/10.4000/trivium.4360",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Sociologie"
+ ],
+ "relevance": 36,
+ "summary": "Nous remercions Klaus Lichtblau ainsi que la maison d’édition Springer VS de nous avoir accordé l’autorisation de traduire ce texte pour le présent numéro. Wir danken Herrn Klaus Lichtblau und dem Verlag Springer VS für die freundliche Genehmigung, diesen Artikel in französischer Übersetzung zu publizieren. Depuis le milieu des années 1970, on assiste dans le monde entier à un retour en force des thématiques et problématiques relatives à la culture dans le champ de la sociologie. Ce regain d’...",
+ "keywords": "culture; sociologie; Tenbruck; Kultur; Soziologie",
+ "id": "lichtblau-2012-la-polemique-autour-du-concept-de-culture-en",
+ "cover": "covers/lichtblau-2012-la-polemique-autour-du-concept-de-culture-en.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "La polémique autour du concept de culture en sociologie",
+   "file": "001.html",
+   "words": 8897
+  }
+ ],
+ "wordCount": 8897,
+ "fingerprint": "la-polemique-autour-du-concept-de-culture-en-sociologie|klaus-lichtblau",
+ "contentHash": "44d56a2a4e3081d4c81b81215ea2950bc0c5ab8f",
+ "qa": {
+  "sourceWords": 8897,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

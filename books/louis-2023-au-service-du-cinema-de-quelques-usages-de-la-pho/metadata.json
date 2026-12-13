@@ -1,0 +1,40 @@
+{
+ "title": "Au service du cinéma. De quelques usages de la photographie dans les expositions de culture cinématographique (années 1940-1960)",
+ "author": "Stéphanie-Emmanuelle Louis",
+ "year": 2023,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Photographica — Photographica, 7 | 2023  Le cinéma par ses photographies",
+ "source": "https://journals.openedition.org/photographica/1469",
+ "doi": "https://doi.org/10.4000/photographica.1469",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 42,
+ "summary": "Les éléments photographiques sont nombreux dans les expositions sur le cinéma. Trois dominantes se distinguent dans leurs usages : scénographique, documentaire, iconique et artistique. Elles ont été mises en évidence dans cet article grâce à un corpus de manifestations organisées des années 1940 aux années 1960 en Europe et aux États-Unis. S’ils témoignent de la massification de la cinéphilie à cette période, ces accrochages montrent en quoi les usages de la photographie contribuent au renouvellement des pratiques d’exposition sur le cinéma après la Seconde Guerre mondiale.",
+ "keywords": "exposition; culture cinématographique; scénographie; documentation visuelle; exhibition; film culture; scenography; visual documentation",
+ "id": "louis-2023-au-service-du-cinema-de-quelques-usages-de-la-pho",
+ "cover": "covers/louis-2023-au-service-du-cinema-de-quelques-usages-de-la-pho.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Au service du cinéma. De quelques usages de la photographie dans les expositions de culture cinématographique (années 1940-1960)",
+   "file": "001.html",
+   "words": 7648
+  }
+ ],
+ "wordCount": 7648,
+ "fingerprint": "au-service-du-cinema-de-quelques-usages-de-la-photographie-dans-les-expositions-de-culture-cinematographique-annees-1940-1960|stephanie-emmanuelle-louis",
+ "contentHash": "8ef75105898b1d17878c02b234c035750bc9c2fc",
+ "qa": {
+  "sourceWords": 7648,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

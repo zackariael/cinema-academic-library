@@ -1,0 +1,40 @@
+{
+ "title": "Politiques migratoires et cinéma. Entretien",
+ "author": "Valentine Robert; Alain Freudiger; Odile Robert; Thomas Lory",
+ "year": 2009,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Décadrages. Cinéma, à travers champs — Décadrages, 14 | 2009  Cinéma et migration",
+ "source": "https://journals.openedition.org/decadrages/329",
+ "doi": "https://doi.org/10.4000/decadrages.329",
+ "license": "CC BY-NC-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+ "subjects": [
+  "Transnational / migrations"
+ ],
+ "relevance": 42,
+ "summary": "On ne saurait limiter la thématique « cinéma et migration » à la question de la migration dans le cinéma, il faut également penser le cinéma dans la migration. Le médium filmique ne se limite de fait pas à représenter le phénomène migratoire, il vise aussi à l’influencer : en témoigne l’existence de films expressément créés et diffusés pour agir sur la migration. Ce type de production consiste essentiellement en des films de communication qui informent sur les bénéfices ou les dangers de la m...",
+ "keywords": "",
+ "id": "lory-2009-politiques-migratoires-et-cinema-entretien",
+ "cover": "covers/lory-2009-politiques-migratoires-et-cinema-entretien.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Politiques migratoires et cinéma. Entretien",
+   "file": "001.html",
+   "words": 6385
+  }
+ ],
+ "wordCount": 6385,
+ "fingerprint": "politiques-migratoires-et-cinema-entretien|valentine-robert-alain-freudiger-odile-robert-thomas-lory",
+ "contentHash": "c90512729513d4533d81b81710f56fadff2c7bd3",
+ "qa": {
+  "sourceWords": 6385,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

@@ -1,0 +1,96 @@
+{
+ "title": "L'invention d'un genre: le cinéma fantastique français, ou les constructions sociales d'un objet de la cinéphilie ordinaire",
+ "author": "Frédéric Gimello-Mesplomb",
+ "year": 2012,
+ "lang": "fr",
+ "type": "book",
+ "halType": "OUV",
+ "source": "https://hal.science/hal-01858212v1",
+ "license": "CC BY 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "subjects": [
+  "Réception / publics",
+  "Critique",
+  "Festivals",
+  "Genre / femmes",
+  "Censure / controverses",
+  "Sociologie",
+  "Théorie / analyse filmique"
+ ],
+ "keywords": "Französischer phantastischer Film; Französisches Kino; Genrekino; Filmgenres; Filmgenretheorie; Geschichte der Filmgenres; Erfindung von Genres; Soziale Konstruktion von Genres; Genrebildung; Filmklassifikation; Genregrenzen; Genrehybridität; Genrekonventionen; Filmische Serialität; Filmproduktionszyklen; Das Phantastische; Horrorfilm; Splatterfilm; Französischer Science-Fiction-Film; Das Wunderba",
+ "summary": "Cet ouvrage collectif interroge la construction sociale des genres cinématographiques à partir du cas du fantastique français. Loin de constituer des catégories esthétiques aux frontières stables, les genres résultent de processus historiques de classification, de médiation et de légitimation auxquels participent les professionnels du cinéma, les institutions, la critique et les publics. L’étude du fantastique permet notamment de comprendre comment se construisent les hiérarchies culturelles qui opposent traditionnellement le cinéma d’auteur aux productions fondées sur des conventions narratives et la sérialité. De Jean Cocteau à François Ozon, en passant par Jacques Tourneur et Jean Rollin, le cinéma fantastique français présente pourtant une diversité de formes et de traditions qui résiste aux définitions établies. Malgré plusieurs centaines de films produits et des tentatives de théorisation remontant aux années 1920, son existence comme catégorie nationale demeure discutée. Longtemps associé à l’expressionnisme allemand, à l’épouvante britannique ou à l’horreur américaine, le fantastique a occupé une position périphérique dans l’historiographie et la critique du cinéma français. À la croisée de la sociologie de la culture, des études cinématographiques et des sciences de l’information et de la communication, l’ouvrage étudie le rôle des critiques, programmateurs, festivals, revues spécialisées et institutions dans la définition et la reconnaissance de ce genre. Il analyse",
+ "relevance": 100,
+ "publisher": "HAL",
+ "id": "gimello-mesplomb-2012-l-invention-d-un-genre-le-cinema-fanta",
+ "cover": "covers/gimello-mesplomb-2012-l-invention-d-un-genre-le-cinema-fanta.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "L'invention d'un genre: le cinéma fantastique français, ou l — p. 1–30 (1/9)",
+   "file": "001.html",
+   "words": 8834
+  },
+  {
+   "n": 2,
+   "title": "L'invention d'un genre: le cinéma fantastique français, ou l — p. 31–51 (2/9)",
+   "file": "002.html",
+   "words": 8976
+  },
+  {
+   "n": 3,
+   "title": "L'invention d'un genre: le cinéma fantastique français, ou l — p. 52–74 (3/9)",
+   "file": "003.html",
+   "words": 8831
+  },
+  {
+   "n": 4,
+   "title": "L'invention d'un genre: le cinéma fantastique français, ou l — p. 75–96 (4/9)",
+   "file": "004.html",
+   "words": 8804
+  },
+  {
+   "n": 5,
+   "title": "L'invention d'un genre: le cinéma fantastique français, ou l — p. 97–118 (5/9)",
+   "file": "005.html",
+   "words": 8862
+  },
+  {
+   "n": 6,
+   "title": "L'invention d'un genre: le cinéma fantastique français, ou l — p. 119–140 (6/9)",
+   "file": "006.html",
+   "words": 8932
+  },
+  {
+   "n": 7,
+   "title": "L'invention d'un genre: le cinéma fantastique français, ou l — p. 141–167 (7/9)",
+   "file": "007.html",
+   "words": 8925
+  },
+  {
+   "n": 8,
+   "title": "L'invention d'un genre: le cinéma fantastique français, ou l — p. 168–191 (8/9)",
+   "file": "008.html",
+   "words": 8999
+  },
+  {
+   "n": 9,
+   "title": "L'invention d'un genre: le cinéma fantastique français, ou l — p. 192–218 (9/9)",
+   "file": "009.html",
+   "words": 7607
+  }
+ ],
+ "wordCount": 78770,
+ "fingerprint": "l-invention-d-un-genre-le-cinema-fantastique-francais-ou-les-constructions-sociales-d-un-objet-de-la-cinephilie-ordinaire|frederic-gimello-mesplomb",
+ "contentHash": "00dd2b5919b46261826251eaf944c5abf6b2d03d",
+ "qa": {
+  "sourceWords": 78838,
+  "keptRatio": 0.999,
+  "log": [
+   "No outline found: book kept as page-ranged sections."
+  ],
+  "pages": 218,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

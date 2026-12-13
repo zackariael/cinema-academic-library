@@ -1,0 +1,40 @@
+{
+ "title": "La sociologie visuelle face au Samouraï sur certains aspects du cinéma de Jean-Pierre Melville",
+ "author": "Régis Lanno",
+ "year": 2015,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Revue des sciences sociales — Revue des sciences sociales, 54 | 2015  Voir/Savoir",
+ "source": "https://journals.openedition.org/revss/2355",
+ "doi": "https://doi.org/10.4000/revss.2355",
+ "license": "CC BY-NC-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+ "subjects": [
+  "Sociologie"
+ ],
+ "relevance": 42,
+ "summary": "L’article souhaite explorer la possibilité pour une sociologie visuelle de proposer une analyse des caractéristiques formelles de certaines œuvres du réalisateur Jean-Pierre Melville, le but étant de rendre compte de ce que cela veut dire pour le cinéaste de filmer ce qu’il filme de la manière dont il le filme. La réflexion prend appui sur l’étrange gémellité d’une scène que Melville reconduit quasiment à l’identique, dans deux films, Le Deuxième Souffle et L’Armée des ombres, aux contenus pourtant très différents, à trois ans d’intervalle. La mise en parallèle de ces deux scènes permet de mettre en évidence les permanences esthétiques de nombre de films de Melville. À travers l’exemple de son film Le Samouraï, il sera montré comment le cinéaste opte pour un parti pris formel radical, fondé sur un dépouillement esthétique toujours plus assumé et une intrigue réduite au minimum. Enfin, on sollicitera certaines expériences biographiques de Melville pour tenter de rendre compte des dimensions formelles de ses films : une socialisation au cinéma précoce et intense, dans laquelle le film noir américain tient une place prépondérante, ainsi que l’expérience de la clandestinité durant l’Occupation.",
+ "keywords": "",
+ "id": "lanno-2015-la-sociologie-visuelle-face-au-samourai-sur-certa",
+ "cover": "covers/lanno-2015-la-sociologie-visuelle-face-au-samourai-sur-certa.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "La sociologie visuelle face au Samouraï sur certains aspects du cinéma de Jean-Pierre Melville",
+   "file": "001.html",
+   "words": 5126
+  }
+ ],
+ "wordCount": 5126,
+ "fingerprint": "la-sociologie-visuelle-face-au-samourai-sur-certains-aspects-du-cinema-de-jean-pierre-melville|regis-lanno",
+ "contentHash": "09a3b538da035e9094fad0cc43eebdfe97ec1014",
+ "qa": {
+  "sourceWords": 5126,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

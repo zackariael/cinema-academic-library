@@ -1,0 +1,43 @@
+{
+ "title": "Classes, ordres, statuts : la réception française de la sociologie finleyenne et le cas Pierre Vidal-Naquet",
+ "author": "Paulin Ismard",
+ "year": 2014,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Anabases. Traditions et réceptions de l’Antiquité — Anabases, 19 | 2014  Varia",
+ "source": "https://journals.openedition.org/anabases/4539",
+ "doi": "https://doi.org/10.4000/anabases.4539",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Réception / publics",
+  "Sociologie"
+ ],
+ "relevance": 36,
+ "summary": "Le rôle joué par Pierre Vidal-Naquet dans la réception française de l’œuvre de Moses Finley n’est plus à démontrer. Durant plus de vingt ans, Pierre Vidal-Naquet fut en effet le préfacier, l’éditeur et, parmi les antiquisants français, l’un des principaux collaborateurs scientifiques de l’historien américain. Échelonnée de 1964 à 1986, la correspondance échangée par les deux hommes met en lumière le rôle déterminant de cette collaboration dans la réception de la sociologie finleyenne au sein du champ historiographique français. Elle éclaire notamment certains traits de la formation de ce qu’on peut appeler une sociologie finleyenne « à la française », sensiblement imprégnée par le contexte structuraliste, et traversée par un débat récurrent sur les formes de classification sociale.",
+ "keywords": "correspondance; esclavage; Finley; Classe; statut; marxisme; structuralisme; Vidal-Naquet; Class; Status; Marxism; Slavery; Structuralism; Correspondence",
+ "id": "ismard-2014-classes-ordres-statuts-la-reception-francaise-de",
+ "cover": "covers/ismard-2014-classes-ordres-statuts-la-reception-francaise-de.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Classes, ordres, statuts : la réception française de la sociologie finleyenne et le cas Pierre Vidal-Naquet",
+   "file": "001.html",
+   "words": 8332
+  }
+ ],
+ "wordCount": 8332,
+ "fingerprint": "classes-ordres-statuts-la-reception-francaise-de-la-sociologie-finleyenne-et-le-cas-pierre-vidal-naquet|paulin-ismard",
+ "contentHash": "7ee5441959fa0a346cf06d9b4546404d7de682f2",
+ "qa": {
+  "sourceWords": 8332,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted",
+ "excluded": true,
+ "excludedReason": "off-topic for the thesis"
+}

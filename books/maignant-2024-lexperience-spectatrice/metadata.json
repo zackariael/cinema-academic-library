@@ -1,0 +1,121 @@
+{
+ "title": "L’expérience spectatrice",
+ "author": "Aurélien Maignant",
+ "year": 2024,
+ "lang": "fr",
+ "type": "book",
+ "publisher": "Presses universitaires de Rennes",
+ "source": "https://books.openedition.org/pur/236687",
+ "doi": "10.4000/12ity",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "access": "accès ouvert",
+ "subjects": [
+  "Réception / publics"
+ ],
+ "keywords": "théâtre contemporain ; politique ; fiction ; discours ; spectateur et théâtre ; performance; Représentations; cultural studies",
+ "relevance": 48,
+ "summary": "Comment étudier ce que les spectacles font à leurs publics ? Et comment penser ce que les spectateurs et les spectatrices font aux spectacles ? Ces deux questions animent solidairement cette étude de réception menée au contact d’une centaine de spectateurs et de spectatrices. Mais avant d’interroger le public, elle rencontre les spectacles et les diverses constellations théoriques susceptibles de décrire la capacité d’agir des arts vivants.Le présent essai offre ainsi les conclusions de cet examen préalable à une enquête de terrain – mais qui en constitue aussi le résultat théorique. Fondé sur une grande interdisciplinarité que les mutations des scènes contemporaines rendent toujours plus nécessaire, il propose quatre modèles pour cerner l’éventail des effets politiques qu’un spectacle peut prétendre exercer sur son spectateur ou sa spectatrice. Ces effets sont-ils toujours ceux qui étaient prévus par l’œuvre ? Rien n’est moins sûr…",
+ "isbn": "979-10-413-0088-4",
+ "id": "maignant-2024-lexperience-spectatrice",
+ "cover": "covers/maignant-2024-lexperience-spectatrice.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Remerciements",
+   "file": "001.html",
+   "words": 269
+  },
+  {
+   "n": 2,
+   "title": "Introduction",
+   "file": "002.html",
+   "words": 4246
+  },
+  {
+   "n": 3,
+   "title": "Chapitre I. Interprétation et expérience",
+   "file": "003.html",
+   "words": 3235
+  },
+  {
+   "n": 4,
+   "title": "Chapitre II. Politique du discours (1/2)",
+   "file": "004.html",
+   "words": 8978
+  },
+  {
+   "n": 5,
+   "title": "Chapitre II. Politique du discours (2/2)",
+   "file": "005.html",
+   "words": 1951
+  },
+  {
+   "n": 6,
+   "title": "Chapitre III. Politique de l’imagination (1/2)",
+   "file": "006.html",
+   "words": 8941
+  },
+  {
+   "n": 7,
+   "title": "Chapitre III. Politique de l’imagination (2/2)",
+   "file": "007.html",
+   "words": 6089
+  },
+  {
+   "n": 8,
+   "title": "Chapitre IV. Politique de la présence (1/2)",
+   "file": "008.html",
+   "words": 8845
+  },
+  {
+   "n": 9,
+   "title": "Chapitre IV. Politique de la présence (2/2)",
+   "file": "009.html",
+   "words": 776
+  },
+  {
+   "n": 10,
+   "title": "Chapitre V. Politique de la matière (1/2)",
+   "file": "010.html",
+   "words": 8969
+  },
+  {
+   "n": 11,
+   "title": "Chapitre V. Politique de la matière (2/2)",
+   "file": "011.html",
+   "words": 1248
+  },
+  {
+   "n": 12,
+   "title": "Chapitre VI. Formes de l’expérience",
+   "file": "012.html",
+   "words": 2226
+  },
+  {
+   "n": 13,
+   "title": "Bibliographie",
+   "file": "013.html",
+   "words": 5061
+  },
+  {
+   "n": 14,
+   "title": "Cahier hors texte",
+   "file": "014.html",
+   "words": 220
+  }
+ ],
+ "wordCount": 61054,
+ "fingerprint": "lexperience-spectatrice|aurelien-maignant",
+ "contentHash": "b8812200d335f312347fceae24c6664f1beb7d78",
+ "qa": {
+  "sourceWords": 61054,
+  "keptRatio": 1.0,
+  "log": [
+   "Cover download failed (HTTP Error 404: Not Found); using extracted cover.",
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

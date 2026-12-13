@@ -1,0 +1,88 @@
+{
+ "title": "Cinéma et production audiovisuelle : la France dans la mondialisation culturelle",
+ "author": "Simon Renoir",
+ "year": 2024,
+ "lang": "fr",
+ "type": "article",
+ "halType": "ART",
+ "source": "https://hal.science/hal-04935743v1",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "keywords": "Globalization; Plateformes cultural intermediaries; Cultural platforms; Soft power; French cinema; Culture globale; Cinéma français; Mondialisation; Soft power; Plateformes culturelles; UniFrance; Mondialisation culturelle; Cinéma; Glocalisation; Cinéma français",
+ "summary": "Le cinéma a joué un rôle fondamental dans la mondialisation culturelle. Longtemps instrument au service d'une hégémonie économique et culturelle des États-Unis, il contribue aujourd'hui à une uniformisation plus hybridée, que favorise également la plus grande variété des supports, avec l'essor des séries et de la vidéo à la demande. Dans la compétition mondiale, la France préserve son rayonnement, sans comparaison toutefois avec la puissance du secteur audiovisuel états-unien.",
+ "relevance": 42,
+ "publisher": "HAL",
+ "id": "renoir-2024-cinema-et-production-audiovisuelle-la-france-dan",
+ "cover": "covers/renoir-2024-cinema-et-production-audiovisuelle-la-france-dan.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Pages liminaires",
+   "file": "001.html",
+   "words": 149
+  },
+  {
+   "n": 2,
+   "title": "Introduction",
+   "file": "002.html",
+   "words": 894
+  },
+  {
+   "n": 3,
+   "title": "1. 1. La domination du cinéma états-unien dans le monde : une hégémonie ?",
+   "file": "003.html",
+   "words": 1091
+  },
+  {
+   "n": 4,
+   "title": "1. 2. Numérisation et intensification de la circulation transnationale des biens médiatiques : vers une glocalisation et une hybridation culturelle ?",
+   "file": "004.html",
+   "words": 934
+  },
+  {
+   "n": 5,
+   "title": "2. 1. Le « premier des autres » cinémas ?",
+   "file": "005.html",
+   "words": 1247
+  },
+  {
+   "n": 6,
+   "title": "2. 2. Un secteur en mutation face aux défis de la numérisation et de la mondialisation croissantes",
+   "file": "006.html",
+   "words": 376
+  },
+  {
+   "n": 7,
+   "title": "Conclusion",
+   "file": "007.html",
+   "words": 382
+  },
+  {
+   "n": 8,
+   "title": "Bibliographie de référence",
+   "file": "008.html",
+   "words": 524
+  },
+  {
+   "n": 9,
+   "title": "Ressources complémentaires",
+   "file": "009.html",
+   "words": 30
+  }
+ ],
+ "wordCount": 5627,
+ "fingerprint": "cinema-et-production-audiovisuelle-la-france-dans-la-mondialisation-culturelle|simon-renoir",
+ "contentHash": "338768c10e063fb5e3cd2aae072f946e45b4e903",
+ "qa": {
+  "sourceWords": 5615,
+  "keptRatio": 1.002,
+  "log": [],
+  "pages": 16,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

@@ -1,0 +1,40 @@
+{
+ "title": "Revisiting Mitry’s Esthétique et Psychologie du Cinéma at Fifty",
+ "author": "Martin Lefebvre",
+ "year": 2014,
+ "lang": "en",
+ "type": "article",
+ "publisher": "Mise au point. Cahiers de l’association française des enseignants et chercheurs en cinéma et audiovisuel — Mise au point, 6 | 2014  Quoi de neuf sur les stars ?",
+ "source": "https://journals.openedition.org/map/1645",
+ "doi": "https://doi.org/10.4000/map.1645",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Théorie / analyse filmique"
+ ],
+ "relevance": 42,
+ "summary": "L’auteur revient sur la publication des deux tomes d’Esthétique et psychologie du cinéma de Jean Mitry 50 ans plus tard. Encore mal connu dans son ensemble et rapidement mis hors circuit par le succès de la sémiologie, l’ouvrage de Mitry mérite qu’on s’y attarde encore aujourd’hui ne serait-ce que pour bien cerner comment, dans une perspective épistémologique influencée par les acquis de la mécanique quantique, Mitry cherche à réconcilier les tendances idéalistes et réalistes de la théorie du cinéma. Il ouvre par le fait même une perspective phénoménologique unique dans l’histoire des théories du cinéma.",
+ "keywords": "esthétique; langage; Jean Mitry; Théories du cinéma; épistémologie; phénoménologie; sémiologie; aesthetics; language; Film theory; epistemology; phenomenology; semiology",
+ "id": "lefebvre-2014-revisiting-mitrys-esthetique-et-psychologie-du",
+ "cover": "covers/lefebvre-2014-revisiting-mitrys-esthetique-et-psychologie-du.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Revisiting Mitry’s Esthétique et Psychologie du Cinéma at Fifty",
+   "file": "001.html",
+   "words": 5290
+  }
+ ],
+ "wordCount": 5290,
+ "fingerprint": "revisiting-mitrys-esthetique-et-psychologie-du-cinema-at-fifty|martin-lefebvre",
+ "contentHash": "772a5e76f408a8d1456d360543e329d677a56b4c",
+ "qa": {
+  "sourceWords": 5290,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

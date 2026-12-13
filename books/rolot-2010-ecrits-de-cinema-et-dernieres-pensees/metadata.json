@@ -1,0 +1,114 @@
+{
+ "title": "Écrits de cinéma et dernières pensées",
+ "author": "Christian Rolot",
+ "year": 2010,
+ "lang": "fr",
+ "type": "book",
+ "halType": "OUV",
+ "source": "https://hal.science/hal-03053845v1",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "keywords": "Francis Ramirez; Littérature; Cinéma",
+ "summary": "Cet ouvrage qui réunit les écrits de cinéma et les dernières pensées de Francis Ramirez manifeste de façon éclatante son intelligence critique et son ouverture d’esprit, non seulement dans le champ cinématographique mais encore dans celui de la littérature reliée au monde du septième art. Le premier chapitre du livre en témoigne plus particulièrement, mais les chapitres suivants apportent aussi des éclairages neufs à la question toujours débattue des rapports entre le cinéma et la littérature. C’est assez dire que ce volume ne s’adresse pas aux seuls spécialistes de cinéma. Francis Ramirez, qui contribua régulièrement aux activités du Centre d’études du XXe siècle, en fut l’un des membres les plus actifs. Ses contributions étaient d’une qualité peu commune et l’on retrouvera avec bonheur, ici notamment, ses articles sur le cinéma comique et sur le cinéma de Jean Cocteau dont il fut, avec Christian Rolot, l’un des meilleurs spécialistes. Invité à prendre part aux activités du même centre de recherches, il fut un participant remarqué aux différentes manifestations organisées sous les auspices de Cocteau, à Montpellier, à Paris ou à Toronto. Et l’on entend encore sa voix, nette et chaleureuse, mise au service des causes esthétiques qu’il défendait avec alacrité et une conviction que son immense talent pédagogique savait faire partager. L’ hommage que le Centre d’études du xxe siècle veut lui rendre en publiant ces écrits et ces dernières pensées est bien modeste au regard de tou",
+ "relevance": 36,
+ "publisher": "HAL",
+ "id": "rolot-2010-ecrits-de-cinema-et-dernieres-pensees",
+ "cover": "covers/rolot-2010-ecrits-de-cinema-et-dernieres-pensees.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Écrits de cinéma et dernières pensées — p. 1–29 (1/13)",
+   "file": "001.html",
+   "words": 8984
+  },
+  {
+   "n": 2,
+   "title": "Écrits de cinéma et dernières pensées — p. 30–51 (2/13)",
+   "file": "002.html",
+   "words": 8978
+  },
+  {
+   "n": 3,
+   "title": "Écrits de cinéma et dernières pensées — p. 52–74 (3/13)",
+   "file": "003.html",
+   "words": 8848
+  },
+  {
+   "n": 4,
+   "title": "Écrits de cinéma et dernières pensées — p. 75–94 (4/13)",
+   "file": "004.html",
+   "words": 8999
+  },
+  {
+   "n": 5,
+   "title": "Écrits de cinéma et dernières pensées — p. 95–113 (5/13)",
+   "file": "005.html",
+   "words": 8996
+  },
+  {
+   "n": 6,
+   "title": "Écrits de cinéma et dernières pensées — p. 114–139 (6/13)",
+   "file": "006.html",
+   "words": 8971
+  },
+  {
+   "n": 7,
+   "title": "Écrits de cinéma et dernières pensées — p. 140–164 (7/13)",
+   "file": "007.html",
+   "words": 8995
+  },
+  {
+   "n": 8,
+   "title": "Écrits de cinéma et dernières pensées — p. 165–185 (8/13)",
+   "file": "008.html",
+   "words": 8794
+  },
+  {
+   "n": 9,
+   "title": "Écrits de cinéma et dernières pensées — p. 186–210 (9/13)",
+   "file": "009.html",
+   "words": 8941
+  },
+  {
+   "n": 10,
+   "title": "Écrits de cinéma et dernières pensées — p. 211–232 (10/13)",
+   "file": "010.html",
+   "words": 8983
+  },
+  {
+   "n": 11,
+   "title": "Écrits de cinéma et dernières pensées — p. 233–251 (11/13)",
+   "file": "011.html",
+   "words": 8876
+  },
+  {
+   "n": 12,
+   "title": "Écrits de cinéma et dernières pensées — p. 252–287 (12/13)",
+   "file": "012.html",
+   "words": 8887
+  },
+  {
+   "n": 13,
+   "title": "Écrits de cinéma et dernières pensées — p. 288–335 (13/13)",
+   "file": "013.html",
+   "words": 8545
+  }
+ ],
+ "wordCount": 115797,
+ "fingerprint": "ecrits-de-cinema-et-dernieres-pensees|christian-rolot",
+ "contentHash": "29a880662570be2484a7423ef91acf5fc9fc1897",
+ "qa": {
+  "sourceWords": 116020,
+  "keptRatio": 0.998,
+  "log": [
+   "No outline found: book kept as page-ranged sections."
+  ],
+  "pages": 335,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

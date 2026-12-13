@@ -1,0 +1,40 @@
+{
+ "title": "Histoire du cinéma suisse, 1966-2000. Sous la direction d’Hervé Dumont et Maria Tortajada, Cinémathèque suisse, Lausanne, Editions Gilles Attinger, Hauterive, 2007",
+ "author": "Pierre-Emmanuel Jaques",
+ "year": 2007,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Décadrages. Cinéma, à travers champs — Décadrages, 11 | 2007  Terrence Malick",
+ "source": "https://journals.openedition.org/decadrages/407",
+ "doi": "https://doi.org/10.4000/decadrages.407",
+ "license": "CC BY-NC-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 42,
+ "summary": "La parution de ces deux imposants volumes constitue un événement d’importance dans l’historiographie du cinéma suisse. D’une part, cet ouvrage met à la disposition du public une masse d’informations exceptionnelles concernant les films suisses réalisés entre 1966 et 2000 ; d’autre part il résulte du rapprochement entre la Cinémathèque suisse et la Section d’Histoire et esthétique du cinéma de l’Université de Lausanne, autrement dit entre l’archive et la recherche. Ce type de collaboration a d...",
+ "keywords": "",
+ "id": "jaques-2007-histoire-du-cinema-suisse-1966-2000-sous-la-dire",
+ "cover": "covers/jaques-2007-histoire-du-cinema-suisse-1966-2000-sous-la-dire.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Histoire du cinéma suisse, 1966-2000. Sous la direction d’Hervé Dumont et Maria Tortajada, Cinémathèque suisse, Lausanne, Editions Gilles Attinger, Hauterive, 2007",
+   "file": "001.html",
+   "words": 2589
+  }
+ ],
+ "wordCount": 2589,
+ "fingerprint": "histoire-du-cinema-suisse-1966-2000-sous-la-direction-dherve-dumont-et-maria-tortajada-cinematheque-suisse-lausanne-editions-gilles-attinger-hauterive-2007|pierre-emmanuel-jaques",
+ "contentHash": "de0fb40ff84930532e2060545efba4e12c2fafc3",
+ "qa": {
+  "sourceWords": 2589,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

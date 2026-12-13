@@ -1,0 +1,42 @@
+{
+ "title": "Féminisme radical et sexualité : « Le manifeste de l’asexualité » de Lisa Orlando (1972)",
+ "author": "Élie Grau; Lisa Orlando",
+ "year": 2021,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "GLAD!. Revue sur le langage, le genre, les sexualités — GLAD!, 11 | 2021  Archives, genre, sexualités, discours",
+ "source": "https://journals.openedition.org/glad/3452",
+ "doi": "https://doi.org/10.4000/glad.3452",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 36,
+ "summary": "Traduction du document « Asexual Manifesto » de Lisa Orlando. Ce document a été produit dans les milieux féministes voire lesbiens des États-Unis des années 1970. Il a été partagé et diffusé dans les quelques années suivant sa diffusion avant de tomber dans l’oubli jusqu’à une redécouverte en 2019. Il évoque une asexualité qui serait un choix politique visant à contrer le sexisme qui imprègnerait toute relation sexuelle, quels que soient les individus impliqués.",
+ "keywords": "histoire; orientation sexuelle; asexualité; féminisme radical; féminisme états-unien; history; sexual orientation; asexuality; radical feminism; US feminism; Explorations",
+ "id": "orlando-2021-feminisme-radical-et-sexualite-le-manifeste-de",
+ "cover": "covers/orlando-2021-feminisme-radical-et-sexualite-le-manifeste-de.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Féminisme radical et sexualité : « Le manifeste de l’asexualité » de Lisa Orlando (1972)",
+   "file": "001.html",
+   "words": 3701
+  }
+ ],
+ "wordCount": 3701,
+ "fingerprint": "feminisme-radical-et-sexualite-le-manifeste-de-lasexualite-de-lisa-orlando-1972|elie-grau-lisa-orlando",
+ "contentHash": "27f834e7b3b023e9bc8b93b50faf1a606414dcad",
+ "qa": {
+  "sourceWords": 3701,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted",
+ "excluded": true,
+ "excludedReason": "off-topic for the thesis"
+}

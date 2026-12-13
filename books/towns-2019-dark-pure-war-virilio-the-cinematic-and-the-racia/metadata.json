@@ -1,0 +1,42 @@
+{
+ "title": "(Dark) Pure War: Virilio, the Cinematic, and the Racial",
+ "author": "Armond R Towns",
+ "year": 2019,
+ "lang": "en",
+ "type": "article",
+ "halType": "ART",
+ "source": "https://hal.science/hal-02475808v1",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Théorie / analyse filmique"
+ ],
+ "keywords": "Media theory; Media; Surveillance; Race; Cinema; Pure war; Paul Virilio",
+ "summary": "Paul Virilio's work has largely been utilized in theories of media and war, specifically his discussion of 'pure war', or the continuance of war beyond its physicality. Cinema, for Virilio, was a pedagogical tool toward preparing populations for such a war. Cinema produced images of objects, perceptually distancing audiences from said objects; it, thus, prepared 'everyone' to become objects open to being watched, holding relevance for cinema, surveillance, and information studies. Yet, this concern with watching and surveillance is not race neutral. I argue that Virilio's work on pure war can be reinterpreted as 'dark pure war', concerned with a militaristic, unending war against nonwhite populations. Such war presumes both physical and digital forms of colonialist militarism, policing, and surveillance, particularly as information is often assumed to be race-neutral, while also being weaponized toward dark pure war's continuance. Thus, race is an underexamined, overlooked element of Virilio's theory.",
+ "relevance": 36,
+ "publisher": "HAL",
+ "id": "towns-2019-dark-pure-war-virilio-the-cinematic-and-the-racia",
+ "cover": "covers/towns-2019-dark-pure-war-virilio-the-cinematic-and-the-racia.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "(Dark) Pure War: Virilio, the Cinematic, and the Racial",
+   "file": "001.html",
+   "words": 5787
+  }
+ ],
+ "wordCount": 5787,
+ "fingerprint": "dark-pure-war-virilio-the-cinematic-and-the-racial|armond-r-towns",
+ "contentHash": "9c8f3ba858e38df6de8549323fe64a4bf2eac9f9",
+ "qa": {
+  "sourceWords": 5800,
+  "keptRatio": 0.998,
+  "log": [
+   "No outline found: book kept as page-ranged sections."
+  ],
+  "pages": 17,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

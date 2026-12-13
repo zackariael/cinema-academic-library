@@ -1,0 +1,40 @@
+{
+ "title": "Étude des pratiques culturelles et numériques en période confinée",
+ "author": "Anne Jonchery; Léa Garcia",
+ "year": 2023,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Revue française des sciences de l’information et de la communication — Revue française des sciences de l’information et de la communication, 27 | 2023  Les publics des musées et institutions culturelles à l’ère du numérique",
+ "source": "https://journals.openedition.org/rfsic/14724",
+ "doi": "https://doi.org/10.4000/rfsic.14724",
+ "license": "CC BY-NC-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 42,
+ "summary": "Cet article met perspective les pratiques culturelles des Français durant le confinement lié à la pandémie de Covid19 au printemps 2020 avec les pratiques « habituelles » observées en 2018 : il montre comment cette situation inédite a stimulé les consommations culturelles de catégories de population qui étaient jusque-là plus en retrait comme les seniors et les classes populaires, soutenu les activités artistiques en amateur des jeunes et réduit les écarts entre les groupes sociaux. Parmi les leviers identifiés, l’analyse pointe l’importance des situations de travail et de la sociabilité du confinement sur le développement des pratiques de loisirs culturels au domicile.",
+ "keywords": "numérique; sociologie; confinement; Pratiques culturelles; amateur; méthodologie quantitative; digital; sociology; Cultural participation; lockdown; quantitative methodology",
+ "id": "garcia-2023-etude-des-pratiques-culturelles-et-numeriques-en",
+ "cover": "covers/garcia-2023-etude-des-pratiques-culturelles-et-numeriques-en.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Étude des pratiques culturelles et numériques en période confinée",
+   "file": "001.html",
+   "words": 7983
+  }
+ ],
+ "wordCount": 7983,
+ "fingerprint": "etude-des-pratiques-culturelles-et-numeriques-en-periode-confinee|anne-jonchery-lea-garcia",
+ "contentHash": "1b63c7db1b82d022e3f0f1d400b7a5a6c42e28f1",
+ "qa": {
+  "sourceWords": 7983,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

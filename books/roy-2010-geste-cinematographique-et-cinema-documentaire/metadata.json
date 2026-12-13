@@ -1,0 +1,40 @@
+{
+ "title": "Geste cinématographique et cinéma documentaire",
+ "author": "Philippe Roy",
+ "year": 2010,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Appareil — Appareil, 6 | 2010  Philosophie et cinéma",
+ "source": "https://journals.openedition.org/appareil/1087",
+ "doi": "https://doi.org/10.4000/appareil.1087",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 36,
+ "summary": "Cet article propose de définir le geste cinématographique par la composition de deux gestes directeurs : celui de traçage et celui de coupure qui, comme tout geste, ne supposent pas la prise de conscience pour exister. Ceci se fera sur fond, ici seulement esquissé, d’une orientation philosophique naturaliste corrélative d’une certaine philosophie du geste. La nature ondulatoire du geste cinématographique se révèlera ainsi comme présentant la nature spirituelle, affective de son geste et de tout geste, évitant de le réduire à l’acte par lequel il prend part à une effectuation-réalisation. Ce geste sera mis à l’épreuve dans le champ du cinéma documentaire (qui n’est pas celui du reportage) où spécifiquement geste et passage à l’acte d’un geste se suscitent, engendrant désirs ou individuations politiques. Appareillage cinématographique et relation transindividuelle (au sens de Simondon) seront par leur réciprocité au cœur de ces engendrements, logés sur la ligne tierce des images, des gestes et des singularités, suivant laquelle peuvent être rendus indiscernables réel et fiction.",
+ "keywords": "individuation; imagination; geste; acte; documentaire; traçage; coupure; onde; virtualisation; réalisation; singularité; fabulation",
+ "id": "roy-2010-geste-cinematographique-et-cinema-documentaire",
+ "cover": "covers/roy-2010-geste-cinematographique-et-cinema-documentaire.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Geste cinématographique et cinéma documentaire",
+   "file": "001.html",
+   "words": 8181
+  }
+ ],
+ "wordCount": 8181,
+ "fingerprint": "geste-cinematographique-et-cinema-documentaire|philippe-roy",
+ "contentHash": "c8878e78686baad1d1fee18cd4805f5d84438ec7",
+ "qa": {
+  "sourceWords": 8181,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

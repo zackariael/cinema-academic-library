@@ -1,0 +1,48 @@
+{
+ "title": "Violence et jeux publics dans la Rome impériale : étude comparative des heurts entre spectateurs lors des pantomimes et des courses de chars",
+ "author": "Sylvain Forichon",
+ "year": 2023,
+ "lang": "fr",
+ "type": "article",
+ "halType": "COUV",
+ "source": "https://hal.science/hal-04338187v1",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Réception / publics"
+ ],
+ "keywords": "Violence; Insults; Clashes; Spectators; Ancient Pantomime; Chariot Race; Scenic Games; Circus Games; Jeux du cirque; Jeux scéniques; Course de chars; Pantomime antique; Spectateurs; Violence; Bagarres; Insultes",
+ "summary": "Au cours du Ier siècle apr. J.-C., les jeux scéniques à Rome ont été troublés par une série de heurts entre spectateurs lors de pantomimes, qui allèrent parfois jusqu’à des rixes mortelles. En dépit de plusieurs études sur ce sujet, les éléments déclencheurs de ces violences restent en partie obscurs de nos jours. Lors des jeux du cirque de la Rome impériale, les heurts entre spectateurs semblent s’être limités le plus souvent à des insultes durant les courses de chars et quand des bagarres sont signalées dans les textes, elles paraissent plutôt de faible ampleur. Pourtant, bien des éléments (rivalités entre les factions, paris…) auraient pu favoriser parmi le public des affrontements similaires à ceux des théâtres. En traitant simultanément de la pantomime et des courses de chars, et à l’aide de recherches en neurosciences, cette étude a pour objectif d’identifier les facteurs susceptibles d’avoir exacerbé, ou au contraire atténué, l’agressivité entre les spectateurs lors de ces jeux.",
+ "relevance": 36,
+ "publisher": "HAL",
+ "id": "forichon-2023-violence-et-jeux-publics-dans-la-rome-imperial",
+ "cover": "covers/forichon-2023-violence-et-jeux-publics-dans-la-rome-imperial.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Violence et jeux publics dans la Rome impériale : étude comp — p. 1–16 (1/2)",
+   "file": "001.html",
+   "words": 8980
+  },
+  {
+   "n": 2,
+   "title": "Violence et jeux publics dans la Rome impériale : étude comp — p. 17–18 (2/2)",
+   "file": "002.html",
+   "words": 1388
+  }
+ ],
+ "wordCount": 10368,
+ "fingerprint": "violence-et-jeux-publics-dans-la-rome-imperiale-etude-comparative-des-heurts-entre-spectateurs-lors-des-pantomimes-et-des-courses-de-chars|sylvain-forichon",
+ "contentHash": "31489f37bdf8b7ce35e771dec78206adc4f7ed5b",
+ "qa": {
+  "sourceWords": 10454,
+  "keptRatio": 0.992,
+  "log": [
+   "No outline found: book kept as page-ranged sections."
+  ],
+  "pages": 18,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

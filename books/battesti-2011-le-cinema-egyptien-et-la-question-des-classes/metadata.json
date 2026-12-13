@@ -1,0 +1,50 @@
+{
+ "title": "Le cinéma égyptien et la question des classes sociales",
+ "author": "Viola Shafik; Vincent Battesti",
+ "year": 2011,
+ "lang": "fr",
+ "type": "article",
+ "halType": "COUV",
+ "source": "https://hal.science/hal-02494727v1",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma arabe",
+  "Critique",
+  "Sociologie"
+ ],
+ "keywords": "Social Classes; Middle east; Arab world; Culture; Egypt; Anthropology; Cinema and media studies; Cinema and Politic; Cinema; Sociology; Cinéma - XXe siècle - XXIe siècle; Classes sociales; Égypte; Monde arabe Moyen-Orient; Culture; Sociologie; Anthropologie; Cinéma - Histoire et critique",
+ "summary": "Ce chapitre offre une présentation synthétique du cinéma égyptien, en l’abordant sous l’angle évident mais souvent ignoré des classes sociales, si structurantes en Égypte. Avec l’analyse des films populaires égyptiens de fiction depuis les années trente et leur positionnement vis-à-vis de cette question sociale (le cinéma reflète-t-il la société ?), ce chapitre démontrera comment les enjeux cinématographiques et sociétaux s’entrecroisent et prennent forme par le changement social en Égypte. En examinant le développement de différents genres cinématographiques — principalement les films mélodramatiques, réalistes et d’action — un éclairage sera offert sur la réalité des classes sociales et ses discours tels qu’ils sont pratiqués sous différentes périodes égyptiennes (nassérisme, infitah, islamisme et mondialisation).",
+ "relevance": 60,
+ "publisher": "HAL",
+ "id": "battesti-2011-le-cinema-egyptien-et-la-question-des-classes",
+ "cover": "covers/battesti-2011-le-cinema-egyptien-et-la-question-des-classes.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Le cinéma égyptien et la question des classes sociales — p. 1–28 (1/2)",
+   "file": "001.html",
+   "words": 8930
+  },
+  {
+   "n": 2,
+   "title": "Le cinéma égyptien et la question des classes sociales — p. 29–48 (2/2)",
+   "file": "002.html",
+   "words": 6180
+  }
+ ],
+ "wordCount": 15110,
+ "fingerprint": "le-cinema-egyptien-et-la-question-des-classes-sociales|viola-shafik-vincent-battesti",
+ "contentHash": "44573da2a909df6de83c541a659ad141ac8eccc8",
+ "qa": {
+  "sourceWords": 15203,
+  "keptRatio": 0.994,
+  "log": [
+   "No outline found: book kept as page-ranged sections."
+  ],
+  "pages": 48,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

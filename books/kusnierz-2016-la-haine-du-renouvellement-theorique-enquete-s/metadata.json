@@ -1,0 +1,46 @@
+{
+ "title": "La haine du renouvellement théorique : enquête sur la querelle théorique de la critique cinéphile et de l’Université française",
+ "author": "Mathias Kusnierz",
+ "year": 2016,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Mise au point. Cahiers de l’association française des enseignants et chercheurs en cinéma et audiovisuel — Mise au point, 8 | 2016  Chapelles et querelles des théories du cinéma",
+ "source": "https://journals.openedition.org/map/2077",
+ "doi": "https://doi.org/10.4000/map.2077",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Critique"
+ ],
+ "relevance": 36,
+ "summary": "Cet article examine les origines idéologiques et politiques de la querelle entre la critique cinéphile et intellectuelle et l’Université française, en se penchant sur plusieurs déclarations et articles récents signés de critiques de cinéma, et notamment le numéro 698 (mars 2014) des Cahiers du cinéma. L’article tente de comprendre le refus des approches non esthétiques du cinéma que manifeste une certaine critique tout en plaidant pour une approche pluraliste de la recherche.",
+ "keywords": "visual studies; théories du cinéma; critique de film; Cahiers du Cinéma; cultural studies; film theory; film criticism",
+ "id": "kusnierz-2016-la-haine-du-renouvellement-theorique-enquete-s",
+ "cover": "covers/kusnierz-2016-la-haine-du-renouvellement-theorique-enquete-s.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "La haine du renouvellement théorique : enquête sur la querelle théorique de la critique cinéphile et de l’Université française (1/2)",
+   "file": "001.html",
+   "words": 8980
+  },
+  {
+   "n": 2,
+   "title": "La haine du renouvellement théorique : enquête sur la querelle théorique de la critique cinéphile et de l’Université française (2/2)",
+   "file": "002.html",
+   "words": 6271
+  }
+ ],
+ "wordCount": 15251,
+ "fingerprint": "la-haine-du-renouvellement-theorique-enquete-sur-la-querelle-theorique-de-la-critique-cinephile-et-de-luniversite-francaise|mathias-kusnierz",
+ "contentHash": "38ee6f02754d20865066aa82b16bec62ba70e961",
+ "qa": {
+  "sourceWords": 15251,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

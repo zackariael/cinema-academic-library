@@ -1,0 +1,40 @@
+{
+ "title": "Les écrits de la réception : pratiques textuelles des publics médiatiques",
+ "author": "Sébastien François; Thomas Pillard",
+ "year": 2018,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Genre en séries. Cinéma, télévision, médias — Genre en séries, 7 | 2018  Les écrits de la réception : pratiques textuelles des publics médiatiques",
+ "source": "https://journals.openedition.org/ges/593",
+ "doi": "https://doi.org/10.4000/ges.593",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Réception / publics"
+ ],
+ "relevance": 36,
+ "summary": "Comme le rappelait Marlène Coulomb-Gully en 2009, « le genre a longtemps été un point aveugle de l’analyse du discours » dans le champ académique français. Revenant cinq ans plus tard sur ce constat (Coulomb-Gully, 2014), l’auteure soulignait plusieurs avancées qui confirment la centralité et l’opérativité du genre dans les processus de communication, tout en appelant à utiliser « son extraordinaire potentiel explicatif » pour « développer les recherches sur les usages et les pratiques de réc...",
+ "keywords": "",
+ "id": "pillard-2018-les-ecrits-de-la-reception-pratiques-textuelles",
+ "cover": "covers/pillard-2018-les-ecrits-de-la-reception-pratiques-textuelles.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Les écrits de la réception : pratiques textuelles des publics médiatiques",
+   "file": "001.html",
+   "words": 6427
+  }
+ ],
+ "wordCount": 6427,
+ "fingerprint": "les-ecrits-de-la-reception-pratiques-textuelles-des-publics-mediatiques|sebastien-francois-thomas-pillard",
+ "contentHash": "83bca827939713e1a38033209dea82561cacaf9c",
+ "qa": {
+  "sourceWords": 6427,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

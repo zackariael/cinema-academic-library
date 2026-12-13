@@ -1,0 +1,46 @@
+{
+ "title": "Les représentations de l'IA au cinéma : entre libre-arbitre et aliénation",
+ "author": "Serge Goriely",
+ "year": 2024,
+ "lang": "fr",
+ "type": "article",
+ "halType": "ART",
+ "source": "https://hal.science/hal-04584513v1",
+ "license": "CC BY-NC-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "keywords": "Science-fiction; Intelligence artificielle; Cinéma; Cinéma Intelligence artificielle Science-fiction",
+ "summary": "L'article explore les représentations de l'intelligence artificielle (IA) au cinéma, allant des robots physiques aux super-ordinateurs et logiciels, en passant par leurs interactions avec les humains (opposition, servitude, cohabitation). Le cinéma, souvent dominé par les États-Unis, anticipe et dramatise les possibilités de l'IA, influençant les perceptions publiques. Les oeuvres varient de la spéculation à la réflexion critique, contribuant à la discussion sur les impacts éthiques et sociaux de l'IA.",
+ "relevance": 48,
+ "publisher": "HAL",
+ "id": "goriely-2024-les-representations-de-l-ia-au-cinema-entre-lib",
+ "cover": "covers/goriely-2024-les-representations-de-l-ia-au-cinema-entre-lib.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Pages liminaires",
+   "file": "001.html",
+   "words": 2739
+  },
+  {
+   "n": 2,
+   "title": "17. La place de la conscience. La différence avec le groupe de films mainstream réside dans le fait que Black Mirror ne prête pas de conscience aux robots : l’humain reste au centre, et c’est de ces c",
+   "file": "002.html",
+   "words": 885
+  }
+ ],
+ "wordCount": 3624,
+ "fingerprint": "les-representations-de-l-ia-au-cinema-entre-libre-arbitre-et-alienation|serge-goriely",
+ "contentHash": "57de1af97000599e03f243ed37d3a8196a89fc58",
+ "qa": {
+  "sourceWords": 3604,
+  "keptRatio": 1.006,
+  "log": [],
+  "pages": 12,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

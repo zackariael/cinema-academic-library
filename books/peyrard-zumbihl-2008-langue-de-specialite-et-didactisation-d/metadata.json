@@ -1,0 +1,42 @@
+{
+ "title": "Langue de spécialité et didactisation de l'acquisition de la compétence de médiation culturelle en milieu universitaire par l'apprentissage expérientiel",
+ "author": "Hélène Peyrard-Zumbihl",
+ "year": 2008,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Recherches en didactique des langues et des cultures. Les cahiers de l'Acedle — Recherches en didactique des langues et des cultures, 3 | 2008  Recherches en didactique des langues",
+ "source": "https://journals.openedition.org/rdlc/2946",
+ "doi": "https://doi.org/10.4000/rdlc.2946",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 36,
+ "summary": "Il s'agit ici de la présentation des résultats obtenus dans le cadre d'une recherche-action visant à définir le processus d'acquisition de la compétence de médiation culturelle en milieu universitaire. En effet, la compétence linguistique seule ne suffit plus pour parvenir à une compétence communicative correcte en milieu professionnel ; elle doit s'accompagner d'une capacité à devenir non pas un locuteur natif mais un locuteur interculturel. Une réflexion théorique sur le processus d'acquisition de cette compétence de médiation culturelle accompagnée d'une recherche sur le terrain m'a amenée à une étude sur la didactisation possible de cette compétence particulière. Une analyse minutieuse de données recueillies au moyen de différents outils, questionnaires et entretiens, a été menée en IUP de gestion intégrant un stage en entreprise à l'étranger de six mois. Certaines hypothèses ont pu être validées quant à l'intégration de l'apprentissage expérientiel dans l'enseignement d'une langue de spécialité et à la nécessité d'une formation transdisciplinaire intégrant des domaines tels que l'anthropologie, l'ethnologie, la psychologie ainsi qu'au rôle de facilitateur que doit jouer l'enseignant dans ce processus.",
+ "keywords": "transdisciplinarité; recherche-action; compétence; apprentissage expérientiel; didactisation; médiation culturelle; processus d'apprentissage; rôle de l'enseignant; interdisciplinarity; action-research; cultural mediation; experiential learning; language-learning process; language-teaching process; teacher's role",
+ "id": "peyrard-zumbihl-2008-langue-de-specialite-et-didactisation-d",
+ "cover": "covers/peyrard-zumbihl-2008-langue-de-specialite-et-didactisation-d.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Langue de spécialité et didactisation de l'acquisition de la compétence de médiation culturelle en milieu universitaire par l'apprentissage expérientiel",
+   "file": "001.html",
+   "words": 7954
+  }
+ ],
+ "wordCount": 7954,
+ "fingerprint": "langue-de-specialite-et-didactisation-de-l-acquisition-de-la-competence-de-mediation-culturelle-en-milieu-universitaire-par-l-apprentissage-experientiel|helene-peyrard-zumbihl",
+ "contentHash": "3867dbd3407184ea592d57fc588d20f3be80d284",
+ "qa": {
+  "sourceWords": 7954,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted",
+ "excluded": true,
+ "excludedReason": "off-topic for the thesis"
+}

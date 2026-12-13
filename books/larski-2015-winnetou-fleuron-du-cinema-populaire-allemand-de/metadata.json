@@ -1,0 +1,46 @@
+{
+ "title": "Winnetou, fleuron du cinéma populaire allemand des années 1960, un rendez-vous véritablement manqué avec le public français ?",
+ "author": "Henri Larski",
+ "year": 2015,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Strenæ. Recherches sur les livres et objets culturels de l’enfance — Strenæ, 9 | 2015  Karl May en France: une réception manquée ?",
+ "source": "https://journals.openedition.org/strenae/1443",
+ "doi": "https://doi.org/10.4000/strenae.1443",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Réception / publics"
+ ],
+ "relevance": 42,
+ "summary": "Une étude du box office européen des années 1960-1970 met en évidence ce qu’on pourrait appeler un « rendez-vous manqué » dans les salles de cinéma françaises avec les films consacrés à Winnetou, le héros de Karl May : l’échec des films produits par Horst Wendlandt pour le compte de sa maison production Rialto Film, une maison pourtant spécialisée dans les co-productions internationales, peut s’expliquer par de multiples raisons tant allemandes que françaises, mais aussi internationales.",
+ "keywords": "réception; série; western; May (Karl); cinéma; Winnetou; series; critical reception; Allemagne; France; Germany",
+ "id": "larski-2015-winnetou-fleuron-du-cinema-populaire-allemand-de",
+ "cover": "covers/larski-2015-winnetou-fleuron-du-cinema-populaire-allemand-de.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Winnetou, fleuron du cinéma populaire allemand des années 1960, un rendez-vous véritablement manqué avec le public français ? (1/2)",
+   "file": "001.html",
+   "words": 8995
+  },
+  {
+   "n": 2,
+   "title": "Winnetou, fleuron du cinéma populaire allemand des années 1960, un rendez-vous véritablement manqué avec le public français ? (2/2)",
+   "file": "002.html",
+   "words": 1755
+  }
+ ],
+ "wordCount": 10750,
+ "fingerprint": "winnetou-fleuron-du-cinema-populaire-allemand-des-annees-1960-un-rendez-vous-veritablement-manque-avec-le-public-francais|henri-larski",
+ "contentHash": "cb723f5fe5beb92e5e7b2cb3c3f7c6c59ee40631",
+ "qa": {
+  "sourceWords": 10750,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

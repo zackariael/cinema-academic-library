@@ -1,0 +1,40 @@
+{
+ "title": "Alvaro Bizzarri : migration, militance et cinéma",
+ "author": "Morena La Barba",
+ "year": 2009,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Décadrages. Cinéma, à travers champs — Décadrages, 14 | 2009  Cinéma et migration",
+ "source": "https://journals.openedition.org/decadrages/334",
+ "doi": "https://doi.org/10.4000/decadrages.334",
+ "license": "CC BY-NC-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+ "subjects": [
+  "Transnational / migrations"
+ ],
+ "relevance": 42,
+ "summary": "En 1963, un fonctionnaire de police est chargé de rédiger une première fiche de Bizzarri, ouvrier militant. A partir de 1970, quand Bizzarri devient cinéaste, son dossier auprès de la police politique prend de l’ampleur. Durant près de trente ans, Bizzarri cherche par le biais du cinéma à dénoncer les conditions, à ses yeux discriminatoires, dans lesquelles vivent ses compatriotes. Peu enclin à soutenir cette activité militante, le gouvernement helvétique ne financera jamais la production de ...",
+ "keywords": "",
+ "id": "la-barba-2009-alvaro-bizzarri-migration-militance-et-cinema",
+ "cover": "covers/la-barba-2009-alvaro-bizzarri-migration-militance-et-cinema.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Alvaro Bizzarri : migration, militance et cinéma",
+   "file": "001.html",
+   "words": 5509
+  }
+ ],
+ "wordCount": 5509,
+ "fingerprint": "alvaro-bizzarri-migration-militance-et-cinema|morena-la-barba",
+ "contentHash": "c307186cd6723d01e32de311f5b92ebffaeaa48e",
+ "qa": {
+  "sourceWords": 5509,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

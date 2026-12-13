@@ -1,0 +1,40 @@
+{
+ "title": "Un cinéaste marocain au Caire",
+ "author": "Moumen Smihi",
+ "year": 1991,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Égypte/Monde arabe — Égypte/Monde arabe, 8 | 1991  Perceptions de la centralité de l’Égypte 2",
+ "source": "https://journals.openedition.org/ema/1203",
+ "doi": "https://doi.org/10.4000/ema.1203",
+ "license": "CC BY-NC-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+ "subjects": [
+  "Cinéma marocain"
+ ],
+ "relevance": 42,
+ "summary": "Moumen Smihi est né à Tanger en 1945. Après des études cinématographiques à l'IDHEC, à Paris où il participe au séminaire de Roland Barthes, il se fait connaître par un court métrage, Si Moh pas de chance (1971), qui sera suivi par El Chergui (1976), 44 – les récits de la nuit (1982) et Le caftan d'amour, projeté au festival du Caire de 1988. En 1990-91 il réalise en Égypte La Dame du Caire (« l'histoire d'une star égyptienne ») avec des artistes égyptiens : Yousra, Gamil Ratib, Abdeiaziz Mak...",
+ "keywords": "cinéma; Maroc",
+ "id": "smihi-1991-un-cineaste-marocain-au-caire",
+ "cover": "covers/smihi-1991-un-cineaste-marocain-au-caire.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Un cinéaste marocain au Caire",
+   "file": "001.html",
+   "words": 6449
+  }
+ ],
+ "wordCount": 6449,
+ "fingerprint": "un-cineaste-marocain-au-caire|moumen-smihi",
+ "contentHash": "e65502aa13611a479f1e65572dead9669d0a27a7",
+ "qa": {
+  "sourceWords": 6449,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

@@ -1,0 +1,46 @@
+{
+ "title": "Formes vagabondes. Précarité du médium et pratiques filmiques vernaculaires en cinéma romani",
+ "author": "Jonathan Larcher",
+ "year": 2021,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Images Re-vues. Histoire, anthropologie et théorie de l'art — Images Re-vues, 18 | 2021  Précarité",
+ "source": "https://journals.openedition.org/imagesrevues/11350",
+ "doi": "https://doi.org/10.4000/imagesrevues.11350",
+ "license": "CC BY-NC 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 36,
+ "summary": "Dans une perspective qui allie histoire du cinéma et anthropologie des Roms/Tsiganes, ce texte propose une analyse des pratiques et des contraintes techniques éprouvées par les artistes et les cinéastes, amateurs ou professionnels, pour décrire la mobilité et les conditions de vie des populations romanis en Europe de l’Ouest depuis 50 ans. Les films de cette mémoire, de cette vie d’itinérance, de migration et de circulation font ainsi correspondre ces formes de vie avec les techniques et formats filmiques utilisés. Cette généalogie d’un cinéma romani fait de bricolages, de vidéos de basse résolution et d’« images pauvres » (Steyerl) est une contribution directe à une histoire visuelle des mouvements politiques romanis et aux récents travaux qui, dans le champ des études cinématographiques, appréhendent les pratiques filmiques comme un écosystème.",
+ "keywords": "technique; Film; Roms/Tsiganes; histoire du cinéma; mouvement politique; migration; nomadisme; Roma/Gypsies; media; film history; social movement; nomadism",
+ "id": "larcher-2021-formes-vagabondes-precarite-du-medium-et-pratiq",
+ "cover": "covers/larcher-2021-formes-vagabondes-precarite-du-medium-et-pratiq.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Formes vagabondes. Précarité du médium et pratiques filmiques vernaculaires en cinéma romani (1/2)",
+   "file": "001.html",
+   "words": 9000
+  },
+  {
+   "n": 2,
+   "title": "Formes vagabondes. Précarité du médium et pratiques filmiques vernaculaires en cinéma romani (2/2)",
+   "file": "002.html",
+   "words": 1
+  }
+ ],
+ "wordCount": 9001,
+ "fingerprint": "formes-vagabondes-precarite-du-medium-et-pratiques-filmiques-vernaculaires-en-cinema-romani|jonathan-larcher",
+ "contentHash": "3617425f82afb0be33ead9295a4017c067f29507",
+ "qa": {
+  "sourceWords": 9001,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

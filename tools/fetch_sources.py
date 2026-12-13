@@ -256,6 +256,9 @@ def process_openedition_book(c, url, log):
         return inventory_add(base, f"OpenEdition: accès restreint ({access})"), "restricted"
     if not parts:
         return inventory_add(base, "OpenEdition: no chapter list on book page"), "nochapters"
+    if not (OPEN_RE.search(lic or "") and "openedition books" not in (lic or "").lower()):
+        # Not openly licensed: it can be read free on OpenEdition but not copied here.
+        return inventory_add(base, f"Free to read on OpenEdition ({lic or access}); licence does not allow redistribution"), "oe-free"
 
     chapters, total = [], 0
     for pu in parts:
@@ -402,6 +405,9 @@ def process_hal(c, log):
     if not OPEN_RE.search(lic):
         return inventory_add(c, "HAL: full text deposited without an open licence (HAL authorisation / copyright) — read it on HAL"), "notopen"
     pdf = c.get("pdf")
+    host = urllib.parse.urlparse(pdf or "").netloc
+    if pdf and host not in ("hal.science", "theses.hal.science", "hal.archives-ouvertes.fr"):
+        return inventory_add(c, f"Open licence ({cc_label(lic)}) but file host {host} is not reachable from the build server yet"), "blockedhost"
     if not pdf:
         return inventory_add(c, "HAL: no file"), "nofile"
     data = fetch(pdf, binary=True, delay=1.0)

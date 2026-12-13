@@ -1,0 +1,48 @@
+{
+ "title": "Small Film Festivals Surviving the COVID-19 Pandemic",
+ "author": "Emilie Cheyroux",
+ "year": 2023,
+ "lang": "en",
+ "type": "article",
+ "halType": "ART",
+ "source": "https://hal.science/hal-04859020v1",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Festivals"
+ ],
+ "keywords": "Texas; Covid 19; US Latinos; Film festival studies; Film festivals",
+ "summary": "The COVID-19 pandemic was a major challenge for film festival organizers, who had to resort to online platforms to showcase films they had selected. While virtual film festivals did not offer the same experience, being deprived of the opportunity to gather people in a festive atmosphere, they provided a fairly accessible solution that enabled audiences to watch films they would have missed otherwise. Even major and economically stable festivals, such as South by Southwest (SXSW), decided to cancel; and not all film festivals embraced the opportunities provided by online platforms. Responses to the pandemic were as diverse as the six thousand film festivals organized on average each year. Small nonprofit film festivals, however, tend to be more vulnerable than large-scale events. When the pandemic was at its climax in 2020, their economic sustainability was at stake. This article focuses on Cine Las Americas, a small community-based Latino and Indigenous film festival that takes place in Austin, Texas. Based on interviews of members of the executive and programming team, on research about the history of the festival, and on the experience of the 2020 “Virtual Showcase,” it shows that solidarity between the festival and a wide range of local organizations played a great role in its capacity to survive this critical time. To retrace the festival’s history, the article draws inspiration from organizational theory, illustrating that Cine Las Americas became a field-configuring eve",
+ "relevance": 48,
+ "publisher": "HAL",
+ "id": "cheyroux-2023-small-film-festivals-surviving-the-covid-19-pa",
+ "cover": "covers/cheyroux-2023-small-film-festivals-surviving-the-covid-19-pa.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Small Film Festivals Surviving the COVID-19 Pandemic — p. 1–15 (1/2)",
+   "file": "001.html",
+   "words": 8996
+  },
+  {
+   "n": 2,
+   "title": "Small Film Festivals Surviving the COVID-19 Pandemic — p. 16–20 (2/2)",
+   "file": "002.html",
+   "words": 2578
+  }
+ ],
+ "wordCount": 11574,
+ "fingerprint": "small-film-festivals-surviving-the-covid-19-pandemic|emilie-cheyroux",
+ "contentHash": "0f5d63e2098f12ee06140c14d915d749138e5f2a",
+ "qa": {
+  "sourceWords": 11929,
+  "keptRatio": 0.97,
+  "log": [
+   "No outline found: book kept as page-ranged sections."
+  ],
+  "pages": 20,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

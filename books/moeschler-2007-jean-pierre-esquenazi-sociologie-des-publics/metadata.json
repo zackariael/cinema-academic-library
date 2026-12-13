@@ -1,0 +1,41 @@
+{
+ "title": "Jean-Pierre ESQUENAZI, Sociologie des publics. Paris, La Découverte, Coll. « Repères », 2003",
+ "author": "Olivier Moeschler",
+ "year": 2007,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Communication. Information médias théories pratiques — Communication, Vol. 25/2 | 2007",
+ "source": "https://journals.openedition.org/communication/398",
+ "doi": "https://doi.org/10.4000/communication.398",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Réception / publics",
+  "Sociologie"
+ ],
+ "relevance": 36,
+ "summary": "Dès les premières pages, l’auteur affirme : c’est « l’hétérogénéité » qui ressort comme « trait dominant » des publics (p. 3). De fait, il est vrai que plus personne n’ose aujourd’hui écrire ce mot au singulier. Parmi les autres pièges de l’analyse qui rendent ce concept, apparemment simple, « difficile à manipuler », l’auteur retient cette double spécificité : « il n’y a public que de quelque chose », en même temps, il est malaisé de « trouver <le public> », notamment quand il s’agit...",
+ "keywords": "",
+ "id": "moeschler-2007-jean-pierre-esquenazi-sociologie-des-publics",
+ "cover": "covers/moeschler-2007-jean-pierre-esquenazi-sociologie-des-publics.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Jean-Pierre ESQUENAZI, Sociologie des publics. Paris, La Découverte, Coll. « Repères », 2003",
+   "file": "001.html",
+   "words": 2012
+  }
+ ],
+ "wordCount": 2012,
+ "fingerprint": "jean-pierre-esquenazi-sociologie-des-publics-paris-la-decouverte-coll-reperes-2003|olivier-moeschler",
+ "contentHash": "dd34b4991b8f161ba7769e1b5f80e6dea18af009",
+ "qa": {
+  "sourceWords": 2012,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

@@ -1,0 +1,40 @@
+{
+ "title": "Interventions au Festival International du Nouveau Cinéma de Pesaro, 1965",
+ "author": "Lionel Rogosin",
+ "year": 2018,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Décadrages. Cinéma, à travers champs — Décadrages, 37-38 | 2018  Lionel Rogosin",
+ "source": "https://journals.openedition.org/decadrages/1266",
+ "doi": "https://doi.org/10.4000/decadrages.1266",
+ "license": "CC BY-NC-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+ "subjects": [
+  "Festivals"
+ ],
+ "relevance": 42,
+ "summary": "Ces deux textes ont été commandés par les organisateurs de la première édition du Festival International du Nouveau Cinéma (Mostra Internazionale del Nuovo Cinema) de Pesaro, qui a lieu du 29 mai au 6 juin 1965. En marge des projections de films, le festival italien organise deux « séminaires » à cette occasion : le premier sur la distribution internationale des œuvres et le second sur les liens entre la critique et le « nouveau cinéma », qui prend la forme d’une table ronde. Le texte du prem...",
+ "keywords": "",
+ "id": "rogosin-2018-interventions-au-festival-international-du-nouv",
+ "cover": "covers/rogosin-2018-interventions-au-festival-international-du-nouv.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Interventions au Festival International du Nouveau Cinéma de Pesaro, 1965",
+   "file": "001.html",
+   "words": 5502
+  }
+ ],
+ "wordCount": 5502,
+ "fingerprint": "interventions-au-festival-international-du-nouveau-cinema-de-pesaro-1965|lionel-rogosin",
+ "contentHash": "ba6bb9c79ad010bd039baaab0828210024521db8",
+ "qa": {
+  "sourceWords": 5502,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

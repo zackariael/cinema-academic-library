@@ -1,0 +1,40 @@
+{
+ "title": "La réception de Madame du Barry d’Ernst Lubitsch par la presse cinématographique française du début des années 1920",
+ "author": "Marc Lavastrou",
+ "year": 2007,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Trajectoires. Revue de la jeune recherche franco-allemande — Trajectoires, 1 | 2007  Masculin - féminin",
+ "source": "https://journals.openedition.org/trajectoires/187",
+ "doi": "https://doi.org/10.4000/trajectoires.187",
+ "license": "CC BY-NC-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+ "subjects": [
+  "Réception / publics"
+ ],
+ "relevance": 42,
+ "summary": "Madame du Barry d’Ernst Lubitsch fut le premier film allemand vu par un public américain. Projeté en décembre 1920 dans les cinémas de New York, il rencontre rapidement un succès autant commercial que critique et esthétique. Dans le même temps, le succès d’un film allemand aux États-Unis est perçu en France comme une provocation supplémentaire de la part de l’ennemi. La critique française mène alors une campagne virulente contre ce produit de la « propagande anti-française » et montre que l’Allemagne demeure dangereuse pour la France et ses alliés. On assiste alors à une véritable « guerre » pour la défense de l’art cinématographique français et les critiques interpellent l’État pour qu’il aide financièrement le cinéma français à lutter contre les « attaques allemandes ». Au-delà de ces aspects financiers et politiques, la presse française définit les films allemands comme des produits industriels sans âme et sans visage, comme des films commerciaux destinés à un public international. Dès lors, le cinéma allemand est défini comme le contraire d’un cinéma français qui, grâce au talent de ses réalisateurs, propose des films universellement artistiques. Le cinéma français serait donc un génie largement méconnu. L’attitude de la presse française face au film de Lubitsch laisse également entrevoir les difficultés que pouvaient rencontrer les producteurs allemands dans la France des années 1920.",
+ "keywords": "",
+ "id": "lavastrou-2007-la-reception-de-madame-du-barry-dernst-lubits",
+ "cover": "covers/lavastrou-2007-la-reception-de-madame-du-barry-dernst-lubits.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "La réception de Madame du Barry d’Ernst Lubitsch par la presse cinématographique française du début des années 1920",
+   "file": "001.html",
+   "words": 4405
+  }
+ ],
+ "wordCount": 4405,
+ "fingerprint": "la-reception-de-madame-du-barry-dernst-lubitsch-par-la-presse-cinematographique-francaise-du-debut-des-annees-1920|marc-lavastrou",
+ "contentHash": "a18b130838c59ecf4c04de71408b9d264ce0fce9",
+ "qa": {
+  "sourceWords": 4405,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

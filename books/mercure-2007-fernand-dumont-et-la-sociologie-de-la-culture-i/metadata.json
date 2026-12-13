@@ -1,0 +1,41 @@
+{
+ "title": "Fernand Dumont et la sociologie de la culture. Introduction à l’article « L'idée de développement culturel. Esquisse pour une psychanalyse », par Fernand Dumont, paru dans Sociologie et Sociétés, Vol. XI, n°1, 1979 (avril)",
+ "author": "Daniel Mercure",
+ "year": 2007,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "SociologieS — SociologieS, Découvertes / Redécouvertes",
+ "source": "https://journals.openedition.org/sociologies/158",
+ "doi": "https://doi.org/10.4000/sociologies.158",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Sociologie",
+  "Théorie / analyse filmique"
+ ],
+ "relevance": 36,
+ "summary": "Fernand Dumont (1927-1997) a profondément marqué la sociologie québécoise aussi bien par la profondeur de ses analyses que par sa contribution à l’essor des sciences sociales et son engagement envers sa société. Professeur au Département de sociologie de l’Université Laval, ses enseignements firent autorité dans les domaines de la sociologie de la culture et de l’épistémologie. Il fonda la revue Recherches sociographiques, créa l’Institut québécois de recherche sur la culture et fut l’un des ...",
+ "keywords": "",
+ "id": "mercure-2007-fernand-dumont-et-la-sociologie-de-la-culture-i",
+ "cover": "covers/mercure-2007-fernand-dumont-et-la-sociologie-de-la-culture-i.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Fernand Dumont et la sociologie de la culture. Introduction à l’article « L'idée de développement culturel. Esquisse pour une psychanalyse », par Fernand Dumont, paru dans Sociologie et Sociétés, Vol.",
+   "file": "001.html",
+   "words": 1815
+  }
+ ],
+ "wordCount": 1815,
+ "fingerprint": "fernand-dumont-et-la-sociologie-de-la-culture-introduction-a-larticle-l-idee-de-developpement-culturel-esquisse-pour-une-psychanalyse-par-fernand-dumont-paru-dans-sociologie-et-societes-vol-xi-n1-1979|daniel-mercure",
+ "contentHash": "d5677fe78f1a750c8ba7b8b74cc0671f58af61a0",
+ "qa": {
+  "sourceWords": 1815,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

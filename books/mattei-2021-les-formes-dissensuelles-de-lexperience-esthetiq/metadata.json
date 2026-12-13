@@ -1,0 +1,46 @@
+{
+ "title": "Les formes dissensuelles de l’expérience esthétique documentaire. Excursus sur la représentation de la précarité dans le cinéma de Wang Bing",
+ "author": "Gabriel Matteï",
+ "year": 2021,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Images Re-vues. Histoire, anthropologie et théorie de l'art — Images Re-vues, 18 | 2021  Précarité",
+ "source": "https://journals.openedition.org/imagesrevues/10168",
+ "doi": "https://doi.org/10.4000/imagesrevues.10168",
+ "license": "CC BY-NC 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "subjects": [
+  "Théorie / analyse filmique"
+ ],
+ "relevance": 42,
+ "summary": "Il est généralement attendu du cinéma documentaire, en raison de sa nature indicielle, qu’il nous transmette des « informations » ou des « messages » sur l’état du monde. De cette idée découle un principe d’ordre « éthique » selon lequel toute ambition formelle, notamment en ce qui concerne la représentation de la précarité, relèverait d’une « esthétisation » déplacée qui viendrait dissimuler les fondements sociaux de la réalité. À travers l’étude du cinéma de Wang Bing, et à la lumière de la notion de « forme dissensuelle » proposée par Jacques Rancière, il s’agira au contraire de montrer comment la qualité politique de l’art ne réside pas dans une opposition à son « esthétisation », mais dans ses différentes manières de disposer sensiblement des corps, des espaces et des temps, des compétences et des incompétences pour contribuer au commun.",
+ "keywords": "politique; regard; durée; image; art; vidéo; précarité; Wang Bing; immanence; opacité; partage du sensible; formes dissensuelles; cinéma documentaire; politics; precariousness; duration; gaze; opacity; sensory sharing; distribution of the sensible; dissensual form; non-fiction filmmaking",
+ "id": "mattei-2021-les-formes-dissensuelles-de-lexperience-esthetiq",
+ "cover": "covers/mattei-2021-les-formes-dissensuelles-de-lexperience-esthetiq.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Les formes dissensuelles de l’expérience esthétique documentaire. Excursus sur la représentation de la précarité dans le cinéma de Wang Bing (1/2)",
+   "file": "001.html",
+   "words": 8990
+  },
+  {
+   "n": 2,
+   "title": "Les formes dissensuelles de l’expérience esthétique documentaire. Excursus sur la représentation de la précarité dans le cinéma de Wang Bing (2/2)",
+   "file": "002.html",
+   "words": 3061
+  }
+ ],
+ "wordCount": 12051,
+ "fingerprint": "les-formes-dissensuelles-de-lexperience-esthetique-documentaire-excursus-sur-la-representation-de-la-precarite-dans-le-cinema-de-wang-bing|gabriel-mattei",
+ "contentHash": "e9224831a7f8893951ae3347e103217918a49a11",
+ "qa": {
+  "sourceWords": 12051,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

@@ -1,0 +1,40 @@
+{
+ "title": "La réception des films trophées en URSS dans les années 1940 et 1950. L’apport des ego-documents aux études cinématographiques",
+ "author": "Kristina Tanis",
+ "year": 2021,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Revue des études slaves — Revue des études slaves, XCII-1 | 2021  Ego-documents en Russie du Moyen Âge à nos jours",
+ "source": "https://journals.openedition.org/res/4180",
+ "doi": "https://doi.org/10.4000/res.4180",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Réception / publics"
+ ],
+ "relevance": 42,
+ "summary": "L’article se penche sur la réception, par les citoyens soviétiques, des films étrangers saisis en tant que butin de guerre par l’Armée rouge en Europe pendant la Seconde Guerre mondiale et projetés dans les cinémas soviétiques dans les années 1940 et 1950. En analysant des publications dans la presse soviétique ainsi que des ego-documents (journaux personnels, mémoires, autobiographies…), cette étude examine la réception de ce que l’on appelle les « films trophées » au croisement du discours idéologique, de la biographie personnelle et de la construction de soi. L’analyse révèle dans quelle mesure les normes établies par le discours dominant forment une certaine optique de réception cinématographique et suscitent une approche idéologique du cinéma de divertissement.",
+ "keywords": "",
+ "id": "tanis-2021-la-reception-des-films-trophees-en-urss-dans-les",
+ "cover": "covers/tanis-2021-la-reception-des-films-trophees-en-urss-dans-les.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "La réception des films trophées en URSS dans les années 1940 et 1950. L’apport des ego-documents aux études cinématographiques",
+   "file": "001.html",
+   "words": 6068
+  }
+ ],
+ "wordCount": 6068,
+ "fingerprint": "la-reception-des-films-trophees-en-urss-dans-les-annees-1940-et-1950-lapport-des-ego-documents-aux-etudes-cinematographiques|kristina-tanis",
+ "contentHash": "1f5508c659a8472b396ea13699f77429fb6eec06",
+ "qa": {
+  "sourceWords": 6068,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

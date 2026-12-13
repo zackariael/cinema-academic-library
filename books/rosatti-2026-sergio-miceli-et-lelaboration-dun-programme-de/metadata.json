@@ -1,0 +1,40 @@
+{
+ "title": "Sergio Miceli et l’élaboration d’un programme de sociologie de la vie intellectuelle et de la culture",
+ "author": "Camila Gui Rosatti",
+ "year": 2026,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Brésil(s). Sciences humaines et sociales — Brésil(s), 29 | 2026  Approches empiriques de l’espace social brésilien",
+ "source": "https://journals.openedition.org/bresils/22328",
+ "doi": "https://doi.org/10.4000/16dur",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Sociologie"
+ ],
+ "relevance": 36,
+ "summary": "Sergio Miceli au Centre Georges Pompidou, à Paris. Photo : Heloisa Pontes, 2010. Sergio Miceli Pessoa de Barros (1945-2025) fut l’un des sociologues brésiliens les plus marquants de sa génération. Auteur d’une œuvre majeure dans les domaines de la sociologie de la culture, de l’art et des élites, il a également joué un rôle moteur dans la définition de nouvelles orientations de recherche et dans la conduite de nombreux projets collectifs. Professeur, il a formé plusieurs générations de socio...",
+ "keywords": "",
+ "id": "rosatti-2026-sergio-miceli-et-lelaboration-dun-programme-de",
+ "cover": "covers/rosatti-2026-sergio-miceli-et-lelaboration-dun-programme-de.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Sergio Miceli et l’élaboration d’un programme de sociologie de la vie intellectuelle et de la culture",
+   "file": "001.html",
+   "words": 2691
+  }
+ ],
+ "wordCount": 2691,
+ "fingerprint": "sergio-miceli-et-lelaboration-dun-programme-de-sociologie-de-la-vie-intellectuelle-et-de-la-culture|camila-gui-rosatti",
+ "contentHash": "66b53e2fb082bc4c7ccbe2c1d83a9babff6e8378",
+ "qa": {
+  "sourceWords": 2691,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

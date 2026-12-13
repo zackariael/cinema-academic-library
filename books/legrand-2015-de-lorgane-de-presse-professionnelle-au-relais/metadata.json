@@ -1,0 +1,43 @@
+{
+ "title": "De l’organe de presse professionnelle au relais de l’action publique : le rôle du Film français dans les débats publics sur le cinéma (1945-1958)",
+ "author": "Frédéric Gimello-Mesplomb; Pascal Legrand",
+ "year": 2015,
+ "lang": "en",
+ "type": "article",
+ "halType": "ART",
+ "source": "https://hal.science/hal-01883900v1",
+ "license": "CC BY-NC 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "subjects": [
+  "Réception / publics",
+  "Censure / controverses"
+ ],
+ "keywords": "Cinéma -- Censure; Professionnels de l'audiovisuel; Politique audiovisuelle; Journalisme corporatif; Politique du cinéma; Information et communication; Corporatismes; Cinéma -- Aspect social -- 1900-1945; Audiovisuel public; Communication; Communication Mass media; Communication politique et publique; Communication politique; Cinéma français des années 1960 et 1970; Cinéma français - 1980-2014; Co",
+ "summary": "In the panorama of the 40's and 50's French cinema newspapers, Le Film Français revue is an actor known from professionals of all branches of the French cinematographic industry but, on the other hand, a blind point from scholars, rarely considerated as a full actor of the economic and social history of cinema. This chapter focuses on the social function of Le Film français in the early French film policy debates during the 40's and 50's. If this newspaper is known to be the famous “voice of the film professionals”, it has also played an effective role of institutional relay for the French Government, during complex affairs requiring a public tribune for the justification of the political action by French authorities. Le Film français plays a foreground social role during more than a decade end enlight great debates and evolutions of post-War French cinema. This chapter underline several examples of this role played by the newspaper from 1945 to 1958 and beyond.",
+ "relevance": 78,
+ "publisher": "HAL",
+ "id": "legrand-2015-de-lorgane-de-presse-professionnelle-au-relais",
+ "cover": "covers/legrand-2015-de-lorgane-de-presse-professionnelle-au-relais.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "De l’organe de presse professionnelle au relais de l’action publique : le rôle du Film français dans les débats publics sur le cinéma (1945-1958)",
+   "file": "001.html",
+   "words": 4719
+  }
+ ],
+ "wordCount": 4719,
+ "fingerprint": "de-lorgane-de-presse-professionnelle-au-relais-de-laction-publique-le-role-du-film-francais-dans-les-debats-publics-sur-le-cinema-1945-1958|frederic-gimello-mesplomb-pascal-legrand",
+ "contentHash": "da94d0c2ff301ab089c1839ab15022c3639280d0",
+ "qa": {
+  "sourceWords": 4832,
+  "keptRatio": 0.977,
+  "log": [
+   "No outline found: book kept as page-ranged sections."
+  ],
+  "pages": 12,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

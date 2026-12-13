@@ -1,0 +1,46 @@
+{
+ "title": "Corps sensibles, corps contraints, corps émancipés : les adolescents face au cinéma",
+ "author": "Alice Gallois",
+ "year": 2023,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Mise au point. Cahiers de l’association française des enseignants et chercheurs en cinéma et audiovisuel — Mise au point, 18 | 2023  La construction du corps au cinéma et dans les séries",
+ "source": "https://journals.openedition.org/map/7113",
+ "doi": "https://doi.org/10.4000/map.7113",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 36,
+ "summary": "Dans un univers dominé par les industries culturelles et médiatiques et face à un contexte de transformation des pratiques des adolescents (Octobre 2014, Barrère 2011), le rôle des dispositifs de médiation culturelle connaît une reconfiguration sans précédent, laquelle pourrait être pensée à partir des réflexions issues de ce tournant corporel (Jullier, Leveratto 2010) et d’un nouveau regard porté sur la jeunesse, admettant « l’action propre de l’agency des jeunes (Octobre, Sirota 2013) sur les objets, les dispositifs et les institutions culturelles » (Dahan, Labadie, Octobre 2014 : 41). C’est le postulat de notre travail de recherche : examiner du point de vue des adolescents les postures, les perceptions et les émotions en jeu dans un dispositif d’éducation au cinéma pour permettre d’en repenser les pratiques de médiation. Prenant appui sur une thèse en cours de préparation, cet article aborde donc les multiples façons dont se manifeste l’épreuve corporelle des spectateurs adolescents dans le cadre du dispositif Lycéens et apprentis au cinéma (LAAC) tel qu’il se déploie en Occitanie.",
+ "keywords": "réception; spectateur; émotion; corps; adolescent; lycéens et apprentis au cinéma; médiation; spectator; body; teenager",
+ "id": "gallois-2023-corps-sensibles-corps-contraints-corps-emancipe",
+ "cover": "covers/gallois-2023-corps-sensibles-corps-contraints-corps-emancipe.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Corps sensibles, corps contraints, corps émancipés : les adolescents face au cinéma (1/2)",
+   "file": "001.html",
+   "words": 8975
+  },
+  {
+   "n": 2,
+   "title": "Corps sensibles, corps contraints, corps émancipés : les adolescents face au cinéma (2/2)",
+   "file": "002.html",
+   "words": 6036
+  }
+ ],
+ "wordCount": 15011,
+ "fingerprint": "corps-sensibles-corps-contraints-corps-emancipes-les-adolescents-face-au-cinema|alice-gallois",
+ "contentHash": "dfcce2ed6d768a1fcad1db73ff22ab164f81c11c",
+ "qa": {
+  "sourceWords": 15011,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

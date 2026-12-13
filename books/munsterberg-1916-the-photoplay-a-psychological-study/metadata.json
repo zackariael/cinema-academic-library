@@ -19,98 +19,80 @@
  "chapters": [
   {
    "n": 1,
-   "title": "HUGO MÜNSTERBERG",
+   "title": "CONTENTS",
    "file": "001.html",
-   "words": 10
+   "words": 95
   },
   {
    "n": 2,
-   "title": "CONTENTS",
-   "file": "002.html",
-   "words": 85
-  },
-  {
-   "n": 3,
    "title": "CHAPTER I",
-   "file": "003.html",
+   "file": "002.html",
    "words": 3392
   },
   {
-   "n": 4,
+   "n": 3,
    "title": "CHAPTER II",
-   "file": "004.html",
+   "file": "003.html",
    "words": 3820
   },
   {
-   "n": 5,
-   "title": "PART I",
-   "file": "005.html",
-   "words": 7
-  },
-  {
-   "n": 6,
+   "n": 4,
    "title": "CHAPTER III [1]",
-   "file": "006.html",
-   "words": 5932
+   "file": "004.html",
+   "words": 5939
   },
   {
-   "n": 7,
+   "n": 5,
    "title": "CHAPTER IV",
-   "file": "007.html",
+   "file": "005.html",
    "words": 3906
   },
   {
-   "n": 8,
+   "n": 6,
    "title": "CHAPTER V",
-   "file": "008.html",
+   "file": "006.html",
    "words": 3933
   },
   {
-   "n": 9,
+   "n": 7,
    "title": "CHAPTER VI",
-   "file": "009.html",
+   "file": "007.html",
    "words": 3815
   },
   {
-   "n": 10,
-   "title": "PART II",
-   "file": "010.html",
-   "words": 7
-  },
-  {
-   "n": 11,
+   "n": 8,
    "title": "CHAPTER VII",
-   "file": "011.html",
-   "words": 4331
+   "file": "008.html",
+   "words": 4338
   },
   {
-   "n": 12,
+   "n": 9,
    "title": "CHAPTER VIII",
-   "file": "012.html",
+   "file": "009.html",
    "words": 3061
   },
   {
-   "n": 13,
+   "n": 10,
    "title": "CHAPTER IX",
-   "file": "013.html",
+   "file": "010.html",
    "words": 4123
   },
   {
-   "n": 14,
+   "n": 11,
    "title": "CHAPTER X",
-   "file": "014.html",
+   "file": "011.html",
    "words": 4699
   },
   {
-   "n": 15,
+   "n": 12,
    "title": "CHAPTER XI",
-   "file": "015.html",
+   "file": "012.html",
    "words": 3710
   }
  ],
  "wordCount": 44831,
  "fingerprint": "the-photoplay-a-psychological-study|hugo-munsterberg",
- "contentHash": "fad3369a51424e36dac9c932331476d2f28d4ac3",
+ "contentHash": "3621c5443a9e336329a9fa30b12a54d55912ea9a",
  "qa": {
   "sourceWords": 44831,
   "keptRatio": 1.0,

@@ -1,0 +1,42 @@
+{
+ "title": "Le théâtre de l’Afrique francophone noire et la théorie postcoloniale : cas du théâtre camerounais des années soixante aux années quatre-vingt",
+ "author": "Guy Francis Tami Yoba",
+ "year": 2020,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Horizons/Théâtre. Revue d'études théâtrales — Horizons/Théâtre, 13 | 2020  Les arts du spectacle dans l’Afrique subsaharienne - 1",
+ "source": "https://journals.openedition.org/ht/1112",
+ "doi": "https://doi.org/10.4000/ht.1112",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma africain",
+  "Postcolonial",
+  "Théorie / analyse filmique"
+ ],
+ "relevance": 36,
+ "summary": "Le Cameroun, tout comme les autres pays de l’Afrique francophone noire, a été marqué durablement par le fer de la colonisation. Aussi, dès l’accession aux indépendances (1960), dans le but d’exorciser le spectre du mal laissé par les colons, et de jeter les jalons en vue de l’édification d’une nouvelle société, les dramaturges de la première heure vont développer une forme d’écriture théâtrale essentiellement orientée sur la recherche de l’esthétique identitaire. Dans le cadre du présent article, il est question de s’appuyer sur la théorie postcoloniale pour démontrer que les créations dramatiques de l’Afrique francophone noire postindépendance sont de véritables espaces de résistance, de lutte et de reconquête de libertés individuelles et collectives. Pour se faire, la période postindépendance nous servant de seul point focal, cette étude nécessite un regard Historique préalable à l’approche Analytique, enfin il sera fait appel à la théorie de la Réception des spectacles.",
+ "keywords": "théâtre; résistance; Afrique francophone noire; colonisation; indépendance; esthétique identitaire; theater; Black French-speaking Africa; Colonization; Independence; Identity aesthetics",
+ "id": "tami-yoba-2020-le-theatre-de-lafrique-francophone-noire-et-l",
+ "cover": "covers/tami-yoba-2020-le-theatre-de-lafrique-francophone-noire-et-l.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Le théâtre de l’Afrique francophone noire et la théorie postcoloniale : cas du théâtre camerounais des années soixante aux années quatre-vingt",
+   "file": "001.html",
+   "words": 4217
+  }
+ ],
+ "wordCount": 4217,
+ "fingerprint": "le-theatre-de-lafrique-francophone-noire-et-la-theorie-postcoloniale-cas-du-theatre-camerounais-des-annees-soixante-aux-annees-quatre-vingt|guy-francis-tami-yoba",
+ "contentHash": "6ad2cebf7db3f1a7e0a4aa6331599179971d6915",
+ "qa": {
+  "sourceWords": 4217,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

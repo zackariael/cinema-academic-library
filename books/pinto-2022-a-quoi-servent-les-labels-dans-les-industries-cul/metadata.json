@@ -1,0 +1,46 @@
+{
+ "title": "À quoi servent les labels dans les industries culturelles ?. Les cinémas Art et essai les librairies LIR",
+ "author": "Sophie Noël; Aurélie Pinto",
+ "year": 2022,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Questions de communication — Questions de communication, 42 | 2022  Explorations, nouvelles frontières ?",
+ "source": "https://journals.openedition.org/questionsdecommunication/30121",
+ "doi": "https://doi.org/10.4000/questionsdecommunication.30121",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 42,
+ "summary": "Cet article vise à éclairer les logiques de constitution et de fonctionnement de deux labels destinés à identifier et promouvoir une offre diversifiée dans les domaines du livre et du cinéma, lesquels se caractérisent par des formes d’intervention publique et des structures de marchés différentes. L’analyse du classement Art et essai, établi au début des années 1960 pour le cinéma, et du label LIR (librairie indépendante de référence), créé à la fin des années 2000, permet de comprendre comment, sur chacun de ces deux marchés, les labels contribuent à façonner la perception de l’offre culturelle, à orienter les logiques d’acteurs ainsi que, par leur effet performatif, à faire exister des solidarités entre structures hétérogènes. Après avoir brièvement présenté la genèse de ces labels institutionnels, l’article interroge les enjeux actuels de la qualification des salles et des librairies, qui débordent ces labels officiels puisque c’est en réalité la manière de s’opposer aux acteurs dominants de chaque domaine qui est en cause. L’article s’appuie sur deux enquêtes de terrain constituées d’entretiens avec différents intermédiaires de l’univers de la librairie et du cinéma et de responsables des politiques publiques, ainsi que sur l’analyse de sources documentaires et médiatiques.",
+ "keywords": "diversité; cinémas; librairies; labels; qualification; indépendance; diversity; art houses; bookshops; quality marks; independence",
+ "id": "pinto-2022-a-quoi-servent-les-labels-dans-les-industries-cul",
+ "cover": "covers/pinto-2022-a-quoi-servent-les-labels-dans-les-industries-cul.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "À quoi servent les labels dans les industries culturelles ?. Les cinémas Art et essai les librairies LIR (1/2)",
+   "file": "001.html",
+   "words": 8929
+  },
+  {
+   "n": 2,
+   "title": "À quoi servent les labels dans les industries culturelles ?. Les cinémas Art et essai les librairies LIR (2/2)",
+   "file": "002.html",
+   "words": 2404
+  }
+ ],
+ "wordCount": 11333,
+ "fingerprint": "a-quoi-servent-les-labels-dans-les-industries-culturelles-les-cinemas-art-et-essai-les-librairies-lir|sophie-noel-aurelie-pinto",
+ "contentHash": "ae359018c85165acc1a581df244cb9e8fa172534",
+ "qa": {
+  "sourceWords": 11333,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

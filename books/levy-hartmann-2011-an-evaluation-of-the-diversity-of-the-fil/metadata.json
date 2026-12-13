@@ -1,0 +1,56 @@
+{
+ "title": "An Evaluation of the Diversity of the Film Market for Cinema and Video Recordings in France and in Europe",
+ "author": "Florence Lévy-Hartmann",
+ "year": 2011,
+ "lang": "en",
+ "type": "book",
+ "publisher": "Département des études, de la prospective et des statistiques",
+ "source": "https://books.openedition.org/deps/898",
+ "doi": "",
+ "license": "CC BY-NC 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "access": "accès ouvert",
+ "subjects": [
+  "Sociologie",
+  "Théorie / analyse filmique"
+ ],
+ "keywords": "diversité culturelle ; audiovisuel ; cinéma ; commerce ; analyse comparative; Sociologie de la culture ; Études visuelles ; Méthodes de traitement et de représentation ; France; France ; Espagne ; Pologne ; Danemark ; Suède ; Royaume-Uni; cinema ; cultural diversity ; audiovisual ; market ; comparative analysis; Économie de la culture et de la communication",
+ "relevance": 54,
+ "summary": "The issue of cultural diversity is examined from the point of view of the diversity of the market for films shown in cinemas and films released as video recordings in the 2000s, based on a new sample of 5,600 films shown in cinemas, and 6,500 video film recordings. For both markets, the method used consisted of measuring diversity based on the criteria of variety, balance and range. The issues of increased supply (films), distribution (copies) and demand (number of tickets or video recordings sold) are covered for 6 European countries, namely: France, Denmark, Spain, Poland, the UK and Sweden. The video film market is covered for France only. The method used tends to indicate that France has the most diverse cinema film market, whilst its video film market is considerably less diverse. It confirms differences in diversity according to marketing channels whilst new research shows a higher level of diversity within the internet video film market.",
+ "isbn": "978-2-11-139798-9",
+ "id": "levy-hartmann-2011-an-evaluation-of-the-diversity-of-the-fil",
+ "cover": "covers/levy-hartmann-2011-an-evaluation-of-the-diversity-of-the-fil.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Foreword",
+   "file": "001.html",
+   "words": 337
+  },
+  {
+   "n": 2,
+   "title": "An Evaluation of the Diversity of the Film Market for Cinema and Video Recordings in France and in Europe (1/2)",
+   "file": "002.html",
+   "words": 8970
+  },
+  {
+   "n": 3,
+   "title": "An Evaluation of the Diversity of the Film Market for Cinema and Video Recordings in France and in Europe (2/2)",
+   "file": "003.html",
+   "words": 3327
+  }
+ ],
+ "wordCount": 12634,
+ "fingerprint": "an-evaluation-of-the-diversity-of-the-film-market-for-cinema-and-video-recordings-in-france-and-in-europe|florence-levy-hartmann",
+ "contentHash": "01f7ccd615dfdab8030e8dbf461633705e8a0267",
+ "qa": {
+  "sourceWords": 12634,
+  "keptRatio": 1.0,
+  "log": [
+   "Cover download failed (HTTP Error 404: Not Found); using extracted cover.",
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

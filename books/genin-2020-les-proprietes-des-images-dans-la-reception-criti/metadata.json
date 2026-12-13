@@ -1,0 +1,47 @@
+{
+ "title": "Les propriétés des images dans la réception critique de Claude Simon",
+ "author": "Christine Genin",
+ "year": 2020,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Cahiers Claude Simon — Cahiers Claude Simon, 15 | 2020  « je pouvais voir »",
+ "source": "https://journals.openedition.org/ccs/2714",
+ "doi": "https://doi.org/10.4000/ccs.2714",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Réception / publics",
+  "Critique"
+ ],
+ "relevance": 36,
+ "summary": "« L’image étant le seul élément essentiel », comme le dit la citation de Marcel Proust que Claude Simon a placée en exergue de son dernier livre, Le Tramway, il s’avère assez difficile d’isoler les études simoniennes qui la prennent pour objet. La tâche se complique encore du fait de l’accueillante polysémie du terme image avec laquelle Simon lui-même ne manque pas de jouer souvent. L’image est visuelle, mais renvoie aussi à l’univers mental (souvenir, association d’idées, imagination), au mo...",
+ "keywords": "",
+ "id": "genin-2020-les-proprietes-des-images-dans-la-reception-criti",
+ "cover": "covers/genin-2020-les-proprietes-des-images-dans-la-reception-criti.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Les propriétés des images dans la réception critique de Claude Simon (1/2)",
+   "file": "001.html",
+   "words": 8986
+  },
+  {
+   "n": 2,
+   "title": "Les propriétés des images dans la réception critique de Claude Simon (2/2)",
+   "file": "002.html",
+   "words": 8965
+  }
+ ],
+ "wordCount": 17951,
+ "fingerprint": "les-proprietes-des-images-dans-la-reception-critique-de-claude-simon|christine-genin",
+ "contentHash": "def6af0a3bed5f802706d60f5c883d09060c901a",
+ "qa": {
+  "sourceWords": 17951,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

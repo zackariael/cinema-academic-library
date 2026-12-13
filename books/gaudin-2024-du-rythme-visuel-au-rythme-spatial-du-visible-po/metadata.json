@@ -1,0 +1,64 @@
+{
+ "title": "Du rythme visuel au « rythme spatial du visible » : pour une musicalité spécifique au cinéma",
+ "author": "Antoine Gaudin",
+ "year": 2024,
+ "lang": "fr",
+ "type": "article",
+ "halType": "ART",
+ "source": "https://hal.science/hal-05056471v1",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "keywords": "Musique; Cinéma; Rythme -- Au cinéma; Espace -- Au cinéma",
+ "summary": "Cet article commence par préciser la portée sémantique de la notion de rythme, et par dresser un bref panorama de ses occurrences dans les discours esthétiques sur le cinéma – que ces derniers émanent de réalisateurs ou de critiques/théoriciens. Cela permet de souligner la grande diversité des acceptions qu’a prise cette notion, en lien avec les contextes historico-culturels qui encadraient ses formulations respectives.Une attention particulière est portée à la contribution décisive que livre Jean Mitry, dans son ouvrage Esthétique et psychologique du cinéma (1965). Anticipant le mouvement de redécouverte du rhuthmos héraclitéen, Mitry tente de dégager le « rythme visuel » de ses analogies métriques « platoniciennes » (comme production d’équivalents visuels aux rythmes-cadences de la musique, conception particulièrement en vogue dans les années 1920, dont il souligne l’incohérence en termes ontologiques et psycho-perceptifs) pour le penser comme l’organisation, par le montage, d’un flux inscrit dans le mouvement global du monde visible à l’écran. L’enjeu pour Mitry est en fait de réfléchir à une conception du rythme cinématographique qui en ferait un « pouvoir signifiant principal », le principe primordial de l’organisation de la « vie des formes » cinématographiques.Cette conception dynamique et cosmogonique du rythme sous-tend notre approche de l’espace cinématographique, non comme un cadre stable et figé, mais comme une substance en évolution perpétuelle, un matériau intri",
+ "relevance": 36,
+ "publisher": "HAL",
+ "id": "gaudin-2024-du-rythme-visuel-au-rythme-spatial-du-visible-po",
+ "cover": "covers/gaudin-2024-du-rythme-visuel-au-rythme-spatial-du-visible-po.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Pages liminaires",
+   "file": "001.html",
+   "words": 314
+  },
+  {
+   "n": 2,
+   "title": "Du rythme visuel au « rythme spatial du visible » : pour une musicalité spécifique au cinéma",
+   "file": "002.html",
+   "words": 338
+  },
+  {
+   "n": 3,
+   "title": "La notion de rythme dans les écrits théoriques sur le cinéma",
+   "file": "003.html",
+   "words": 2632
+  },
+  {
+   "n": 4,
+   "title": "La pensée du rythme visuel chez Jean Mitry",
+   "file": "004.html",
+   "words": 2021
+  },
+  {
+   "n": 5,
+   "title": "La notion de « rythme spatial du visible »",
+   "file": "005.html",
+   "words": 3888
+  }
+ ],
+ "wordCount": 9193,
+ "fingerprint": "du-rythme-visuel-au-rythme-spatial-du-visible-pour-une-musicalite-specifique-au-cinema|antoine-gaudin",
+ "contentHash": "dcaa7f3bb376b3631d5d51239d73bad2206a844e",
+ "qa": {
+  "sourceWords": 9434,
+  "keptRatio": 0.974,
+  "log": [],
+  "pages": 18,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

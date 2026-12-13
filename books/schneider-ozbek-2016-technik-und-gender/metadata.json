@@ -1,0 +1,121 @@
+{
+ "title": "Technik und Gender",
+ "author": "Marie-Hélène Adam; Katrin Schneider-Özbek",
+ "year": 2016,
+ "lang": "fr",
+ "type": "book",
+ "publisher": "KIT Scientific Publishing",
+ "source": "https://books.openedition.org/ksp/4674",
+ "doi": "https://doi.org/10.25969/mediarep/3022",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "access": "accès ouvert",
+ "subjects": [
+  "Genre / femmes"
+ ],
+ "keywords": "Études visuelles; gender ; technology ; literature ; cultural studies ; film; Kulturwissenschaft ; Technik ; Literaturwissenschaft ; Gender ; Film",
+ "relevance": 30,
+ "summary": "Fiktionale Darstellungen von Technik scheinen von Geschlechterstereotypen bevölkert, die Klischees bedienen und auf der Opposition traditioneller, geschlechtlich assoziierter Merkmale basieren. So verkörpert Männlichkeit das technische Prinzip, während das Weibliche der Sphäre der Natur zugeordnet ist. Doch wie stereotyp sind technische Zukunftsvisionen? Der Band nimmt die geschlechtliche Kodiertheit literarischer und filmischer Technikzukünfte in den Fokus. Die Beiträge dieses Sammelbandes betrachten jeweils differenziertere Aspekte, beispielsweise im Hinblick auf stereotype, genderspezifische Rollenzuschreibungen, die Bedeutung geschlechtlicher Identitäten in den von Technik geprägten Räumen und ihre jeweilige mediale Vermittlung, und liefern ein erstes Panoptikum zur Erschließung der Fragestellung von Gender und Technikzukünften unter spezifisch kulturwissenschaftlicher Perspektive.",
+ "isbn": "979-10-365-3826-1",
+ "id": "schneider-ozbek-2016-technik-und-gender",
+ "cover": "covers/schneider-ozbek-2016-technik-und-gender.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Vorwort",
+   "file": "001.html",
+   "words": 2241
+  },
+  {
+   "n": 2,
+   "title": "Untergänge mit Zuschauerinnen",
+   "file": "002.html",
+   "words": 6812
+  },
+  {
+   "n": 3,
+   "title": "Klone zwischen den Geschlechtern",
+   "file": "003.html",
+   "words": 7209
+  },
+  {
+   "n": 4,
+   "title": "Genderindifferenz und Gesellschaftsutopie",
+   "file": "004.html",
+   "words": 8725
+  },
+  {
+   "n": 5,
+   "title": "„Mann-Weiber“ im Technikstaat",
+   "file": "005.html",
+   "words": 6460
+  },
+  {
+   "n": 6,
+   "title": "„Automobile sehen dich an“",
+   "file": "006.html",
+   "words": 6108
+  },
+  {
+   "n": 7,
+   "title": "Figurationen der Weiblichkeit im Zeitalter ihrer technischen Reproduzierbarkeit",
+   "file": "007.html",
+   "words": 7427
+  },
+  {
+   "n": 8,
+   "title": "Genderdifferenz in der Einheit von Utopie und Kritik",
+   "file": "008.html",
+   "words": 6869
+  },
+  {
+   "n": 9,
+   "title": "Frau rettet Welt?",
+   "file": "009.html",
+   "words": 7613
+  },
+  {
+   "n": 10,
+   "title": "Katholische Physik?",
+   "file": "010.html",
+   "words": 7126
+  },
+  {
+   "n": 11,
+   "title": "(S)He will be back (1/2)",
+   "file": "011.html",
+   "words": 8954
+  },
+  {
+   "n": 12,
+   "title": "(S)He will be back (2/2)",
+   "file": "012.html",
+   "words": 1533
+  },
+  {
+   "n": 13,
+   "title": "Das Adeptus Sororitas",
+   "file": "013.html",
+   "words": 6339
+  },
+  {
+   "n": 14,
+   "title": "Geschlechterdifferenzen bei der literarischen Rezeption unter besonderer Berücksichtigung der Science Fiction",
+   "file": "014.html",
+   "words": 2488
+  }
+ ],
+ "wordCount": 85904,
+ "fingerprint": "technik-und-gender|marie-helene-adam-katrin-schneider-ozbek",
+ "contentHash": "065c3e1788e4868460ad12d6f2d8c289b519ff97",
+ "qa": {
+  "sourceWords": 85904,
+  "keptRatio": 1.0,
+  "log": [
+   "Cover download failed (HTTP Error 404: Not Found); using extracted cover.",
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

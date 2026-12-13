@@ -1,0 +1,46 @@
+{
+ "title": "Restitution des restes humains. Table ronde au festival de cinéma Rochefort Pacifique",
+ "author": "no author",
+ "year": 2013,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Journal de la Société des Océanistes — Journal de la Société des Océanistes, 136-137 | 2013  La part « d’immatériel » dans la culture « matérielle »",
+ "source": "https://journals.openedition.org/jso/6883",
+ "doi": "https://doi.org/10.4000/jso.6883",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Festivals"
+ ],
+ "relevance": 42,
+ "summary": "Dans le cadre du 7e Festival de cinéma Rochefort Pacifique, qui a mis le cap cette année notamment sur la fragilité de la vie en Papouasie-Nouvelle-Guinée face au mutations du monde, s’est tenue le 10 mai 2013 au Palais des Congrès de la ville une table ronde sur la Restitution des restes humains. Faisant suite à la projection du documentaire La fabuleuse histoire de la tête māori (2011, 52’, dir. Philippe Tourancheau), les débats de cette table-ronde animée par Gilles Luneau, rédacteur de Gl...",
+ "keywords": "",
+ "id": "author-2013-restitution-des-restes-humains-table-ronde-au-fe",
+ "cover": "covers/author-2013-restitution-des-restes-humains-table-ronde-au-fe.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Restitution des restes humains. Table ronde au festival de cinéma Rochefort Pacifique (1/2)",
+   "file": "001.html",
+   "words": 8926
+  },
+  {
+   "n": 2,
+   "title": "Restitution des restes humains. Table ronde au festival de cinéma Rochefort Pacifique (2/2)",
+   "file": "002.html",
+   "words": 4031
+  }
+ ],
+ "wordCount": 12957,
+ "fingerprint": "restitution-des-restes-humains-table-ronde-au-festival-de-cinema-rochefort-pacifique|no-author",
+ "contentHash": "eecbb534f7d754c3aac0b546ed977471fb1da06c",
+ "qa": {
+  "sourceWords": 12957,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

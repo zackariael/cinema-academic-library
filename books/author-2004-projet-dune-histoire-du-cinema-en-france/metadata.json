@@ -1,0 +1,40 @@
+{
+ "title": "Projet d’une « Histoire du cinéma en France »",
+ "author": "no author",
+ "year": 2004,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 43 | 2004  Varia",
+ "source": "https://journals.openedition.org/1895/1612",
+ "doi": "https://doi.org/10.4000/1895.1612",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 36,
+ "summary": "1. Le ProjetFrançois Albera (Université de Lausanne) et Jean A. Gili (Université de Paris I), responsables d’un Dictionnaire du cinéma français des années vingt et auteurs de divers ouvrages sur le cinéma français, souhaitent engager une entreprise collective d’envergure ayant pour but l’édition, en une dizaine de volumes, d’une « Histoire du cinéma en France ». Actuellement un tel ouvrage n’existe pas et sa matière ne se retrouve que très partiellement dans la dispersion des monographies d’a...",
+ "keywords": "",
+ "id": "author-2004-projet-dune-histoire-du-cinema-en-france",
+ "cover": "covers/author-2004-projet-dune-histoire-du-cinema-en-france.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Projet d’une « Histoire du cinéma en France »",
+   "file": "001.html",
+   "words": 2478
+  }
+ ],
+ "wordCount": 2478,
+ "fingerprint": "projet-dune-histoire-du-cinema-en-france|no-author",
+ "contentHash": "896b477659e0720105ac5379d2434250d235f2ad",
+ "qa": {
+  "sourceWords": 2478,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

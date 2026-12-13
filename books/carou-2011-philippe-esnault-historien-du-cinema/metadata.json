@@ -1,0 +1,40 @@
+{
+ "title": "Philippe Esnault, historien du cinéma",
+ "author": "Alain Carou",
+ "year": 2011,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 64 | 2011  Varia",
+ "source": "https://journals.openedition.org/1895/4399",
+ "doi": "https://doi.org/10.4000/1895.4399",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 36,
+ "summary": "La rencontre avec le cinéma d’André Antoine a peut-être décidé de la vocation d’historien du cinéma de Philippe Esnault. À la fin des années cinquante, les grandes synthèses de Sadoul, Lapierre, Leprohon, Jeanne et Ford étaient fraîchement parues, roboratives. La recherche sur l’histoire du cinéma pouvait paraître une activité réservée à des hommes nés avant 1910. Esnault avait suivi les cours de certains d’entre eux à l’IDHEC. Le mouvement des ciné-clubs, auquel il participait, vulgarisait à...",
+ "keywords": "",
+ "id": "carou-2011-philippe-esnault-historien-du-cinema",
+ "cover": "covers/carou-2011-philippe-esnault-historien-du-cinema.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Philippe Esnault, historien du cinéma",
+   "file": "001.html",
+   "words": 4831
+  }
+ ],
+ "wordCount": 4831,
+ "fingerprint": "philippe-esnault-historien-du-cinema|alain-carou",
+ "contentHash": "47b4f30b2ba6b10d0b2e36a3ee88cd61b5f8789b",
+ "qa": {
+  "sourceWords": 4831,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

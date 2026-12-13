@@ -1,0 +1,48 @@
+{
+ "title": "Cinéma hollywoodien en Afrique du Nord et au Moyen-Orient : une Cartographie du Marché",
+ "author": "Nolwenn Mingant",
+ "year": 2016,
+ "lang": "fr",
+ "type": "article",
+ "halType": "ART",
+ "source": "https://hal.science/hal-05725088v1",
+ "license": "CC BY 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "subjects": [
+  "Cinéma africain"
+ ],
+ "keywords": "Hollywood; Moyen-Orient; Afrique du Nord; Exportation; Cinéma",
+ "summary": "<div><p>De 2011 à 2012, le magazine corporatiste américain Variety a publié une édition dédiée aux industries des médias du Moyen-Orient sous le titre Variety Arabia 1 . Si la publication a rapidement cessé, son existence même attire l'attention sur un marché généralement considéré comme périphérique par les distributeurs de films américains. Souvent inclus dans une zone « Europe-Middle East-North Africa » (EMEA), les marchés du Moyen-Orient et d'Afrique du nord (en anglais, MENA) ont peu de visibilité et sont largement sous-étudiés. En termes d'économie du cinéma, ce sont pourtant des marchés dont les dynamiques méritent plus d'attention. Par ailleurs, malgré un discours politique ambiant parfois anti-américain, le cinéma américain y est fortement apprécié. Cet article propose d'explorer la question de la présence du cinéma hollywoodien 2 dans les salles commerciales afin d'affiner notre compréhension des marchés cinématographiques de la région MENA. Notons que l'étude de la distribution commerciale des films hollywoodiens en salles</p><p>ne donne qu'une vue parcellaire de la présence de ce cinéma dans la région. Ces films circulent par d'autres voies légales (télévision, VOD) et illégales (DVD pirates téléchargement). Une cartographie de la distribution en salles ne recouvre donc pas une cartographie de la consommation du cinéma hollywoodien. L'approche adoptée ici est celle de la « géographie du cinéma » telle que définie par Georges Sadoul, une géographique qui « a pour o",
+ "relevance": 48,
+ "publisher": "HAL",
+ "id": "mingant-2016-cinema-hollywoodien-en-afrique-du-nord-et-au-mo",
+ "cover": "covers/mingant-2016-cinema-hollywoodien-en-afrique-du-nord-et-au-mo.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Cinéma hollywoodien en Afrique du Nord et au Moyen-Orient :  — p. 1–24 (1/2)",
+   "file": "001.html",
+   "words": 8990
+  },
+  {
+   "n": 2,
+   "title": "Cinéma hollywoodien en Afrique du Nord et au Moyen-Orient : une Cartographie du Marché (2/2)",
+   "file": "002.html",
+   "words": 253
+  }
+ ],
+ "wordCount": 9243,
+ "fingerprint": "cinema-hollywoodien-en-afrique-du-nord-et-au-moyen-orient-une-cartographie-du-marche|nolwenn-mingant",
+ "contentHash": "bf2141353a19bfed327e401fa72e108a4707978f",
+ "qa": {
+  "sourceWords": 9209,
+  "keptRatio": 1.004,
+  "log": [
+   "No outline found: book kept as page-ranged sections."
+  ],
+  "pages": 24,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

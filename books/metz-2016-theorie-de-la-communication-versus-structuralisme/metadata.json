@@ -1,0 +1,46 @@
+{
+ "title": "Théorie de la communication versus Structuralisme.Sur la notion de communication",
+ "author": "Christian Metz",
+ "year": 2016,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Mise au point. Cahiers de l’association française des enseignants et chercheurs en cinéma et audiovisuel — Mise au point, 8 | 2016  Chapelles et querelles des théories du cinéma",
+ "source": "https://journals.openedition.org/map/2121",
+ "doi": "https://doi.org/10.4000/map.2121",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Théorie / analyse filmique"
+ ],
+ "relevance": 42,
+ "summary": "Transcription d’un séminaire de Christian Metz de 1986. À partir d’un texte publié par Günther Bentele, Metz revient sur l’histoire de la sémiologie du cinéma et ses grandes orientations tout en critiquant les approches qui favorisent plutôt la théorie de la communication.",
+ "keywords": "sémiologie; structuralisme; théories de la communication; semiology; structuralism; theories of communication",
+ "id": "metz-2016-theorie-de-la-communication-versus-structuralisme",
+ "cover": "covers/metz-2016-theorie-de-la-communication-versus-structuralisme.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Théorie de la communication versus Structuralisme.Sur la notion de communication (1/2)",
+   "file": "001.html",
+   "words": 8814
+  },
+  {
+   "n": 2,
+   "title": "Théorie de la communication versus Structuralisme.Sur la notion de communication (2/2)",
+   "file": "002.html",
+   "words": 6123
+  }
+ ],
+ "wordCount": 14937,
+ "fingerprint": "theorie-de-la-communication-versus-structuralisme-sur-la-notion-de-communication|christian-metz",
+ "contentHash": "b30d45b46f12d3a0eb91f8d34314230c2064dcc1",
+ "qa": {
+  "sourceWords": 14937,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

@@ -1,0 +1,40 @@
+{
+ "title": "Nouveaux territoires et nouvelles identités culturelles : revue des études sur la diaspora chinoise a l’ère d’Internet",
+ "author": "Joy Raynaud",
+ "year": 2011,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Netcom. Réseaux, communication et territoires — Netcom, 25-1/2 | 2011  Nouveaux usages numériques et territoires",
+ "source": "https://journals.openedition.org/netcom/303",
+ "doi": "https://doi.org/10.4000/netcom.303",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Transnational / migrations"
+ ],
+ "relevance": 36,
+ "summary": "Depuis plus de mille ans, la diaspora chinoise repose essentiellement sur des réseaux structurés d’entraide permettant la réussite individuelle et collective sur le plan social (intégration), économique (réussite financière) et culturel (conservation d’une identité culturelle chinoise). Mais que deviennent ces réseaux sociaux à l’heure de la mondialisation, avec l’usage massif des réseaux techniques et technologiques ? A partir d’une analyse de l’état de l’art, ce travail propose une synthèse des similitudes observées dans les communautés de la diaspora chinoise avec l’usage d’Internet. Plusieurs études démontrent qu’Internet fournit aux nouveaux immigrants chinois la possibilité de redéfinir leurs identités culturelles hybrides et fragmentées, entre rupture et continuité de la tradition. Ce réseau technologique bouleverse les concepts de distance et de territoire et constitue un outil essentiel pour l’adaptation des immigrants dans le pays d’accueil. La proximité spatiale n’est plus une nécessité. Internet génère, chez les immigrants de la diaspora, le sentiment « d’être présent » dans le pays d’origine, pourtant situé à plusieurs milliers de kilomètres.",
+ "keywords": "Internet; territoire; réseau; diaspora chinoise; identité culturelle; territory; chinese diaspora; cultural identity; network",
+ "id": "raynaud-2011-nouveaux-territoires-et-nouvelles-identites-cul",
+ "cover": "covers/raynaud-2011-nouveaux-territoires-et-nouvelles-identites-cul.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Nouveaux territoires et nouvelles identités culturelles : revue des études sur la diaspora chinoise a l’ère d’Internet",
+   "file": "001.html",
+   "words": 6139
+  }
+ ],
+ "wordCount": 6139,
+ "fingerprint": "nouveaux-territoires-et-nouvelles-identites-culturelles-revue-des-etudes-sur-la-diaspora-chinoise-a-lere-dinternet|joy-raynaud",
+ "contentHash": "0f586a050d9c8e15dfaebc99bf330b1e01bfdeab",
+ "qa": {
+  "sourceWords": 6139,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

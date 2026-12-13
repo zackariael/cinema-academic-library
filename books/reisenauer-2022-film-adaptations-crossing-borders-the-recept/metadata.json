@@ -1,0 +1,40 @@
+{
+ "title": "Film adaptations crossing borders: The reception of Spanish literature in the United States through film",
+ "author": "Andrea Reisenauer",
+ "year": 2022,
+ "lang": "en",
+ "type": "article",
+ "publisher": "Interfaces. Image Texte Language — Interfaces, 47 | 2022  Borders in/of Adaptations",
+ "source": "https://journals.openedition.org/interfaces/4424",
+ "doi": "https://doi.org/10.4000/interfaces.4424",
+ "license": "CC BY 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "subjects": [
+  "Réception / publics"
+ ],
+ "relevance": 42,
+ "summary": "A growing body of research has been devoted to examining the parallels between translation and film adaptation. Given these parallels and the role of translation in intercultural exchange, this paper aims to explore the role of film adaptation as another possible means of exchange, i.e. how literature crosses borders through film adaptations. To do so, it will draw upon the case of Spanish literary works (i.e., from the nation of Spain) that have been present in the United States as both film adaptations and literary translations. This will be done by analyzing a corpus of Spanish films that have been imported into the United States as both film adaptations and literary translations between the years 1895 and 2018. Theoretical tools from the Polysystem theory will be used to examine the characteristics of these films, their corresponding literary works, and the combinations arising from their importation. Seven main patterns governing the relationship between film adaptation and literary translation will be revealed and briefly illustrated.",
+ "keywords": "film; traduction; adaptation; traduction intersémiotique; traductologie; étude des adaptations cinématographiques; littérature; translation; intersemiotic translation; translation studies; film adaptation studies; literature",
+ "id": "reisenauer-2022-film-adaptations-crossing-borders-the-recept",
+ "cover": "covers/reisenauer-2022-film-adaptations-crossing-borders-the-recept.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Film adaptations crossing borders: The reception of Spanish literature in the United States through film",
+   "file": "001.html",
+   "words": 7293
+  }
+ ],
+ "wordCount": 7293,
+ "fingerprint": "film-adaptations-crossing-borders-the-reception-of-spanish-literature-in-the-united-states-through-film|andrea-reisenauer",
+ "contentHash": "d705f7bf075cb74e32c02e5b2126b7d80b1717d1",
+ "qa": {
+  "sourceWords": 7293,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

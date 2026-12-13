@@ -1,0 +1,46 @@
+{
+ "title": "L’intertexte cinématographique de la sociologie. Contribution à une réflexion sur les relations entre sociologie et fiction",
+ "author": "Laurence Ellena",
+ "year": 2021,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Images du travail, travail des images — Images du travail, travail des images, 10 | 2021  La fiction au travail",
+ "source": "https://journals.openedition.org/itti/1466",
+ "doi": "https://doi.org/10.4000/itti.1466",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Sociologie"
+ ],
+ "relevance": 42,
+ "summary": "L’article proposé a pour objectif de décrire et d’analyser le rapport que les sociologues entretiennent avec le cinéma de fiction à travers leurs références à des films, réalisateurs ou personnages de films de fiction dans leurs textes, et de s’interroger sur cet usage en le replaçant dans le cadre de la méthode sociologique, tout en pointant les interrogations épistémologiques qu’il soulève. Quatre types de références sont exposés, qui sont autant de statuts accordés à ces œuvres : document, illustration schématique, support de réflexions méthodologiques ou épistémologiques ou connaissance du monde social. Mais comment et pourquoi est-il possible de retrouver des dimensions du social dans les œuvres de fiction ? Capacités de modélisation de l’œuvre de fiction, « décision de vraisemblance », par-delà la question cinématographique se posent en filigrane plusieurs questions relatives à l’administration de la preuve : méthodologiques (l’enregistrement de l’image et du son et l’usage des techniques du récit dans les méthodes en sciences sociales) et épistémologiques (narration et modèle dans le raisonnement sociologique ; « vérités de la fiction »).",
+ "keywords": "cinéma; fiction; sociologie; intertextualité; sociology; intertextuality",
+ "id": "ellena-2021-lintertexte-cinematographique-de-la-sociologie-c",
+ "cover": "covers/ellena-2021-lintertexte-cinematographique-de-la-sociologie-c.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "L’intertexte cinématographique de la sociologie. Contribution à une réflexion sur les relations entre sociologie et fiction (1/2)",
+   "file": "001.html",
+   "words": 8995
+  },
+  {
+   "n": 2,
+   "title": "L’intertexte cinématographique de la sociologie. Contribution à une réflexion sur les relations entre sociologie et fiction (2/2)",
+   "file": "002.html",
+   "words": 1115
+  }
+ ],
+ "wordCount": 10110,
+ "fingerprint": "lintertexte-cinematographique-de-la-sociologie-contribution-a-une-reflexion-sur-les-relations-entre-sociologie-et-fiction|laurence-ellena",
+ "contentHash": "896baa198f24abc3914a69d87ddfe812ae1f6f84",
+ "qa": {
+  "sourceWords": 10110,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

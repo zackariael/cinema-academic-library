@@ -1,0 +1,46 @@
+{
+ "title": "Cinéma et séries télévisées : un souci commun d’analyse esthétique",
+ "author": "Benjamin Campion",
+ "year": 2023,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "TV/Series — TV/Series, 22 | 2023  Repenser les disciplines universitaires à travers les séries télévisées : perspectives épistémologiques",
+ "source": "https://journals.openedition.org/tvseries/7586",
+ "doi": "https://doi.org/10.4000/tvseries.7586",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Théorie / analyse filmique"
+ ],
+ "relevance": 36,
+ "summary": "Entre le cinéma et les séries télévisées, la relation est souvent d’ordre conflictuel. Considérant qu’elles figent le modèle esthétique et narratif du cinéma classique, Jacques Aumont stigmatise une déresponsabilisation du montage imputable aux séries, écrites en tenant systématiquement compte des réactions du public. Le propos de Stéphane Delorme nuance cet état de fait lorsqu’il décrit sa volonté de faire la part des choses entre, d’un côté, films et séries qui parlent encore le langage du cinéma, et de l’autre films et séries qui font du storytelling. Cette perspective ouvre une possibilité de dialectique, de partage des savoirs et des pratiques entre cinéma et séries télévisées, quand bien même la voie tracée s’avère à sens unique (du cinéma vers les séries) sans envisager le cheminement inverse. L’objectif de cet article est justement d’étudier l’influence réciproque entre séries télévisées et cinéma. Il s’appuie sur l’analyse filmique d’une scène de série télévisée, puis explore l’envers de cette approche en questionnant la manière dont le cinéma peut être repensé à travers les séries télévisées. Et si la survivance du cinéma passait par ces dernières, sans que l’opération ne se résume à une succession où seule la mémoire servirait de lieu d’échange ?",
+ "keywords": "cinéma; esthétique; modèle; analyse; aesthetics; storytelling; pattern; analysis",
+ "id": "campion-2023-cinema-et-series-televisees-un-souci-commun-dan",
+ "cover": "covers/campion-2023-cinema-et-series-televisees-un-souci-commun-dan.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Cinéma et séries télévisées : un souci commun d’analyse esthétique (1/2)",
+   "file": "001.html",
+   "words": 8989
+  },
+  {
+   "n": 2,
+   "title": "Cinéma et séries télévisées : un souci commun d’analyse esthétique (2/2)",
+   "file": "002.html",
+   "words": 1303
+  }
+ ],
+ "wordCount": 10292,
+ "fingerprint": "cinema-et-series-televisees-un-souci-commun-danalyse-esthetique|benjamin-campion",
+ "contentHash": "c2698b5a0818c135dbb8b70a016cd9fc29969513",
+ "qa": {
+  "sourceWords": 10292,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

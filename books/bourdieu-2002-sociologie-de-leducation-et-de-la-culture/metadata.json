@@ -1,0 +1,37 @@
+{
+ "title": "Sociologie de l’éducation et de la culture",
+ "author": "Pierre Bourdieu",
+ "year": 2002,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Annuaire de l’EHESS. Comptes rendus des cours et conférences — Annuaire de l’EHESS, Annuaire 2000-2001",
+ "source": "https://journals.openedition.org/annuaire-ehess/15323",
+ "doi": "",
+ "license": "All rights reserved",
+ "licenseUrl": "",
+ "subjects": [
+  "Sociologie"
+ ],
+ "relevance": 36,
+ "summary": "Pierre Bourdieu, directeur d’études Champ de production culturelle et champ du pouvoir Le séminaire fermé a été consacré à la présentation et à la discussion des travaux de recherche en cours et à l’étude des problèmes de méthode qu’ils soulèvent. Après deux séminaires portant sur les préalables théoriques et méthodologiques (Pierre Bourdieu), les séances ont été consacrées à l’histoire des sciences (Yves Gingras), à l’univers des banques et de la monnaie (Olivier Godechot, Frédéric Lordon) ;...",
+ "keywords": "Sociologie",
+ "id": "bourdieu-2002-sociologie-de-leducation-et-de-la-culture",
+ "mode": "live",
+ "cover": "covers/bourdieu-2002-sociologie-de-leducation-et-de-la-culture.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Sociologie de l’éducation et de la culture",
+   "url": "https://journals.openedition.org/annuaire-ehess/15323",
+   "words": 1557
+  }
+ ],
+ "wordCount": 1557,
+ "fingerprint": "sociologie-de-leducation-et-de-la-culture|pierre-bourdieu",
+ "qa": {
+  "verified": "2026-12-13",
+  "chaptersWithText": 1,
+  "log": []
+ }
+}

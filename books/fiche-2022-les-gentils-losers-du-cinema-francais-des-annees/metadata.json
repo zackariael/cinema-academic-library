@@ -1,0 +1,46 @@
+{
+ "title": "Les gentils losers du cinéma français des années 1970 : entre triomphe de l’homme doux et police du genre",
+ "author": "Hélène Fiche",
+ "year": 2022,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Genre en séries. Cinéma, télévision, médias — Genre en séries, 12-13 | 2022  Genre et comédie : stars, performances, personnages",
+ "source": "https://journals.openedition.org/ges/3149",
+ "doi": "https://doi.org/10.4000/ges.3149",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Genre / femmes"
+ ],
+ "relevance": 42,
+ "summary": "Le cinéma populaire français des années 1970 est marqué par le retour en force d’un type social masculin comique, le « gentil loser », qui connaît un succès récurrent au box-office, jusqu’au milieu des années 1980. Porté par une nouvelle génération d’acteurs comiques, ce personnage se caractérise par son défaut de virilité, sa maladresse, sa malchance et son manque de recul sur lui-même. Cet article se propose d’explorer l’usage comique de cette masculinité subalterne et la nature du rire qu’elle suscite, en lien avec son contexte de production, celui d’un essor en France du mouvement féministe et d’un questionnement croissant des normes genrées. Il établira pour cela certaines distinctions entre les persona de Pierre Richard et de Michel Blanc, deux acteurs qui ont incarné des « gentils losers » de manière répétée et durable tout au cours de la période.",
+ "keywords": "genre; cinéma; masculinité; virilité; comédie; Subalterne; café-Théatre; gender; masculinity; virility; comedy; subaltern",
+ "id": "fiche-2022-les-gentils-losers-du-cinema-francais-des-annees",
+ "cover": "covers/fiche-2022-les-gentils-losers-du-cinema-francais-des-annees.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Les gentils losers du cinéma français des années 1970 : entre triomphe de l’homme doux et police du genre (1/2)",
+   "file": "001.html",
+   "words": 8901
+  },
+  {
+   "n": 2,
+   "title": "Les gentils losers du cinéma français des années 1970 : entre triomphe de l’homme doux et police du genre (2/2)",
+   "file": "002.html",
+   "words": 1527
+  }
+ ],
+ "wordCount": 10428,
+ "fingerprint": "les-gentils-losers-du-cinema-francais-des-annees-1970-entre-triomphe-de-lhomme-doux-et-police-du-genre|helene-fiche",
+ "contentHash": "12b2e2f8a6e6c619550fee08880702aeabe9f886",
+ "qa": {
+  "sourceWords": 10428,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

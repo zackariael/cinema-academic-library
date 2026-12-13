@@ -1,0 +1,48 @@
+{
+ "title": "What is so (Un)Exceptional About Soviet Cinema? The Pragmatics of Soviet Film Exports to Germany and France in the 1920s",
+ "author": "Nataliya Puchenkina",
+ "year": 2023,
+ "lang": "en",
+ "type": "article",
+ "halType": "ART",
+ "source": "https://hal.science/hal-04466881v1",
+ "license": "CC BY 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "keywords": "Film export; International cinema network; USSR; Soviet cinema; URSS; Distribution; Cinéma soviétique; Cinéma soviétique - France",
+ "summary": "The article discusses Soviet efforts to export its cinematic production to Germany and France during the 1920s. Aside from advertising the USSR’s achievements abroad, cinema export was an important contribution to early Soviet fund-raising strategies. By examining the opening of the Soviet film industry to international practices and contacts, this article seeks to challenge some assumptions of Soviet particularism in the field of its film export practices. The article begins by exploring the international roots of what was about to become the Soviet film industry and demonstrates how Soviet trade practitioners sought to benefit from them. Then, the article argues that despite several country-specific organisational and material constraints, Soviet strategies and methods of film export to Germany and France paralleled in many ways those of their Western counterparts.",
+ "relevance": 36,
+ "publisher": "HAL",
+ "id": "puchenkina-2023-what-is-so-un-exceptional-about-soviet-cinem",
+ "cover": "covers/puchenkina-2023-what-is-so-un-exceptional-about-soviet-cinem.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "What is so (Un)Exceptional About Soviet Cinema? The Pragmati — p. 1–18 (1/2)",
+   "file": "001.html",
+   "words": 8891
+  },
+  {
+   "n": 2,
+   "title": "What is so (Un)Exceptional About Soviet Cinema? The Pragmati — p. 19–20 (2/2)",
+   "file": "002.html",
+   "words": 1257
+  }
+ ],
+ "wordCount": 10148,
+ "fingerprint": "what-is-so-un-exceptional-about-soviet-cinema-the-pragmatics-of-soviet-film-exports-to-germany-and-france-in-the-1920s|nataliya-puchenkina",
+ "contentHash": "8addbbe7371ebd459ac45715e35fc9af75e5112c",
+ "qa": {
+  "sourceWords": 10332,
+  "keptRatio": 0.982,
+  "log": [
+   "No outline found: book kept as page-ranged sections."
+  ],
+  "pages": 20,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

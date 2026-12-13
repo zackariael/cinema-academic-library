@@ -1,0 +1,40 @@
+{
+ "title": "Les deux (ou trois) carrières de Richard Hoggart. De la fondation des cultural studies aux appropriations de la sociologie française",
+ "author": "Claire Ducournau",
+ "year": 2017,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Revue d’anthropologie des connaissances — Revue d’anthropologie des connaissances, 11-3 | 2017  Les studies à l'étude",
+ "source": "https://journals.openedition.org/rac/1834",
+ "doi": "https://doi.org/10.3917/rac.036.0263",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Sociologie"
+ ],
+ "relevance": 36,
+ "summary": "Analysant d’abord les hommages posthumes différenciés rendus à Richard Hoggart de part et d’autre de la Manche à sa mort en 2014, cet article défend l’hypothèse d’une double carrière de cette figure intellectuelle et de ses écrits au Royaume-Uni et en France. Auteur d’un succès de librairie lu au-delà du monde universitaire, fondateur institutionnel des cultural studies à Birmingham, Hoggart est toutefois rapidement vu dans ce domaine comme une référence à dépasser, alors que la traduction, en France, de deux de ses œuvres majeures (The Uses of Literacy et A Local Habitation) l’y transforme en sociologue. L’importation de ces textes dans les sciences sociales françaises a nourri la première critique d’importance, par Jean-Claude Passeron et Claude Grignon, du système conceptuel mis en place par Pierre Bourdieu, que la lecture de Hoggart a d’abord implicitement nourri. Sélectives, les références à ses œuvres dans la sociologie de la culture ou des classes populaires se sont ensuite routinisées. Ces usages se sont toutefois accompagnés d’un héritage plus souterrain qui semble moins dépendant des frontières nationales. Hoggart a en effet été pionnier pour légitimer dans la recherche universitaire une prise de parole autobiographique marquée par la réflexivité. Les formes scientifiques d’un tel geste se sont cependant aussi conformées à des cadres disciplinaires et à des logiques épistémologiques de plus en plus distincts, propres à la sociologie française d’un côté et aux studies de l’autre.",
+ "keywords": "sociologie; réflexivité; discipline; circulation transnationale; carrière; Hoggart (Richard); Bourdieu (Pierre); Grignon (Claude); Passeron (Jean-Claude); sociology; reflexivity; transnational circulation; career; sociología; reflexividad; disciplina; circulación transnacionale; carrera",
+ "id": "ducournau-2017-les-deux-ou-trois-carrieres-de-richard-hoggar",
+ "cover": "covers/ducournau-2017-les-deux-ou-trois-carrieres-de-richard-hoggar.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Les deux (ou trois) carrières de Richard Hoggart. De la fondation des cultural studies aux appropriations de la sociologie française",
+   "file": "001.html",
+   "words": 8994
+  }
+ ],
+ "wordCount": 8994,
+ "fingerprint": "les-deux-ou-trois-carrieres-de-richard-hoggart-de-la-fondation-des-cultural-studies-aux-appropriations-de-la-sociologie-francaise|claire-ducournau",
+ "contentHash": "2572988a962f089f0edbe9ca9d3c80110a0eeb26",
+ "qa": {
+  "sourceWords": 8994,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

@@ -1,0 +1,40 @@
+{
+ "title": "Julia Bonaccorsi, Le devoir de lecture. Médiations d’une pratique culturelle. Paris, Lavoisier-Hermes, coll. Communication, médiation et construits sociaux, 2009, 218 p.",
+ "author": "Alice Krieg-Planque",
+ "year": 2010,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Questions de communication — Questions de communication, 18 | 2010  Les non-usagers des TIC",
+ "source": "https://journals.openedition.org/questionsdecommunication/288",
+ "doi": "https://doi.org/10.4000/questionsdecommunication.288",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 36,
+ "summary": "Le titre de l’ouvrage de Julia Bonaccorsi en indique bien à la fois le propos général et la perspective disciplinaire. Dit sommairement, il s’agit d’étudier les formes multiples des injonctions à la lecture, en rappelant que celle-ci doit être appréhendée comme une pratique culturelle. La notion de « médiation », quant à elle, sert de fil conducteur à l’analyse, tout en permettant de situer le travail dans un champ disciplinaire bien identifiable. Très usitée en sciences de l’information et d...",
+ "keywords": "",
+ "id": "krieg-planque-2010-julia-bonaccorsi-le-devoir-de-lecture-med",
+ "cover": "covers/krieg-planque-2010-julia-bonaccorsi-le-devoir-de-lecture-med.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Julia Bonaccorsi, Le devoir de lecture. Médiations d’une pratique culturelle. Paris, Lavoisier-Hermes, coll. Communication, médiation et construits sociaux, 2009, 218 p.",
+   "file": "001.html",
+   "words": 1971
+  }
+ ],
+ "wordCount": 1971,
+ "fingerprint": "julia-bonaccorsi-le-devoir-de-lecture-mediations-dune-pratique-culturelle-paris-lavoisier-hermes-coll-communication-mediation-et-construits-sociaux-2009-218-p|alice-krieg-planque",
+ "contentHash": "c5bc336b5c8a9e1ed1b084c69def0401ba7111ce",
+ "qa": {
+  "sourceWords": 1971,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

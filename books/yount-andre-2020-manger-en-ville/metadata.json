@@ -1,0 +1,153 @@
+{
+ "title": "Manger en ville",
+ "author": "Nicolas Bricas; Olivier Lepiller; Audrey Soula; Chelsie Yount-André",
+ "year": 2020,
+ "lang": "fr",
+ "type": "book",
+ "publisher": "Éditions Quæ",
+ "source": "https://books.openedition.org/quae/32937",
+ "doi": "https://doi.org/10.35690/978-2-7592-3091-4",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "access": "accès ouvert",
+ "subjects": [
+  "Cinéma africain"
+ ],
+ "keywords": "Afrique ; Amérique latine ; Asie ; alimentation ; consommateur; Sociétés ; Économie ; Afrique ; Amérique latine ; Asie",
+ "relevance": 30,
+ "summary": "Cet ouvrage expose les changements des habitudes alimentaires dans des villes d’Afrique, d’Amérique latine et d’Asie. À travers l’étude des pratiques et des représentations alimentaires de citadins, il montre l’insuffisance d’une analyse de ces changements en termes d’occidentalisation, d’uniformisation, de « transition » ou de convergence vers un modèle qui se généraliserait. Menées dans les villes des Suds, les enquêtes révèlent que les citadins inventent de nouvelles formes d’alimentation à partir d’une multiplicité de références locales et/ou exogènes. Le garba abidjanais ou le bâbenda ouagalais sont autant d’exemples de l’invention de cuisines urbaines. Les auteurs des chapitres sont chercheurs en sciences humaines et sociales, originaires d’Afrique, d’Amérique latine et d’Asie où ils travaillent. Ils invitent le lecteur à porter un regard sur l’alimentation citadine des Suds, loin des idées reçues sur la pauvreté, la santé ou encore la responsabilité individuelle des mangeurs. Ce livre intéressera un public scientifique d’enseignants et de professionnels des systèmes alimentaires, et un lectorat s’intéressant aux dynamiques sociales et culturelles urbaines et à l’élaboration de théories sociologiques et anthropologiques venant des Suds.",
+ "isbn": "978-2-7592-3390-8",
+ "id": "yount-andre-2020-manger-en-ville",
+ "cover": "covers/yount-andre-2020-manger-en-ville.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Remerciements",
+   "file": "001.html",
+   "words": 145
+  },
+  {
+   "n": 2,
+   "title": "Préface",
+   "file": "002.html",
+   "words": 1489
+  },
+  {
+   "n": 3,
+   "title": "Introduction : saisir l’alimentation du point de vue des mangeurs urbains",
+   "file": "003.html",
+   "words": 3663
+  },
+  {
+   "n": 4,
+   "title": "Chapitre 1 - Tensions autour de l’alimentation de l’enfant dans la ville d’Oran (Algérie)",
+   "file": "004.html",
+   "words": 7164
+  },
+  {
+   "n": 5,
+   "title": "Chapitre 1 - Tensions autour de l’alimentation de l’enfant dans la ville d’Oran (Algérie)",
+   "file": "005.html",
+   "words": 7164
+  },
+  {
+   "n": 6,
+   "title": "Chapitre 2 - (S’en) sortir de la cuisine ! Reconfigurations des rapports de genre et pratiques alimentaires à Casablanca",
+   "file": "006.html",
+   "words": 7356
+  },
+  {
+   "n": 7,
+   "title": "Chapitre 3 - Puis-je manger en toute confiance ? La confiance et la défiance concernant la nourriture chez les jeunes de la classe moyenne indienne en milieu urbain",
+   "file": "007.html",
+   "words": 6472
+  },
+  {
+   "n": 8,
+   "title": "Chapitre 4 - « Manger dehors » dans les villes de Mexico et de Guadalajara : de quelques tensions entre les dimensions sanitaires et patrimoniales au Mexique",
+   "file": "008.html",
+   "words": 8569
+  },
+  {
+   "n": 9,
+   "title": "Chapitre 5 - La cuisine urbaine à Brazzaville (république du Congo)",
+   "file": "009.html",
+   "words": 5378
+  },
+  {
+   "n": 10,
+   "title": "Chapitre 5 - La cuisine urbaine à Brazzaville (république du Congo)",
+   "file": "010.html",
+   "words": 5378
+  },
+  {
+   "n": 11,
+   "title": "Chapitre 6 - Le warung makan : une cuisine publique au cœur de l’informalité à Jakarta",
+   "file": "011.html",
+   "words": 8256
+  },
+  {
+   "n": 12,
+   "title": "Chapitre 7 - Chez soi et ailleurs. Alimentation, identité et urbanisation en Malaisie",
+   "file": "012.html",
+   "words": 5205
+  },
+  {
+   "n": 13,
+   "title": "Chapitre 8 - L’adoption des boissons industrielles sucrées dans la classe moyenne chinoise urbaine. Entre contrôle social et nouveaux contextes de consommation",
+   "file": "013.html",
+   "words": 6110
+  },
+  {
+   "n": 14,
+   "title": "Chapitre 9 - Le bâbenda, un « mets traditionnel modernisé ». Trajectoire d’une spécialité culinaire burkinabè en ville",
+   "file": "014.html",
+   "words": 6727
+  },
+  {
+   "n": 15,
+   "title": "Chapitre 9 - Le bâbenda, un « mets traditionnel modernisé ». Trajectoire d’une spécialité culinaire burkinabè en ville",
+   "file": "015.html",
+   "words": 6727
+  },
+  {
+   "n": 16,
+   "title": "Chapitre 10 - L’attiéké-garba, « bon » à manger et à penser. Contestation des normes d’hygiène et distinction sociale en contexte urbain ivoirien",
+   "file": "016.html",
+   "words": 5569
+  },
+  {
+   "n": 17,
+   "title": "Chapitre 11 - « La nourriture de la marmite ». Alimentation et socialisation de l’enfant dans deux villes camerounaises",
+   "file": "017.html",
+   "words": 6484
+  },
+  {
+   "n": 18,
+   "title": "Chapitre 12 - Traditions culinaires modernes de la précarité. Insécurité alimentaire et pratiques quotidiennes au sein de ménages pauvres à Mexico",
+   "file": "018.html",
+   "words": 5264
+  },
+  {
+   "n": 19,
+   "title": "Conclusion : quels enseignements pour étudier les transformations de l’alimentation urbaine ?",
+   "file": "019.html",
+   "words": 3720
+  }
+ ],
+ "wordCount": 106840,
+ "fingerprint": "manger-en-ville|nicolas-bricas-olivier-lepiller-audrey-soula-chelsie-yount-andre",
+ "contentHash": "5ad5ddfbeff40b2078805df4e7a1bacb7bbf70a2",
+ "qa": {
+  "sourceWords": 106840,
+  "keptRatio": 1.0,
+  "log": [
+   "Cover download failed (HTTP Error 404: Not Found); using extracted cover.",
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted",
+ "excluded": true,
+ "excludedReason": "off-topic for the thesis"
+}

@@ -1,0 +1,43 @@
+{
+ "title": "Le documentaire comme support de médiation interculturelle : la sensibilisation du jeune public aux questions de migrations",
+ "author": "Johanne Samè",
+ "year": 2023,
+ "lang": "fr",
+ "type": "article",
+ "halType": "COUV",
+ "source": "https://hal.science/hal-04017623v1",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Réception / publics",
+  "Transnational / migrations"
+ ],
+ "keywords": "Migrants; Documentary Film; Intercultural mediation; Young public; Awareness-raising; Activism; Images; Jeune public; Sensibilisation; Militantisme; Personnes migrantes; Images; Médiation interculturelle; Documentaire",
+ "summary": "Cette contribution aborde la sensibilisation du jeune public aux phénomènes de migration. Pour ce faire, l’article se focalise sur la manière dont sont reçues les images filmiques de personnes migrantes dans une perspective de médiation interculturelle par le prisme d’un dispositif scolaire. Nous montrons en quoi le film documentaire peut constituer un outil de communication attractif permettant de favoriser l’échange entre les acteurs associatifs et le jeune public en suscitant des questionnements de leur part, sur ce qu’ils ont pu voir ou entendre.",
+ "relevance": 78,
+ "publisher": "HAL",
+ "id": "same-2023-le-documentaire-comme-support-de-mediation-intercu",
+ "cover": "covers/same-2023-le-documentaire-comme-support-de-mediation-intercu.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Le documentaire comme support de médiation interculturelle : la sensibilisation du jeune public aux questions de migrations",
+   "file": "001.html",
+   "words": 4231
+  }
+ ],
+ "wordCount": 4231,
+ "fingerprint": "le-documentaire-comme-support-de-mediation-interculturelle-la-sensibilisation-du-jeune-public-aux-questions-de-migrations|johanne-same",
+ "contentHash": "7a9339035746894d78c650befea9d60354fa9260",
+ "qa": {
+  "sourceWords": 4210,
+  "keptRatio": 1.005,
+  "log": [
+   "No outline found: book kept as page-ranged sections."
+  ],
+  "pages": 14,
+  "ocr_pages": []
+ },
+ "mode": "hosted"
+}

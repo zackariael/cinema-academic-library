@@ -1,0 +1,40 @@
+{
+ "title": "Adaptations cinématographiques de pièces de théâtre à Lyon (1929-1939) : promotion mutuelle entre le théâtre des Célestins et les salles de cinéma",
+ "author": "Marylin Marignan",
+ "year": 2018,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Mise au point. Cahiers de l’association française des enseignants et chercheurs en cinéma et audiovisuel — Mise au point, 10 | 2018  Images pour/suite : remake, franchise, filiation",
+ "source": "https://journals.openedition.org/map/2539",
+ "doi": "https://doi.org/10.4000/map.2539",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 42,
+ "summary": "Cet article propose de réexaminer la notion d’adaptation et de reprise, dans les années trente, à Lyon, non plus seulement en termes de « concurrence » entre le théâtre et le cinéma mais également en termes d’« emprunt », de « complémentarité » et de « promotion mutuelle ». Durant cette période, la presse diffuse largement l’idée que le cinéma, en se tournant davantage vers le répertoire théâtral ainsi que vers les dramaturges et les acteurs de l’art dramatique, avait fait un tort considérable, non seulement à cet art, mais également à sa propre image. Pourtant, les adaptations cinématographiques de pièces de théâtre vont faire une importante publicité au théâtre des Célestins qui inscrit de nouveau certaines de ces pièces, avec régulièrement la présence de la vedette du film, à son programme. Parallèlement, les adaptations cinématographiques de pièces de théâtre vont connaître un immense succès auprès du public lyonnais malgré des critiques peu élogieuses.",
+ "keywords": "cinéma; adaptation; théâtre; pièce; Lyon; movie; theater; plays",
+ "id": "marignan-2018-adaptations-cinematographiques-de-pieces-de-th",
+ "cover": "covers/marignan-2018-adaptations-cinematographiques-de-pieces-de-th.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Adaptations cinématographiques de pièces de théâtre à Lyon (1929-1939) : promotion mutuelle entre le théâtre des Célestins et les salles de cinéma",
+   "file": "001.html",
+   "words": 4464
+  }
+ ],
+ "wordCount": 4464,
+ "fingerprint": "adaptations-cinematographiques-de-pieces-de-theatre-a-lyon-1929-1939-promotion-mutuelle-entre-le-theatre-des-celestins-et-les-salles-de-cinema|marylin-marignan",
+ "contentHash": "5f64ed82a36eb83ef0447b63b0359908886522c6",
+ "qa": {
+  "sourceWords": 4464,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

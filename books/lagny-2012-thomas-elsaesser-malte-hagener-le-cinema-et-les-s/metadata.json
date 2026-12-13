@@ -1,0 +1,40 @@
+{
+ "title": "Thomas Elsaesser, Malte Hagener, Le Cinéma et les sens : théorie du film. Rennes, Presses Universitaires de Rennes",
+ "author": "Michèle Lagny",
+ "year": 2012,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 67 | 2012  Varia",
+ "source": "https://journals.openedition.org/1895/4545",
+ "doi": "https://doi.org/10.4000/1895.4545",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Théorie / analyse filmique"
+ ],
+ "relevance": 36,
+ "summary": "Titre alléchant de cet ouvrage paru en 2010 chez Routledge (Film Theory : An Introduction Through the Senses) : il annonce une « nouvelle théorie du film » fondée sur la relation entre « cinéma, perception et corps humain », entre le corps et l’esprit d’un spectateur théorique et l’écran où s’agitent les ombres séductrices. Le projet, « concevoir une nouvelle introduction à la théorie du cinéma pour le XXIe siècle », est d’autant plus ambitieux qu’il vise à la fois à inventer de nouveaux fond...",
+ "keywords": "",
+ "id": "lagny-2012-thomas-elsaesser-malte-hagener-le-cinema-et-les-s",
+ "cover": "covers/lagny-2012-thomas-elsaesser-malte-hagener-le-cinema-et-les-s.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Thomas Elsaesser, Malte Hagener, Le Cinéma et les sens : théorie du film. Rennes, Presses Universitaires de Rennes",
+   "file": "001.html",
+   "words": 2091
+  }
+ ],
+ "wordCount": 2091,
+ "fingerprint": "thomas-elsaesser-malte-hagener-le-cinema-et-les-sens-theorie-du-film-rennes-presses-universitaires-de-rennes|michele-lagny",
+ "contentHash": "4ed5a4dae40d0411e8463f28bb6f379f3d94b560",
+ "qa": {
+  "sourceWords": 2091,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}
