@@ -1,0 +1,40 @@
+{
+ "title": "Le plurilinguisme du cinéma algérien contemporain : entre souci de réalisme et revendications politiques",
+ "author": "Salima Tenfiche",
+ "year": 2024,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Mise au point. Cahiers de l’association française des enseignants et chercheurs en cinéma et audiovisuel — Mise au point, 19 | 2024  Langues minoritaires à l'écran : mémoires et revendications",
+ "source": "https://journals.openedition.org/map/7189",
+ "doi": "https://doi.org/10.4000/12d74",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma maghrébin"
+ ],
+ "relevance": 48,
+ "summary": "Si dans les premières années de l’Indépendance, l’emploi de l’arabe standard dans le cinéma algérien est synonyme d’émancipation vis-à-vis du joug colonial, de réhabilitation d’une culture arabe disqualifiée pendant la colonisation et de construction d’une Algérie nouvelle, aujourd’hui au contraire il est devenu symbole de négation du pluralisme culturel de la société algérienne, de conservatisme religieux, et de musèlement de la population par un régime autoritaire. À partir du concept de « diglossie » (Ferguson, 2020), qui insiste sur la hiérarchisation symbolique des langues qui coexistent sur un même territoire et leurs enjeux de pouvoir entre individus et groupes sociolinguistiques, cet article explore la complexité des rapports de force qui existent entre langues d’usage (arabe darija, berbère et français) et langue du pouvoir (arabe foussha) dans le cinéma algérien. En réhabilitant les langues d’usage, en reléguant la langue officielle aux prêches religieux, et en tenant compte de la diversité linguistique du pays, les films contemporains brisent le miroir déformant de l’identité figée construite par le FLN depuis l’Indépendance. Ce plurilinguisme, fidèle à la réalité algérienne, peut néanmoins répondre parfois à des contraintes linguistiques imposées par les guichets étrangers, alors même que le recours aux financements étrangers est d’abord une manière pour ces cinéastes d’échapper à la censure.",
+ "keywords": "",
+ "id": "tenfiche-2024-le-plurilinguisme-du-cinema-algerien-contempor",
+ "cover": "covers/tenfiche-2024-le-plurilinguisme-du-cinema-algerien-contempor.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Le plurilinguisme du cinéma algérien contemporain : entre souci de réalisme et revendications politiques",
+   "file": "001.html",
+   "words": 6940
+  }
+ ],
+ "wordCount": 6940,
+ "fingerprint": "le-plurilinguisme-du-cinema-algerien-contemporain-entre-souci-de-realisme-et-revendications-politiques|salima-tenfiche",
+ "contentHash": "4eca2f16115adc9dc34d8e8b4250e09ae9dfebc9",
+ "qa": {
+  "sourceWords": 6940,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

@@ -1,0 +1,46 @@
+{
+ "title": "Sociologie de la star et plaisir cinématographiqueEnquête sur les films de Sarah Bernhardt",
+ "author": "Jean-Marc Leveratto",
+ "year": 2014,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Mise au point. Cahiers de l’association française des enseignants et chercheurs en cinéma et audiovisuel — Mise au point, 6 | 2014  Quoi de neuf sur les stars ?",
+ "source": "https://journals.openedition.org/map/1672",
+ "doi": "https://doi.org/10.4000/map.1672",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Sociologie"
+ ],
+ "relevance": 66,
+ "summary": "L’article s’efforce de dépasser les limites de l’approche sociologique traditionnelle de la star en France en s’intéressant au processus d’émergence du star-system cinématographique dans les années 1910 à travers la naissance du feature film. L’observation de la réception des films de Sarah Bernhardt aux Etats-Unis, la confrontation du discours critique porté sur la performance de la star en France et aux Etats-Unis, autorise une analyse sociologique de l’efficacité esthétique de la star prenant en compte l’expertise de la qualité cinématographique par le consommateur.",
+ "keywords": "sociologie; star; Sarah Bernhardt; emploi; plaisir; expertise; star studies; pleasure",
+ "id": "leveratto-2014-sociologie-de-la-star-et-plaisir-cinematograp",
+ "cover": "covers/leveratto-2014-sociologie-de-la-star-et-plaisir-cinematograp.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Sociologie de la star et plaisir cinématographiqueEnquête sur les films de Sarah Bernhardt (1/2)",
+   "file": "001.html",
+   "words": 8999
+  },
+  {
+   "n": 2,
+   "title": "Sociologie de la star et plaisir cinématographiqueEnquête sur les films de Sarah Bernhardt (2/2)",
+   "file": "002.html",
+   "words": 2082
+  }
+ ],
+ "wordCount": 11081,
+ "fingerprint": "sociologie-de-la-star-et-plaisir-cinematographiqueenquete-sur-les-films-de-sarah-bernhardt|jean-marc-leveratto",
+ "contentHash": "8b402e9e6724c00d51d75e4ffbb1ba75f81c7760",
+ "qa": {
+  "sourceWords": 11081,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

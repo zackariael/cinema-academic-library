@@ -1,0 +1,47 @@
+{
+ "title": "« Un film pour les autres ? » Réception et lisibilité d’un discours sur le genre dans un fashion-film estampillé Gucci",
+ "author": "Manon Renault",
+ "year": 2025,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Genre en séries. Cinéma, télévision, médias — Genre en séries, 19 | 2025  Repenser les représentations du genre à travers les costumes et la mode : entre ponts et fractures disciplinaires",
+ "source": "https://journals.openedition.org/ges/6388",
+ "doi": "https://doi.org/10.4000/15ra5",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Réception / publics",
+  "Genre / femmes"
+ ],
+ "relevance": 54,
+ "summary": "À l’heure où les marques de luxe investissent massivement les plateformes numériques, les fashion films deviennent des supports stratégiques mêlant esthétique auteuriste et communication de marque. Cet article propose d’analyser la réception de l’un de ces objets hybrides – Ouverture of Something That Never Ended (2020), mini-série réalisée par Alessandro Michele et Gus Van Sant pour Gucci – à partir d’une enquête qualitative menée auprès de 47 étudiant·es en école de commerce et marketing du luxe. Mobilisant les outils des Cultural Studies et des études de genre, l’analyse articule une étude des représentations du film avec les données recueillies via deux focus groups et un questionnaire. Les résultats montrent que, malgré une intention explicite de proposer une réflexion queer sur le genre, le film est perçu comme un objet difficile d’accès, esthétisant et déconnecté des cadres interprétatifs des enquêté·es. Le message idéologique est identifié, mais rarement approprié : il suscite des formes de réception fragmentées, ambivalentes ou négociées. Le vêtement, pourtant central dans la mise en scène du genre, reste largement perçu comme signe de marque, plus que comme vecteur narratif ou symbolique. Cette étude interroge ainsi les conditions de lisibilité et d’engagement des publics face à des productions culturelles de marques, dans un contexte d’économie de l’attention et de saturation médiatique.",
+ "keywords": "Fashion film; Genre; Cultural studies; Industrie de la mode; Plateformisation; Cinéma et communication; études de réception; Gender; Fashion industry; Platformization; Cinema and communication; reception studies",
+ "id": "renault-2025-un-film-pour-les-autres-reception-et-lisibilite",
+ "cover": "covers/renault-2025-un-film-pour-les-autres-reception-et-lisibilite.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "« Un film pour les autres ? » Réception et lisibilité d’un discours sur le genre dans un fashion-film estampillé Gucci (1/2)",
+   "file": "001.html",
+   "words": 8971
+  },
+  {
+   "n": 2,
+   "title": "« Un film pour les autres ? » Réception et lisibilité d’un discours sur le genre dans un fashion-film estampillé Gucci (2/2)",
+   "file": "002.html",
+   "words": 977
+  }
+ ],
+ "wordCount": 9948,
+ "fingerprint": "un-film-pour-les-autres-reception-et-lisibilite-dun-discours-sur-le-genre-dans-un-fashion-film-estampille-gucci|manon-renault",
+ "contentHash": "5c3158845ee3fbae34d49e12ee2d106d7be07202",
+ "qa": {
+  "sourceWords": 9948,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

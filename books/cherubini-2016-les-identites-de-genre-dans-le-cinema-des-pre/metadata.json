@@ -1,0 +1,46 @@
+{
+ "title": "Les identités de genre dans le cinéma des premiers temps : problématiques d’une approche",
+ "author": "Jean-Marie Cherubini",
+ "year": 2016,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 79 | 2016  Varia",
+ "source": "https://journals.openedition.org/1895/5162",
+ "doi": "https://doi.org/10.4000/1895.5162",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Genre / femmes"
+ ],
+ "relevance": 42,
+ "summary": "Si les Gender Studies constituent depuis maintenant plusieurs années un domaine de recherche reconnu et institutionnalisé, elles n’en restent pas moins soumises à de nombreux reproches dans les milieux académiques, notamment en ce qui concerne l’objectivité scientifique des démarches et des résultats proposés. Lorsqu’on examine les théories qui se penchent sur le cinéma des premiers temps, cet aspect se perçoit nettement. Mais en parallèle, surtout depuis une dizaine d’années, d’autres approches montrent que la dimension idéologique n’est pas nécessairement intrinsèque à ce champ d’étude. Inspirées des chercheurs-euses de Brighton, ainsi que de la théorie du dispositif, celles-ci cherchent à déterminer la place et la fonction du genre dans ce cinéma et proposent, de ce fait, une approche épistémologique de laquelle ressort ce constat : le genre, conçu comme catégorie analytique est un concept qui a sa place dans l’histoire du cinéma.",
+ "keywords": "",
+ "id": "cherubini-2016-les-identites-de-genre-dans-le-cinema-des-pre",
+ "cover": "covers/cherubini-2016-les-identites-de-genre-dans-le-cinema-des-pre.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Les identités de genre dans le cinéma des premiers temps : problématiques d’une approche (1/2)",
+   "file": "001.html",
+   "words": 8967
+  },
+  {
+   "n": 2,
+   "title": "Les identités de genre dans le cinéma des premiers temps : problématiques d’une approche (2/2)",
+   "file": "002.html",
+   "words": 1086
+  }
+ ],
+ "wordCount": 10053,
+ "fingerprint": "les-identites-de-genre-dans-le-cinema-des-premiers-temps-problematiques-dune-approche|jean-marie-cherubini",
+ "contentHash": "628f8166e66c005939c27c7e796c33723b6ecae6",
+ "qa": {
+  "sourceWords": 10053,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

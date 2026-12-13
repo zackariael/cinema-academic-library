@@ -1,0 +1,40 @@
+{
+ "title": "Du cinéma « boche » au cinéma « européen ». Regards de la presse cinématographique allemande sur la réception française du cinéma allemand au lendemain de la Première Guerre mondiale",
+ "author": "Tamara Eble",
+ "year": 2014,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Trajectoires. Revue de la jeune recherche franco-allemande — Trajectoires, 8 | 2014  Figures d’autorité",
+ "source": "https://journals.openedition.org/trajectoires/1410",
+ "doi": "https://doi.org/10.4000/trajectoires.1410",
+ "license": "CC BY-NC-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+ "subjects": [
+  "Réception / publics"
+ ],
+ "relevance": 48,
+ "summary": "Au lendemain de la Première Guerre mondiale, l’industrie cinématographique allemande est touchée par les conséquences de la défaite de l’Allemagne et la distribution de films allemands dans les pays vainqueurs est suspendue. La critique cinématographique française mène une campagne particulièrement virulente contre les productions allemandes, alors que le cinéma est pensé par la critique allemande comme un moyen de renouer avec la reconnaissance internationale. Le regard de l’Allemagne reste en effet tourné vers l’étranger et la presse cinématographique allemande suit assidûment l’évolution de l’opinion française et internationale sur sa production. À travers une analyse de documents inédits, issus des archives de presse de la Deutsche Kinemathek Berlin et du Deutsches Filminstitut Frankfurt am Main, cet article se propose de dégager comment la presse cinématographique allemande perçoit les transferts cinématographiques entre l’Allemagne et la France : quelles réactions suscite dans un premier temps la résistance française aux films allemands, et comment cette position évolue-t-elle ?",
+ "keywords": "film; réception; cinéma; boycott; expressionnisme; LUBITSCH Ernst; LANG Fritz; France; Allemagne; Paris; États-Unis; New York; Berlin; République de Weimar; années 1920; 1918-1925; Rezeption; Kino; Expressionismus; Boykott",
+ "id": "eble-2014-du-cinema-boche-au-cinema-europeen-regards-de-la-p",
+ "cover": "covers/eble-2014-du-cinema-boche-au-cinema-europeen-regards-de-la-p.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Du cinéma « boche » au cinéma « européen ». Regards de la presse cinématographique allemande sur la réception française du cinéma allemand au lendemain de la Première Guerre mondiale",
+   "file": "001.html",
+   "words": 5758
+  }
+ ],
+ "wordCount": 5758,
+ "fingerprint": "du-cinema-boche-au-cinema-europeen-regards-de-la-presse-cinematographique-allemande-sur-la-reception-francaise-du-cinema-allemand-au-lendemain-de-la-premiere-guerre-mondiale|tamara-eble",
+ "contentHash": "57126ea78d39295e21fde25cb496e8bc061cad2b",
+ "qa": {
+  "sourceWords": 5758,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

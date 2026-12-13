@@ -1,0 +1,41 @@
+{
+ "title": "Non-dits, cicatrices, résistance : la censure cinématographique au Maroc dans les années 1960-1970",
+ "author": "Marie Pierre-Bouthier",
+ "year": 2020,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Double jeu. Théâtre / Cinéma — Double jeu, 17 | 2020  L’œuvre et les institutions : approches internationales",
+ "source": "https://journals.openedition.org/doublejeu/2724",
+ "doi": "https://doi.org/10.4000/doublejeu.2724",
+ "license": "CC BY-NC 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "subjects": [
+  "Cinéma marocain",
+  "Censure / controverses"
+ ],
+ "relevance": 60,
+ "summary": "Dans les années 1960-1970, la censure cinématographique est omniprésente au Maroc. En l’absence de traces administratives, cet article explore les voies officielles et officieuses d’une censure invisible, en même temps qu’il expose les ressources pour en reconstituer les manières et les raisons. 6 et 12 (1968) et Mémoire 14 (1971) d’Ahmed Bouanani sont pour finir deux cas d’une censure dont on retrouve les motivations, en même temps que les stratégies du réalisateur pour la contourner et la dénoncer.",
+ "keywords": "",
+ "id": "pierre-bouthier-2020-non-dits-cicatrices-resistance-la-censu",
+ "cover": "covers/pierre-bouthier-2020-non-dits-cicatrices-resistance-la-censu.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Non-dits, cicatrices, résistance : la censure cinématographique au Maroc dans les années 1960-1970",
+   "file": "001.html",
+   "words": 8638
+  }
+ ],
+ "wordCount": 8638,
+ "fingerprint": "non-dits-cicatrices-resistance-la-censure-cinematographique-au-maroc-dans-les-annees-1960-1970|marie-pierre-bouthier",
+ "contentHash": "5e593cfc3651cfde0e90a119f630b20eaeb874b5",
+ "qa": {
+  "sourceWords": 8638,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

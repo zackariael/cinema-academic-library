@@ -1,0 +1,46 @@
+{
+ "title": "Censure et cinéma à cuba : l’affaire P.M.",
+ "author": "Emmanuel Vincenot",
+ "year": 2009,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "L’Âge d’or. Images dans le monde ibérique et ibéroaméricain — L’Âge d’or, 2 | 2009  L'Âge d'or",
+ "source": "https://journals.openedition.org/agedor/2750",
+ "doi": "https://doi.org/10.4000/agedor.2750",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Censure / controverses"
+ ],
+ "relevance": 42,
+ "summary": "Comme dans de nombreux pays, l’histoire du cinéma à Cuba a été marquée par la censure. Même si plusieurs films ont été interdits durant la période prérévolutionnaire, les cas de censure les plus marquants se sont produits après 1959, et parmi ceux-ci, « l’affaire P.M. », du nom d’un court-métrage documentaire réalisé en 1961 par Orlando Jiménez Leal et Sabá Cabrera Infante, fut de loin le plus retentissant. Après avoir replacé le tournage et la sortie du film dans leur contexte, cet article revient sur les conditions dans lesquelles P.M. fut censuré, et souligne les raisons de cette interdiction, ainsi que ses conséquences pour la culture cubaine et les différents acteurs du scandale. Como en muchos otros países, la historia del cine en Cuba ha sido marcada por la censura. Aunque varias películas fueron prohibidas durante el periodo prerrevolucionario, los casos de censura más relevantes se produjeron después de 1959. Entre éstos, el “caso P.M.”, designado así según el título de un corto documental dirigido en 1961 por Orlando Jiménez Leal y Sabá Cabrera Infante, fue el más sonado. Después de situar la filmación y el estreno de la película dentro de su contexto, este artículo expone las condiciones en las que fue censurado P.M. y subraya los motivos de su prohibición, así como sus consecuencias para la cultura cubana y los distintos actores implicados en el escándalo.",
+ "keywords": "cinéma; Cuba; censure; affaire P.M.; années 1960; Révolution; Guevara (Alfredo)– Franqui (Carlos); Jiménez Leal (Orlando); Cabrera Infante (Sabá); cine; censura; caso P.M.; años sesenta; Revolución",
+ "id": "vincenot-2009-censure-et-cinema-a-cuba-laffaire-p-m",
+ "cover": "covers/vincenot-2009-censure-et-cinema-a-cuba-laffaire-p-m.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Censure et cinéma à cuba : l’affaire P.M. (1/2)",
+   "file": "001.html",
+   "words": 8646
+  },
+  {
+   "n": 2,
+   "title": "Censure et cinéma à cuba : l’affaire P.M. (2/2)",
+   "file": "002.html",
+   "words": 2389
+  }
+ ],
+ "wordCount": 11035,
+ "fingerprint": "censure-et-cinema-a-cuba-laffaire-p-m|emmanuel-vincenot",
+ "contentHash": "2bd74388cae991984a83eb3f8df0ef3473f2f9d1",
+ "qa": {
+  "sourceWords": 11035,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

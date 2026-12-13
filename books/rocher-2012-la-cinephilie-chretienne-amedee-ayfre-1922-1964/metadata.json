@@ -1,0 +1,46 @@
+{
+ "title": "La cinéphilie chrétienne : Amédée Ayfre (1922-1964), sulpicien et critique de cinéma",
+ "author": "Philippe Rocher",
+ "year": 2012,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Cahiers d’études du religieux. Recherches interdisciplinaires — Cahiers d’études du religieux. Recherches interdisciplinaires, Numéro spécial | 2012  Monothéismes et cinéma",
+ "source": "https://journals.openedition.org/cerri/1067",
+ "doi": "https://doi.org/10.4000/cerri.1067",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Critique"
+ ],
+ "relevance": 54,
+ "summary": "Prêtre français de saint Sulpice et chrétien cinéphile, Amédée Ayfre a défendu l’esthétique et le réalisme cinématographiques contre le cinéma religieux du « Cinéma catholique ». Le « réalisme cinématographique » est un instrument de révélation chrétienne du Prochain. Brusquement décédé, Amédée Ayfre n’a pas eu la possibilité de dépasser ses premiers « Jalons pour une théologie de l’image ».",
+ "keywords": "XXe siècle; cinéphilie chrétienne; prêtre de saint Sulpice; Twentieth century; Christian cinema enthusiasm; Amédée Ayfre; Priest of the Society of saint Sulpice",
+ "id": "rocher-2012-la-cinephilie-chretienne-amedee-ayfre-1922-1964",
+ "cover": "covers/rocher-2012-la-cinephilie-chretienne-amedee-ayfre-1922-1964.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "La cinéphilie chrétienne : Amédée Ayfre (1922-1964), sulpicien et critique de cinéma (1/2)",
+   "file": "001.html",
+   "words": 8989
+  },
+  {
+   "n": 2,
+   "title": "La cinéphilie chrétienne : Amédée Ayfre (1922-1964), sulpicien et critique de cinéma (2/2)",
+   "file": "002.html",
+   "words": 327
+  }
+ ],
+ "wordCount": 9316,
+ "fingerprint": "la-cinephilie-chretienne-amedee-ayfre-1922-1964-sulpicien-et-critique-de-cinema|philippe-rocher",
+ "contentHash": "dc388b467acb001e9e73c2f28b4b0b3ac0dd13d3",
+ "qa": {
+  "sourceWords": 9316,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

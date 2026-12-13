@@ -1,0 +1,40 @@
+{
+ "title": "Actualité du cinéma d’Eric Rohmer : Maria Tortajada, Éric Rohmer : le spectateur séduit. De la représentation ; Patrice Guillamaud, Le Charme et la sublimation. Essai sur le désir et la renonciation dans l’œuvre d’Eric Rohmer",
+ "author": "François de la Bretèque",
+ "year": 2018,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 85 | 2018  Varia",
+ "source": "https://journals.openedition.org/1895/6634",
+ "doi": "https://doi.org/10.4000/1895.6634",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Réception / publics"
+ ],
+ "relevance": 54,
+ "summary": "À mesure que le temps passe l’œuvre d’Eric Rohmer se bonifie et prend une place croissante dans les écrits sur le cinéma. Il est à remarquer que depuis toujours elle incite particulièrement à l’abstraction et à la conceptualisation. Cela vient sans doute de ce que ses films sont eux-mêmes des machines à penser, qu’ils sont assortis d’une abondante production écrite antérieure ou parallèle, et enfin des déclarations multiples de Rohmer qui frappent par leur intelligence au point que (comme dan...",
+ "keywords": "",
+ "id": "breteque-2018-actualite-du-cinema-deric-rohmer-maria-tortaja",
+ "cover": "covers/breteque-2018-actualite-du-cinema-deric-rohmer-maria-tortaja.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Actualité du cinéma d’Eric Rohmer : Maria Tortajada, Éric Rohmer : le spectateur séduit. De la représentation ; Patrice Guillamaud, Le Charme et la sublimation. Essai sur le désir et la renonciation d",
+   "file": "001.html",
+   "words": 3799
+  }
+ ],
+ "wordCount": 3799,
+ "fingerprint": "actualite-du-cinema-deric-rohmer-maria-tortajada-eric-rohmer-le-spectateur-seduit-de-la-representation-patrice-guillamaud-le-charme-et-la-sublimation-essai-sur-le-desir-et-la-renonciation-dans-luvre-d|francois-de-la-breteque",
+ "contentHash": "db5a1f37cab08a5b92209c1773d05d28948e5600",
+ "qa": {
+  "sourceWords": 3799,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

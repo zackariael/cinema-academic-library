@@ -1,0 +1,41 @@
+{
+ "title": "Des créateurs et des curateurs aux frontières des arts visuels et du cinéma documentaire. Maroc – Tunisie (2011-2016)",
+ "author": "Marie Pierre-Bouthier",
+ "year": 2017,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Revue des mondes musulmans et de la Méditerranée — Revue des mondes musulmans et de la Méditerranée, 142 | 2017  Arts Visuels",
+ "source": "https://journals.openedition.org/remmm/10092",
+ "doi": "https://doi.org/10.4000/remmm.10092",
+ "license": "CC BY-NC-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+ "subjects": [
+  "Cinéma marocain",
+  "Cinéma maghrébin"
+ ],
+ "relevance": 60,
+ "summary": "Cet article suit quelques cinéastes documentaires marocains et tunisiens dont les parcours ont croisé l’art contemporain. Nous commençons par interroger les raisons de l’attractivité de l’art contemporain sur ces cinéastes : il s’agit pour eux de s’adapter à un système de production cinématographique contraignant, et de prolonger leurs ambitions documentaires d’une autre manière. Ces stratégies d’adaptation ont conduit des collectifs à concevoir de nouveaux modes de création et monstration, pour permettre la rencontre des artistes de tous horizons avec un public différent. En Tunisie, le jeune collectif Révolutions témoigne d’une volonté à la fois esthétique et politique de dépassement des normes. Au Maroc, des associations pensent les croisements entre les arts sous des formes curatoriales parfois proches de la performance. Il s’agit de dépasser les circuits cinématographiques nationaux pour poser les jalons d’un nouveau monde de l’art, où les frontières génériques et géographiques seraient devenues caduques.",
+ "keywords": "cinéma; Tunisie; Maroc; révolution; arts visuels; documentaire; frontières; Tunisia; Morocco; visual arts; documentary; borders",
+ "id": "pierre-bouthier-2017-des-createurs-et-des-curateurs-aux-fron",
+ "cover": "covers/pierre-bouthier-2017-des-createurs-et-des-curateurs-aux-fron.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Des créateurs et des curateurs aux frontières des arts visuels et du cinéma documentaire. Maroc – Tunisie (2011-2016)",
+   "file": "001.html",
+   "words": 8500
+  }
+ ],
+ "wordCount": 8500,
+ "fingerprint": "des-createurs-et-des-curateurs-aux-frontieres-des-arts-visuels-et-du-cinema-documentaire-maroc-tunisie-2011-2016|marie-pierre-bouthier",
+ "contentHash": "1de9be88d68360dbf462be6485e5e4907cd7f2c7",
+ "qa": {
+  "sourceWords": 8500,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

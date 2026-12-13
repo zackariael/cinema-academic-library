@@ -1,0 +1,40 @@
+{
+ "title": "Les cinémas africains dans l’histoire. D’une historiographie (éthique) à venir",
+ "author": "Samuel Lelièvre",
+ "year": 2013,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 69 | 2013  Varia",
+ "source": "https://journals.openedition.org/1895/4614",
+ "doi": "https://doi.org/10.4000/1895.4614",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma africain"
+ ],
+ "relevance": 48,
+ "summary": "Alors que les publications relatives aux cinémas africains se sont multipliées depuis une quinzaine d’années, que connaît-on de l’histoire de cinématographies parfois présentées comme les plus jeunes au monde ? Se poser cette question laisse généralement la place à d’autres interrogations : que sont ces cinémas africains ? Quelle est leur existence au sein des autres histoires du cinéma ou d’une histoire des cinémas du monde ? Existent-ils en tant que « cinémas enracinés » dans ce vaste conti...",
+ "keywords": "",
+ "id": "lelievre-2013-les-cinemas-africains-dans-lhistoire-dune-hist",
+ "cover": "covers/lelievre-2013-les-cinemas-africains-dans-lhistoire-dune-hist.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Les cinémas africains dans l’histoire. D’une historiographie (éthique) à venir",
+   "file": "001.html",
+   "words": 8071
+  }
+ ],
+ "wordCount": 8071,
+ "fingerprint": "les-cinemas-africains-dans-lhistoire-dune-historiographie-ethique-a-venir|samuel-lelievre",
+ "contentHash": "070672c33aa23345e836fa0192f2b108bd369a56",
+ "qa": {
+  "sourceWords": 8071,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

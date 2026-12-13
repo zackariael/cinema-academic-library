@@ -1,0 +1,40 @@
+{
+ "title": "Noces : un dispositif filmique complexe et une réception plurivoque",
+ "author": "Charlotte Bouchez; Charlotte Rey",
+ "year": 2013,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Décadrages. Cinéma, à travers champs — Décadrages, 23-24 | 2013  Le doublage",
+ "source": "https://journals.openedition.org/decadrages/709",
+ "doi": "https://doi.org/10.4000/decadrages.709",
+ "license": "CC BY-NC-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+ "subjects": [
+  "Réception / publics"
+ ],
+ "relevance": 48,
+ "summary": "Noces est un film réalisé par Philippe Béziat. Issu d’une coproduction franco-suisse, il est sorti en France le 8 février 2012 et en Suisse romande le 26 septembre de la même année. Il met en scène, dans le Lavaux, une production contemporaine de l’œuvre Les Noces, des répétitions à la présentation de la pièce dans son intégralité. La particularité de cette représentation, qui constitue l’aboutissement du film, réside dans le fait qu’elle n’est pas jouée devant un public, et était d’emblée pr...",
+ "keywords": "",
+ "id": "rey-2013-noces-un-dispositif-filmique-complexe-et-une-recept",
+ "cover": "covers/rey-2013-noces-un-dispositif-filmique-complexe-et-une-recept.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Noces : un dispositif filmique complexe et une réception plurivoque",
+   "file": "001.html",
+   "words": 6333
+  }
+ ],
+ "wordCount": 6333,
+ "fingerprint": "noces-un-dispositif-filmique-complexe-et-une-reception-plurivoque|charlotte-bouchez-charlotte-rey",
+ "contentHash": "5a1e933206ccadcb34b9668e10e537d6dad8f2fc",
+ "qa": {
+  "sourceWords": 6333,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

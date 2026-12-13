@@ -1,0 +1,46 @@
+{
+ "title": "Women, war and cinema, 1939-1945: blitz on gender stereotypes?",
+ "author": "Elizabeth de Cacqueray",
+ "year": 2008,
+ "lang": "en",
+ "type": "article",
+ "publisher": "Revue LISA/LISA e-journal. Littératures, Histoire des Idées, Images, Sociétés du Monde Anglophone – Literature, History of Ideas, Images and Societies of the English-speaking World — Revue LISA/LISA e-journal, Vol. VI – n°4 | 2008  Gender Disturbance: Women and War in 20th Century United Kingdom",
+ "source": "https://journals.openedition.org/lisa/1094",
+ "doi": "https://doi.org/10.4000/lisa.1094",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Genre / femmes"
+ ],
+ "relevance": 54,
+ "summary": "La Deuxième Guerre mondiale constitue une période clé, au Royaume-Uni, dans l’histoire des femmes et de leur représentation cinématographique. A travers l’analyse de chiffres officiels concernant les femmes et l’emploi pendant la guerre cet article montre à quel point les femmes jouaient un rôle essentiel dans l’« effort de guerre ». Il examine ensuite quelles réponses le cinéma a apporté par rapport à cet appel aux femmes, mettant en avant à l’écran les nouveaux rôles sollicités auprès des femmes mais aussi, parfois, continuant à appuyer des attitudes plus traditionnelles. En analysant une grande variété de films produits pendant la guerre, de genres cinématographiques différents – films de fiction, documentaires, films émanant des forces armées – on est témoin de l’émergence d’un nouveau type d’héroïne cinématographique, l’« héroïne de guerre », innovatrice dans le courage et l’esprit d’initiative dont elle peut faire preuve mais, en fin de compte, respectueuse des frontières des rôles traditionnels associés aux genres masculins et féminin. En conclusion, l’article se demande dans quelle mesure ces rôles cinématographiques innovateurs dans le domaine du genre ont pu se perpétuer dans la période d’après guerre.",
+ "keywords": "genre; cinéma; Deuxième Guerre mondiale; Second World War; gender; stereotype; woman",
+ "id": "cacqueray-2008-women-war-and-cinema-1939-1945-blitz-on-gende",
+ "cover": "covers/cacqueray-2008-women-war-and-cinema-1939-1945-blitz-on-gende.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Women, war and cinema, 1939-1945: blitz on gender stereotypes? (1/2)",
+   "file": "001.html",
+   "words": 8729
+  },
+  {
+   "n": 2,
+   "title": "Women, war and cinema, 1939-1945: blitz on gender stereotypes? (2/2)",
+   "file": "002.html",
+   "words": 1755
+  }
+ ],
+ "wordCount": 10484,
+ "fingerprint": "women-war-and-cinema-1939-1945-blitz-on-gender-stereotypes|elizabeth-de-cacqueray",
+ "contentHash": "727cc8264ae6a6f0194ebbd9fd3d251c382a9988",
+ "qa": {
+  "sourceWords": 10484,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

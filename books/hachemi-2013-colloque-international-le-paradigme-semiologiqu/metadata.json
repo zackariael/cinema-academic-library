@@ -1,0 +1,40 @@
+{
+ "title": "Colloque international « Le paradigme sémiologique et la pensée “ cinématographique ” de Christian Metz ». Université de Zürich, 12-14 juin 2013",
+ "author": "Charlotte Bouchez; Omar Hachemi",
+ "year": 2013,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 70 | 2013  varia",
+ "source": "https://journals.openedition.org/1895/4685",
+ "doi": "https://doi.org/10.4000/1895.4685",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Théorie / analyse filmique"
+ ],
+ "relevance": 42,
+ "summary": "Ce colloque, qui s’est tenu à l’Université de Zürich du 12 au 14 juin 2013, a été organisé par le Seminar für Filmwissenschaft de cette institution, en partenariat avec la Société de philosophie et la chaire de littérature française moderne de la même université et l’Ambassade de France en Suisse, sous le patronage de l’Académie suisse des sciences humaines et sociales et de l’Association suisse de sémiotique et de théorie de la culture – ainsi que l’a rappelé en ouverture Margrit Tröhler. Il...",
+ "keywords": "",
+ "id": "hachemi-2013-colloque-international-le-paradigme-semiologiqu",
+ "cover": "covers/hachemi-2013-colloque-international-le-paradigme-semiologiqu.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Colloque international « Le paradigme sémiologique et la pensée “ cinématographique ” de Christian Metz ». Université de Zürich, 12-14 juin 2013",
+   "file": "001.html",
+   "words": 1933
+  }
+ ],
+ "wordCount": 1933,
+ "fingerprint": "colloque-international-le-paradigme-semiologique-et-la-pensee-cinematographique-de-christian-metz-universite-de-zurich-12-14-juin-2013|charlotte-bouchez-omar-hachemi",
+ "contentHash": "4177bbe633d49bbc28540216fd21cba51e5d02f2",
+ "qa": {
+  "sourceWords": 1933,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

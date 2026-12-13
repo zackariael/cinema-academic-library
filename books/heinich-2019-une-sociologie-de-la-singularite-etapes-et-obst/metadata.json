@@ -1,0 +1,40 @@
+{
+ "title": "Une sociologie de la singularité : étapes et obstacles",
+ "author": "Nathalie Heinich",
+ "year": 2019,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "SociologieS — SociologieS, Dossiers",
+ "source": "https://journals.openedition.org/sociologies/11087",
+ "doi": "https://doi.org/10.4000/sociologies.11087",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Sociologie"
+ ],
+ "relevance": 54,
+ "summary": "Peut-on faire une sociologie de la singularité ? La réponse à cette question se fait ici de façon pragmatique, par le récit des rencontres de l’auteur avec la problématique de la singularité, dans l’ordre où elles se sont présentées, au fil des enquêtes menées en sociologie de l’art et de la culture. Chaque étape est l’occasion de réfléchir aux obstacles épistémologiques que le paradigme « sociologiste », ou réductionniste, oppose à une prise au sérieux de cette question par les sciences sociales.",
+ "keywords": "épistémologie; pragmatisme; patrimoine; singularité; art; pragmatism; epistemology; heritage; singularity; pragmatismo; epistemología; arte; patrimonio; singularidad; sociología",
+ "id": "heinich-2019-une-sociologie-de-la-singularite-etapes-et-obst",
+ "cover": "covers/heinich-2019-une-sociologie-de-la-singularite-etapes-et-obst.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Une sociologie de la singularité : étapes et obstacles",
+   "file": "001.html",
+   "words": 7628
+  }
+ ],
+ "wordCount": 7628,
+ "fingerprint": "une-sociologie-de-la-singularite-etapes-et-obstacles|nathalie-heinich",
+ "contentHash": "bec023a2236a73dcbd59b9c232ff90afe1003113",
+ "qa": {
+  "sourceWords": 7628,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

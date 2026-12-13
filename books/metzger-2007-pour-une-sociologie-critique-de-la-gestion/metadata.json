@@ -1,0 +1,47 @@
+{
+ "title": "Pour une sociologie critique de la gestion",
+ "author": "Sylvie Craipeau; Jean-Luc Metzger",
+ "year": 2007,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Recherches sociologiques et anthropologiques — Recherches sociologiques et anthropologiques, 38-1 | 2007  Altermondialisme, société civile et mondialisation",
+ "source": "https://journals.openedition.org/rsa/523",
+ "doi": "https://doi.org/10.4000/rsa.523",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Critique",
+  "Sociologie"
+ ],
+ "relevance": 60,
+ "summary": "Comment définir et analyser sociologiquement la gestion ? C’est à cette interrogation que cet article propose des réponses. Dans cette perspective, les auteurs rappellent que la plupart des activités sociales sont dorénavant concernées par des dispositifs de gestion ou, à tout le moins, par des raisonnements qui empruntent à cette discipline. Aussi, en rendre compte avec les catégories de la sociologie, dans une visée de connaissance, et non d’aide à l’action gestionnaire, constitue-t-il un objectif légitime. C’est pourquoi, les auteurs construisent un programme détaillé de recherche, en trois axes, tenant compte aussi bien des acteurs, des visées, que des principes et dispositifs. Ils y voient un moyen d’apprécier les dynamiques à l’œuvre dans la gestionnarisation de la société et, peut-être, d’envisager des conceptions alternatives.",
+ "keywords": "",
+ "id": "metzger-2007-pour-une-sociologie-critique-de-la-gestion",
+ "cover": "covers/metzger-2007-pour-une-sociologie-critique-de-la-gestion.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Pour une sociologie critique de la gestion (1/2)",
+   "file": "001.html",
+   "words": 8992
+  },
+  {
+   "n": 2,
+   "title": "Pour une sociologie critique de la gestion (2/2)",
+   "file": "002.html",
+   "words": 441
+  }
+ ],
+ "wordCount": 9433,
+ "fingerprint": "pour-une-sociologie-critique-de-la-gestion|sylvie-craipeau-jean-luc-metzger",
+ "contentHash": "f13761a65382a7ad1fd7b1358bdf74ad4afc82b0",
+ "qa": {
+  "sourceWords": 9433,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

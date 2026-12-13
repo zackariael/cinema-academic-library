@@ -1,0 +1,40 @@
+{
+ "title": "« Le cinéma a besoin de l’individu, les migrants ont besoin du cinéma pour redevenir des individus ». Entretien avec Andrea Segre",
+ "author": "Constance De Gourcy",
+ "year": 2016,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Revue européenne des migrations internationales — Revue européenne des migrations internationales, vol. 32 - n°3 et 4 | 2016  30ème anniversaire. Renouveler la question migratoire",
+ "source": "https://journals.openedition.org/remi/8209",
+ "doi": "https://doi.org/10.4000/remi.8595",
+ "license": "CC BY 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "subjects": [
+  "Transnational / migrations"
+ ],
+ "relevance": 60,
+ "summary": "Depuis quelques décennies, les questions migratoires sont devenues un sujet majeur des sociétés contemporaines dont le cinéma se fait le relais. Considéré comme source et outil d’analyse, celui-ci contribue à la connaissance de l’histoire des migrations et souligne la façon dont une société construit son rapport à l’altérité en mobilisant la figure de l’étranger. L’entretien mené auprès d’Andrea Segre, réalisateur et scénariste italien de documentaires et de films internationalement reconnus et primés, met en lumière la capacité du cinéma à ouvrir des mondes possibles – et non seulement à refléter ceux existants –, des mondes où les différences sont moins un obstacle à la commune humanité qu’un de ses fondements.",
+ "keywords": "cinéma; Andrea Segre; histoire des migrations; étranger; rapport d’altérité; sociétés contemporaines; history of migration; foreigner; deals with alterity; contemporary societies; cine; historia de las migraciones; extranjero; relación de alteridad; sociedades contemporáneas",
+ "id": "de-gourcy-2016-le-cinema-a-besoin-de-lindividu-les-migrants",
+ "cover": "covers/de-gourcy-2016-le-cinema-a-besoin-de-lindividu-les-migrants.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "« Le cinéma a besoin de l’individu, les migrants ont besoin du cinéma pour redevenir des individus ». Entretien avec Andrea Segre",
+   "file": "001.html",
+   "words": 7934
+  }
+ ],
+ "wordCount": 7934,
+ "fingerprint": "le-cinema-a-besoin-de-lindividu-les-migrants-ont-besoin-du-cinema-pour-redevenir-des-individus-entretien-avec-andrea-segre|constance-de-gourcy",
+ "contentHash": "1493fb1495bf019fe75f43a232564bd47261d4ed",
+ "qa": {
+  "sourceWords": 7934,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

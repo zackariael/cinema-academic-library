@@ -1,0 +1,41 @@
+{
+ "title": "Pour une analyse informatisée de la critique de cinéma. Ce que dit la critique de la structure du champ cinématographique",
+ "author": "Michaël Bourgatte",
+ "year": 2017,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Questions de communication — Questions de communication, 31 | 2017  Humanités numériques, corpus et sens",
+ "source": "https://journals.openedition.org/questionsdecommunication/11167",
+ "doi": "https://doi.org/10.4000/questionsdecommunication.11167",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Critique",
+  "Théorie / analyse filmique"
+ ],
+ "relevance": 48,
+ "summary": "Dans le cadre d’une réflexion conduite sur l’usage des technologies numériques pour l’analyse des normes et des formes textuelles de la critique de cinéma, nous avons réuni les critiques produites dans Télérama et Le Parisien autour d’un corpus de 40 films, ainsi qu’un ensemble de 15 930 critiques ordinaires produites par les usagers du site internet Allociné sur ce même ensemble de films. Le résultat de l’étude est que la critique professionnelle et la critique ordinaire se distinguent formellement : la première contient des marqueurs lexicaux et syntaxiques attestant d’un travail d’objectivation et de mise à distance du propos quand la seconde se caractérise par davantage de subjectivité et l’engagement du locuteur dans son propos. La recherche montre toutefois que ces deux ensembles de critiques se rejoignent dès lors qu’on les analyse au regard des types de films sur lesquels elles portent.",
+ "keywords": "expertise; cinéma; critique; Allociné; Art et Essai; Le Parisien; Télérama; film; Art film; movie; review",
+ "id": "bourgatte-2017-pour-une-analyse-informatisee-de-la-critique",
+ "cover": "covers/bourgatte-2017-pour-une-analyse-informatisee-de-la-critique.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Pour une analyse informatisée de la critique de cinéma. Ce que dit la critique de la structure du champ cinématographique",
+   "file": "001.html",
+   "words": 8532
+  }
+ ],
+ "wordCount": 8532,
+ "fingerprint": "pour-une-analyse-informatisee-de-la-critique-de-cinema-ce-que-dit-la-critique-de-la-structure-du-champ-cinematographique|michael-bourgatte",
+ "contentHash": "de128fea2194a660404c08867eba72235b7d3cb7",
+ "qa": {
+  "sourceWords": 8532,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

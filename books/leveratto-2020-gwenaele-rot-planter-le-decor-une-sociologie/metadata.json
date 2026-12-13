@@ -1,0 +1,40 @@
+{
+ "title": "Gwenaële Rot, Planter le décor. Une sociologie des tournages",
+ "author": "Jean-Marc Leveratto",
+ "year": 2020,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 90 | 2020  Varia",
+ "source": "https://journals.openedition.org/1895/7827",
+ "doi": "https://doi.org/10.4000/1895.7827",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Sociologie"
+ ],
+ "relevance": 48,
+ "summary": "La lecture attentive du livre de Gwenaële Rot suscite immédiatement une remarque : compte tenu tout à la fois de sa problématique et de la nature de l’enquête sociologique restituée par l’auteur, préciser « Une sociologie des tournages en France » s’imposait. Le titre actuel ne signale pas, en effet, l’échelle de l’observation et la richesse des informations – données administratives, documentation historique et technique, témoignages de professionnels, études de cas – apportées par cette enq...",
+ "keywords": "",
+ "id": "leveratto-2020-gwenaele-rot-planter-le-decor-une-sociologie",
+ "cover": "covers/leveratto-2020-gwenaele-rot-planter-le-decor-une-sociologie.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Gwenaële Rot, Planter le décor. Une sociologie des tournages",
+   "file": "001.html",
+   "words": 2484
+  }
+ ],
+ "wordCount": 2484,
+ "fingerprint": "gwenaele-rot-planter-le-decor-une-sociologie-des-tournages|jean-marc-leveratto",
+ "contentHash": "29baed2257ed692d923ecce21160c821079486c0",
+ "qa": {
+  "sourceWords": 2484,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

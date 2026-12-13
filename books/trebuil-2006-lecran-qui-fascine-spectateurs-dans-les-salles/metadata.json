@@ -1,0 +1,46 @@
+{
+ "title": "L’écran qui fascine : spectateurs dans les salles de cinéma des années vingt en France",
+ "author": "Christophe Trebuil",
+ "year": 2006,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 48 | 2006  Varia",
+ "source": "https://journals.openedition.org/1895/339",
+ "doi": "https://doi.org/10.4000/1895.339",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Réception / publics"
+ ],
+ "relevance": 60,
+ "summary": "Dans la seconde décennie du XXe siècle, plusieurs chercheurs en sciences sociales écrivent sur les loisirs des salariés, en particulier après l’adoption de la loi du 23 avril 1919, qui réduit le temps de travail à huit heures quotidiennes. Parmi eux, quelques-uns tentent de cerner les pratiques consacrées au temps libre, alors que d’autres se rendent dans les cinémas afin d’observer les spectateurs. Concernant ces derniers, ce sont des sources jusqu’à présent peu analysées, auxquelles sont confrontés, dans cette étude, des programmes de salles, revues corporatives, périodiques spécialisés et souvenirs de témoins.",
+ "keywords": "",
+ "id": "trebuil-2006-lecran-qui-fascine-spectateurs-dans-les-salles",
+ "cover": "covers/trebuil-2006-lecran-qui-fascine-spectateurs-dans-les-salles.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "L’écran qui fascine : spectateurs dans les salles de cinéma des années vingt en France (1/2)",
+   "file": "001.html",
+   "words": 8992
+  },
+  {
+   "n": 2,
+   "title": "L’écran qui fascine : spectateurs dans les salles de cinéma des années vingt en France (2/2)",
+   "file": "002.html",
+   "words": 59
+  }
+ ],
+ "wordCount": 9051,
+ "fingerprint": "lecran-qui-fascine-spectateurs-dans-les-salles-de-cinema-des-annees-vingt-en-france|christophe-trebuil",
+ "contentHash": "c4c423a27301cbc9119132cb40b28f7d213ae579",
+ "qa": {
+  "sourceWords": 9051,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

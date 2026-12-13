@@ -1,0 +1,40 @@
+{
+ "title": "Diplomatie culturelle : Jean-François Fayet, VOKS. Le laboratoire helvétique. Histoire de la politique culturelle soviétique durant l’entre-deux-guerres – Stefano Pisu, Staline a Venezia. L’URSS alla Mostra del cinema fra diplomazia culturale e scontro ideologico (1932-1953) – Ben Urwand, Collaboration. Le Pacte entre Hollywood et Hitler",
+ "author": "François Albera",
+ "year": 2014,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 74 | 2014  Varia",
+ "source": "https://journals.openedition.org/1895/4916",
+ "doi": "https://doi.org/10.4000/1895.4916",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 54,
+ "summary": "Trois ouvrages fort différents les uns des autres apportent de saisissants éclairages sur l’histoire du cinéma et, au-delà, sur l’histoire des institutions culturelles et leurs acteurs en explorant une dimension insuffisamment étudiée jusqu’ici et qui croise les domaines de la production et de la réception des films : la dimension diplomatique pourrait-on dire, en empruntant au titre du plus impressionnant des trois ouvrages, celui de Jean-François Fayet, consacré à la VOKS soviétique (le ter...",
+ "keywords": "",
+ "id": "albera-2014-diplomatie-culturelle-jean-francois-fayet-voks-l",
+ "cover": "covers/albera-2014-diplomatie-culturelle-jean-francois-fayet-voks-l.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Diplomatie culturelle : Jean-François Fayet, VOKS. Le laboratoire helvétique. Histoire de la politique culturelle soviétique durant l’entre-deux-guerres – Stefano Pisu, Staline a Venezia. L’URSS alla ",
+   "file": "001.html",
+   "words": 3585
+  }
+ ],
+ "wordCount": 3585,
+ "fingerprint": "diplomatie-culturelle-jean-francois-fayet-voks-le-laboratoire-helvetique-histoire-de-la-politique-culturelle-sovietique-durant-lentre-deux-guerres-stefano-pisu-staline-a-venezia-lurss-alla-mostra-del|francois-albera",
+ "contentHash": "f7c414d694347904135d1ce3b9cb505b0f8b30ee",
+ "qa": {
+  "sourceWords": 3585,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

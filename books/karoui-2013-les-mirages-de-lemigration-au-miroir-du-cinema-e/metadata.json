@@ -1,0 +1,40 @@
+{
+ "title": "Les mirages de l’émigration au miroir du cinéma égyptien",
+ "author": "Delphine Pagès-El Karoui",
+ "year": 2013,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Revue des mondes musulmans et de la Méditerranée — Revue des mondes musulmans et de la Méditerranée, 134 | 2013  Cinémas arabes du XXIe siècle. Nouveaux territoires, nouveaux enjeux",
+ "source": "https://journals.openedition.org/remmm/8261",
+ "doi": "https://doi.org/10.4000/remmm.8261",
+ "license": "CC BY-NC-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+ "subjects": [
+  "Transnational / migrations"
+ ],
+ "relevance": 48,
+ "summary": "À partir d’un corpus issu de la « nouvelle vague de films d’émigration », cet article se propose d’analyser le regard que porte le cinéma égyptien sur l’émigration économique massive de ses contemporains. En quoi ces représentations cinématographiques diffèrent-elles des discours scientifiques, médiatiques ou littéraires ? Au-delà de leur rêve de réussite matérielle et de la crainte de l’aliénation culturelle, les migrants ne contribuent-ils pas à interroger sans cesse les fondements de l’imaginaire national ? Après avoir brièvement décrit le corpus, nous esquisserons une cartographie des imaginaires géographiques de la migration au cinéma, paradoxalement plutôt orientée vers l’Occident, alors que la majorité des Égyptiens se trouvent dans le Golfe. Le cinéma, tout comme la littérature, produit une vision très pessimiste de l’émigration, dans une critique tant des pays de réception que de la société égyptienne. Assiste-t-on pour autant à l’émergence d’un cinéma transnational, c’est-à-dire, qui envisage notamment la possibilité d’une identité à la fois d’ici et de là-bas ?",
+ "keywords": "cinéma; Égypte; migration; nationalisme; Egypt; Nationalism; transnational",
+ "id": "karoui-2013-les-mirages-de-lemigration-au-miroir-du-cinema-e",
+ "cover": "covers/karoui-2013-les-mirages-de-lemigration-au-miroir-du-cinema-e.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Les mirages de l’émigration au miroir du cinéma égyptien",
+   "file": "001.html",
+   "words": 7978
+  }
+ ],
+ "wordCount": 7978,
+ "fingerprint": "les-mirages-de-lemigration-au-miroir-du-cinema-egyptien|delphine-pages-el-karoui",
+ "contentHash": "b93133da5bbfae3b50ee82cf79bcf0b32ce9aabe",
+ "qa": {
+  "sourceWords": 7978,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

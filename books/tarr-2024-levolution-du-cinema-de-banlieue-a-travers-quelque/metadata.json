@@ -1,0 +1,40 @@
+{
+ "title": "L’évolution du « cinéma de banlieue » à travers quelques films clés",
+ "author": "Claudine Le Pallec Marrand; Carrie Tarr",
+ "year": 2024,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Théorème — Théorème, 37 | 2024  Le film guérilla : au-delà de l’indépendance",
+ "source": "https://journals.openedition.org/theoreme/4068",
+ "doi": "https://doi.org/10.4000/1659u",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 42,
+ "summary": "Cet article trace l’évolution du « film de banlieue », en commençant par un survol des éléments principaux du genre tel qu’il se construit au moment de la réception de La Haine (1995), avant d’identifier les films précurseurs du film « guérilla » et de proposer un état des lieux du « film de banlieue » d’aujourd’hui. Il traite en particulier de l’opposition entre Wesh wesh : qu’est-ce qui se passe ? (2002) de Rabah Ameur-Zaïmèche, film auto-produit précurseur du film « guérilla » et Divines (2016) de Houda Benyamina, « film de banlieue » qui relève de la production classique, en interrogeant dans quelle mesure le mode de production influe sur la mise en scène de la vie quotidienne, le schéma du récit, la représentation de l’argent et, au regard du premier film, l’entrée dans une profession artistique.",
+ "keywords": "production; guérilla; banlieue; représentation; récit; guerrilla; suburb; narrative",
+ "id": "tarr-2024-levolution-du-cinema-de-banlieue-a-travers-quelque",
+ "cover": "covers/tarr-2024-levolution-du-cinema-de-banlieue-a-travers-quelque.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "L’évolution du « cinéma de banlieue » à travers quelques films clés",
+   "file": "001.html",
+   "words": 7771
+  }
+ ],
+ "wordCount": 7771,
+ "fingerprint": "levolution-du-cinema-de-banlieue-a-travers-quelques-films-cles|claudine-le-pallec-marrand-carrie-tarr",
+ "contentHash": "1932edf42d37aa001ec818488dd4a46baa07dc8e",
+ "qa": {
+  "sourceWords": 7771,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

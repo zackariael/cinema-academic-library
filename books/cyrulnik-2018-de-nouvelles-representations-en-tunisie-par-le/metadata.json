@@ -1,0 +1,40 @@
+{
+ "title": "De nouvelles représentations en Tunisie par l’expérience du documentaire de création",
+ "author": "Natacha Cyrulnik",
+ "year": 2018,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Revue française des sciences de l’information et de la communication — Revue française des sciences de l’information et de la communication, 14 | 2018  Émotions, dispositifs et organisations : quelles finalités, quels engagements, quelles dynamiques ?",
+ "source": "https://journals.openedition.org/rfsic/4097",
+ "doi": "https://doi.org/10.4000/rfsic.4097",
+ "license": "CC BY-NC-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+ "subjects": [
+  "Cinéma maghrébin"
+ ],
+ "relevance": 54,
+ "summary": "À l’occasion des cinquante ans du FIFAK (Festival International de Films Amateurs de Kélibia), de jeunes tunisiens réalisent des « films de quartier ». La naissance de ces cinq films documentaires va donner lieu à la recomposition de nouvelles représentations pour les apprentis-cinéastes, les personnes filmées, comme pour les spectateurs au final. Le documentaire devient une méthode pour expérimenter à la fois un genre filmique et l’espace public. Ces jeunes construisent de nouvelles représentations au sein d’une Tunisie en pleine mutation, et en changent ainsi les appréhensions possibles. De la découverte de quartiers éloignés des touristes, en passant par celle du genre documentaire, les représentations territoriales et sociales évoluent, individuellement et collectivement.",
+ "keywords": "médias; espace public; documentaire; représentations sociales; territoires; tourisme; interactions; public space; documentary; social representations; territories; tourism",
+ "id": "cyrulnik-2018-de-nouvelles-representations-en-tunisie-par-le",
+ "cover": "covers/cyrulnik-2018-de-nouvelles-representations-en-tunisie-par-le.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "De nouvelles représentations en Tunisie par l’expérience du documentaire de création",
+   "file": "001.html",
+   "words": 6539
+  }
+ ],
+ "wordCount": 6539,
+ "fingerprint": "de-nouvelles-representations-en-tunisie-par-lexperience-du-documentaire-de-creation|natacha-cyrulnik",
+ "contentHash": "e2402b89a05c0dbf63115c6fb6290848b46671d4",
+ "qa": {
+  "sourceWords": 6539,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

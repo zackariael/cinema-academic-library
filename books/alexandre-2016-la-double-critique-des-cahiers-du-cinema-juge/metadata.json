@@ -1,0 +1,46 @@
+{
+ "title": "La double critique des Cahiers du cinéma. Jugements de goût et goût du jugement au sein d’une communauté symbolique",
+ "author": "Olivier Alexandre",
+ "year": 2016,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Questions de communication — Questions de communication, 29 | 2016  L'antibiorésistance, un problème en quête de publics",
+ "source": "https://journals.openedition.org/questionsdecommunication/10475",
+ "doi": "https://doi.org/10.4000/questionsdecommunication.10475",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Critique"
+ ],
+ "relevance": 48,
+ "summary": "Cet article traite des formes, de l’organisation et de l’espace de la critique à partir d’une enquête consacrée aux rédacteurs des Cahiers du cinéma ayant collaboré à la revue, principalement au cours des années 90 et 2000. Derrière l’unicité d’une catégorie (la critique), l’étude fait apparaître la diversité de pratiques entrecroisant les registres des valeurs, des conventions de travail et des normes sociales. Les activités critique, cinématographique et esthétique, mais aussi sociale et ordinaire, se distinguent ici en tant qu’opérateur de l’antinomie structurale des communautés de productions symboliques. Les tensions constantes nées d’un besoin de coopération minimale au sein de l’organisation et l’objectif de différenciation optimale des rédacteurs font des moqueries, formules de dérision, bons mots et « petites vacheries », le régulateur de relations d’interdépendance irréductiblement asymétriques. L’addition des points d’observation conduit à ne plus opposer les registres de l’artistique et du social, mais à les envisager comme deux versants d’un même continuum. Cette dimension éclaire la synchronie entre ruptures symboliques (renouvellement des théories et objets de référence), reconfigurations organisationnelles (rachat, nouveaux partenaires) et renouvellements démographiques (nouvelle équipe de direction, nouveau comité de rédaction, etc.). In fine, l’ironie et ses variantes se révèlent comme un quatrième registre du répertoire d’action organisationnelle s’ajoutant aux stratégies de « voice », « exit » et « loyalty ».",
+ "keywords": "ironie; critique; cinéphilie; jugements; social; irony; criticism; cinephilia; judgments",
+ "id": "alexandre-2016-la-double-critique-des-cahiers-du-cinema-juge",
+ "cover": "covers/alexandre-2016-la-double-critique-des-cahiers-du-cinema-juge.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "La double critique des Cahiers du cinéma. Jugements de goût et goût du jugement au sein d’une communauté symbolique (1/2)",
+   "file": "001.html",
+   "words": 8990
+  },
+  {
+   "n": 2,
+   "title": "La double critique des Cahiers du cinéma. Jugements de goût et goût du jugement au sein d’une communauté symbolique (2/2)",
+   "file": "002.html",
+   "words": 1197
+  }
+ ],
+ "wordCount": 10187,
+ "fingerprint": "la-double-critique-des-cahiers-du-cinema-jugements-de-gout-et-gout-du-jugement-au-sein-dune-communaute-symbolique|olivier-alexandre",
+ "contentHash": "60bd7731699db0961a912d819981a98588caa557",
+ "qa": {
+  "sourceWords": 10187,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

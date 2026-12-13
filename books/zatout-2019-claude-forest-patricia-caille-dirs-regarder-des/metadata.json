@@ -1,0 +1,40 @@
+{
+ "title": "Claude Forest, Patricia Caillé, dirs, Regarder des films en Afrique. Lille, Presses Universitaires du Septentrion, 2017, 350 pages",
+ "author": "Hanane ZATOUT",
+ "year": 2019,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Communication, technologies et développement — Communication, technologies et développement, 7 | 2019  Images, coopération et échanges interculturels en Méditérranée",
+ "source": "https://journals.openedition.org/ctd/2136",
+ "doi": "https://doi.org/10.4000/ctd.2136",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma africain"
+ ],
+ "relevance": 48,
+ "summary": "Le cinéma dans le continent africain est souvent marginalisé, car la majorité des pays n’ont plus de salle de projection. À ce propos, cet ouvrage rassemble les contributions de chercheurs de différents horizons et champs disciplinaires qui tentent de comprendre les raisons de cette disparition et de présenter les moyens d’y pallier. Surtout, il porte un éclairage sur la façon dont les spectatrices et spectateurs choisissent, regardent, consomment et interprètent les films. Il envisage enfin le rôle des États dans la production et la diffusion des films africains, ainsi que les pratiques spectatorielles dans différents espaces urbains ou ruraux d’Afrique.",
+ "keywords": "Afrique; réception; cinéma; salle de cinéma; spectateur; Africa; movie theater; spectator",
+ "id": "zatout-2019-claude-forest-patricia-caille-dirs-regarder-des",
+ "cover": "covers/zatout-2019-claude-forest-patricia-caille-dirs-regarder-des.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Claude Forest, Patricia Caillé, dirs, Regarder des films en Afrique. Lille, Presses Universitaires du Septentrion, 2017, 350 pages",
+   "file": "001.html",
+   "words": 1751
+  }
+ ],
+ "wordCount": 1751,
+ "fingerprint": "claude-forest-patricia-caille-dirs-regarder-des-films-en-afrique-lille-presses-universitaires-du-septentrion-2017-350-pages|hanane-zatout",
+ "contentHash": "bfe7339250a61a559cc0090204f75d55df9441ab",
+ "qa": {
+  "sourceWords": 1751,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

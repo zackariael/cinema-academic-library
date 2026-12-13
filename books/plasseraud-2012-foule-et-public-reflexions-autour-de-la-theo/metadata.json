@@ -1,0 +1,41 @@
+{
+ "title": "Foule et public. Réflexions autour de la théorie française de la réception filmique lors de la période muette",
+ "author": "Emmanuel Plasseraud",
+ "year": 2012,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Conserveries mémorielles. Revue transdisciplinaire — Conserveries mémorielles, # 12 | 2012  Publics de cinéma. Pour une histoire des pratiques sociales",
+ "source": "https://journals.openedition.org/cm/1181",
+ "doi": "",
+ "license": "CC BY-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nd/4.0/",
+ "subjects": [
+  "Réception / publics",
+  "Théorie / analyse filmique"
+ ],
+ "relevance": 54,
+ "summary": "La conception de la réception filmique de la théorie française, lors de la période muette, repose sur la notion de foule. Apparue au cours du xixe siècle, cette notion a donné lieu à de nombreuses appréciations, que l’on retrouve dans les textes sur le cinéma. Reprenant la conception dominante, héritée de la psychologie des foules vulgarisée par Gustave Le Bon, les cinéphobes considèrent le cinéma comme un lieu où les foules réunies soulagent ou excitent leurs bas-instincts. Les cinéphiles, en revanche, voient dans le cinéma la possibilité d’une refondation communautaire moderne où les foules retrouvent une spiritualité perdue. Pour eux, dans les salles obscures propices à une expérience hypnotique, les foules communient. C’est cette dernière conception qui est à la base de l’idée, inventée par Canudo et reprise, avec des nuances, par Delluc, Gance, Epstein ou L’Herbier, de « septième art ». Mais correspond-elle à la réalité des pratiques spectatorielles de l’époque ? Peut-on considérer le public de cinéma comme un ensemble uniforme, tel qu’il semble apparaître à travers l’idée de foule ? On peut penser que non, et que cet écart entre théorie et réalité de la réception filmique est une des raisons des difficultés du cinéma français face au cinéma américain. L’impasse théorique dans laquelle la notion de foule a entraîné la conception française de la réception filmique apparaît avec évidence à travers l’exemple de Germaine Dulac. La première parmi ses confrères français, elle exprima des réserves sur la capacité du cinéma à faire communier les foules. Elle reconnut que c’était le public dans sa diversité qui imposerait ses goûts aux fabricants de films, ce que les producteurs hollywoodiens avaient déjà assimilé.",
+ "keywords": "foule; public; cinéma muet; théorie de la réception; psychologie des foules; individualisme; holisme; hypnose; Canudo; Dulac.; crowd; audience; silent movies; reception studies; crowd psychology; individualim; holism; hypnosis; Dulac; France; 1895-1929; période muette du cinéma",
+ "id": "plasseraud-2012-foule-et-public-reflexions-autour-de-la-theo",
+ "cover": "covers/plasseraud-2012-foule-et-public-reflexions-autour-de-la-theo.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Foule et public. Réflexions autour de la théorie française de la réception filmique lors de la période muette",
+   "file": "001.html",
+   "words": 8416
+  }
+ ],
+ "wordCount": 8416,
+ "fingerprint": "foule-et-public-reflexions-autour-de-la-theorie-francaise-de-la-reception-filmique-lors-de-la-periode-muette|emmanuel-plasseraud",
+ "contentHash": "630b343cb855aa73ab4aa6a9cc5abd6de9ff8cb3",
+ "qa": {
+  "sourceWords": 8416,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

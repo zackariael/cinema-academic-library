@@ -1,0 +1,40 @@
+{
+ "title": "La critique cinématographique au Brésil et la question du sous-développement économique : du cinéma muet aux années 1970",
+ "author": "Eduardo Morettin; Ismail Xavier",
+ "year": 2015,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 77 | 2015  Varia",
+ "source": "https://journals.openedition.org/1895/5052",
+ "doi": "https://doi.org/10.4000/1895.5052",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Critique"
+ ],
+ "relevance": 42,
+ "summary": "Cet article propose un bilan de la réflexion critique sur le cinéma brésilien en dégageant trois phases : la période du cinéma muet, durant laquelle prévaut une mentalité colonisée dans les publications ; celle, à la fin des années 1950, de révision de la pensée et de l’historiographie synthétisée par Sales Gomes lorsqu’il décrit la « situation coloniale » ; et celle du début des années 1970, lorsque la crise du Cinema Novo est pensée dans sa confrontation avec l’économie politique du cinéma brésilien pendant le xxe siècle, dans ce que Sales Gomes a défini comme étant la trajectoire dans le sous-développement.",
+ "keywords": "",
+ "id": "xavier-2015-la-critique-cinematographique-au-bresil-et-la-qu",
+ "cover": "covers/xavier-2015-la-critique-cinematographique-au-bresil-et-la-qu.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "La critique cinématographique au Brésil et la question du sous-développement économique : du cinéma muet aux années 1970",
+   "file": "001.html",
+   "words": 8648
+  }
+ ],
+ "wordCount": 8648,
+ "fingerprint": "la-critique-cinematographique-au-bresil-et-la-question-du-sous-developpement-economique-du-cinema-muet-aux-annees-1970|eduardo-morettin-ismail-xavier",
+ "contentHash": "5d877dc180ec8f3dcb85bc658531bc4b537a22f7",
+ "qa": {
+  "sourceWords": 8648,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

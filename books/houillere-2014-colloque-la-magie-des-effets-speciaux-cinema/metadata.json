@@ -1,0 +1,40 @@
+{
+ "title": "Colloque « La Magie des effets spéciaux. Cinéma – technologie – réception ». Montréal, 5-10 novembre 2013",
+ "author": "Jérémy Houillère",
+ "year": 2014,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 73 | 2014  Varia",
+ "source": "https://journals.openedition.org/1895/4845",
+ "doi": "https://doi.org/10.4000/1895.4845",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Réception / publics"
+ ],
+ "relevance": 42,
+ "summary": "Le colloque « La Magie des effets spéciaux. Cinéma – technologie – réception » qui s’est tenu du 5 au 10 novembre 2013 à la Cinémathèque québécoise à Montréal (Québec), dirigé conjointement par André Gaudreault (Université de Montréal), Martin Lefebvre (Université Concordia) et Viva Paci (Université du Québec à Montréal), est la première manifestation d’envergure organisée dans le cadre du programme de recherche Technès (« Des techniques audio-visuelles et de leurs usages : histoire, épistémo...",
+ "keywords": "",
+ "id": "houillere-2014-colloque-la-magie-des-effets-speciaux-cinema",
+ "cover": "covers/houillere-2014-colloque-la-magie-des-effets-speciaux-cinema.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Colloque « La Magie des effets spéciaux. Cinéma – technologie – réception ». Montréal, 5-10 novembre 2013",
+   "file": "001.html",
+   "words": 1612
+  }
+ ],
+ "wordCount": 1612,
+ "fingerprint": "colloque-la-magie-des-effets-speciaux-cinema-technologie-reception-montreal-5-10-novembre-2013|jeremy-houillere",
+ "contentHash": "5e3500e217adc56ad8a0be2bddbe3232358bb195",
+ "qa": {
+  "sourceWords": 1612,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

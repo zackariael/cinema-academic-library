@@ -1,0 +1,40 @@
+{
+ "title": "Le cinéma européen et ses représentations auprès des publics. Le cas du producteur, ce specta(c)teur du premier rang",
+ "author": "Raluca Calin",
+ "year": 2018,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Revue française des sciences de l’information et de la communication — Revue française des sciences de l’information et de la communication, 14 | 2018  Émotions, dispositifs et organisations : quelles finalités, quels engagements, quelles dynamiques ?",
+ "source": "https://journals.openedition.org/rfsic/4183",
+ "doi": "https://doi.org/10.4000/rfsic.4183",
+ "license": "CC BY-NC-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+ "subjects": [
+  "Réception / publics"
+ ],
+ "relevance": 54,
+ "summary": "Un travail sur les publics du cinéma présuppose une analyse de l’audience dudit cinéma, c’est-à-dire une enquête auprès de l’exploitation cinématographique ou encore une enquête ciblée sur les résultats d’un seul film. Issu d’une démarche plus large, cet article s’appuie sur un travail de recherche doctorale qui avait pour objectif, entre autres, d’illustrer le processus de construction sociopolitique des programmes de financement du secteur cinématographique et audiovisuel européen dans la c...",
+ "keywords": "",
+ "id": "calin-2018-le-cinema-europeen-et-ses-representations-aupres",
+ "cover": "covers/calin-2018-le-cinema-europeen-et-ses-representations-aupres.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Le cinéma européen et ses représentations auprès des publics. Le cas du producteur, ce specta(c)teur du premier rang",
+   "file": "001.html",
+   "words": 7939
+  }
+ ],
+ "wordCount": 7939,
+ "fingerprint": "le-cinema-europeen-et-ses-representations-aupres-des-publics-le-cas-du-producteur-ce-specta-c-teur-du-premier-rang|raluca-calin",
+ "contentHash": "f2e16b049d46659be1963b180b1dcc1b61726c00",
+ "qa": {
+  "sourceWords": 7939,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

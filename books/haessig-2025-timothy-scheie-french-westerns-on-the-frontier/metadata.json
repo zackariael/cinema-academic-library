@@ -1,0 +1,40 @@
+{
+ "title": "Timothy Scheie, French westerns, on the frontier of film genre and French cinema. Édimbourg, Edinburgh University Press, 2024, 242 p.",
+ "author": "Roxanne Haessig",
+ "year": 2025,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 105 | 2025  La preuve du contraire Jean-Claude Rousseau – Les occupations du cinéma français – Marcel Pagnol – La Continental",
+ "source": "https://journals.openedition.org/1895/12474",
+ "doi": "https://doi.org/10.4000/16swn",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Genre / femmes"
+ ],
+ "relevance": 42,
+ "summary": "L’ouvrage de Timothy Scheie se présente comme une monographie consacrée au western français, explorant à la fois les frontières du genre et celles d’une cinématographie nationale. Enseignant à l’Université de Rochester et spécialiste des humanités, Scheie s’est d’abord intéressé au théâtre et à la littérature, avec un premier ouvrage portant sur l’œuvre de Roland Barthes en 2006. Son intérêt s’est ensuite tourné vers le cinéma, notamment la série de films Arizona Bill interprétée et mise en s...",
+ "keywords": "",
+ "id": "haessig-2025-timothy-scheie-french-westerns-on-the-frontier",
+ "cover": "covers/haessig-2025-timothy-scheie-french-westerns-on-the-frontier.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Timothy Scheie, French westerns, on the frontier of film genre and French cinema. Édimbourg, Edinburgh University Press, 2024, 242 p.",
+   "file": "001.html",
+   "words": 3095
+  }
+ ],
+ "wordCount": 3095,
+ "fingerprint": "timothy-scheie-french-westerns-on-the-frontier-of-film-genre-and-french-cinema-edimbourg-edinburgh-university-press-2024-242-p|roxanne-haessig",
+ "contentHash": "c6cd5177cd0bc4ee043e8ceabb2e28bf9588c793",
+ "qa": {
+  "sourceWords": 3095,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

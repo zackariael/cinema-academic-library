@@ -1,0 +1,40 @@
+{
+ "title": "Pierre BEYLOT et Raphaëlle MOINE (dir.) (2009), Fictions patrimoniales sur grand et petit écran. Contours et enjeux d’un genre intermédiatique. Bordeaux, Presses universitaires de Bordeaux, Coll. « Cinéma(s) »",
+ "author": "Sarah Sepulchre",
+ "year": 2011,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Communication. Information médias théories pratiques — Communication, Vol. 29/1 | 2011",
+ "source": "https://journals.openedition.org/communication/2531",
+ "doi": "https://doi.org/10.4000/communication.2531",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Genre / femmes"
+ ],
+ "relevance": 42,
+ "summary": "Le volume dirigé par Pierre Beylot et Raphaëlle Moine débute par une longue liste — une sélection des films, des téléfilms et des feuilletons « d’époque » sortis depuis 1980 — et sur un constat, celui du retour du film en costumes. L’objectif du livre est ensuite énoncé : « Le présent ouvrage a pour ambition de dessiner les contours de ce renouveau du film en costumes et de poser les premières pierres d’une analyse de cette tendance bien réelle dans le cinéma et la télévision française » (p. ...",
+ "keywords": "",
+ "id": "sepulchre-2011-pierre-beylot-et-raphaelle-moine-dir-2009-fic",
+ "cover": "covers/sepulchre-2011-pierre-beylot-et-raphaelle-moine-dir-2009-fic.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Pierre BEYLOT et Raphaëlle MOINE (dir.) (2009), Fictions patrimoniales sur grand et petit écran. Contours et enjeux d’un genre intermédiatique. Bordeaux, Presses universitaires de Bordeaux, Coll. « Ci",
+   "file": "001.html",
+   "words": 2266
+  }
+ ],
+ "wordCount": 2266,
+ "fingerprint": "pierre-beylot-et-raphaelle-moine-dir-2009-fictions-patrimoniales-sur-grand-et-petit-ecran-contours-et-enjeux-dun-genre-intermediatique-bordeaux-presses-universitaires-de-bordeaux-coll-cinema-s|sarah-sepulchre",
+ "contentHash": "73162bcfded332c9b177bb91ad1ee13185f87e5f",
+ "qa": {
+  "sourceWords": 2266,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

@@ -1,0 +1,40 @@
+{
+ "title": "Médiation du cinéma documentaire et pratiques des abonnés cinéphiles de Tënk",
+ "author": "Samuel GANTIER",
+ "year": 2022,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "tic&société — tic&société, Vol. 15, N° 2-3 | 2022  Objets connectés: enjeux technologiques, enjeux de société",
+ "source": "https://journals.openedition.org/ticetsociete/7009",
+ "doi": "https://doi.org/10.4000/ticetsociete.7009",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 60,
+ "summary": "Cet article interroge les logiques de médiation du documentaire de création sur la plateforme de vidéo à la demande Tënk. L’originalité méthodologique de cette recherche-action est d’analyser les usages des abonnés à travers la conception d’un prototype interactif. Cet artefact est évalué en ayant recours à un protocole empirique qui analyse la réception d’un panel de dix utilisateurs cinéphiles de la plateforme. L’étude présente tout d’abord l’appropriation d’une proposition éditoriale qui combine les modèles sur abonnement (SVOD) et en visionnement à l’acte (VOD). Dans un deuxième temps, l’expérimentation met en avant les conditions nécessaires pour concevoir un système de recommandation sociale au sein d’une communauté d’abonnés qui partagent un goût commun pour le cinéma documentaire.",
+ "keywords": "plateforme de vidéo à la demande (VOD); documentaire de création; design centré sur l’utilisateur; recommandation sociale; médiation numérique; cinéphilie; video on Demand platform (VOD); Documentary Film; User-Centered Design; Social Recommendation; Digital Mediation; Cinephilia; plataforma de vídeo bajo demanda (VOD); cine documental; diseño centrado en el usuario; recomendación social; mediació",
+ "id": "gantier-2022-mediation-du-cinema-documentaire-et-pratiques-d",
+ "cover": "covers/gantier-2022-mediation-du-cinema-documentaire-et-pratiques-d.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Médiation du cinéma documentaire et pratiques des abonnés cinéphiles de Tënk",
+   "file": "001.html",
+   "words": 7452
+  }
+ ],
+ "wordCount": 7452,
+ "fingerprint": "mediation-du-cinema-documentaire-et-pratiques-des-abonnes-cinephiles-de-tenk|samuel-gantier",
+ "contentHash": "1675cd06fff812cde36202a5495c0b439d145141",
+ "qa": {
+  "sourceWords": 7452,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

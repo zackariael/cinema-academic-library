@@ -1,0 +1,119 @@
+{
+ "title": "The Photoplay: A Psychological Study",
+ "author": "Hugo Münsterberg",
+ "year": 1916,
+ "lang": "en",
+ "type": "book",
+ "license": "Public domain (Project Gutenberg)",
+ "source": "https://www.gutenberg.org/ebooks/15383",
+ "publisher": "Project Gutenberg",
+ "subjects": [
+  "Théorie / analyse filmique",
+  "Classiques"
+ ],
+ "relevance": 45,
+ "summary": "Classic early film theory text, public domain.",
+ "id": "munsterberg-1916-the-photoplay-a-psychological-study",
+ "cover": "covers/munsterberg-1916-the-photoplay-a-psychological-study.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "HUGO MÜNSTERBERG",
+   "file": "001.html",
+   "words": 10
+  },
+  {
+   "n": 2,
+   "title": "CONTENTS",
+   "file": "002.html",
+   "words": 85
+  },
+  {
+   "n": 3,
+   "title": "CHAPTER I",
+   "file": "003.html",
+   "words": 3392
+  },
+  {
+   "n": 4,
+   "title": "CHAPTER II",
+   "file": "004.html",
+   "words": 3820
+  },
+  {
+   "n": 5,
+   "title": "PART I",
+   "file": "005.html",
+   "words": 7
+  },
+  {
+   "n": 6,
+   "title": "CHAPTER III [1]",
+   "file": "006.html",
+   "words": 5932
+  },
+  {
+   "n": 7,
+   "title": "CHAPTER IV",
+   "file": "007.html",
+   "words": 3906
+  },
+  {
+   "n": 8,
+   "title": "CHAPTER V",
+   "file": "008.html",
+   "words": 3933
+  },
+  {
+   "n": 9,
+   "title": "CHAPTER VI",
+   "file": "009.html",
+   "words": 3815
+  },
+  {
+   "n": 10,
+   "title": "PART II",
+   "file": "010.html",
+   "words": 7
+  },
+  {
+   "n": 11,
+   "title": "CHAPTER VII",
+   "file": "011.html",
+   "words": 4331
+  },
+  {
+   "n": 12,
+   "title": "CHAPTER VIII",
+   "file": "012.html",
+   "words": 3061
+  },
+  {
+   "n": 13,
+   "title": "CHAPTER IX",
+   "file": "013.html",
+   "words": 4123
+  },
+  {
+   "n": 14,
+   "title": "CHAPTER X",
+   "file": "014.html",
+   "words": 4699
+  },
+  {
+   "n": 15,
+   "title": "CHAPTER XI",
+   "file": "015.html",
+   "words": 3710
+  }
+ ],
+ "wordCount": 44831,
+ "fingerprint": "the-photoplay-a-psychological-study|hugo-munsterberg",
+ "contentHash": "fad3369a51424e36dac9c932331476d2f28d4ac3",
+ "qa": {
+  "sourceWords": 44831,
+  "keptRatio": 1.0,
+  "log": []
+ }
+}

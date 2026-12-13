@@ -1,0 +1,46 @@
+{
+ "title": "Buñuel o el exterminador de sus hijos cinematográficosReflexiones preliminares",
+ "author": "Julie Amiot-Guillouet",
+ "year": 2011,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "L’Âge d’or. Images dans le monde ibérique et ibéroaméricain — L’Âge d’or, 4 | 2018  L'Âge d’or",
+ "source": "https://journals.openedition.org/agedor/2103",
+ "doi": "https://doi.org/10.4000/agedor.2103",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 54,
+ "summary": "Cine de adultos, el de Buñuel pocas veces se ha acercado al tema de la niñez. Desde este punto de vista – entre otros muchos – la película Los olvidados aparece excepcional en el panorama buñueliano. Lo que quisiera plantear aquí es cómo esta película destroza de manera sistemática a sus personajes infantiles, arraigándose no tanto en el antecedente muchas veces señalado que es Las Hurdes, sino más bien en la secuencia del infanticidio de La edad de oro. Si el discurso manifiesto de la película designa como responsables de la tragedia de los jóvenes a la sociedad y a sus injusticias, se puede observar que su muerte es al fin y al cabo un producto de la hybris de los adultos, y de la suya propia. Desde esta perspectiva, Buñuel evidencia el poder de los impulsos de sus personajes, en una representación incómoda, poco acorde con los requisitos de los buenos sentimientos, ya sean los de la sociedad, ya sean los de su reflejo cinematográfico, en el que logra atrapar al espectador para hacerlo cómplice de la matanza.",
+ "keywords": "psychanalyse; infanticide; contexte social; progression dramatique; point de vue; psicoanálisis; infanticidio; contexto social; progresión dramática; punto de vista",
+ "id": "amiot-guillouet-2011-bunuel-o-el-exterminador-de-sus-hijos-c",
+ "cover": "covers/amiot-guillouet-2011-bunuel-o-el-exterminador-de-sus-hijos-c.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Buñuel o el exterminador de sus hijos cinematográficosReflexiones preliminares (1/2)",
+   "file": "001.html",
+   "words": 8877
+  },
+  {
+   "n": 2,
+   "title": "Buñuel o el exterminador de sus hijos cinematográficosReflexiones preliminares (2/2)",
+   "file": "002.html",
+   "words": 2972
+  }
+ ],
+ "wordCount": 11849,
+ "fingerprint": "bunuel-o-el-exterminador-de-sus-hijos-cinematograficosreflexiones-preliminares|julie-amiot-guillouet",
+ "contentHash": "e157afeaa2f6f3deb2d7da6f344e53966fcd64f6",
+ "qa": {
+  "sourceWords": 11849,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

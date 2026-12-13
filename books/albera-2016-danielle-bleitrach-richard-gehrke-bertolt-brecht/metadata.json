@@ -1,0 +1,40 @@
+{
+ "title": "Danielle Bleitrach, Richard Gehrke, Bertolt Brecht et Fritz Lang. Le nazisme n’a jamais été éradiqué. Sociologie du cinéma. La Madeleine, LettMotif, 2015",
+ "author": "François Albera",
+ "year": 2016,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 78 | 2016  Varia",
+ "source": "https://journals.openedition.org/1895/5155",
+ "doi": "https://doi.org/10.4000/1895.5155",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Sociologie"
+ ],
+ "relevance": 42,
+ "summary": "Cet ouvrage due à une sociologue d’Aix en Provence (l’Usine et la vie, Maspéro, 1979 ; Classe ouvrière et social-démocratie. L’exemple de Lille et Marseille, Éditions sociales, 1981) spécialiste de la mondialisation et du développement, du mouvement ouvrier américain et de l’Amérique latine (Cuba, Fidel et le Che, le Temps des Cerises, 2008), reprend un mémoire de Maîtrise ancien enrichi de conversations avec un architecte, Richard Gehrke (dont le nom n’apparaît dans le même corps que celui d...",
+ "keywords": "",
+ "id": "albera-2016-danielle-bleitrach-richard-gehrke-bertolt-brecht",
+ "cover": "covers/albera-2016-danielle-bleitrach-richard-gehrke-bertolt-brecht.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Danielle Bleitrach, Richard Gehrke, Bertolt Brecht et Fritz Lang. Le nazisme n’a jamais été éradiqué. Sociologie du cinéma. La Madeleine, LettMotif, 2015",
+   "file": "001.html",
+   "words": 1719
+  }
+ ],
+ "wordCount": 1719,
+ "fingerprint": "danielle-bleitrach-richard-gehrke-bertolt-brecht-et-fritz-lang-le-nazisme-na-jamais-ete-eradique-sociologie-du-cinema-la-madeleine-lettmotif-2015|francois-albera",
+ "contentHash": "2740c41e38c7953b40949593ff910ade996dc000",
+ "qa": {
+  "sourceWords": 1719,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

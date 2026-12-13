@@ -1,0 +1,40 @@
+{
+ "title": "Edgar Morin, une approche sociologique du cinéma",
+ "author": "François Albera",
+ "year": 2015,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 75 | 2015  Varia",
+ "source": "https://journals.openedition.org/1895/4964",
+ "doi": "https://doi.org/10.4000/1895.4964",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Sociologie"
+ ],
+ "relevance": 48,
+ "summary": "Ce dossier présente les diverses facettes de la sociologie du cinéma qu’a engagée Edgar Morin dans le cadre de l’Institut de filmologie puis du CECMAS de Georges Friedmann : enquêtes de terrain, élaboration de « types » – dont la contribution de Claude Brémond témoigne ici – mais aussi considérations transversales à partir de grands thèmes de société : le bonheur, l’amour, le bien-être, l’automation... Cet investissement s’est prolongé dans l’essai d’anthropologie qu’est le Cinéma ou l’homme imaginaire ou dans les Stars, mais aussi dans la chronique mensuelle, la critique de film ou de la production culturelle de masse, notamment dans le périodique la Nef dont il est repris ici deux articles.",
+ "keywords": "",
+ "id": "albera-2015-edgar-morin-une-approche-sociologique-du-cinema",
+ "cover": "covers/albera-2015-edgar-morin-une-approche-sociologique-du-cinema.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Edgar Morin, une approche sociologique du cinéma",
+   "file": "001.html",
+   "words": 2351
+  }
+ ],
+ "wordCount": 2351,
+ "fingerprint": "edgar-morin-une-approche-sociologique-du-cinema|francois-albera",
+ "contentHash": "bef0992c7cbc70858a3c5349b1de76d83ef4f0b5",
+ "qa": {
+  "sourceWords": 2351,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

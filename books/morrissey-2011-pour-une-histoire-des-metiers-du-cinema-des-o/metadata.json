@@ -1,0 +1,46 @@
+{
+ "title": "Pour une histoire des métiers du cinéma, des origines à 1945",
+ "author": "Laurent Le Forestier; Priska Morrissey",
+ "year": 2011,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 65 | 2011  Histoire des métiers du cinéma en France avant 1945",
+ "source": "https://journals.openedition.org/1895/4452",
+ "doi": "https://doi.org/10.4000/1895.4452",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 42,
+ "summary": "Le titre de ce numéro en surprendra sans doute plus d’un. Le choix de l’objet, aussi bien que la vaste période traitée, n’ont en effet rien d’habituel pour une histoire du cinéma trop souvent conjuguée au singulier, qui peine à prendre en charge l’histoire des groupes sociaux composant le « monde du cinéma ». Un récent colloque, à Montréal, a prouvé, si nécessaire, combien, au sein d’une histoire technologique du cinéma elle-même assez peu développée, l’approche socio-technique, s’ouvrant not...",
+ "keywords": "",
+ "id": "morrissey-2011-pour-une-histoire-des-metiers-du-cinema-des-o",
+ "cover": "covers/morrissey-2011-pour-une-histoire-des-metiers-du-cinema-des-o.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Pour une histoire des métiers du cinéma, des origines à 1945 (1/2)",
+   "file": "001.html",
+   "words": 8974
+  },
+  {
+   "n": 2,
+   "title": "Pour une histoire des métiers du cinéma, des origines à 1945 (2/2)",
+   "file": "002.html",
+   "words": 1554
+  }
+ ],
+ "wordCount": 10528,
+ "fingerprint": "pour-une-histoire-des-metiers-du-cinema-des-origines-a-1945|laurent-le-forestier-priska-morrissey",
+ "contentHash": "66f99874040b2b03cc1000ca229672b5976ed937",
+ "qa": {
+  "sourceWords": 10528,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

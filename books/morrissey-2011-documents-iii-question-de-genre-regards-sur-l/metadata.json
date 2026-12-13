@@ -1,0 +1,40 @@
+{
+ "title": "Documents (III) : Question de genre. Regards sur les femmes au travail dans le cinéma français des années trente",
+ "author": "Priska Morrissey",
+ "year": 2011,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 65 | 2011  Histoire des métiers du cinéma en France avant 1945",
+ "source": "https://journals.openedition.org/1895/4443",
+ "doi": "https://doi.org/10.4000/1895.4443",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Genre / femmes"
+ ],
+ "relevance": 54,
+ "summary": "Tout au long de la période étudiée dans ce numéro, les métiers du cinéma peuvent être définis comme fortement genrés. Laboratoires et usines accueillent une main-d’œuvre féminine importante ainsi qu’en témoignent par exemple les ateliers de coloristes des premières années du cinétamographe ou, plus tard, les ateliers de sous-titrage ou de vérification. Du côté des studios, en dehors des professions mixtes des artistes (vedettes et figurants), on trouve une même séparation tant horizontale que...",
+ "keywords": "",
+ "id": "morrissey-2011-documents-iii-question-de-genre-regards-sur-l",
+ "cover": "covers/morrissey-2011-documents-iii-question-de-genre-regards-sur-l.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Documents (III) : Question de genre. Regards sur les femmes au travail dans le cinéma français des années trente",
+   "file": "001.html",
+   "words": 5005
+  }
+ ],
+ "wordCount": 5005,
+ "fingerprint": "documents-iii-question-de-genre-regards-sur-les-femmes-au-travail-dans-le-cinema-francais-des-annees-trente|priska-morrissey",
+ "contentHash": "76512bcebf8a5c7bda56c92486d027f39fee6e29",
+ "qa": {
+  "sourceWords": 5005,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

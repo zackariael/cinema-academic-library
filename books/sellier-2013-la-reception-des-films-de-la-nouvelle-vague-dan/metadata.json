@@ -1,0 +1,40 @@
+{
+ "title": "La réception des films de la Nouvelle Vague dans le courrier des lecteurs de Cinémonde. Une trace de cinéphilie féminine dans la France de 1960",
+ "author": "Geneviève Sellier",
+ "year": 2013,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Communication. Information médias théories pratiques — Communication, Vol. 32/1 | 2014",
+ "source": "https://journals.openedition.org/communication/4951",
+ "doi": "https://doi.org/10.4000/communication.4951",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Réception / publics"
+ ],
+ "relevance": 60,
+ "summary": "L’auteure propose d’explorer les traces d’une forme ordinaire de cinéphilie, celle des spectatrices qui forment les deux tiers du courrier des lecteurs de l’hebdomadaire français Cinémonde (1928-1966). La période choisie (1959-1960), moment d’émergence de la Nouvelle Vague, suscite parmi les (jeunes) correspondantes régulières de ce magazine populaire une intensification des commentaires et des échanges. Bien que citées partiellement, ces lettres évaluent le plus souvent la performance des acteurs pour commenter la « leçon de vie » que propose le film et les aspects innovants de la mise en scène, articulant approches éthique et esthétique.",
+ "keywords": "France; cinéma; spectatrices; Nouvelle Vague; presse hebdomadaire; female spectatorship; weekly press; Francia; cine; espectadoras; Nueva Ola; prensa semanal",
+ "id": "sellier-2013-la-reception-des-films-de-la-nouvelle-vague-dan",
+ "cover": "covers/sellier-2013-la-reception-des-films-de-la-nouvelle-vague-dan.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "La réception des films de la Nouvelle Vague dans le courrier des lecteurs de Cinémonde. Une trace de cinéphilie féminine dans la France de 1960",
+   "file": "001.html",
+   "words": 8816
+  }
+ ],
+ "wordCount": 8816,
+ "fingerprint": "la-reception-des-films-de-la-nouvelle-vague-dans-le-courrier-des-lecteurs-de-cinemonde-une-trace-de-cinephilie-feminine-dans-la-france-de-1960|genevieve-sellier",
+ "contentHash": "e99ef0aa5c029a497349229d192eb82cae848b9f",
+ "qa": {
+  "sourceWords": 8816,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

@@ -1,0 +1,41 @@
+{
+ "title": "La réception critique du film guérilla",
+ "author": "Cécile Sorin",
+ "year": 2024,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Théorème — Théorème, 37 | 2024  Le film guérilla : au-delà de l’indépendance",
+ "source": "https://journals.openedition.org/theoreme/4042",
+ "doi": "https://doi.org/10.4000/1659q",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Réception / publics",
+  "Critique"
+ ],
+ "relevance": 66,
+ "summary": "Les usages de la terminologie de film guérilla par la critique permet à la fois de positionner cette dénomination de l’indépendance dans l’histoire du cinéma et de comprendre comment et pourquoi elle a pu ressurgir dans les années 2000 pour venir caractériser un corpus de films français au côté d’autres terminologies telles que le film de banlieue. L’analyse de la réception critique de ces films permet d’affirmer la dimension réflexive et symbolique du film guérilla, au-delà de la simple indépendance économique dans laquelle il semble avoir trop rapidement été cantonné.",
+ "keywords": "cinéma guérilla; cinéma indépendant; réception critique; cinéma français; terminologie filmique; guerrilla filmmaking; independent cinema; critical reception; french cinema; film terminology",
+ "id": "sorin-2024-la-reception-critique-du-film-guerilla",
+ "cover": "covers/sorin-2024-la-reception-critique-du-film-guerilla.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "La réception critique du film guérilla",
+   "file": "001.html",
+   "words": 6303
+  }
+ ],
+ "wordCount": 6303,
+ "fingerprint": "la-reception-critique-du-film-guerilla|cecile-sorin",
+ "contentHash": "a61d8d1f91dcad695ac55825c84a01dc244e1d6d",
+ "qa": {
+  "sourceWords": 6303,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

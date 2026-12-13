@@ -1,0 +1,40 @@
+{
+ "title": "Poulaille compte surtout sur le cinéma pour convertir l’oreille des spectateurs à la musique contemporaine",
+ "author": "Jean-Paul Morel; Henry Poulaille",
+ "year": 2020,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 90 | 2020  Varia",
+ "source": "https://journals.openedition.org/1895/7747",
+ "doi": "https://doi.org/10.4000/1895.7747",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Réception / publics"
+ ],
+ "relevance": 42,
+ "summary": "Gagné à la défense du Cinéma dès 1925, Henry Poulaille (1896-1980), critique jusqu’alors classé « littéraire », se trouve chargé en 1928 par Henri Barbusse de la critique discographique dans la revue Monde (dont il était d’ailleurs à l’origine du titre). Il l’assumera jusqu’en 1930 avec le précieux appui du musicographe Charles Wolff (1905-1944). Nous avons pu répertorier, de juin 1928 à septembre 1930 (date à laquelle il se fait sauvagement exclure de la revue), quelque 95 articles, dont cet...",
+ "keywords": "",
+ "id": "poulaille-2020-poulaille-compte-surtout-sur-le-cinema-pour-c",
+ "cover": "covers/poulaille-2020-poulaille-compte-surtout-sur-le-cinema-pour-c.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Poulaille compte surtout sur le cinéma pour convertir l’oreille des spectateurs à la musique contemporaine",
+   "file": "001.html",
+   "words": 1807
+  }
+ ],
+ "wordCount": 1807,
+ "fingerprint": "poulaille-compte-surtout-sur-le-cinema-pour-convertir-loreille-des-spectateurs-a-la-musique-contemporaine|jean-paul-morel-henry-poulaille",
+ "contentHash": "496be7df3ac2a9b2c635a44dc59155c6ffca7907",
+ "qa": {
+  "sourceWords": 1807,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

@@ -1,0 +1,39 @@
+{
+ "title": "De la sociologie critique à la théorie critique ?",
+ "author": "Emmanuel Renault",
+ "year": 2012,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Sociologie — Sociologie, N°1, vol. 3 | 2012",
+ "source": "https://journals.openedition.org/sociologie/1237",
+ "doi": "https://doi.org/10.3917/socio.031.0087",
+ "license": "All rights reserved",
+ "licenseUrl": "",
+ "subjects": [
+  "Critique",
+  "Sociologie",
+  "Théorie / analyse filmique"
+ ],
+ "relevance": 42,
+ "summary": "Dans son article « La critique est‑elle indigne de la sociologie?», Fabien Granjon défend la sociologie critique à partir d’une conception de la critique inspirée par la Théorie critique francfortoise. L’opération est paradoxale car l’idée de sociologie critique reste associée en France à l’œuvre bourdieusienne dont le modèle épistémologique ne doit rien à l’école de Francfort. En outre, différentes circonstances, et notamment sa réception tardive et désordonnée, ont contribué à transformer l...",
+ "keywords": "Critique",
+ "id": "renault-2012-de-la-sociologie-critique-a-la-theorie-critique",
+ "mode": "live",
+ "cover": "covers/renault-2012-de-la-sociologie-critique-a-la-theorie-critique.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "De la sociologie critique à la théorie critique ?",
+   "url": "https://journals.openedition.org/sociologie/1237",
+   "words": 1956
+  }
+ ],
+ "wordCount": 1956,
+ "fingerprint": "de-la-sociologie-critique-a-la-theorie-critique|emmanuel-renault",
+ "qa": {
+  "verified": "2026-12-13",
+  "chaptersWithText": 1,
+  "log": []
+ }
+}

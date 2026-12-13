@@ -1,0 +1,40 @@
+{
+ "title": "« Encore une admiratrice ! » À quoi sert une star de cinéma : réflexion à l’aune de lettres de spectateurs et de spectatrices (début des années 1920, début des années 1930)",
+ "author": "Myriam Juan",
+ "year": 2014,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Mise au point. Cahiers de l’association française des enseignants et chercheurs en cinéma et audiovisuel — Mise au point, 6 | 2014  Quoi de neuf sur les stars ?",
+ "source": "https://journals.openedition.org/map/1684",
+ "doi": "https://doi.org/10.4000/map.1684",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Réception / publics"
+ ],
+ "relevance": 60,
+ "summary": "Cet article s’intéresse aux lettres d’admirateurs et d’admiratrices reçues en 1921 par Sandra Milowanoff, à la suite de son interprétation dans Les deux gamines de Louis Feuillade, et entre 1931 et 1932 par Jean Gabin, alors que celui-ci commençait sa formidable carrière. Ces deux ensembles épistolaires — dont la conservation est exceptionnelle pour la France de l’entre-deux-guerres — font entendre une parole difficilement accessible et rarement prise en compte par l’histoire du cinéma. Une étude des destinataires et des auteurs de ces lettres conduit à analyser les liens entre vedettariat et cinéphilie, puis à examiner la manière dont les stars servent à prolonger le plaisir de la fiction et introduire un peu de rêve dans la réalité. Ainsi, au plus près de ces sources, ce sont les fonctions et les usages des stars qui sont interrogés, non dans une perspective économique et esthétique, mais socialement et culturellement, du point de vue des spectateurs et des spectatrices de cinéma.",
+ "keywords": "star-system; star; fan; cinéphile; Vedette; vedettariat; spectateur; lettre; Sandra Milowanoff; Jean Gabin; movie-goer; film-lover; letter; cinema audiences",
+ "id": "juan-2014-encore-une-admiratrice-a-quoi-sert-une-star-de-cin",
+ "cover": "covers/juan-2014-encore-une-admiratrice-a-quoi-sert-une-star-de-cin.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "« Encore une admiratrice ! » À quoi sert une star de cinéma : réflexion à l’aune de lettres de spectateurs et de spectatrices (début des années 1920, début des années 1930)",
+   "file": "001.html",
+   "words": 6475
+  }
+ ],
+ "wordCount": 6475,
+ "fingerprint": "encore-une-admiratrice-a-quoi-sert-une-star-de-cinema-reflexion-a-laune-de-lettres-de-spectateurs-et-de-spectatrices-debut-des-annees-1920-debut-des-annees-1930|myriam-juan",
+ "contentHash": "0389d3d5955e2734d1944f4bc1ed59bdc06e0e7c",
+ "qa": {
+  "sourceWords": 6475,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

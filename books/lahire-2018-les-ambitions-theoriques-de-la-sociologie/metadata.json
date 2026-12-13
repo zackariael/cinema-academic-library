@@ -1,0 +1,37 @@
+{
+ "title": "Les ambitions théoriques de la sociologie",
+ "author": "Bernard Lahire",
+ "year": 2018,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Sociologie — Sociologie, N° 1, vol. 9 | 2018",
+ "source": "https://journals.openedition.org/sociologie/3406",
+ "doi": "https://doi.org/10.3917/socio.091.0061",
+ "license": "All rights reserved",
+ "licenseUrl": "",
+ "subjects": [
+  "Sociologie"
+ ],
+ "relevance": 48,
+ "summary": "La sociologie est une science à double niveau, qui articule théorie et matériaux empiriques. En tant que telle, elle a autant besoin de théorie pour construire les données sur lesquelles elle travaille que de données pour borner sa réflexion théorique. Elle est aussi une science nécessairement critique qui rompt avec le sens commun et détruit les illusions sur le monde social. Mais le défi qu’elle doit relever concerne sa capacité actuelle à produire des théories générales malgré les contraintes empiriques, la concurrence entre théories régionales et la division sociale du travail scientifique. Une formule théorique synthétique dans le champ des théories de l’action est présentée en conclusion.",
+ "keywords": "Critique; Théorie; Sciences théorico‑empiriques; Theory; Theoretical‑empirical sciences; Criticism",
+ "id": "lahire-2018-les-ambitions-theoriques-de-la-sociologie",
+ "mode": "live",
+ "cover": "covers/lahire-2018-les-ambitions-theoriques-de-la-sociologie.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Les ambitions théoriques de la sociologie",
+   "url": "https://journals.openedition.org/sociologie/3406",
+   "words": 7312
+  }
+ ],
+ "wordCount": 7312,
+ "fingerprint": "les-ambitions-theoriques-de-la-sociologie|bernard-lahire",
+ "qa": {
+  "verified": "2026-12-13",
+  "chaptersWithText": 1,
+  "log": []
+ }
+}

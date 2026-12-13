@@ -1,0 +1,40 @@
+{
+ "title": "Réception d’une recommandation algorithmique basée sur les dispositifs de réalisation des films documentaires",
+ "author": "Samuel Gantier; Eve Givois; Bernard Jacquemin; Bouchra Atbane-El Houadi",
+ "year": 2023,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Revue française des sciences de l’information et de la communication — Revue française des sciences de l’information et de la communication, 26 | 2023  Penser les processus de plateformisation de la culture en direction des jeunes",
+ "source": "https://journals.openedition.org/rfsic/14204",
+ "doi": "https://doi.org/10.4000/rfsic.14204",
+ "license": "CC BY-NC-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+ "subjects": [
+  "Réception / publics"
+ ],
+ "relevance": 54,
+ "summary": "Cet article analyse la réception d’une recommandation algorithmique inédite de films documentaires auprès d’un panel d’abonnés cinéphiles de la plateforme Tënk. Afin de proposer une alternative aux recommandations fondées sur une classification thématique, le réalisateur ou la période de production, un jeu de métadonnées a été élaboré dans le cadre de cette expérimentation afin de caractériser la grande variété des dispositifs de réalisation documentaires. L’enjeu est d’interroger les différentes manières dont les abonnés cinéphiles de la plateforme s’approprient une recommandation personnalisée de 4 documentaires dont les dispositifs de réalisation sont proches ou similaires. Pour conclure, les apports et limites de cette preuve de concept sont discutés afin d’ébaucher des pistes de réflexion pour améliorer la médiation instrumentée du cinéma documentaire.",
+ "keywords": "médiation; documentaire de création; analyse de la réception; algorithme de recommandation; plateforme de vidéo à la demande (VàD); cinéma documentaire; dispositif de réalisation; cinéphilie; reception analysis; recommendation algorithm; video-on-demand (VOD) platform; documentary film; filmmaking dispositif; cinephilia",
+ "id": "atbane-el-houadi-2023-reception-dune-recommandation-algorith",
+ "cover": "covers/atbane-el-houadi-2023-reception-dune-recommandation-algorith.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Réception d’une recommandation algorithmique basée sur les dispositifs de réalisation des films documentaires",
+   "file": "001.html",
+   "words": 7886
+  }
+ ],
+ "wordCount": 7886,
+ "fingerprint": "reception-dune-recommandation-algorithmique-basee-sur-les-dispositifs-de-realisation-des-films-documentaires|samuel-gantier-eve-givois-bernard-jacquemin-bouchra-atbane-el-houadi",
+ "contentHash": "56778b50b867c91eb8af9e017b1d6e55a40f4da8",
+ "qa": {
+  "sourceWords": 7886,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

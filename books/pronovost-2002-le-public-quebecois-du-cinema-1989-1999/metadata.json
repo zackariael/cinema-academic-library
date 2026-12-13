@@ -1,0 +1,40 @@
+{
+ "title": "Le public québécois du cinéma, 1989-1999",
+ "author": "Gilles Pronovost",
+ "year": 2002,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Communication. Information médias théories pratiques — Communication, vol. 21/2 | 2002",
+ "source": "https://journals.openedition.org/communication/5683",
+ "doi": "https://doi.org/10.4000/communication.5683",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Réception / publics"
+ ],
+ "relevance": 42,
+ "summary": "L’évolution du profil des consommateurs de cinéma n’a pas fait l’objet de recherches très nombreuses, du moins au Québec. Si l’Observatoire de la culture et des communications a commencé à diffuser des données sur la fréquentation des salles de cinéma, ces informations ne portent que sur le nombre d’usagers. Le total des entrées compte de nombreux « doublons » au sens où les mêmes individus, fréquentant assidûment le grand écran, contribuent ainsi à gonfler le nombre réel de personnes différe...",
+ "keywords": "cinéma; Québec; mesures d’audience; statistiques; profil sociodémographique; audience measurements; statistics; sociodemographic profile; cine; medición de audiencia; estadísticas; perfil sociodemográfico",
+ "id": "pronovost-2002-le-public-quebecois-du-cinema-1989-1999",
+ "cover": "covers/pronovost-2002-le-public-quebecois-du-cinema-1989-1999.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Le public québécois du cinéma, 1989-1999",
+   "file": "001.html",
+   "words": 4844
+  }
+ ],
+ "wordCount": 4844,
+ "fingerprint": "le-public-quebecois-du-cinema-1989-1999|gilles-pronovost",
+ "contentHash": "0b8cbe254d009ee3501d3a341428c83930e8aeba",
+ "qa": {
+  "sourceWords": 4844,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

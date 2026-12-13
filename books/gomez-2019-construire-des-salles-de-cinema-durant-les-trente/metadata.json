@@ -1,0 +1,40 @@
+{
+ "title": "Construire des salles de cinéma durant les Trente Glorieuses : le cas méconnu de l’architecte Georges Peynet. Article",
+ "author": "Andrés Avila Gómez",
+ "year": 2019,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Les Cahiers de la recherche architecturale urbaine et paysagère — Les Cahiers de la recherche architecturale urbaine et paysagère, Actualités de la recherche",
+ "source": "https://journals.openedition.org/craup/1422",
+ "doi": "https://doi.org/10.4000/craup.1422",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 42,
+ "summary": "Si certaines architectures produites pendant les Trente Glorieuses ont été l’objet de recherches approfondies, d’autres restent encore négligées par l’historiographie de l’architecture récemment écrite en France. C’est le cas des architectures conçues pour l’exploitation cinématographique, dont les recherches et publications consacrées à leur évolution (Meusy, Abadie) ont abordé jusqu'ici spécifiquement les périodes de sa naissance (1895-1918), et de son essor (entre-deux-guerres), sans que l'intense activité de construction de salles depuis la Reconstruction ait été examinée.Dans ce contexte, et appuyé fondamentalement sur l’analyse de périodiques d’architecture et de cinéma de l’époque, notre texte présente une première approche à la figure de celui qui a pu être le concepteur de salles le plus prolifique en France depuis les années 1940 jusqu’aux années 1970 : Georges Peynet. L’étude du parcours de cet architecte met en lumière la présence en France d’une élite de concepteurs spécialisés dans l’architecture de salles de cinéma, méconnus dans les milieux architecturaux mais largement reconnus et demandés au sein du milieu des exploitants d’établissements de spectacles cinématographiques.Chef de file des « architectes des cinémas » français, Peynet s’est forgé une carrière exclusivement consacrée à la conception de salles de cinéma, en contribuant aux transformations de ce programme architectural",
+ "keywords": "Presse architecturale; Presse cinématographique; Programme architectural; Salle de cinéma; Architectural Press; Film Press; Building Program; Movie Theaters",
+ "id": "gomez-2019-construire-des-salles-de-cinema-durant-les-trente",
+ "cover": "covers/gomez-2019-construire-des-salles-de-cinema-durant-les-trente.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Construire des salles de cinéma durant les Trente Glorieuses : le cas méconnu de l’architecte Georges Peynet. Article",
+   "file": "001.html",
+   "words": 7858
+  }
+ ],
+ "wordCount": 7858,
+ "fingerprint": "construire-des-salles-de-cinema-durant-les-trente-glorieuses-le-cas-meconnu-de-larchitecte-georges-peynet-article|andres-avila-gomez",
+ "contentHash": "3c07b26b8c1f8e573705cd74c7f80ec8f5364913",
+ "qa": {
+  "sourceWords": 7858,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

@@ -1,0 +1,40 @@
+{
+ "title": "La fonction de la salle dans les entreprises de promotion de médiation au cinéma : mise en perspective des enjeux du numérique au regard de l’éducation au cinéma",
+ "author": "Perrine Boutin",
+ "year": 2015,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Mise au point. Cahiers de l’association française des enseignants et chercheurs en cinéma et audiovisuel — Mise au point, 7 | 2015  Les enjeux didactiques des études cinématographiques et audiovisuelles",
+ "source": "https://journals.openedition.org/map/1954",
+ "doi": "https://doi.org/10.4000/map.1954",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 54,
+ "summary": "Si la plupart des dispositifs d’éducation au cinéma en France – comme Ecole et cinéma - considèrent encore la salle de cinéma comme un passage obligatoire, les outils numériques actuels permettent de considérer une autre pratique de la découverte du cinéma.Cette nouvelle considération est décriée par beaucoup de militants de l’éducation au cinéma, qui défendent la salle comme le « lieu naturel du cinéma ». L’article traite la question de savoir si les nouveaux outils numériques engendrent des pratiques ou des valeurs de transmission du cinéma nouvelles. Il analyse l’évolution récente du discours sur la pédagogie du cinéma à prodiguer aux jeunes, en France, sachant que la focalisation sur la pratique de la salle de cinéma permet de cerner certains des enjeux contemporains de l’éducation au cinéma.",
+ "keywords": "cinéma; histoire; salle; pédagogie; pratique; history; movie theatre; pedagogy; practice",
+ "id": "boutin-2015-la-fonction-de-la-salle-dans-les-entreprises-de",
+ "cover": "covers/boutin-2015-la-fonction-de-la-salle-dans-les-entreprises-de.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "La fonction de la salle dans les entreprises de promotion de médiation au cinéma : mise en perspective des enjeux du numérique au regard de l’éducation au cinéma",
+   "file": "001.html",
+   "words": 5883
+  }
+ ],
+ "wordCount": 5883,
+ "fingerprint": "la-fonction-de-la-salle-dans-les-entreprises-de-promotion-de-mediation-au-cinema-mise-en-perspective-des-enjeux-du-numerique-au-regard-de-leducation-au-cinema|perrine-boutin",
+ "contentHash": "a71e3a52fc64d9bbbdfc8c0a8368e40a71890429",
+ "qa": {
+  "sourceWords": 5883,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

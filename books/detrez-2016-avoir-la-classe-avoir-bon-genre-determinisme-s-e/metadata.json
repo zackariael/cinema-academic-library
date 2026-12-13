@@ -1,0 +1,40 @@
+{
+ "title": "« Avoir la classe, avoir bon genre » : déterminisme(s) et pratiques culturelles adolescentes contemporaines",
+ "author": "Christine Détrez",
+ "year": 2016,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Socio. La nouvelle revue des sciences sociales — Socio, 6 | 2016  Déterminismes",
+ "source": "https://journals.openedition.org/socio/2239",
+ "doi": "https://doi.org/10.4000/socio.2239",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Genre / femmes"
+ ],
+ "relevance": 48,
+ "summary": "La notion de déterminisme a animé de grands débats en sociologie de la culture. Les pratiques culturelles à l’adolescence sont un terrain privilégié pour réfléchir sur l’articulation des différentes variables que sont l’origine sociale, l’âge et le sexe.",
+ "keywords": "adolescence; pratiques culturelles; genre; lecture; distinction; légitimité culturelle; cultural practices; gender; reading; cultural legitimacy",
+ "id": "detrez-2016-avoir-la-classe-avoir-bon-genre-determinisme-s-e",
+ "cover": "covers/detrez-2016-avoir-la-classe-avoir-bon-genre-determinisme-s-e.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "« Avoir la classe, avoir bon genre » : déterminisme(s) et pratiques culturelles adolescentes contemporaines",
+   "file": "001.html",
+   "words": 5655
+  }
+ ],
+ "wordCount": 5655,
+ "fingerprint": "avoir-la-classe-avoir-bon-genre-determinisme-s-et-pratiques-culturelles-adolescentes-contemporaines|christine-detrez",
+ "contentHash": "ee87888273f6bf2636532162b66c8f089bc838f3",
+ "qa": {
+  "sourceWords": 5655,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

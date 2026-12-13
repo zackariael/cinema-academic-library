@@ -1,0 +1,40 @@
+{
+ "title": "La vie des films en Afrique et depuis l’Afrique",
+ "author": "Gabrielle Chomentowski; Gaetano Ciarcia; Damien Mottier",
+ "year": 2026,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Cahiers d’études africaines — Cahiers d’études africaines, 262-263 | 2026  Des films en mouvement. Mémoires et traces cinématographiques",
+ "source": "https://journals.openedition.org/etudesafricaines/53686",
+ "doi": "https://doi.org/10.4000/16p2g",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma africain"
+ ],
+ "relevance": 42,
+ "summary": "Dans son film Au cimetière de la pellicule (2023), le cinéaste guinéen Thierno Souleymane Diallo part en quête du premier court métrage réalisé en 1954 par un autre réalisateur de son pays, Mamadi Touré. Célébré comme un moment fondateur par toutes les histoires du cinéma africain depuis Paulin Soumanou Vieyra (1975), ce court métrage, Mouramani, est réputé introuvable. Se sentant dépossédé d’une part de son histoire, comme il en témoigne dans l’entretien accordé à Gabrielle Chomentowski dans...",
+ "keywords": "",
+ "id": "mottier-2026-la-vie-des-films-en-afrique-et-depuis-lafrique",
+ "cover": "covers/mottier-2026-la-vie-des-films-en-afrique-et-depuis-lafrique.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "La vie des films en Afrique et depuis l’Afrique",
+   "file": "001.html",
+   "words": 7438
+  }
+ ],
+ "wordCount": 7438,
+ "fingerprint": "la-vie-des-films-en-afrique-et-depuis-lafrique|gabrielle-chomentowski-gaetano-ciarcia-damien-mottier",
+ "contentHash": "b21d7f745abb2f34a62520f5336e370a05257160",
+ "qa": {
+  "sourceWords": 7438,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

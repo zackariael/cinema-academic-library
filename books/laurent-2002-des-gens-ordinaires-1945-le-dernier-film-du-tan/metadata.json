@@ -1,0 +1,40 @@
+{
+ "title": "Des gens ordinaires (1945) : le dernier film du tandem Kozintsev-Trauberg sous les feux de la censure",
+ "author": "Natacha Laurent",
+ "year": 2002,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 36 | 2002  Varia",
+ "source": "https://journals.openedition.org/1895/135",
+ "doi": "https://doi.org/10.4000/1895.135",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Censure / controverses"
+ ],
+ "relevance": 42,
+ "summary": "« Au début des années cinquante, j’abandonnai le cinéma pour me tourner vers le théâtre […]. Ce n’est pas le grand écran que je fuyais mais le chemin qui y menait : celui-ci était devenu long et difficile. Aucun de nous ne parvenait à aller jusqu’au bout. À vrai dire, le temps alors n’était pas tant consacré à faire des films qu’à les refaire. La mauvaise période commença pour moi après la trilogie des Maxime. Trois années furent consacrées à l’écriture d’un scénario sur Karl Marx, mais en va...",
+ "keywords": "",
+ "id": "laurent-2002-des-gens-ordinaires-1945-le-dernier-film-du-tan",
+ "cover": "covers/laurent-2002-des-gens-ordinaires-1945-le-dernier-film-du-tan.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Des gens ordinaires (1945) : le dernier film du tandem Kozintsev-Trauberg sous les feux de la censure",
+   "file": "001.html",
+   "words": 5518
+  }
+ ],
+ "wordCount": 5518,
+ "fingerprint": "des-gens-ordinaires-1945-le-dernier-film-du-tandem-kozintsev-trauberg-sous-les-feux-de-la-censure|natacha-laurent",
+ "contentHash": "34d218afc5aea569c1b82f3f3ebe1af17b4b4d78",
+ "qa": {
+  "sourceWords": 5518,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

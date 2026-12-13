@@ -1,0 +1,46 @@
+{
+ "title": "Le « cinéphile 2.0 » et ses autres : publics et réceptions de Drive sur AlloCiné",
+ "author": "Jules Sandeau",
+ "year": 2018,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Genre en séries. Cinéma, télévision, médias — Genre en séries, 7 | 2018  Les écrits de la réception : pratiques textuelles des publics médiatiques",
+ "source": "https://journals.openedition.org/ges/607",
+ "doi": "https://doi.org/10.4000/ges.607",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Réception / publics"
+ ],
+ "relevance": 48,
+ "summary": "Cet article étudie le fil de discussion consacré au film Drive (N.W. Refn, 2011) sur le site français AlloCiné afin de mettre en évidence les stratégies de distinction mobilisées par les internautes qui s’autoproclament « cinéphiles ». Nous montrons ainsi comment leurs discours, qui défendent une conception élitiste de la cinéphilie, confortent l’ordre de genre en réaffirmant la supériorité de la masculinité hégémonique à travers la stigmatisation de figures repoussoirs conçues comme féminines et/ou comme des incarnations de masculinités marginalisées ou subordonnées. Notre analyse de la manière dont sont caractérisées ces figures repoussoirs (le « beauf », le « fanboy » et la « midinette ») permet en outre de souligner l’articulation entre représentations de genre, de classe, de génération et de sexualité, qui se cristallise dans ces discours.",
+ "keywords": "classe; genre; réception; fans; cinéphilie; masculinité; internet; analyse du discours; class; gender; cinephilia; discourse analysis; masculinity",
+ "id": "sandeau-2018-le-cinephile-2-0-et-ses-autres-publics-et-recep",
+ "cover": "covers/sandeau-2018-le-cinephile-2-0-et-ses-autres-publics-et-recep.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Le « cinéphile 2.0 » et ses autres : publics et réceptions de Drive sur AlloCiné (1/2)",
+   "file": "001.html",
+   "words": 8884
+  },
+  {
+   "n": 2,
+   "title": "Le « cinéphile 2.0 » et ses autres : publics et réceptions de Drive sur AlloCiné (2/2)",
+   "file": "002.html",
+   "words": 5177
+  }
+ ],
+ "wordCount": 14061,
+ "fingerprint": "le-cinephile-2-0-et-ses-autres-publics-et-receptions-de-drive-sur-allocine|jules-sandeau",
+ "contentHash": "5ed9529e88cad3d1e1a0ccbf82164cee25ba438f",
+ "qa": {
+  "sourceWords": 14061,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

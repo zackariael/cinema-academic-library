@@ -1,0 +1,40 @@
+{
+ "title": "L’actrice, du cinéma aux arts plastiques et au roman : genre et représentation",
+ "author": "Thibaut Casagrande",
+ "year": 2011,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Itinéraires. Littérature, textes, cultures — Itinéraires, 2011-1 | 2011  Les Mémoires, une question de genre ?",
+ "source": "https://journals.openedition.org/itineraires/1676",
+ "doi": "https://doi.org/10.4000/itineraires.1676",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Genre / femmes"
+ ],
+ "relevance": 60,
+ "summary": "Cet article analyse les représentations des actrices de cinéma dans les romans et les arts visuels. Il remet en question la façon dont cette figure (être humain et construction cinématographique) est représentée en dehors du monde auquel elle appartient, c’est-à-dire en dehors du cinéma et de la culture populaire. Plus précisément, cet article aborde le statut particulier du sexe en tant qu’enjeu essentiel dans ces œuvres, du sexe de ces récits et de ces images et du sexe de ceux qui les créent à la sémiologie de l’actrice elle-même. Les romanciers et les artistes visuels proposent-ils une vision différente de l’actrice et de sa féminité souvent stéréotypée ?",
+ "keywords": "genre; représentation; féminité; actrice; sémiologie; gender; femininity; film actress; semiology",
+ "id": "casagrande-2011-lactrice-du-cinema-aux-arts-plastiques-et-au",
+ "cover": "covers/casagrande-2011-lactrice-du-cinema-aux-arts-plastiques-et-au.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "L’actrice, du cinéma aux arts plastiques et au roman : genre et représentation",
+   "file": "001.html",
+   "words": 8415
+  }
+ ],
+ "wordCount": 8415,
+ "fingerprint": "lactrice-du-cinema-aux-arts-plastiques-et-au-roman-genre-et-representation|thibaut-casagrande",
+ "contentHash": "fdb474261399d3369d5f3b2752e0e49ff9e0c07d",
+ "qa": {
+  "sourceWords": 8415,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

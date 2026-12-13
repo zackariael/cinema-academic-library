@@ -1,0 +1,40 @@
+{
+ "title": "Laurent Véray, Forfaiture de Cecil B. DeMille : essai d’histoire culturelle du cinéma",
+ "author": "Michel Marie",
+ "year": 2022,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 96 | 2022  Salles - foires - cafés - Dufayel - Truffaut face à ses lectures",
+ "source": "https://journals.openedition.org/1895/9686",
+ "doi": "https://doi.org/10.4000/12y8i",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 42,
+ "summary": "Le nouveau livre de Laurent Véray se présente comme un « essai d’histoire culturelle du cinéma » et s’inscrit dans la collection « Le Vif du sujet », publiée par les Presses Universitaires de Lyon depuis 2014, à la suite des éditions Aléas. Il succède à trois analyses de films, celle de Lancelot du lac de Robert Bresson par Vincent Amiel (2014), de Fatty and the Broadway Stars de Roscoe Arbuckle par Marc Vernet (2015) et du Dictateur de Chaplin par Jean-Pierre Esquenazi (2020). Le film de Cec...",
+ "keywords": "",
+ "id": "marie-2022-laurent-veray-forfaiture-de-cecil-b-demille-essai",
+ "cover": "covers/marie-2022-laurent-veray-forfaiture-de-cecil-b-demille-essai.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Laurent Véray, Forfaiture de Cecil B. DeMille : essai d’histoire culturelle du cinéma",
+   "file": "001.html",
+   "words": 5579
+  }
+ ],
+ "wordCount": 5579,
+ "fingerprint": "laurent-veray-forfaiture-de-cecil-b-demille-essai-dhistoire-culturelle-du-cinema|michel-marie",
+ "contentHash": "14ca8bca5195d4a80b05ae124bb2e451ad8eeaca",
+ "qa": {
+  "sourceWords": 5579,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

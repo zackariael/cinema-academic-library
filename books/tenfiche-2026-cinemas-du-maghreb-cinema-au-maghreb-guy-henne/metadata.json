@@ -1,0 +1,40 @@
+{
+ "title": "Cinémas du Maghreb, cinéma au Maghreb : Guy Hennebelle, une figure tutélaire",
+ "author": "Salima Tenfiche",
+ "year": 2026,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Théorème — Théorème, 40 | 2026  «&nbspLa critique comme un combat&nbsp»",
+ "source": "https://journals.openedition.org/theoreme/4680",
+ "doi": "https://doi.org/10.4000/16i7j",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma maghrébin"
+ ],
+ "relevance": 54,
+ "summary": "Dès les années 1960, au lendemain des indépendances africaines, Guy Hennebelle joue un rôle central dans la promotion des cinémas du Maghreb qui naissent à cette période d’effervescence politique et culturelle. Par ses écrits autant que par son travail éditorial engagé, le critique français accompagne l’émergence de la cinéphilie au Maghreb et contribue à faire de ces cinématographies post-coloniales dites « mineures » des objets légitimes d’intérêt cinéphilique autant que d’étude scientifique, dans leurs propres pays comme dans le reste du monde. De 1965 à 1968, Hennebelle dirige la page cinéma du quotidien algérien El Moudjahid, et y signe plusieurs centaines d’articles sous le pseudonyme de Halim Chergui. Son engagement pour les cinémas du Maghreb se poursuit ensuite tout au long de sa vie, et s’illustre notamment dans les numéros qu’il leur consacre régulièrement à travers sa revue CinémAction, qui constitue encore aujourd’hui l’un des jalons de l’historiographie de ce champ des études cinématographiques encore si peu exploré.",
+ "keywords": "",
+ "id": "tenfiche-2026-cinemas-du-maghreb-cinema-au-maghreb-guy-henne",
+ "cover": "covers/tenfiche-2026-cinemas-du-maghreb-cinema-au-maghreb-guy-henne.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Cinémas du Maghreb, cinéma au Maghreb : Guy Hennebelle, une figure tutélaire",
+   "file": "001.html",
+   "words": 6859
+  }
+ ],
+ "wordCount": 6859,
+ "fingerprint": "cinemas-du-maghreb-cinema-au-maghreb-guy-hennebelle-une-figure-tutelaire|salima-tenfiche",
+ "contentHash": "1123d9ec3cef64a41ad53a038c856c8c97a86ca6",
+ "qa": {
+  "sourceWords": 6859,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

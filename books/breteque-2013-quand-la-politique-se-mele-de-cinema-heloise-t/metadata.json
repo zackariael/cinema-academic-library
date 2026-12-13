@@ -1,0 +1,40 @@
+{
+ "title": "Quand la politique se mêle de cinéma. Héloïse Tillinac, la Critique cinéma au prisme de l’engagement politique. Paris, Le Bord de l’eau, « Clair & Net », 2012, 210 p.",
+ "author": "François Amy de la Bretèque",
+ "year": 2013,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 69 | 2013  Varia",
+ "source": "https://journals.openedition.org/1895/4645",
+ "doi": "https://doi.org/10.4000/1895.4645",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Critique"
+ ],
+ "relevance": 42,
+ "summary": "Les ouvrages français ne sont pas si nombreux qui abordent les rapports du cinéma et de la politique. Depuis l’excellent Camera politica, dialectique du réalisme dans le cinéma politique et militant d’Emmanuel Barot (Vrin, 2009) et le livre de Jean-Louis Comolli Cinéma contre spectacle (Verdier, 2009) qui contenait la réédition mise à jour du classique « Technique et idéologie » (1971-1972), aucun livre d’envergure n’est paru dans le domaine français. Celui d’Héloïse Tillinac est donc le bien...",
+ "keywords": "",
+ "id": "breteque-2013-quand-la-politique-se-mele-de-cinema-heloise-t",
+ "cover": "covers/breteque-2013-quand-la-politique-se-mele-de-cinema-heloise-t.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Quand la politique se mêle de cinéma. Héloïse Tillinac, la Critique cinéma au prisme de l’engagement politique. Paris, Le Bord de l’eau, « Clair & Net », 2012, 210 p.",
+   "file": "001.html",
+   "words": 2128
+  }
+ ],
+ "wordCount": 2128,
+ "fingerprint": "quand-la-politique-se-mele-de-cinema-heloise-tillinac-la-critique-cinema-au-prisme-de-lengagement-politique-paris-le-bord-de-leau-clair-net-2012-210-p|francois-amy-de-la-breteque",
+ "contentHash": "ea1b0f07ad5b07e4f310d16af5985a1a3a32115b",
+ "qa": {
+  "sourceWords": 2128,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

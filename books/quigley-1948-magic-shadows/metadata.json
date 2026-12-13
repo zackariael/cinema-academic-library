@@ -1,0 +1,191 @@
+{
+ "title": "Magic Shadows: The Story of the Origin of Motion Pictures",
+ "author": "Martin Quigley Jr.",
+ "year": 1948,
+ "lang": "en",
+ "type": "book",
+ "license": "Public domain (Project Gutenberg)",
+ "source": "https://www.gutenberg.org/ebooks/64578",
+ "publisher": "Project Gutenberg",
+ "subjects": [
+  "Théorie / analyse filmique",
+  "Classiques"
+ ],
+ "relevance": 45,
+ "summary": "Classic early film theory text, public domain.",
+ "id": "quigley-1948-magic-shadows",
+ "cover": "covers/quigley-1948-magic-shadows.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Magic Shadows: The Story of the Origin of Motion Pictures",
+   "file": "001.html",
+   "words": 31
+  },
+  {
+   "n": 2,
+   "title": "MAGIC SHADOWS",
+   "file": "002.html",
+   "words": 73
+  },
+  {
+   "n": 3,
+   "title": "CONTENTS",
+   "file": "003.html",
+   "words": 107
+  },
+  {
+   "n": 4,
+   "title": "ILLUSTRATIONS",
+   "file": "004.html",
+   "words": 110
+  },
+  {
+   "n": 5,
+   "title": "FOREWORD",
+   "file": "005.html",
+   "words": 280
+  },
+  {
+   "n": 6,
+   "title": "INTRODUCTION",
+   "file": "006.html",
+   "words": 1411
+  },
+  {
+   "n": 7,
+   "title": "IT STARTED WITH “A”",
+   "file": "007.html",
+   "words": 4276
+  },
+  {
+   "n": 8,
+   "title": "II FRIAR BACON’S MAGIC",
+   "file": "008.html",
+   "words": 1854
+  },
+  {
+   "n": 9,
+   "title": "III DA VINCI’S CAMERA",
+   "file": "009.html",
+   "words": 2445
+  },
+  {
+   "n": 10,
+   "title": "IV PORTA, FIRST SCREEN SHOWMAN",
+   "file": "010.html",
+   "words": 2479
+  },
+  {
+   "n": 11,
+   "title": "V KEPLER AND THE STARS",
+   "file": "011.html",
+   "words": 1716
+  },
+  {
+   "n": 12,
+   "title": "VI KIRCHER’S 100th ART",
+   "file": "012.html",
+   "words": 5395
+  },
+  {
+   "n": 13,
+   "title": "VII POPULARIZING KIRCHER’S PROJECTOR",
+   "file": "013.html",
+   "words": 3202
+  },
+  {
+   "n": 14,
+   "title": "VIII MUSSCHENBROEK AND MOTION",
+   "file": "014.html",
+   "words": 1686
+  },
+  {
+   "n": 15,
+   "title": "IX PHANTASMAGORIA",
+   "file": "015.html",
+   "words": 1701
+  },
+  {
+   "n": 16,
+   "title": "X DR. PARIS’ TOY",
+   "file": "016.html",
+   "words": 1691
+  },
+  {
+   "n": 17,
+   "title": "XI PLATEAU CREATES MOTION PICTURES",
+   "file": "017.html",
+   "words": 5055
+  },
+  {
+   "n": 18,
+   "title": "XII THE BARON’S PROJECTOR",
+   "file": "018.html",
+   "words": 2810
+  },
+  {
+   "n": 19,
+   "title": "XIII THE LANGENHEIMS OF PHILADELPHIA",
+   "file": "019.html",
+   "words": 3368
+  },
+  {
+   "n": 20,
+   "title": "XIV MAREY AND MOVEMENT",
+   "file": "020.html",
+   "words": 5803
+  },
+  {
+   "n": 21,
+   "title": "XV EDISON’S PEEP-SHOW",
+   "file": "021.html",
+   "words": 3362
+  },
+  {
+   "n": 22,
+   "title": "XVI FIRST STEPS",
+   "file": "022.html",
+   "words": 3786
+  },
+  {
+   "n": 23,
+   "title": "XVII WORLD PREMIERES",
+   "file": "023.html",
+   "words": 4818
+  },
+  {
+   "n": 24,
+   "title": "Appendix I MAGIC SHADOWS A Descriptive Chronology",
+   "file": "024.html",
+   "words": 3881
+  },
+  {
+   "n": 25,
+   "title": "Appendix II BIBLIOGRAPHY and Acknowledgements",
+   "file": "025.html",
+   "words": 2101
+  },
+  {
+   "n": 26,
+   "title": "Index",
+   "file": "026.html",
+   "words": 2800
+  },
+  {
+   "n": 27,
+   "title": "Transcriber’s Notes",
+   "file": "027.html",
+   "words": 134
+  }
+ ],
+ "wordCount": 66375,
+ "fingerprint": "magic-shadows-the-story-of-the-origin-of-motion-pictures|martin-quigley-jr",
+ "contentHash": "033e779b9476905d69ff9e0404e65df64456892f",
+ "qa": {
+  "sourceWords": 66375,
+  "keptRatio": 1.0,
+  "log": []
+ }
+}

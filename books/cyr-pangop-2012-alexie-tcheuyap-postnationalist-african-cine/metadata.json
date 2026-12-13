@@ -1,0 +1,40 @@
+{
+ "title": "Alexie Tcheuyap, Postnationalist African Cinemas. Manchester, Manchester University Press, 2011, 269 p.",
+ "author": "Alain Cyr Pangop",
+ "year": 2012,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Questions de communication — Questions de communication, 21 | 2012  10 ans déjà, 10 questions de communication",
+ "source": "https://journals.openedition.org/questionsdecommunication/6740",
+ "doi": "https://doi.org/10.4000/questionsdecommunication.6740",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma africain"
+ ],
+ "relevance": 54,
+ "summary": "Professeur de français et d’études francophones à l’université de Toronto (Canada), le critique Alexie Tcheuyap commet un outil de traçabilité du cinéma postnationaliste en Afrique. La perspective critique qu’il adopte d’emblée s’appuie sur les thèses de Pierre Bourdieu et d’Achille Mbembe, ainsi que sur le marxisme selon Mike Haynes. Aristote, Olivier Barlet, Lindiwe Dovey, Josef Gugler, Roy Armes, Maryse Condé, Petty Sheila, Sada Niang, Francis Nyamjoh, Isidore Okpewho, O’Regan sont les aut...",
+ "keywords": "",
+ "id": "cyr-pangop-2012-alexie-tcheuyap-postnationalist-african-cine",
+ "cover": "covers/cyr-pangop-2012-alexie-tcheuyap-postnationalist-african-cine.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Alexie Tcheuyap, Postnationalist African Cinemas. Manchester, Manchester University Press, 2011, 269 p.",
+   "file": "001.html",
+   "words": 2698
+  }
+ ],
+ "wordCount": 2698,
+ "fingerprint": "alexie-tcheuyap-postnationalist-african-cinemas-manchester-manchester-university-press-2011-269-p|alain-cyr-pangop",
+ "contentHash": "684e6ca3371785e3171c9edd35a41a5304eeb603",
+ "qa": {
+  "sourceWords": 2698,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

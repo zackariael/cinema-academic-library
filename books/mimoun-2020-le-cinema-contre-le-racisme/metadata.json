@@ -1,0 +1,37 @@
+{
+ "title": "Le cinéma contre le racisme",
+ "author": "Mouloud Mimoun",
+ "year": 2020,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Hommes & migrations. Revue française de référence sur les dynamiques migratoires — Hommes & migrations, 1330 | 2020  1973, l’année intense",
+ "source": "https://journals.openedition.org/hommesmigrations/11608",
+ "doi": "https://doi.org/10.4000/hommesmigrations.11608",
+ "license": "All rights reserved",
+ "licenseUrl": "",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 48,
+ "summary": "Au moment de passer en revue les nombreux films qui, dès les années 1960 et 1970, avaient pour thème le racisme, une anecdote personnelle m’est revenue douloureusement en mémoire. En juillet 1963, jeune journaliste algérien, je décide de passer des vacances sur la Côte d’Azur. Et, avec deux collègues, journalistes également, nous nous installons sur les hauteurs de Nice dans une auberge de jeunesse. En vidant le coffre de nos effets personnels, une carte de journaliste tombe au sol sous le re...",
+ "keywords": "",
+ "id": "mimoun-2020-le-cinema-contre-le-racisme",
+ "mode": "live",
+ "cover": "covers/mimoun-2020-le-cinema-contre-le-racisme.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Le cinéma contre le racisme",
+   "url": "https://journals.openedition.org/hommesmigrations/11608",
+   "words": 2555
+  }
+ ],
+ "wordCount": 2555,
+ "fingerprint": "le-cinema-contre-le-racisme|mouloud-mimoun",
+ "qa": {
+  "verified": "2026-12-13",
+  "chaptersWithText": 1,
+  "log": []
+ }
+}

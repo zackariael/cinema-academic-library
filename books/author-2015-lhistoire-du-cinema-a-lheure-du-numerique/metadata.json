@@ -1,0 +1,46 @@
+{
+ "title": "L’histoire du cinéma à l’heure du numérique",
+ "author": "no author",
+ "year": 2015,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 75 | 2015  Varia",
+ "source": "https://journals.openedition.org/1895/4950",
+ "doi": "https://doi.org/10.4000/1895.4950",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 42,
+ "summary": "Retour sur les journées d’études de l’AFRHC de novembre 2014 qui ont porté sur la situation de l’histoire du cinéma à l’ère numérique retenant quatre courants actuellement en profondes transformations tant d’objet que de méthodes : l’histoire technique, l’histoire sociale, l’histoire des spectacles et l’historiographie du cinéma. Au plan des méthodes – mais dès lors aussi bien à celui des objets par contrecoup – qu’est-ce que les outils numériques changent dans l’écriture de l’histoire du cinéma ? Au plan de la définition même de ce qu’on peut appeler histoire du cinéma la notion de dispositif, soit un système interactionnel régissant les relations au sein de la triangulation film-spectateur-machinerie, n’est-il pas devenue la plus opératoire ?",
+ "keywords": "",
+ "id": "author-2015-lhistoire-du-cinema-a-lheure-du-numerique",
+ "cover": "covers/author-2015-lhistoire-du-cinema-a-lheure-du-numerique.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "L’histoire du cinéma à l’heure du numérique (1/2)",
+   "file": "001.html",
+   "words": 8918
+  },
+  {
+   "n": 2,
+   "title": "L’histoire du cinéma à l’heure du numérique (2/2)",
+   "file": "002.html",
+   "words": 161
+  }
+ ],
+ "wordCount": 9079,
+ "fingerprint": "lhistoire-du-cinema-a-lheure-du-numerique|no-author",
+ "contentHash": "2613d8cb57880635faf4fcd03b7580d772254456",
+ "qa": {
+  "sourceWords": 9079,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

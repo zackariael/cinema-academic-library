@@ -1,0 +1,40 @@
+{
+ "title": "Exploding Plastic Inevitable, ou le rock et le cinéma comme techniques du corps",
+ "author": "Jean-Marc Leveratto",
+ "year": 2004,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Volume !. Recherches sur les musiques populaires — Volume !, 3 : 0 | 2004  Rock et Cinéma",
+ "source": "https://journals.openedition.org/volume/2149",
+ "doi": "https://doi.org/10.4000/volume.2149",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 54,
+ "summary": "À bien y réfléchir, l’objet de la sociologie de l’art et de celui de l’esthétique sont identiques. Dans les deux cas, il s’agit de comprendre quelle est la nature des expériences que nous vivons lorsque nous produisons ou recevons une œuvre. À partir de la captation par Nameth d’une performance d’Andy Warhol, incluant le Velvet Underground, Jean Marc Leveratto et Cyril Neyrat s’interrogent, chacuns à leur manière, sur ce que nous voyons et entendons lors de la projection d’un film et/ou d’un concert rock.",
+ "keywords": "cinéma; cinema / film industry; États-Unis / USA; 1970-1979; art / experimental rock; musique de film / film music; Warhol (Andy); Velvet Underground (the); Nameth (Ronald)",
+ "id": "leveratto-2004-exploding-plastic-inevitable-ou-le-rock-et-le",
+ "cover": "covers/leveratto-2004-exploding-plastic-inevitable-ou-le-rock-et-le.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Exploding Plastic Inevitable, ou le rock et le cinéma comme techniques du corps",
+   "file": "001.html",
+   "words": 5986
+  }
+ ],
+ "wordCount": 5986,
+ "fingerprint": "exploding-plastic-inevitable-ou-le-rock-et-le-cinema-comme-techniques-du-corps|jean-marc-leveratto",
+ "contentHash": "f1852eea9bbf849234465f569689e0d839384ee2",
+ "qa": {
+  "sourceWords": 5986,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

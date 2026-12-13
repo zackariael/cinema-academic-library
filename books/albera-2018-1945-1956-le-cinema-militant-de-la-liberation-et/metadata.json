@@ -1,0 +1,40 @@
+{
+ "title": "1945-1956, le cinéma militant de la Libération et de la Guerre froide, Coffret 2 DVD et 1 livre, Ciné-archives, 2017 ; Vivre à Ivry, 1935-1976, Cinéma en banlieue rouge, DVD et fascicule, Ciné-archives, 2017",
+ "author": "François Albera",
+ "year": 2018,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 84 | 2018  Varia",
+ "source": "https://journals.openedition.org/1895/6158",
+ "doi": "https://doi.org/10.4000/1895.6158",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 42,
+ "summary": "L’édition de ces DVD dus à Ciné-Archives vient à son heure dans un contexte où l’on redécouvre de l’intérêt pour le cinéma militant avec les expériences précédant et suivant 1968, de la part de cinéastes comme Godard, Marker mais aussi d’amateurs ou d’inconnus s’emparant de caméras et de magnétophones pour témoigner de leurs conditions de travail, leurs luttes, etc. Il est quelque peu étonnant de constater que le PCF et la CGT furent à l’origine d’une production nullement anecdotique ou épiso...",
+ "keywords": "",
+ "id": "albera-2018-1945-1956-le-cinema-militant-de-la-liberation-et",
+ "cover": "covers/albera-2018-1945-1956-le-cinema-militant-de-la-liberation-et.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "1945-1956, le cinéma militant de la Libération et de la Guerre froide, Coffret 2 DVD et 1 livre, Ciné-archives, 2017 ; Vivre à Ivry, 1935-1976, Cinéma en banlieue rouge, DVD et fascicule, Ciné-archive",
+   "file": "001.html",
+   "words": 2381
+  }
+ ],
+ "wordCount": 2381,
+ "fingerprint": "1945-1956-le-cinema-militant-de-la-liberation-et-de-la-guerre-froide-coffret-2-dvd-et-1-livre-cine-archives-2017-vivre-a-ivry-1935-1976-cinema-en-banlieue-rouge-dvd-et-fascicule-cine-archives-2017|francois-albera",
+ "contentHash": "aec445d3d8b605d1bf26f1cb2ac2f9c16f86c8d6",
+ "qa": {
+  "sourceWords": 2381,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

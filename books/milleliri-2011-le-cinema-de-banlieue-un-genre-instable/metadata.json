@@ -1,0 +1,40 @@
+{
+ "title": "Le cinéma de banlieue : un genre instable",
+ "author": "Carole Milleliri",
+ "year": 2011,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Mise au point. Cahiers de l’association française des enseignants et chercheurs en cinéma et audiovisuel — Mise au point, 3 | 2011  Sérialité : densités et singularités",
+ "source": "https://journals.openedition.org/map/1003",
+ "doi": "https://doi.org/10.4000/map.1003",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Genre / femmes"
+ ],
+ "relevance": 66,
+ "summary": "Pour nommer un ensemble de longs-métrages de fiction, montrant les spécificités à la fois sociales et ethniques des banlieues françaises, on utilise communément un terme flou : celui de cinéma de banlieue. Quelle réalité peut donc recouvrir l’emploi de ce vocable équivoque ? Cet article envisage l’étude de réception critique comme un moyen de justifier l’emploi de cette étiquette, d’établir un corpus raisonné et de définir les contours d’une « formule » générique. Il entend montrer la valeur sociale du développement d’un genre instable, qui s’avère toujours dépendant du contexte historique de production des discours sur les films - d’autant plus quand ceux-ci abordent des questions de société sensibles.",
+ "keywords": "genre; banlieue; étude de réception; corpus; contexte; filmgenre; reception study; context",
+ "id": "milleliri-2011-le-cinema-de-banlieue-un-genre-instable",
+ "cover": "covers/milleliri-2011-le-cinema-de-banlieue-un-genre-instable.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Le cinéma de banlieue : un genre instable",
+   "file": "001.html",
+   "words": 5874
+  }
+ ],
+ "wordCount": 5874,
+ "fingerprint": "le-cinema-de-banlieue-un-genre-instable|carole-milleliri",
+ "contentHash": "c96624e29fcb71267cdb70829dd95195f2da3e0b",
+ "qa": {
+  "sourceWords": 5874,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

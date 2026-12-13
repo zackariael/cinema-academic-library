@@ -1,0 +1,40 @@
+{
+ "title": "Conflicting Images of Women in Hollywood 1930s Cinema",
+ "author": "Raphaëlle Costa de Beauregard",
+ "year": 2010,
+ "lang": "en",
+ "type": "article",
+ "publisher": "Anglophonia Caliban/Sigma. French Journal of English Studies — Anglophonia Caliban/Sigma, 27 | 2010  Femmes, conflits et pouvoir",
+ "source": "https://journals.openedition.org/acs/2170",
+ "doi": "https://doi.org/10.4000/caliban.2170",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Genre / femmes"
+ ],
+ "relevance": 48,
+ "summary": "L’étude de A Star is Born (William Wellman 1937), de son ‘remake’ par George Cukor (1954), et de la biographie de Frances Farmer : Frances (Graeme Clifford, 1982), permet de mettre en lumière l’image de la femme dans l’industrie hollywoodienne des années 20. Au premier degré, ces trois films élaborent une fiction qui repose à la fois sur la gloire et sur la destruction. Cette fiction chez Wellman est à la fois une critique du \"star-system\" et une représentation de la soif de pouvoir, chez les stars comme dans l’industrie cinématographique elle-même. Chez Cukor cette critique prend un ton moins satirique et plus mélodramatique. Mais Frances reformule le sujet en adoptant un ton résolument féministe. Les trois films interrogent également le cinéma en lui-même : cet art qui vient au monde au moment de l’épanouissement de l’ère industrielle emprunte à celle-ci ses formes de discours, tout en donnant lui-même naissance à un nouveau discours sur la femme et la société moderne.",
+ "keywords": "cinema; Hollywood; William Wellman; George Cukor; Graeme Clifford; feminism; star-system; the 1920s; industrial era; women’s condition",
+ "id": "costa-de-beauregard-2010-conflicting-images-of-women-in-holl",
+ "cover": "covers/costa-de-beauregard-2010-conflicting-images-of-women-in-holl.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Conflicting Images of Women in Hollywood 1930s Cinema",
+   "file": "001.html",
+   "words": 5430
+  }
+ ],
+ "wordCount": 5430,
+ "fingerprint": "conflicting-images-of-women-in-hollywood-1930s-cinema|raphaelle-costa-de-beauregard",
+ "contentHash": "46aec4fbbd9c60928ff61fd4c4a5c3ad45491159",
+ "qa": {
+  "sourceWords": 5430,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

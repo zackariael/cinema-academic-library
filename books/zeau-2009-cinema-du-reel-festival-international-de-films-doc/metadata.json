@@ -1,0 +1,40 @@
+{
+ "title": "Cinéma du Réel. Festival international de films documentaires (5-17 mars 2009)",
+ "author": "Caroline Zéau",
+ "year": 2009,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 58 | 2009  Varia",
+ "source": "https://journals.openedition.org/1895/3970",
+ "doi": "https://doi.org/10.4000/1895.3970",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Festivals"
+ ],
+ "relevance": 42,
+ "summary": "Cette année, à l’occasion de la 31e édition du festival international de films documentaires « Cinéma du réel », Javier Packer-Comyn succédait aux commandes à Marie-Pierre Duhamel-Muller. La question des changements ainsi suscités se pose donc. L’impression première, confirmée par le nouveau directeur lui-même, est celle de la continuité concernant l’orientation générale de la programmation, à savoir un souci d’ouverture quant aux formes et une conception du documentaire comme questionnement ...",
+ "keywords": "",
+ "id": "zeau-2009-cinema-du-reel-festival-international-de-films-doc",
+ "cover": "covers/zeau-2009-cinema-du-reel-festival-international-de-films-doc.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Cinéma du Réel. Festival international de films documentaires (5-17 mars 2009)",
+   "file": "001.html",
+   "words": 2385
+  }
+ ],
+ "wordCount": 2385,
+ "fingerprint": "cinema-du-reel-festival-international-de-films-documentaires-5-17-mars-2009|caroline-zeau",
+ "contentHash": "cc37b63ad185a8d50e7273e1f17446a19792f6fd",
+ "qa": {
+  "sourceWords": 2385,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

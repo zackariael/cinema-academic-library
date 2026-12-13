@@ -1,0 +1,40 @@
+{
+ "title": "Trois nouvelles « zones grises » au prisme des évolutions sociotechniques du cinéma : économie de la notoriété, incertitude et phénomènes de traînes. Quelques considérations épistémologiques",
+ "author": "Frédéric Gimello Mesplomb",
+ "year": 2012,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Mise au point. Cahiers de l’association française des enseignants et chercheurs en cinéma et audiovisuel — Mise au point, 4 | 2012  Tribulations numériques du Cinéma et de l’Audiovisuel à l’amorce du 21e siècle",
+ "source": "https://journals.openedition.org/map/762",
+ "doi": "https://doi.org/10.4000/map.762",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 60,
+ "summary": "La généralisation du numérique dans l’ensemble de la chaîne de production et de distribution des images a conduit ces dernières années les recherches en économie du cinéma à tenir compte davantage des modes de consommation du film en amont et en aval du visionnage en salle (lorsqu’il y a salle), dans un domaine où, il n’y a pas si longtemps encore, les études en sciences de gestion ou en sociologie des pratiques culturelles prévalaient. Cet article propose quelques pistes de discussion à propos de trois paradigmes usuels mobilisés en économie du cinéma et essaye d’en dégager la portée heuristique. D’une part le concept de « marché » du cinéma, dont la pertinence est questionnée à l’aune de l’élargissement de la sphère audiovisuelle et de la multiplication des supports de visionnage. D’autre part la notion d’incertitude, ravivée par la variété des attitudes dans l’acte d’aller au cinéma ou la volatilité du consentement à payer pour les biens audiovisuels (culture de la gratuité pour les pratiques de streaming ou de téléchargement). Enfin, l’article discute des nouveaux outils de mesure de l’expertise du spectateur ordinaire en considérant la montée en puissance des cinéphilies de niche comme l’une des conséquences des phénomènes de « longues traînes » de l’Internet, laissant ainsi entrevoir une mutation durable des mécanismes traditionnels du star-system.",
+ "keywords": "téléchargement; star-system; longues traînes (économie); économie du cinéma; qualité; incertitude; publications académiques; film economics; superstardom models; file sharing practices; long tail phenomenon; quality appraisal; academic papers",
+ "id": "mesplomb-2012-trois-nouvelles-zones-grises-au-prisme-des-evo",
+ "cover": "covers/mesplomb-2012-trois-nouvelles-zones-grises-au-prisme-des-evo.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Trois nouvelles « zones grises » au prisme des évolutions sociotechniques du cinéma : économie de la notoriété, incertitude et phénomènes de traînes. Quelques considérations épistémologiques",
+   "file": "001.html",
+   "words": 7067
+  }
+ ],
+ "wordCount": 7067,
+ "fingerprint": "trois-nouvelles-zones-grises-au-prisme-des-evolutions-sociotechniques-du-cinema-economie-de-la-notoriete-incertitude-et-phenomenes-de-traines-quelques-considerations-epistemologiques|frederic-gimello-mesplomb",
+ "contentHash": "54a7de606a339b23b8f3678d6965154aafb369ef",
+ "qa": {
+  "sourceWords": 7067,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

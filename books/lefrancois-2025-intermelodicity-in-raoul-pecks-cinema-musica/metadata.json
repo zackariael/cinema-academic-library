@@ -1,0 +1,46 @@
+{
+ "title": "Intermelodicity in Raoul Peck’s Cinema: Musical Narratives of Resistance, Memory, and Postcolonial Identity",
+ "author": "Frédéric Lefrançois",
+ "year": 2025,
+ "lang": "en",
+ "type": "article",
+ "publisher": "Archipélies — Archipélies, 20 | 2025  L’intermélodicité dans le répertoire musical caribéen",
+ "source": "https://journals.openedition.org/archipelies/5671",
+ "doi": "https://doi.org/10.4000/165gq",
+ "license": "CC BY-NC 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "subjects": [
+  "Postcolonial"
+ ],
+ "relevance": 48,
+ "summary": "This article examines the concept of intermelodicity in the cinematic works of Haitian-born filmmaker Raoul Peck, focusing on how musical elements function as narrative metasporic devices that transcend conventional film scoring to become integral components of meaning-making. Through a comparative analysis of Moloch Tropical (2009), Lumumba (2000), I Am Not Your Negro (2016), this study demonstrates how Peck employs intermelodic strategies – the interweaving of multiple musical languages, genres, and cultural soundscapes – to construct complex narratives about postcolonial identity, historical memory, and resistance. We argue that Peck’s intermelodic approach paves the way for a double process of sonic decolonization/metasporization, challenging Western cinematic conventions while creating new possibilities for representing and gathering Caribbean and African diasporic experiences. Drawing on musicological theory, postcolonial film studies, and cultural criticism, our contribution endeavors to show how sound operates as a political and aesthetic force in Peck’s cinema, establishing connections between past and present, local and global, individual and collective memory.",
+ "keywords": "cinéma caribéen; intermélodicité; études cinématographiques; récit musical; métaspora; intermelodicity; Caribbean cinema; film studies; musical narrative",
+ "id": "lefrancois-2025-intermelodicity-in-raoul-pecks-cinema-musica",
+ "cover": "covers/lefrancois-2025-intermelodicity-in-raoul-pecks-cinema-musica.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Intermelodicity in Raoul Peck’s Cinema: Musical Narratives of Resistance, Memory, and Postcolonial Identity (1/2)",
+   "file": "001.html",
+   "words": 8909
+  },
+  {
+   "n": 2,
+   "title": "Intermelodicity in Raoul Peck’s Cinema: Musical Narratives of Resistance, Memory, and Postcolonial Identity (2/2)",
+   "file": "002.html",
+   "words": 1461
+  }
+ ],
+ "wordCount": 10370,
+ "fingerprint": "intermelodicity-in-raoul-pecks-cinema-musical-narratives-of-resistance-memory-and-postcolonial-identity|frederic-lefrancois",
+ "contentHash": "a0ab26e2f0892ccaebbf1028d025a744859a3c4b",
+ "qa": {
+  "sourceWords": 10370,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

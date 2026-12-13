@@ -1,0 +1,46 @@
+{
+ "title": "L’indépendance cubaine au miroir du cinéma : enjeux idéologiques, esthétiques et historiographiques",
+ "author": "Julie Amiot",
+ "year": 2010,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Caravelle. Cahiers du monde hispanique et luso-brésilien — Caravelle, 94 | 2010  Les indépendances en Amérique latine",
+ "source": "https://journals.openedition.org/caravelle/7752",
+ "doi": "https://doi.org/10.4000/caravelle.7752",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Théorie / analyse filmique"
+ ],
+ "relevance": 54,
+ "summary": "L’article aborde la question de la représentation de l’indépendance nationale dans le cinéma cubain, afin de faire apparaître que les films produits dans le cadre des commémorations dudit événement en 1968 on fait date, tant par leur importance quantitative que qualitative. Ce foisonnement formel ne doit pas pour autant faire oublier que ces projets étaient clairement inscrits dans un cadre discursif très contraint, mis en place dès les premiers jours de la Révolution par des discours et textes législatifs encadrant strictement la création cinématographique, tant du point de vue matériel qu’en ce qui concerne le contenu des œuvres. Ainsi, l’analyse des discours accompagnant les films permet de montrer que la mise en avant de leur créativité formelle – réelle – a permis de faire l’économie d’une réflexion sur le conformisme idéologique de leur contenu.",
+ "keywords": "Historiographie; Commémorations; Cinéma cubain; Innovation formelle; Contrôle idéologique",
+ "id": "amiot-2010-lindependance-cubaine-au-miroir-du-cinema-enjeux",
+ "cover": "covers/amiot-2010-lindependance-cubaine-au-miroir-du-cinema-enjeux.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "L’indépendance cubaine au miroir du cinéma : enjeux idéologiques, esthétiques et historiographiques (1/2)",
+   "file": "001.html",
+   "words": 8896
+  },
+  {
+   "n": 2,
+   "title": "L’indépendance cubaine au miroir du cinéma : enjeux idéologiques, esthétiques et historiographiques (2/2)",
+   "file": "002.html",
+   "words": 595
+  }
+ ],
+ "wordCount": 9491,
+ "fingerprint": "lindependance-cubaine-au-miroir-du-cinema-enjeux-ideologiques-esthetiques-et-historiographiques|julie-amiot",
+ "contentHash": "63c1feecf8151cd596b207d2c81e08db6b92656e",
+ "qa": {
+  "sourceWords": 9491,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

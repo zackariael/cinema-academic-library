@@ -1,0 +1,40 @@
+{
+ "title": "Entre deux, entre trois…. La représentation de l’identité linguistique dans le cinéma contemporain au Maroc",
+ "author": "Abdellatif Fdil",
+ "year": 2015,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Lengas. Revue de sociolinguistique — Lengas, 78 | 2015  Enquêtes sociolinguistiques, identités linguistiques, ethnotypes",
+ "source": "https://journals.openedition.org/lengas/970",
+ "doi": "https://doi.org/10.4000/lengas.970",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma marocain"
+ ],
+ "relevance": 54,
+ "summary": "Le Maroc est un pays où la diversité culturelle et linguistique est un principe fondateur inscrit dans sa constitution que toutes les règles établies à quelque niveau que ce soit doivent respecter. L’objet de la présente étude est précisément de montrer qu’une approche de la préservation de la diversité linguistique dans le cinéma au Maroc, voire dans tout le bassin méditerranéen, n’est pas modérée pour atteindre le résultat souhaité. Un tel problème est généré du moment où les pressions qu’exercent les idéologies expansionnistes et radicales sur les petites langues se situent en dehors du rapport de la création et la réception filmique. Par ailleurs, depuis les années 2000, la représentation de l’identité linguistique dans le microcosme marocain continue à devenir une partie intégrante de la composition socio-culturelle, artistique, littéraire et cinématographique.",
+ "keywords": "diversité linguistique; diversité culturelle; cinéma marocain; cinéma méditerranéen; pluralité; interculturalisme; regards croisés; linguistic diversity; cultural diversity; Moroccan cinema; Mediterranean cinema; plurality; interculturalism; viewpoints; diversitat linguistica; diversitat culturala; cinèma marroquin; cinèma mediterranèu; pluralitat; agaches crosats",
+ "id": "fdil-2015-entre-deux-entre-trois-la-representation-de-lident",
+ "cover": "covers/fdil-2015-entre-deux-entre-trois-la-representation-de-lident.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Entre deux, entre trois…. La représentation de l’identité linguistique dans le cinéma contemporain au Maroc",
+   "file": "001.html",
+   "words": 6011
+  }
+ ],
+ "wordCount": 6011,
+ "fingerprint": "entre-deux-entre-trois-la-representation-de-lidentite-linguistique-dans-le-cinema-contemporain-au-maroc|abdellatif-fdil",
+ "contentHash": "fd74d00aed0a15192c1cf922d5d8eb9fd70ae7a0",
+ "qa": {
+  "sourceWords": 6011,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

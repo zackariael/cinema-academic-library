@@ -1,0 +1,41 @@
+{
+ "title": "Désirer le monde : le rôle de l’atmosphère au cinéma dans la subjectivation éthique et esthétique du spectateur",
+ "author": "Louise Bouvet-Zieleskiewicz",
+ "year": 2024,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Ambiances. Environnement sensible, architecture et espace urbain — Ambiances, 10 | 2024  Atmosphere in Film",
+ "source": "https://journals.openedition.org/ambiances/5023",
+ "doi": "https://doi.org/10.4000/12yqf",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Réception / publics",
+  "Théorie / analyse filmique"
+ ],
+ "relevance": 48,
+ "summary": "Ce texte propose d’examiner l’atmosphère au cinéma comme un espace théorique permettant d’interroger les relations entre le monde et le sujet. Dans une tradition qui conçoit l’atmosphère comme un phénomène modulaire, fondé sur l’accord entre l’humeur individuelle et le « climat du monde », cet article vise à approfondir les articulations éthiques et poétiques entre l’atmosphère et le sujet. Loin de se limiter à une simple ambiance englobante dans laquelle le spectateur serait immergé, l’atmosphère est envisagée ici comme une instance active, façonnant le sujet spectateur, participant à la formation de sa personnalité et suscitant une dynamique constante de renouvellement dans sa curiosité et sa manière de percevoir. L’art et le monde de Charles Bobant permettra de mettre à jour cette dimension productrice de l’atmosphère. Cette dernière participe au processus de subjectivation du public, le désir de percer l’atmosphère donnant naissance à un véritable sujet de cinéma, dont Stanley Cavell serait l’exemple paradigmatique. Cette dimension productive s’achève dans une forme de circularité : face au danger de l’anéantissement de l’atmosphère par le désir spectatorial, une éthique du spectateur fondée sur la délicatesse doit être théorisée.",
+ "keywords": "phénoménologie; délicatesse; subjectivation; éthique spectatorielle; atmosphere; phenomenology; subjectification; ethics of the spectator; delicacy",
+ "id": "bouvet-zieleskiewicz-2024-desirer-le-monde-le-role-de-latmos",
+ "cover": "covers/bouvet-zieleskiewicz-2024-desirer-le-monde-le-role-de-latmos.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Désirer le monde : le rôle de l’atmosphère au cinéma dans la subjectivation éthique et esthétique du spectateur",
+   "file": "001.html",
+   "words": 8429
+  }
+ ],
+ "wordCount": 8429,
+ "fingerprint": "desirer-le-monde-le-role-de-latmosphere-au-cinema-dans-la-subjectivation-ethique-et-esthetique-du-spectateur|louise-bouvet-zieleskiewicz",
+ "contentHash": "6a37fd7eb98dd5421565508efb78cc15ecd20063",
+ "qa": {
+  "sourceWords": 8429,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

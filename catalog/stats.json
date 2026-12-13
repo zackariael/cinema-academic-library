@@ -1,0 +1,13 @@
+{
+  "total": 163,
+  "byType": {
+    "article": 159,
+    "book": 4
+  },
+  "byLang": {
+    "fr": 151,
+    "en": 12
+  },
+  "chapters": 302,
+  "problems": []
+}

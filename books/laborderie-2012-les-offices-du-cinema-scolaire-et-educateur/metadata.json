@@ -1,0 +1,40 @@
+{
+ "title": "Les Offices du cinéma scolaire et éducateur à l’épreuve des publics",
+ "author": "Pascal Laborderie",
+ "year": 2012,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Conserveries mémorielles. Revue transdisciplinaire — Conserveries mémorielles, # 12 | 2012  Publics de cinéma. Pour une histoire des pratiques sociales",
+ "source": "https://journals.openedition.org/cm/1230",
+ "doi": "",
+ "license": "CC BY-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nd/4.0/",
+ "subjects": [
+  "Réception / publics"
+ ],
+ "relevance": 48,
+ "summary": "En France, dans l’entre-deux-guerres, les Offices du cinéma scolaire et éducateur constituèrent un réseau d’enseignement, d’éducation et de propagande par le cinéma. Comment évaluer les effets de ce dispositif ? Tout d’abord, nous considérons les dispositifs mis en œuvre par les Offices comme une réponse à la diversité des publics, enfants ou adultes, hommes ou femmes, des mondes ouvriers ou des classes intermédiaires, des espaces ruraux ou urbains, de métropole ou des colonies. Puis l’intérêt du cinéma en matière d’enseignement devant un public d’enfants est envisagé à partir des discours des enseignants. Enfin cet article aborde la représentation des enseignants concernant la propagande pour adultes. Des discours à la réalité, il est finalement proposé que cette propagande a surtout permis de faire travailler ensemble les animateurs des Offices au moment même où les divers mouvements du centre et de la gauche étaient divisés.",
+ "keywords": "cinéma; public; enseignement; éducation populaire; propagande; instituteur; hygiène; laïcité; movie; audience; teaching; Adult Education; propaganda; teacher; secularism; France; Empire colonial français; entre-deux-guerres; Cartel des gauches",
+ "id": "laborderie-2012-les-offices-du-cinema-scolaire-et-educateur",
+ "cover": "covers/laborderie-2012-les-offices-du-cinema-scolaire-et-educateur.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Les Offices du cinéma scolaire et éducateur à l’épreuve des publics",
+   "file": "001.html",
+   "words": 5774
+  }
+ ],
+ "wordCount": 5774,
+ "fingerprint": "les-offices-du-cinema-scolaire-et-educateur-a-lepreuve-des-publics|pascal-laborderie",
+ "contentHash": "9b6ac8991105f36207f46de8828e77409d1fbadb",
+ "qa": {
+  "sourceWords": 5774,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

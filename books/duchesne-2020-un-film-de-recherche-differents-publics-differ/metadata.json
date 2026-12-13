@@ -1,0 +1,40 @@
+{
+ "title": "Un film de recherche : différents publics, différents formats",
+ "author": "Véronique Duchesne",
+ "year": 2020,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Anthropologie & Santé. Revue internationale francophone d'anthropologie de la santé — Anthropologie & Santé, 21 | 2020  10 ans d'A&S",
+ "source": "https://journals.openedition.org/anthropologiesante/7527",
+ "doi": "https://doi.org/10.4000/anthropologiesante.7527",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Réception / publics"
+ ],
+ "relevance": 42,
+ "summary": "Ce texte soulève la question de l’absence de définition de cadres éditoriaux pour la diffusion des films réalisés par les anthropologues. Pour ce faire, il examine quatre projections-réceptions du film de l’auteure, Des racines, une loi, consacré à l’institutionnalisation de la médecine traditionnelle en Côte d’Ivoire. Il s’agit de montrer comment un film de recherche est perçu par différents publics, au-delà des problématiques de recherches anthropologiques que l’anthropologue-vidéaste a choisi de mettre en sons et en images. Les projections devant différents publics offrent ainsi le point de départ d’une démarche réflexive anthropo-filmique en s’intéressant aux réceptions, voire aux usages sociaux du film, au-delà du projet scientifique initial.",
+ "keywords": "médecine traditionnelle; film anthropologique; édition et diffusion; réception filmique; traditional medicine; anthropological Film; film editing and distribution; Côte d’Ivoire; film reception",
+ "id": "duchesne-2020-un-film-de-recherche-differents-publics-differ",
+ "cover": "covers/duchesne-2020-un-film-de-recherche-differents-publics-differ.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Un film de recherche : différents publics, différents formats",
+   "file": "001.html",
+   "words": 3107
+  }
+ ],
+ "wordCount": 3107,
+ "fingerprint": "un-film-de-recherche-differents-publics-differents-formats|veronique-duchesne",
+ "contentHash": "fb3fd610614bc1e85aa748e9588bef9894d6bba9",
+ "qa": {
+  "sourceWords": 3107,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

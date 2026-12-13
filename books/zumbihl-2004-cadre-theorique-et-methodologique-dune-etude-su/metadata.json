@@ -1,0 +1,46 @@
+{
+ "title": "Cadre théorique et méthodologique d’une étude sur l’acquisition de la compétence de médiation culturelle en milieu universitaire",
+ "author": "Hélène Zumbihl",
+ "year": 2004,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "ASp. la revue du GERAS — ASp, 43-44 | 2004  Anglais de spécialité et milieux professionnels",
+ "source": "https://journals.openedition.org/asp/1119",
+ "doi": "https://doi.org/10.4000/asp.1119",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 42,
+ "summary": "Il est désormais admis que, dans le cadre d’une négociation commerciale en anglais aujourd’hui entre des cadres commerciaux français et britanniques, la compétence linguistique n’est plus suffisante. Elle doit être accompagnée d’une compétence de médiation culturelle. Mais comment intégrer l’acquisition de cette compétence en didactique de l’anglais de spécialité ? En effet, elle fait appel à des capacités d’ouverture à l’autre, d’empathie qui sont des concepts complexes à intégrer dans un apprentissage des langues tourné vers la compréhension interculturelle. Voilà un point de rencontre entre la volonté de l’université d’apporter un enseignement humaniste des langues et les besoins professionnels du monde de l’entreprise. Nous donnerons ici l’exemple d’une expérimentation menée dans le cadre d’un apprentissage de l’anglais commercial en IUP de Sciences de gestion.",
+ "keywords": "anglais de spécialité; médiation culturelle; analyse de contenu; communication interculturelle; culture; entretien",
+ "id": "zumbihl-2004-cadre-theorique-et-methodologique-dune-etude-su",
+ "cover": "covers/zumbihl-2004-cadre-theorique-et-methodologique-dune-etude-su.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Cadre théorique et méthodologique d’une étude sur l’acquisition de la compétence de médiation culturelle en milieu universitaire (1/2)",
+   "file": "001.html",
+   "words": 8975
+  },
+  {
+   "n": 2,
+   "title": "Cadre théorique et méthodologique d’une étude sur l’acquisition de la compétence de médiation culturelle en milieu universitaire (2/2)",
+   "file": "002.html",
+   "words": 67
+  }
+ ],
+ "wordCount": 9042,
+ "fingerprint": "cadre-theorique-et-methodologique-dune-etude-sur-lacquisition-de-la-competence-de-mediation-culturelle-en-milieu-universitaire|helene-zumbihl",
+ "contentHash": "a93b5e8ed7df089f463b02e62c60df002203e33d",
+ "qa": {
+  "sourceWords": 9042,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

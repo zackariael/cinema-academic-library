@@ -1,0 +1,40 @@
+{
+ "title": "Les recherches sur les publics en Sciences de l’Information et de la Communication",
+ "author": "Frédéric Gimello-Mesplomb; Jean-Christophe Vilatte",
+ "year": 2015,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Revue française des sciences de l’information et de la communication — Revue française des sciences de l’information et de la communication, 7 | 2015  Les recherches sur les publics en Sciences de l’Information et de la Communication",
+ "source": "https://journals.openedition.org/rfsic/1466",
+ "doi": "https://doi.org/10.4000/rfsic.1466",
+ "license": "CC BY-NC-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+ "subjects": [
+  "Réception / publics"
+ ],
+ "relevance": 48,
+ "summary": "Introduction La notion de public n’a cessé d’être débattue par les sciences humaines et sociales depuis que ces dernières s’en sont emparées pour en faire un objet d’étude et de recherches. Cependant, très tôt, la notion de public a été dénoncée comme relevant d’un artefact conduisant à des représentations réductrices d’une réalité complexe. Hormis quelques articles pertinents et dossiers thématiques, le terme de « public », entendu au singulier, a été dissous depuis une quinzaine d’années da...",
+ "keywords": "",
+ "id": "vilatte-2015-les-recherches-sur-les-publics-en-sciences-de-l",
+ "cover": "covers/vilatte-2015-les-recherches-sur-les-publics-en-sciences-de-l.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Les recherches sur les publics en Sciences de l’Information et de la Communication",
+   "file": "001.html",
+   "words": 3667
+  }
+ ],
+ "wordCount": 3667,
+ "fingerprint": "les-recherches-sur-les-publics-en-sciences-de-linformation-et-de-la-communication|frederic-gimello-mesplomb-jean-christophe-vilatte",
+ "contentHash": "7a9bcf7535e5e169c02597368d4b2f04776b9f01",
+ "qa": {
+  "sourceWords": 3667,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

@@ -1,0 +1,46 @@
+{
+ "title": "Les catholiques français devant le cinéma entre désir et impuissance. Essai d’une histoire du public catholique",
+ "author": "Corinne Bonafoux",
+ "year": 2012,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Cahiers d’études du religieux. Recherches interdisciplinaires — Cahiers d’études du religieux. Recherches interdisciplinaires, Numéro spécial | 2012  Monothéismes et cinéma",
+ "source": "https://journals.openedition.org/cerri/1073",
+ "doi": "https://doi.org/10.4000/cerri.1073",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Réception / publics"
+ ],
+ "relevance": 42,
+ "summary": "Durant la période de l’entre-deux-guerres qui correspond à un mouvement de réhabilitation du cinéma par diverses autorités religieuses, les catholiques mettent en place de nombreux organismes consacrés au cinéma. Ils tentent d’agir à la fois sur la production, la distribution et la formation du public. C’est ce troisième moyen qui est le plus développé car le public catholique est compris comme un puissant moyen d’influer, en amont, sur la production et la distribution.",
+ "keywords": "cinéma catholique; cotation des films; public de cinéma; catholic film industry; movies scoring; cinema audience",
+ "id": "bonafoux-2012-les-catholiques-francais-devant-le-cinema-entr",
+ "cover": "covers/bonafoux-2012-les-catholiques-francais-devant-le-cinema-entr.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Les catholiques français devant le cinéma entre désir et impuissance. Essai d’une histoire du public catholique (1/2)",
+   "file": "001.html",
+   "words": 8912
+  },
+  {
+   "n": 2,
+   "title": "Les catholiques français devant le cinéma entre désir et impuissance. Essai d’une histoire du public catholique (2/2)",
+   "file": "002.html",
+   "words": 2694
+  }
+ ],
+ "wordCount": 11606,
+ "fingerprint": "les-catholiques-francais-devant-le-cinema-entre-desir-et-impuissance-essai-dune-histoire-du-public-catholique|corinne-bonafoux",
+ "contentHash": "5b03e25ba1b9a9345ecd810f5e8509eeb447f74b",
+ "qa": {
+  "sourceWords": 11606,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

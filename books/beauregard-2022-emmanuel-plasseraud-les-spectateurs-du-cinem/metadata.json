@@ -1,0 +1,41 @@
+{
+ "title": "Emmanuel Plasseraud, Les Spectateurs du cinéma - Histoire des théories de la réception filmique",
+ "author": "Raphaëlle Costa de Beauregard",
+ "year": 2022,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Miranda. Revue pluridisciplinaire du monde anglophone / Multidisciplinary peer-reviewed journal on the English-speaking world — Miranda, 26 | 2022  Melville’s Measures",
+ "source": "https://journals.openedition.org/miranda/50943",
+ "doi": "https://doi.org/10.4000/miranda.50943",
+ "license": "CC BY-NC 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "subjects": [
+  "Réception / publics",
+  "Théorie / analyse filmique"
+ ],
+ "relevance": 72,
+ "summary": "Dans l’introduction de son ouvrage Les Spectateurs du cinéma, Emmanuel Plasseraud développe sa problématique générale à partir de deux mots-clefs de l’expérience théorisée : celle-ci est d’une part, individuelle, et, d’autre part, collective. Si, dans une salle de cinéma, les deux formes de réception sont simultanées, l’étude de l’analyse théorique de la réception montre que les critiques les ont opposées. L’objet du livre est donc de proposer une historiographie qui montrerait la prégnance ...",
+ "keywords": "spectateur; dispositif; intermédialité; narratologie; historiographie des théories; réception cinématographique; psychologie des foules; spectatrices; études genrées; cinéphile; sémio-pragmatique; théories de l’énonciation; cognitivisme; « memory studies »; « fan studies »; culture de la convergence; neurones miroirs; cognition sociale; intermediality; narratology; history of theories; film recept",
+ "id": "beauregard-2022-emmanuel-plasseraud-les-spectateurs-du-cinem",
+ "cover": "covers/beauregard-2022-emmanuel-plasseraud-les-spectateurs-du-cinem.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Emmanuel Plasseraud, Les Spectateurs du cinéma - Histoire des théories de la réception filmique",
+   "file": "001.html",
+   "words": 2193
+  }
+ ],
+ "wordCount": 2193,
+ "fingerprint": "emmanuel-plasseraud-les-spectateurs-du-cinema-histoire-des-theories-de-la-reception-filmique|raphaelle-costa-de-beauregard",
+ "contentHash": "feb20b21fa79e9aec42d3d49445769fd3ca3e2c0",
+ "qa": {
+  "sourceWords": 2193,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

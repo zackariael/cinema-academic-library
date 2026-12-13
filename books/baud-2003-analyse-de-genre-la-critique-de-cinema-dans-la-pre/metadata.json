@@ -1,0 +1,42 @@
+{
+ "title": "Analyse de genre : la critique de cinéma dans la presse quotidienne britannique",
+ "author": "Dorothée Baud",
+ "year": 2003,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "ASp. la revue du GERAS — ASp, 39-40 | 2003  Varia",
+ "source": "https://journals.openedition.org/asp/1282",
+ "doi": "https://doi.org/10.4000/asp.1282",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Critique",
+  "Genre / femmes",
+  "Théorie / analyse filmique"
+ ],
+ "relevance": 54,
+ "summary": "L’étude d’un corpus de critiques d’un même film dans les différents quotidiens nationaux britanniques permet de mettre en lumière différents invariants du genre « critique de cinéma ». Nombre de ces constantes sont liées à des facteurs contextuels. Si la présence d’éléments informatifs et évaluatifs sur le film s’explique aisément par la situation des participants (le critique a vu le film, contrairement aux lecteurs), d’autres invariants sont plus inattendus. Ainsi, dans tous les articles se trouvent jeux de mots, mélange de niveaux de langue et passages humoristiques. Cette écriture inventive et divertissante témoigne du besoin des critiques d’attirer des lecteurs autres que ceux intéressés par le cinéma, et s’explique également par la dimension persuasive de ce type de discours, qui vise à convaincre le destinataire d’aller voir ou non un film. Il semble donc que, malgré la diversité des articles du corpus (en termes de type d’humour, de complexité syntaxique des phrases, etc.), il soit possible d’établir des critères de définition du genre « critique de cinéma ».",
+ "keywords": "genre; contexte; critique; invariant; analyse du discours; discourse analysis; context; review",
+ "id": "baud-2003-analyse-de-genre-la-critique-de-cinema-dans-la-pre",
+ "cover": "covers/baud-2003-analyse-de-genre-la-critique-de-cinema-dans-la-pre.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Analyse de genre : la critique de cinéma dans la presse quotidienne britannique",
+   "file": "001.html",
+   "words": 4940
+  }
+ ],
+ "wordCount": 4940,
+ "fingerprint": "analyse-de-genre-la-critique-de-cinema-dans-la-presse-quotidienne-britannique|dorothee-baud",
+ "contentHash": "314f20035a83a200c5ff821c948c28f0a4b82b68",
+ "qa": {
+  "sourceWords": 4940,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

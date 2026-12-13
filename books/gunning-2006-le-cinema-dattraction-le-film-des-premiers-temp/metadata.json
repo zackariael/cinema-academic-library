@@ -1,0 +1,40 @@
+{
+ "title": "Le Cinéma d’attraction : le film des premiers temps, son spectateur, et l’avant-garde",
+ "author": "Tom Gunning",
+ "year": 2006,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 50 | 2006  Varia",
+ "source": "https://journals.openedition.org/1895/1242",
+ "doi": "https://doi.org/10.4000/1895.1242",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Réception / publics"
+ ],
+ "relevance": 54,
+ "summary": "En appréhendant le cinéma des premiers temps à partir du devenir narratif du film, on n’a pas vu la dimension monstrative voire exhibitionniste qui était la sienne, laquelle couplée avec la discontinuité du style amène à l’envisager comme un cinéma d’attraction. Le terme est repris à la théorie eisensteinienne élaborée pour le théâtre et étendue au cinéma qui envisageait des unités autonomes promises à un montage pour un effet donné plutôt que les maillons d’une chaîne continue. Ce refus de l’absorption diégétique au profit d’une confrontation exhibitionniste que l’avant-garde revendique (après Marinetti, Léger comme Eisenstein) retrouve ainsi la relation étonnamment hétérogène que les films d’avant 1906 entretiennent avec les films qui suivent, et la façon dont une prise en compte de cette hétérogénéité signale une conception nouvelle de l’histoire du cinéma et de la forme filmique. Car la narrativisation n’abolit pas l’attraction qui demeure une instance du cinéma jusqu’à nos jours, elle scande en un sens le régime narratif, attestant des liens que le spectacle cinématographique perpétue avec les spectacles de la culture de masse.",
+ "keywords": "",
+ "id": "gunning-2006-le-cinema-dattraction-le-film-des-premiers-temp",
+ "cover": "covers/gunning-2006-le-cinema-dattraction-le-film-des-premiers-temp.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Le Cinéma d’attraction : le film des premiers temps, son spectateur, et l’avant-garde",
+   "file": "001.html",
+   "words": 4936
+  }
+ ],
+ "wordCount": 4936,
+ "fingerprint": "le-cinema-dattraction-le-film-des-premiers-temps-son-spectateur-et-lavant-garde|tom-gunning",
+ "contentHash": "3d7430e4d8c7ddb44c5689708d6020afcc6e4371",
+ "qa": {
+  "sourceWords": 4936,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

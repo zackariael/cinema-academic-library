@@ -1,0 +1,46 @@
+{
+ "title": "Cinéphiles et cinéphilies : « le jugement esthétique ne s’apprend pas ». 8 questions à Laurent Jullier et Jean-Marc Leveratto",
+ "author": "Laurent Jullier; Jean-Marc Leveratto; François Albera; Michèle Lagny",
+ "year": 2013,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 70 | 2013  varia",
+ "source": "https://journals.openedition.org/1895/4749",
+ "doi": "https://doi.org/10.4000/1895.4749",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Théorie / analyse filmique"
+ ],
+ "relevance": 60,
+ "summary": "L’ouvrage de Laurent Jullier et Jean-Marc Leveratto, Cinéphiles et cinéphilies rompt avec l’idée reçue de « la » cinéphilie telle qu’elle est spontanément exprimée dans la littérature cinématographique tant académique que de vulgarisation et qui en fait une « noblesse culturelle ». Les auteurs considèrent que cette image du cinéphile comme savant consommateur – échappant grâce à son savoir à la condition du simple consommateur – constitue de nos jours un obstacle épistémologique en France dès lors qu’on en fait un critère de qualification intellectuelle du consommateur de cinéma alternatif au plaisir personnel procuré par la séance. Leur souci est de s’inscrire dans une « anthropologie symétrique » de la technique cinématographique, c’est-à-dire d’adopter un regard historique et sociologique sur la cinéphilie qui soit équitable à la fois pour les objets et pour les personnes. À partir de ces prémices historiques et sociologiques, 1895 revue d’histoire du cinéma a souhaité poser huit questions aux auteurs pour leur permettre d’approfondir certains points et de répondre à certaines réserves ou objections touchant au découpage chronologique qu’ils font du phénomène cinéphilique, à la définition du cinéphile « ordinaire », au statut de la « parole » par rapport à « l’écriture », au rôle des déterminations socio-économiques dans l’émergence de nouvelles formes de cinéphilie.",
+ "keywords": "",
+ "id": "lagny-2013-cinephiles-et-cinephilies-le-jugement-esthetique",
+ "cover": "covers/lagny-2013-cinephiles-et-cinephilies-le-jugement-esthetique.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Cinéphiles et cinéphilies : « le jugement esthétique ne s’apprend pas ». 8 questions à Laurent Jullier et Jean-Marc Leveratto (1/2)",
+   "file": "001.html",
+   "words": 8614
+  },
+  {
+   "n": 2,
+   "title": "Cinéphiles et cinéphilies : « le jugement esthétique ne s’apprend pas ». 8 questions à Laurent Jullier et Jean-Marc Leveratto (2/2)",
+   "file": "002.html",
+   "words": 3900
+  }
+ ],
+ "wordCount": 12514,
+ "fingerprint": "cinephiles-et-cinephilies-le-jugement-esthetique-ne-sapprend-pas-8-questions-a-laurent-jullier-et-jean-marc-leveratto|laurent-jullier-jean-marc-leveratto-francois-albera-michele-lagny",
+ "contentHash": "03699f55967329ea7a2cb128a78b105393f2317c",
+ "qa": {
+  "sourceWords": 12514,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

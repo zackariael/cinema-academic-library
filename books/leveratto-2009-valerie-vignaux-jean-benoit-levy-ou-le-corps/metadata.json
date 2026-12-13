@@ -1,0 +1,40 @@
+{
+ "title": "Valérie Vignaux, Jean Benoit-Lévy ou le corps comme utopie. Une histoire du cinéma éducateur dans l’entre-deux-guerres en France. Paris, AFRHC, 2007, 254 p.",
+ "author": "Jean-Marc Leveratto",
+ "year": 2009,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 57 | 2009  Varia",
+ "source": "https://journals.openedition.org/1895/4031",
+ "doi": "https://doi.org/10.4000/1895.4031",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 54,
+ "summary": "On peut reconnaître plusieurs mérites au livre de Valérie Vignaux. Le premier est de nous proposer la bio-filmographie complète d’un réalisateur français singulier et, aujourd’hui, ignoré sauf des spécialistes de l’histoire du cinéma et de l’éducation. Si Jean Benoit-Lévy (1888-1956) a tourné peu de films de fiction, il a réalisé plusieurs centaines de films éducatifs et documentaires. Cette passion pour l’éducation par le cinéma s’est traduite également dans la publication d’études et d’essa...",
+ "keywords": "",
+ "id": "leveratto-2009-valerie-vignaux-jean-benoit-levy-ou-le-corps",
+ "cover": "covers/leveratto-2009-valerie-vignaux-jean-benoit-levy-ou-le-corps.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Valérie Vignaux, Jean Benoit-Lévy ou le corps comme utopie. Une histoire du cinéma éducateur dans l’entre-deux-guerres en France. Paris, AFRHC, 2007, 254 p.",
+   "file": "001.html",
+   "words": 1836
+  }
+ ],
+ "wordCount": 1836,
+ "fingerprint": "valerie-vignaux-jean-benoit-levy-ou-le-corps-comme-utopie-une-histoire-du-cinema-educateur-dans-lentre-deux-guerres-en-france-paris-afrhc-2007-254-p|jean-marc-leveratto",
+ "contentHash": "7486bbaee12060de095c046c0b83da7d6d6b0eee",
+ "qa": {
+  "sourceWords": 1836,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

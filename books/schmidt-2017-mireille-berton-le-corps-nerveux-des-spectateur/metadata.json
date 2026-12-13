@@ -1,0 +1,40 @@
+{
+ "title": "Mireille Berton, Le corps nerveux des spectateurs. Cinéma et sciences du psychisme autour de 1900",
+ "author": "Nicolas Schmidt",
+ "year": 2017,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 82 | 2017  Varia",
+ "source": "https://journals.openedition.org/1895/5454",
+ "doi": "https://doi.org/10.4000/1895.5454",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Réception / publics"
+ ],
+ "relevance": 48,
+ "summary": "« Expérience cinématographique », « modèle spectatoriel », « régimes perceptifs » : ce sont-là des notions de base essentielles à l’étude, par lesquelles il est possible de rendre compte des effets du cinéma sur le corps et l’âme du spectateur. Ces effets sont appréciés en tant que produits par la « machine cinématographique », technique nouvelle, associant mécanique et électricité – source d’énergie bien sûr, mais aussi comme émettant des ondes propices à toucher les spectateurs à une époque...",
+ "keywords": "",
+ "id": "schmidt-2017-mireille-berton-le-corps-nerveux-des-spectateur",
+ "cover": "covers/schmidt-2017-mireille-berton-le-corps-nerveux-des-spectateur.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Mireille Berton, Le corps nerveux des spectateurs. Cinéma et sciences du psychisme autour de 1900",
+   "file": "001.html",
+   "words": 1975
+  }
+ ],
+ "wordCount": 1975,
+ "fingerprint": "mireille-berton-le-corps-nerveux-des-spectateurs-cinema-et-sciences-du-psychisme-autour-de-1900|nicolas-schmidt",
+ "contentHash": "767f222702c9dabb9fbc2d7e69740ab578650547",
+ "qa": {
+  "sourceWords": 1975,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

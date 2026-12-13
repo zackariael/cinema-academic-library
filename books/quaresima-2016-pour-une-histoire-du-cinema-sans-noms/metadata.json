@@ -1,0 +1,40 @@
+{
+ "title": "Pour une histoire du cinéma sans noms",
+ "author": "Leonardo Quaresima",
+ "year": 2016,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 80 | 2016  Varia",
+ "source": "https://journals.openedition.org/1895/5235",
+ "doi": "https://doi.org/10.4000/1895.5235",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 48,
+ "summary": "Partant du constat qu'une théorie (et une histoire) des « formes » cinématographiques font actuellement défaut, la proposition d'une histoire du cinéma sans noms n'ambitionne pas de s'interroger sur la « nature intrinsèque » du cinéma ni sur les fondements de l'instance auteuriste, elle veut essayer de raisonner comme si on pouvait mettre de côté les théories auteuristes, les poétiques d'auteurs, les systèmes de cohérence liés à ces modèles, pour essayer de regarder (avant que d'analyser) les films en les mettant en relation avec les autres phénomènes de la culture et avec le contexte historique. Il s'agit d'explorer un mode possible de manifestation du cinéma, non de participer à une nouvelle entreprise de fondation du cinéma. Comment procéder à cette simulation ? Quels instruments utiliser ? Il est sans doute nécessaire de reconstituer une histoire du spectateur pouvant permettre de récupérer passages et fonctions de première importance marginalisées ou occultées par le modèle « de l'auteur ». Sans la volonté de construire un système conceptuellement organique et fermé, cette histoire du cinéma pourrait donc fonctionner de manière intermittente, discontinue, se replier sur elle-même, faire des sauts. L'histoire des formes, l'évolution des unités de style, à leur tour, nous demandent ce type de schémas, cette liberté.",
+ "keywords": "",
+ "id": "quaresima-2016-pour-une-histoire-du-cinema-sans-noms",
+ "cover": "covers/quaresima-2016-pour-une-histoire-du-cinema-sans-noms.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Pour une histoire du cinéma sans noms",
+   "file": "001.html",
+   "words": 8840
+  }
+ ],
+ "wordCount": 8840,
+ "fingerprint": "pour-une-histoire-du-cinema-sans-noms|leonardo-quaresima",
+ "contentHash": "7b0cbc0ed5453b34d415a64584fa27d295c88622",
+ "qa": {
+  "sourceWords": 8840,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

@@ -1,0 +1,52 @@
+{
+ "title": "« Les clefs de la propagande cinématographique en Europe » : les Soviétiques au premier festival de Cannes en 1946",
+ "author": "Valérie Pozner",
+ "year": 2017,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 83 | 2017  Varia",
+ "source": "https://journals.openedition.org/1895/5706",
+ "doi": "https://doi.org/10.4000/1895.5706",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Festivals"
+ ],
+ "relevance": 54,
+ "summary": "On a déjà évoqué l’importance que revêtit la présence soviétique lors du 1er festival de Cannes en 1946 où l’URSS récolta 8 prix (contre 6 à la France et 3 aux Etats-Unis). Le document qui est ici présenté et publié dans une traduction intégrale, permet d’envisager cet événement vu du côté soviétique. Conservé dans le fonds du Ministère du cinéma (Archives russes d’art et de littérature, le RGALI), il s’agit du rapport rédigé à son retour par le chef de la délégation, le cinéaste Mikhaïl Kalatozov, adressé aux membres du Comité Central du Parti communiste soviétique et en particulier à Andreï Jdanov. Outre l’enjeu du festival lui-même et de la place qu’entend y tenir l’URSS, il s’agit, à plus long terme, de la question de la distribution en Europe occidentale du cinéma soviétique. Face à la présence déjà bien établie des États-Unis, dans cette antichambre de la « guerre froide », l’URSS devrait pouvoir utiliser son cinéma dans le cadre du soft power. Pourtant les recommandations de Kalatozov resteront lettres mortes en raison du contexte national et international mais aussi en raison d’une mentalité « isolationniste » de la part de certains responsables. En mettant ce rapport en lien avec d’autres sources, on peut donner du cinéma soviétique une image plus complexe qu’à l’accoutumée, montrant à la fois les dissensions internes et la force de proposition des acteurs qui sollicitent les instances supérieures et prennent des initiatives. Loin d’être dirigé par des fonctionnaires sans âme, on voit ici que même dans les années sombres de l’après-guerre, le cinéma soviétique avait des capacités de réforme qui tenaient largement à l’implication de personnalités de talent comme Kalatozov.",
+ "keywords": "",
+ "id": "pozner-2017-les-clefs-de-la-propagande-cinematographique-en",
+ "cover": "covers/pozner-2017-les-clefs-de-la-propagande-cinematographique-en.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "« Les clefs de la propagande cinématographique en Europe » : les Soviétiques au premier festival de Cannes en 1946 (1/3)",
+   "file": "001.html",
+   "words": 8913
+  },
+  {
+   "n": 2,
+   "title": "« Les clefs de la propagande cinématographique en Europe » : les Soviétiques au premier festival de Cannes en 1946 (2/3)",
+   "file": "002.html",
+   "words": 8944
+  },
+  {
+   "n": 3,
+   "title": "« Les clefs de la propagande cinématographique en Europe » : les Soviétiques au premier festival de Cannes en 1946 (3/3)",
+   "file": "003.html",
+   "words": 583
+  }
+ ],
+ "wordCount": 18440,
+ "fingerprint": "les-clefs-de-la-propagande-cinematographique-en-europe-les-sovietiques-au-premier-festival-de-cannes-en-1946|valerie-pozner",
+ "contentHash": "ef53e0c65ca2997ea4313b379caa77b13b6f8d88",
+ "qa": {
+  "sourceWords": 18440,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

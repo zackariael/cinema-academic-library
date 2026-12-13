@@ -1,0 +1,40 @@
+{
+ "title": "Bernard Ceyssac, un concepteur de salles de cinéma des années 1960 aux années 1980",
+ "author": "Andrés Avila Gómez",
+ "year": 2020,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 92 | 2020  Construire – Détruire – Écouter – Voir",
+ "source": "https://journals.openedition.org/1895/8175",
+ "doi": "https://doi.org/10.4000/1895.8175",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 42,
+ "summary": "Parmi les constructions architecturales réalisées tout au long des « Trente Glorieuses » en France, celles qui correspondent aux bâtiments destinées au spectacle cinématographique ont vécu un essor sans précédent, façonné par la concurrence croissante au sein du secteur de l'exploitation et par les vagues de modernisation du parc cinématographique. En raison de certaines dynamiques de production de ces architectures, une élite de concepteurs spécialisés s'est imposée dans le milieu français ; et pourtant, le parcours professionnel et l'œuvre de ces derniers (architectes, ingénieurs et décorateurs) restent encore méconnus dans l'historiographie française. Cette étude présente une première approche de l'un des plus prolifiques concepteurs des années 1960 aux années 1980, l'architecte parisien Bernard Ceyssac (1922-2016). Son parcours révèle l'existence de cette élite, plutôt méconnue dans les milieux architecturaux mais largement reconnue au sein du milieu des exploitants. Chef de file de ces « architectes des cinémas », à côté d'autres agences installées à Paris – dont celles de Georges Peynet, et de Vladimir Scob –, Ceyssac s'est forgé une carrière exclusivement consacrée à la conception de salles de cinéma, en contribuant aux transformations de ce programme architectural.",
+ "keywords": "",
+ "id": "avila-gomez-2020-bernard-ceyssac-un-concepteur-de-salles-de",
+ "cover": "covers/avila-gomez-2020-bernard-ceyssac-un-concepteur-de-salles-de.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Bernard Ceyssac, un concepteur de salles de cinéma des années 1960 aux années 1980",
+   "file": "001.html",
+   "words": 5028
+  }
+ ],
+ "wordCount": 5028,
+ "fingerprint": "bernard-ceyssac-un-concepteur-de-salles-de-cinema-des-annees-1960-aux-annees-1980|andres-avila-gomez",
+ "contentHash": "7aaa2a2ca5dc31cd8fb682983883e98c45e27912",
+ "qa": {
+  "sourceWords": 5028,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

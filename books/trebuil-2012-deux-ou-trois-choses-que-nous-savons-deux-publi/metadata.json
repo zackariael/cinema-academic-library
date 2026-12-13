@@ -1,0 +1,40 @@
+{
+ "title": "Deux ou trois choses que nous savons d’eux : publics de cinéma",
+ "author": "Myriam Juan; Christophe Trebuil",
+ "year": 2012,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Conserveries mémorielles. Revue transdisciplinaire — Conserveries mémorielles, # 12 | 2012  Publics de cinéma. Pour une histoire des pratiques sociales",
+ "source": "https://journals.openedition.org/cm/1262",
+ "doi": "",
+ "license": "CC BY-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nd/4.0/",
+ "subjects": [
+  "Réception / publics"
+ ],
+ "relevance": 48,
+ "summary": "Quiconque a poussé les portes d’une salle obscure a une idée de ce que font des individus lorsqu’ils vont au cinéma : les atermoiements dans le choix du film, l’attente avant l’achat de la place, l’entrée dans la salle, le placement vis-à-vis de l’écran, l’attention ou la désinvolture face aux images, l’entracte (selon les pays et les périodes) et la sortie. Au cours de ces actions, l’établissement cinématographique devient un espace de sociabilité comparable à d’autres (café, restaurant, gar...",
+ "keywords": "histoire; spectateur; comportement; public; pratiques; réception; collectif; intime; geste; espace social; sociologie; spectator; history; behavior; audience; practices; collective; intimate; gesture; social area; sociology; France; États-Unis d’Amérique; Fin du XIXe siècle et XXe siècle",
+ "id": "trebuil-2012-deux-ou-trois-choses-que-nous-savons-deux-publi",
+ "cover": "covers/trebuil-2012-deux-ou-trois-choses-que-nous-savons-deux-publi.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Deux ou trois choses que nous savons d’eux : publics de cinéma",
+   "file": "001.html",
+   "words": 7856
+  }
+ ],
+ "wordCount": 7856,
+ "fingerprint": "deux-ou-trois-choses-que-nous-savons-deux-publics-de-cinema|myriam-juan-christophe-trebuil",
+ "contentHash": "2610291a5c00885367c14615dec664dd6b844c94",
+ "qa": {
+  "sourceWords": 7856,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

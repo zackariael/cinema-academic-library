@@ -1,0 +1,40 @@
+{
+ "title": "L’islam dans le cinéma français",
+ "author": "Julien Gaertner",
+ "year": 2008,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Cahiers de la Méditerranée — Cahiers de la Méditerranée, 76 | 2008  Migration et religion en France (Tome 1)",
+ "source": "https://journals.openedition.org/cdlm/4305",
+ "doi": "https://doi.org/10.4000/cdlm.4305",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 66,
+ "summary": "Le cinématographe, bien après la chanson de geste, est devenu un média qui aujourd’hui encore nous renvoie à certaines références historiques nous éclairant sur le rapport qu’entretient la société française avec l’islam. En effet, il s’agira de saisir ici l’actualité des rapports entre la société française et une religion qui, comme l’écrit Georges Corm, « joue le rôle de repoussoir fantasmatique des peurs européennes. » L’islam désormais associé de façon incontournable à un Orient « musulman » s’opposant à un Occident « judéo-chrétien », c’est-à-dire à une situation géopolitique binaire, est devenu un objet médiatique que Thomas Deltombe nomme à juste titre un « islam imaginaire ».",
+ "keywords": "islam; imaginaire; musulmans; cinéma; représentations",
+ "id": "gaertner-2008-lislam-dans-le-cinema-francais",
+ "cover": "covers/gaertner-2008-lislam-dans-le-cinema-francais.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "L’islam dans le cinéma français",
+   "file": "001.html",
+   "words": 6022
+  }
+ ],
+ "wordCount": 6022,
+ "fingerprint": "lislam-dans-le-cinema-francais|julien-gaertner",
+ "contentHash": "db7ba84f3b3e3688adca692b061434bc27f7075a",
+ "qa": {
+  "sourceWords": 6022,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

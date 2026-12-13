@@ -1,0 +1,40 @@
+{
+ "title": "Diffuser des films africains en Afrique. Le cas du Cinéma numérique ambulant",
+ "author": "Samuel Lelièvre",
+ "year": 2010,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Études océan Indien — Études océan Indien, 44 | 2010  Images contemporaines dans les sociétés de l’océan Indien occidental",
+ "source": "https://journals.openedition.org/oceanindien/582",
+ "doi": "https://doi.org/10.4000/oceanindien.582",
+ "license": "CC BY-NC 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "subjects": [
+  "Cinéma africain"
+ ],
+ "relevance": 54,
+ "summary": "Je me dois de remercier Christian Lambert pour sa gentillesse et sa disponibilité lors du recueil d’informations concernant l’association du Cinéma numérique ambulant (http://www.c-n-a.org/) auquel j’ai pu procéder en mai 2009. Dans la littérature sur les cinémas ou les films africains, ce dont il est question de manière constante, c’est de production et, essentiellement, du manque de moyens (financiers, technologiques, etc.) pour produire des films ou pour rendre cette production plus ais...",
+ "keywords": "cinéma -- Madagascar; cinéma et société -- Madagascar; cinéma -- publics; cinéma numérique; Madagascar; Digital Cinematography; Semiotics; Cinematography; Motion Picture Audiences; Motion Pictures -- Social Aspects; sémiotique",
+ "id": "lelievre-2010-diffuser-des-films-africains-en-afrique-le-cas",
+ "cover": "covers/lelievre-2010-diffuser-des-films-africains-en-afrique-le-cas.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Diffuser des films africains en Afrique. Le cas du Cinéma numérique ambulant",
+   "file": "001.html",
+   "words": 6464
+  }
+ ],
+ "wordCount": 6464,
+ "fingerprint": "diffuser-des-films-africains-en-afrique-le-cas-du-cinema-numerique-ambulant|samuel-lelievre",
+ "contentHash": "fd72deb38465d883fd565c51968bd34acf764499",
+ "qa": {
+  "sourceWords": 6464,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

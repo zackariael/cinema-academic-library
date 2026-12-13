@@ -1,0 +1,40 @@
+{
+ "title": "Philippe Coulangeon, Sociologie des pratiques culturelles. Paris, Éd. La Découverte, coll. Repères, 2010",
+ "author": "Jérémie Nicey",
+ "year": 2011,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Questions de communication — Questions de communication, 19 | 2011  Annoncer la mort",
+ "source": "https://journals.openedition.org/questionsdecommunication/335",
+ "doi": "https://doi.org/10.4000/questionsdecommunication.335",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Sociologie"
+ ],
+ "relevance": 54,
+ "summary": "Alors qu’a été abondamment diffusée depuis l’automne 2009 la dernière des régulières enquêtes dirigées par Olivier Donnat sur Les pratiques culturelles des Français, cet ouvrage revisite les évolutions du phénomène – et de ses caractéristiques sociologiques – depuis les années 60. Son auteur est directeur de recherche au cnrs, associé à un laboratoire de sociologie quantitative à l’insee, et il s’agit en réalité ici de la nouvelle édition d’un ouvrage préalablement édité en 2005 et épuisé, ca...",
+ "keywords": "",
+ "id": "nicey-2011-philippe-coulangeon-sociologie-des-pratiques-cult",
+ "cover": "covers/nicey-2011-philippe-coulangeon-sociologie-des-pratiques-cult.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Philippe Coulangeon, Sociologie des pratiques culturelles. Paris, Éd. La Découverte, coll. Repères, 2010",
+   "file": "001.html",
+   "words": 1965
+  }
+ ],
+ "wordCount": 1965,
+ "fingerprint": "philippe-coulangeon-sociologie-des-pratiques-culturelles-paris-ed-la-decouverte-coll-reperes-2010|jeremie-nicey",
+ "contentHash": "586458918cb2b43b2bcbf3d22c72a32837626d6b",
+ "qa": {
+  "sourceWords": 1965,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

@@ -1,0 +1,46 @@
+{
+ "title": "Questions d’« authenticité » : filmer une controverse religieuse et culturelle à Moorea (Polynésie française)",
+ "author": "Gwendoline Malogne-Fer",
+ "year": 2019,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Journal de la Société des Océanistes — Journal de la Société des Océanistes, 148 | 2019  Filmer (dans) le Pacifique",
+ "source": "https://journals.openedition.org/jso/10239",
+ "doi": "https://doi.org/10.4000/jso.10239",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Censure / controverses"
+ ],
+ "relevance": 54,
+ "summary": "Cet article revient sur la réalisation d’un documentaire consacré au renouveau culturel dans l’Église protestante mā’ohi de Polynésie française. Pain ou coco. Moorea et les deux traditions montre les différentes modalités d’appropriation de ce renouveau, débouchant sur une opposition entre paroisses « traditionnelles » et « culturelles ». À travers la généalogie du projet, l’examen des conditions pratiques de tournage et des réactions suscitées par la diffusion du documentaire, cet article analyse les enjeux méthodologiques et de réflexivité associés à la démarche filmique.",
+ "keywords": "renouveau culturel; Polynésie française; restitution; réflexivité; protestantisme; film documentaire; French Polynesia; methodology; reflexivity; Protestantism; cultural revival; documentary movie",
+ "id": "malogne-fer-2019-questions-d-authenticite-filmer-une-controv",
+ "cover": "covers/malogne-fer-2019-questions-d-authenticite-filmer-une-controv.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Questions d’« authenticité » : filmer une controverse religieuse et culturelle à Moorea (Polynésie française) (1/2)",
+   "file": "001.html",
+   "words": 8906
+  },
+  {
+   "n": 2,
+   "title": "Questions d’« authenticité » : filmer une controverse religieuse et culturelle à Moorea (Polynésie française) (2/2)",
+   "file": "002.html",
+   "words": 1252
+  }
+ ],
+ "wordCount": 10158,
+ "fingerprint": "questions-d-authenticite-filmer-une-controverse-religieuse-et-culturelle-a-moorea-polynesie-francaise|gwendoline-malogne-fer",
+ "contentHash": "80c0d316046e3096056b9f0657ec8d0a1d20de7e",
+ "qa": {
+  "sourceWords": 10158,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

@@ -1,0 +1,40 @@
+{
+ "title": "Colloque international « Paulo Emilio Salles Gomes et Jean Vigo : cinéphilie, littérature et patrimoine cinématographique ». Montpellier-Perpignan, 28-30 mai 2013",
+ "author": "Lilia Oliveira",
+ "year": 2013,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 70 | 2013  varia",
+ "source": "https://journals.openedition.org/1895/4690",
+ "doi": "https://doi.org/10.4000/1895.4690",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 54,
+ "summary": "Les 28, 29 et 30 mai 2013, s’est tenu à l’Université Paul Valéry - Montpellier 3 et à l’Institut Jean Vigo à Perpignan, un colloque international organisé conjointement par le Centre de Recherche RIRRA 21, par l’Institut Jean Vigo et par la Cinémathèque brésilienne de São Paulo. L’objectif était de mettre en évidence les échanges culturels France-Brésil aussi bien que de décrire l’univers de la cinéphilie franco-brésilienne dans une perspective socio-historique autour de l’œuvre de Jean Vigo ...",
+ "keywords": "",
+ "id": "oliveira-2013-colloque-international-paulo-emilio-salles-gom",
+ "cover": "covers/oliveira-2013-colloque-international-paulo-emilio-salles-gom.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Colloque international « Paulo Emilio Salles Gomes et Jean Vigo : cinéphilie, littérature et patrimoine cinématographique ». Montpellier-Perpignan, 28-30 mai 2013",
+   "file": "001.html",
+   "words": 3954
+  }
+ ],
+ "wordCount": 3954,
+ "fingerprint": "colloque-international-paulo-emilio-salles-gomes-et-jean-vigo-cinephilie-litterature-et-patrimoine-cinematographique-montpellier-perpignan-28-30-mai-2013|lilia-oliveira",
+ "contentHash": "ab353fde3bf49b93b5a7a91f57c2e445ca0f79b5",
+ "qa": {
+  "sourceWords": 3954,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

@@ -1,0 +1,47 @@
+{
+ "title": "Le cinéma grand public égyptien entre censure et guichet",
+ "author": "Dina Galal",
+ "year": 2000,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Égypte/Monde arabe — Égypte/Monde arabe, 3 | 2000  La censure ou comment la contourner",
+ "source": "https://journals.openedition.org/ema/797",
+ "doi": "https://doi.org/10.4000/ema.797",
+ "license": "CC BY-NC-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+ "subjects": [
+  "Réception / publics",
+  "Censure / controverses"
+ ],
+ "relevance": 60,
+ "summary": "« L’art est une tentative de réponse à des questions portant essentiellement sur la révolte et la rébellion. » Oscar Ho Hong L’histoire du cinéma montre bien qu’avec l’apparition de l’image animée, il y a un siècle, la nécessité s’est fait sentir simultanément d’imposer des restrictions à son mouvement, et ce dans le but de protéger « l’ordre public et les bonnes mœurs ». L’Égypte n’a pas échappé à la règle (Darwîsh, 1995, p. 91 ; Mumtâz, 1985, p. 31), qui a vu le cinéma éclore en son sein pe...",
+ "keywords": "cinéma; censure",
+ "id": "galal-2000-le-cinema-grand-public-egyptien-entre-censure-et",
+ "cover": "covers/galal-2000-le-cinema-grand-public-egyptien-entre-censure-et.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Le cinéma grand public égyptien entre censure et guichet (1/2)",
+   "file": "001.html",
+   "words": 8982
+  },
+  {
+   "n": 2,
+   "title": "Le cinéma grand public égyptien entre censure et guichet (2/2)",
+   "file": "002.html",
+   "words": 1258
+  }
+ ],
+ "wordCount": 10240,
+ "fingerprint": "le-cinema-grand-public-egyptien-entre-censure-et-guichet|dina-galal",
+ "contentHash": "dbb295b24027eb92079b9746a4be845c77b61fce",
+ "qa": {
+  "sourceWords": 10240,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

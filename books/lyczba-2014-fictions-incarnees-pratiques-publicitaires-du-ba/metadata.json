@@ -1,0 +1,46 @@
+{
+ "title": "Fictions incarnées : pratiques publicitaires du Ballyhoo et regard spectatoriel dans le cinéma muet hollywoodien",
+ "author": "Fabrice Lyczba",
+ "year": 2014,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 72 | 2014  Varia",
+ "source": "https://journals.openedition.org/1895/4803",
+ "doi": "https://doi.org/10.4000/1895.4803",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Réception / publics"
+ ],
+ "relevance": 54,
+ "summary": "À travers l'étude des paratextes promotionnels du cinéma muet américain des années 1920, et notamment des pratiques du ballyhoo, cet article entend établir l'existence d'une modalité de regard spectatoriel ludique dans la réception des films muets américains. Ce regard se nourrit de l'illusion de la fiction d'une possible incarnation des fictions cinématographiques dans la réalité. Cet article propose une typologie des possibles effets du ballyhoo sur les spectateurs, du défilé de cirque au questionnement des autorités locales, jusqu'au carnaval des confusions entre fiction et réalité. C'est en définitive une compétence médiatique que le ballyhoo entraîne, permettant que s'instaure un régime spectatoriel ludique et complice entre publics et films.",
+ "keywords": "",
+ "id": "lyczba-2014-fictions-incarnees-pratiques-publicitaires-du-ba",
+ "cover": "covers/lyczba-2014-fictions-incarnees-pratiques-publicitaires-du-ba.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Fictions incarnées : pratiques publicitaires du Ballyhoo et regard spectatoriel dans le cinéma muet hollywoodien (1/2)",
+   "file": "001.html",
+   "words": 9000
+  },
+  {
+   "n": 2,
+   "title": "Fictions incarnées : pratiques publicitaires du Ballyhoo et regard spectatoriel dans le cinéma muet hollywoodien (2/2)",
+   "file": "002.html",
+   "words": 3693
+  }
+ ],
+ "wordCount": 12693,
+ "fingerprint": "fictions-incarnees-pratiques-publicitaires-du-ballyhoo-et-regard-spectatoriel-dans-le-cinema-muet-hollywoodien|fabrice-lyczba",
+ "contentHash": "a2c9d7a45d1f86ac935dd68ba89f9d77f97d585d",
+ "qa": {
+  "sourceWords": 12693,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

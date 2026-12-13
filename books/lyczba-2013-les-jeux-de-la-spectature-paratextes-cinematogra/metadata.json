@@ -1,0 +1,46 @@
+{
+ "title": "Les jeux de la spectature : paratextes cinématographiques des années vingt et archéologie du virtuel",
+ "author": "Fabrice Lyczba",
+ "year": 2013,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Transatlantica. Revue d’études américaines. American Studies Journal — Transatlantica, 2 | 2013  Jeux et enjeux du texte",
+ "source": "https://journals.openedition.org/transatlantica/6728",
+ "doi": "https://doi.org/10.4000/transatlantica.6728",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Réception / publics"
+ ],
+ "relevance": 48,
+ "summary": "Le film hollywoodien classique de fiction est décrit dès les années vingt par deux formations discursives : d’une part un discours du divertissement et du rêve, d’autre part un discours du réalisme. Comment comprendre ce double régime critique, et notamment l’injonction de porter un regard réaliste sur les fictions hollywoodiennes ? Par l’analyse d’exemples de paratextes cinématographiques américains des années vingt qui mettent en jeu la réalité des fictions hollywoodiennes, cet article propose de comprendre cette formation discursive du réalisme comme signal de l’émergence d’une spectature médiatique ludique moderne. Cette spectature, proposée par des discours publicitaires, des reportages journalistiques, ou des pratiques promotionnelles dans l’exploitation des films, est analysée comme jeu, jusqu’au vertige hallucinatoire, de la rencontre de mondes virtuels, impossibles mais pourtant présents, irréels tournés en lieux réels, éphémères émergences concrètes de mondes fictifs hollywoodiens par ailleurs persistants — un modèle de première configuration des modes de télé-présence virtuelle contemporains dont elle serait la trace archéologique. S’appuyant sur l’analyse sémio-pragmatique des modes de réception cinématographique et sur l’analyse narratologique de la valeur transactionnelle des paratextes, cette étude propose de décrire le débordement hors-écran du fictif hollywoodien que propose cette formation discursive paratextuelle du réalisme et de l’analyser comme effort de virtualisation du réel et de transformation de l’espace de réception des films en interface ludique.",
+ "keywords": "jeux; Cinéma hollywoodien; cinéma muet; paratexte; ciné-ludie; réception cinématographique; spectature; réalisme; archéologie des médias; réalité virtuelle; Hollywood cinema; silent cinema; paratext; ephemera; cine-gaming; spectatorship; realism; gaming; media archeology; virtual reality.; reception studies",
+ "id": "lyczba-2013-les-jeux-de-la-spectature-paratextes-cinematogra",
+ "cover": "covers/lyczba-2013-les-jeux-de-la-spectature-paratextes-cinematogra.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Les jeux de la spectature : paratextes cinématographiques des années vingt et archéologie du virtuel (1/2)",
+   "file": "001.html",
+   "words": 8995
+  },
+  {
+   "n": 2,
+   "title": "Les jeux de la spectature : paratextes cinématographiques des années vingt et archéologie du virtuel (2/2)",
+   "file": "002.html",
+   "words": 1079
+  }
+ ],
+ "wordCount": 10074,
+ "fingerprint": "les-jeux-de-la-spectature-paratextes-cinematographiques-des-annees-vingt-et-archeologie-du-virtuel|fabrice-lyczba",
+ "contentHash": "a05f4e57c1ce116e65c254223c8310d274c58c4d",
+ "qa": {
+  "sourceWords": 10074,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

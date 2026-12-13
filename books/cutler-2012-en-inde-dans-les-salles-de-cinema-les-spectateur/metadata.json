@@ -1,0 +1,46 @@
+{
+ "title": "En Inde, dans les salles de cinéma, les spectateurs sont-ils acteurs ou simples spectateurs ?",
+ "author": "Wendy Cutler",
+ "year": 2012,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Conserveries mémorielles. Revue transdisciplinaire — Conserveries mémorielles, # 12 | 2012  Publics de cinéma. Pour une histoire des pratiques sociales",
+ "source": "https://journals.openedition.org/cm/1120",
+ "doi": "",
+ "license": "CC BY-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nd/4.0/",
+ "subjects": [
+  "Réception / publics"
+ ],
+ "relevance": 60,
+ "summary": "Si la question du rôle du spectateur peut se poser sur un plan général, elle prend une dimension particulière lorsque l’on se penche sur le cas des spectateurs indiens. En effet, en Inde, depuis les débuts du cinéma, le public ne se contente pas d’être seulement spectateur des œuvres projetées. Il se démarque ainsi du rôle qui lui avait été originairement attribué dans l’épopée indienne le Ramayana où il assistait sans réagir au sacrifice de Sita. On peut donc se demander s’il conviendrait de lui attribuer le qualificatif de « spectacteur », néologisme utilisé dans le cadre des SIC. Pour répondre à cette interrogation, nous remonterons aux premières réflexions portant sur le public de théâtre, dominées par la notion aristotélicienne de catharsis. De là, nous ferons un parallèle avec le « contrat de feintise » évoqué dans le Nâtya-Shâstra (ou traité de théâtre indien), et verrons dans quelle mesure ce contrat entre le spectateur et l’œuvre peut s’appliquer au public de cinéma en Inde. Par la suite, dans une étude plus générale de la place du spectateur d’œuvres cinématographiques, nous expliquerons en quoi les spectateurs indiens se différencient, ne serait-ce que dans leurs attitudes lors des projections filmiques, des spectateurs occidentaux. Cela nous conduira à aborder la question de l’interactivité entre le public et l’œuvre, et à déterminer de quelle manière le public peut interagir sur une œuvre projetée.",
+ "keywords": "spectateur; Bollywood; illusion; catharsis; interactivité; spectator; interactivity; Inde; période contemporaine; temps présent",
+ "id": "cutler-2012-en-inde-dans-les-salles-de-cinema-les-spectateur",
+ "cover": "covers/cutler-2012-en-inde-dans-les-salles-de-cinema-les-spectateur.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "En Inde, dans les salles de cinéma, les spectateurs sont-ils acteurs ou simples spectateurs ? (1/2)",
+   "file": "001.html",
+   "words": 8980
+  },
+  {
+   "n": 2,
+   "title": "En Inde, dans les salles de cinéma, les spectateurs sont-ils acteurs ou simples spectateurs ? (2/2)",
+   "file": "002.html",
+   "words": 870
+  }
+ ],
+ "wordCount": 9850,
+ "fingerprint": "en-inde-dans-les-salles-de-cinema-les-spectateurs-sont-ils-acteurs-ou-simples-spectateurs|wendy-cutler",
+ "contentHash": "071a2335ac504b6f67d8e84d055c4aebac78bafa",
+ "qa": {
+  "sourceWords": 9850,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

@@ -1,0 +1,40 @@
+{
+ "title": "« Migrants, ne nous laissez pas seuls avec les fascistes ! ». Le cinéma italien face aux enjeux migratoires",
+ "author": "Isabelle Felici",
+ "year": 2018,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Cahiers d’histoire. Revue d’histoire critique — Cahiers d’histoire. Revue d’histoire critique, 139 | 2018  Images en lutte",
+ "source": "https://journals.openedition.org/chrhc/8014",
+ "doi": "https://doi.org/10.4000/chrhc.8014",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Transnational / migrations"
+ ],
+ "relevance": 42,
+ "summary": "Cet article interroge la façon dont l’Italie revient sur son passé pour penser la « crise migratoire » à travers son cinéma. Face à la multiplicité des approches possibles pour évoquer la question de la mobilité telle qu’elle est transmise en images, le texte utilise l’exemple de la traversée maritime, une étape du parcours migratoire qui a produit de nombreuses images puissantes, pour montrer comment le passé migratoire apparaît comme en creux dans les productions récentes, par le biais d’une mémoire cinématographique qui s’est constituée dès les débuts du cinéma. Puis il se penche sur quelques films et documentaires où les références à la « vieille émigration » en lien avec les phénomènes actuels sont explicites, aidant ainsi à favoriser les contacts entre deux entités que d’aucuns voudraient garder éternellement séparées : « eux » et « nous ».",
+ "keywords": "solidarité; immigration; cinéma italien; émigration italienne; accueil; post-identité; Italie; XXIe siècle",
+ "id": "felici-2018-migrants-ne-nous-laissez-pas-seuls-avec-les-fasc",
+ "cover": "covers/felici-2018-migrants-ne-nous-laissez-pas-seuls-avec-les-fasc.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "« Migrants, ne nous laissez pas seuls avec les fascistes ! ». Le cinéma italien face aux enjeux migratoires",
+   "file": "001.html",
+   "words": 8573
+  }
+ ],
+ "wordCount": 8573,
+ "fingerprint": "migrants-ne-nous-laissez-pas-seuls-avec-les-fascistes-le-cinema-italien-face-aux-enjeux-migratoires|isabelle-felici",
+ "contentHash": "37ee2333771377c0ee6beeb34f1c7870ac7b29b0",
+ "qa": {
+  "sourceWords": 8573,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

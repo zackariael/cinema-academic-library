@@ -1,0 +1,40 @@
+{
+ "title": "« Le cinéma des femmes comme contre-cinéma ». Traduction de « Women’s Cinema as Counter Cinema », dans Claire Johnston (dir.), Notes on Women’s Cinema, Screen Pamphlet n° 2, London, Society for Education in Film and Television, 1973, p. 24-31.",
+ "author": "Claire Johnston",
+ "year": 2023,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Genre en séries. Cinéma, télévision, médias — Genre en séries, 15 | 2023  Quand les clips font genre",
+ "source": "https://journals.openedition.org/ges/4178",
+ "doi": "https://doi.org/10.4000/ges.4178",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Genre / femmes"
+ ],
+ "relevance": 60,
+ "summary": "Note du traducteur Originellement paru en 1973 dans un numéro spécial de la revue Screen intitulé Notes on Women’s Cinema, « Women’s Cinema as Counter Cinema » fait figure de chaînon manquant essentiel entre les premiers essais de critique féministe parus sur le cinéma aux États-Unis et le célèbre « Plaisir visuel et cinéma narratif » (1975) de Laura Mulvey. Il n’en existait jusqu’à présent aucune traduction intégrale en français, même si une traduction de sa deuxième partie par Isabelle Gree...",
+ "keywords": "",
+ "id": "johnston-2023-le-cinema-des-femmes-comme-contre-cinema-tradu",
+ "cover": "covers/johnston-2023-le-cinema-des-femmes-comme-contre-cinema-tradu.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "« Le cinéma des femmes comme contre-cinéma ». Traduction de « Women’s Cinema as Counter Cinema », dans Claire Johnston (dir.), Notes on Women’s Cinema, Screen Pamphlet n° 2, London, Society for Educat",
+   "file": "001.html",
+   "words": 7418
+  }
+ ],
+ "wordCount": 7418,
+ "fingerprint": "le-cinema-des-femmes-comme-contre-cinema-traduction-de-womens-cinema-as-counter-cinema-dans-claire-johnston-dir-notes-on-womens-cinema-screen-pamphlet-n-2-london-society-for-education-in-film-and-tele|claire-johnston",
+ "contentHash": "ed42e9827f142f16f1b8ee4daa321fedc741f80c",
+ "qa": {
+  "sourceWords": 7418,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

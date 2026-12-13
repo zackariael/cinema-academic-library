@@ -1,0 +1,41 @@
+{
+ "title": "Le cinéma et la ville, un nouveau genre de documentaire en Iran. Entretien avec Pouria Jahanshad, critique de cinéma documentaire, réalisé par Mina Saîdi-Sharouz en octobre 2018.",
+ "author": "Pouria Jahanshad; Mina Saïdi-Sharouz",
+ "year": 2018,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "EchoGéo — EchoGéo, 45 | 2018  Déclinaisons géographiques du changement social en Iran",
+ "source": "https://journals.openedition.org/echogeo/16051",
+ "doi": "https://doi.org/10.4000/echogeo.16051",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Critique",
+  "Genre / femmes"
+ ],
+ "relevance": 60,
+ "summary": "En Iran, le cinéma documentaire a connu de nombreuses périodes. Selon la situation politique, l’objet et le style ont beaucoup évolué. Après la révolution de 1979, beaucoup de films s’intéressaient au monde rural. Le régime islamique, en rupture avec le projet d’occidentalisation du Shah, tournait le dos à la ville et ne voyait pas d’un bon œil les films urbains. Montrer les folklores des villages permettait aux cinéastes de ne pas franchir ces lignes rouges. Ce n'est que depuis une dizaine d...",
+ "keywords": "",
+ "id": "saidi-sharouz-2018-le-cinema-et-la-ville-un-nouveau-genre-de",
+ "cover": "covers/saidi-sharouz-2018-le-cinema-et-la-ville-un-nouveau-genre-de.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Le cinéma et la ville, un nouveau genre de documentaire en Iran. Entretien avec Pouria Jahanshad, critique de cinéma documentaire, réalisé par Mina Saîdi-Sharouz en octobre 2018.",
+   "file": "001.html",
+   "words": 2149
+  }
+ ],
+ "wordCount": 2149,
+ "fingerprint": "le-cinema-et-la-ville-un-nouveau-genre-de-documentaire-en-iran-entretien-avec-pouria-jahanshad-critique-de-cinema-documentaire-realise-par-mina-saidi-sharouz-en-octobre-2018|pouria-jahanshad-mina-saidi-sharouz",
+ "contentHash": "a4cb5a12b8fc900b1f4751a68e210315c63a0db8",
+ "qa": {
+  "sourceWords": 2149,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

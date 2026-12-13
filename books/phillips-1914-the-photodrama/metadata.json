@@ -1,0 +1,185 @@
+{
+ "title": "The Photodrama",
+ "author": "Henry Albert Phillips",
+ "year": 1914,
+ "lang": "en",
+ "type": "book",
+ "license": "Public domain (Project Gutenberg)",
+ "source": "https://www.gutenberg.org/ebooks/70937",
+ "publisher": "Project Gutenberg",
+ "subjects": [
+  "Théorie / analyse filmique",
+  "Classiques"
+ ],
+ "relevance": 45,
+ "summary": "Classic early film theory text, public domain.",
+ "id": "phillips-1914-the-photodrama",
+ "cover": "covers/phillips-1914-the-photodrama.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "The Photodrama",
+   "file": "001.html",
+   "words": 5
+  },
+  {
+   "n": 2,
+   "title": "THE PHOTODRAMA",
+   "file": "002.html",
+   "words": 672
+  },
+  {
+   "n": 3,
+   "title": "INTRODUCTION",
+   "file": "003.html",
+   "words": 1081
+  },
+  {
+   "n": 4,
+   "title": "FOREWORD",
+   "file": "004.html",
+   "words": 1951
+  },
+  {
+   "n": 5,
+   "title": "CHAPTER I",
+   "file": "005.html",
+   "words": 764
+  },
+  {
+   "n": 6,
+   "title": "CHAPTER II",
+   "file": "006.html",
+   "words": 1303
+  },
+  {
+   "n": 7,
+   "title": "CHAPTER III",
+   "file": "007.html",
+   "words": 1669
+  },
+  {
+   "n": 8,
+   "title": "CHAPTER IV",
+   "file": "008.html",
+   "words": 3232
+  },
+  {
+   "n": 9,
+   "title": "CHAPTER V",
+   "file": "009.html",
+   "words": 1817
+  },
+  {
+   "n": 10,
+   "title": "CHAPTER VI",
+   "file": "010.html",
+   "words": 2068
+  },
+  {
+   "n": 11,
+   "title": "CHAPTER VII",
+   "file": "011.html",
+   "words": 1923
+  },
+  {
+   "n": 12,
+   "title": "CHAPTER VIII",
+   "file": "012.html",
+   "words": 1978
+  },
+  {
+   "n": 13,
+   "title": "CHAPTER IX",
+   "file": "013.html",
+   "words": 2229
+  },
+  {
+   "n": 14,
+   "title": "CHAPTER I",
+   "file": "014.html",
+   "words": 780
+  },
+  {
+   "n": 15,
+   "title": "CHAPTER II",
+   "file": "015.html",
+   "words": 1521
+  },
+  {
+   "n": 16,
+   "title": "CHAPTER III",
+   "file": "016.html",
+   "words": 1071
+  },
+  {
+   "n": 17,
+   "title": "CHAPTER IV",
+   "file": "017.html",
+   "words": 1534
+  },
+  {
+   "n": 18,
+   "title": "CHAPTER V",
+   "file": "018.html",
+   "words": 658
+  },
+  {
+   "n": 19,
+   "title": "CHAPTER I",
+   "file": "019.html",
+   "words": 854
+  },
+  {
+   "n": 20,
+   "title": "CHAPTER II",
+   "file": "020.html",
+   "words": 1121
+  },
+  {
+   "n": 21,
+   "title": "CHAPTER III",
+   "file": "021.html",
+   "words": 884
+  },
+  {
+   "n": 22,
+   "title": "CHAPTER IV",
+   "file": "022.html",
+   "words": 1838
+  },
+  {
+   "n": 23,
+   "title": "CHAPTER V",
+   "file": "023.html",
+   "words": 1913
+  },
+  {
+   "n": 24,
+   "title": "CHAPTER I",
+   "file": "024.html",
+   "words": 1264
+  },
+  {
+   "n": 25,
+   "title": "CHAPTER II",
+   "file": "025.html",
+   "words": 3424
+  },
+  {
+   "n": 26,
+   "title": "GLOSSARY",
+   "file": "026.html",
+   "words": 2206
+  }
+ ],
+ "wordCount": 39760,
+ "fingerprint": "the-photodrama|henry-albert-phillips",
+ "contentHash": "6d705a53d8007550d22cd1ad6a141d6eff998761",
+ "qa": {
+  "sourceWords": 39760,
+  "keptRatio": 1.0,
+  "log": []
+ }
+}

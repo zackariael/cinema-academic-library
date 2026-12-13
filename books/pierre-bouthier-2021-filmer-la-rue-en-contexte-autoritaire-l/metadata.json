@@ -1,0 +1,46 @@
+{
+ "title": "Filmer la rue en contexte autoritaire : la Longue Journée (Maroc, 1969). Reconstitution d’un tournage clandestin",
+ "author": "Marie Pierre-Bouthier",
+ "year": 2021,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 94 | 2021  Transferts culturels - Nanouk - Carmen - Chevalier - Maroc",
+ "source": "https://journals.openedition.org/1895/8701",
+ "doi": "https://doi.org/10.4000/1895.8701",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma marocain"
+ ],
+ "relevance": 42,
+ "summary": "En 1968, Mohamed Abbazi, jeune Amazigh marocain fraîchement diplômé de UCLA, se voit refuser par le Centre cinématographique marocain l’autorisation de tourner dans le centre-ville de Casablanca un documentaire sur des femmes de ménage. Le jeune audacieux tourne « tout de même » ce film, mais n’en achèvera jamais le montage. Ces images n’en sont pas moins des documents uniques et précieux sur la vie quotidienne féminine d’un Casablanca récemment décolonisé, et témoignent d’un geste cinéaste singulier dans le Maroc des Années de plomb. Comment un tel tournage illégal a-t-il été rendu possible ? En confrontant rushes, prémontages, photographies du tournage et témoignages, cet article reconstitue les étapes, les stratégies et le protocole suivis par Abbazi pour filmer dans la clandestinité.",
+ "keywords": "",
+ "id": "pierre-bouthier-2021-filmer-la-rue-en-contexte-autoritaire-l",
+ "cover": "covers/pierre-bouthier-2021-filmer-la-rue-en-contexte-autoritaire-l.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Filmer la rue en contexte autoritaire : la Longue Journée (Maroc, 1969). Reconstitution d’un tournage clandestin (1/2)",
+   "file": "001.html",
+   "words": 8991
+  },
+  {
+   "n": 2,
+   "title": "Filmer la rue en contexte autoritaire : la Longue Journée (Maroc, 1969). Reconstitution d’un tournage clandestin (2/2)",
+   "file": "002.html",
+   "words": 528
+  }
+ ],
+ "wordCount": 9519,
+ "fingerprint": "filmer-la-rue-en-contexte-autoritaire-la-longue-journee-maroc-1969-reconstitution-dun-tournage-clandestin|marie-pierre-bouthier",
+ "contentHash": "74a9f404cea946a8cb179313884c17231c3d5e3f",
+ "qa": {
+  "sourceWords": 9519,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

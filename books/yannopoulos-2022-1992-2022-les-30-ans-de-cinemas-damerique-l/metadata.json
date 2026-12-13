@@ -1,0 +1,40 @@
+{
+ "title": "1992-2022 : Les 30 ans de Cinémas d’Amérique latine, revue unique en son genre. Bref panorama diachronique d’un militantisme solidaire et généreux",
+ "author": "Jacques Danton; Marie-Françoise Govin; Esther Saint-Dizier; Alexis Yannopoulos",
+ "year": 2022,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Cinémas d’Amérique latine — Cinémas d’Amérique latine, 30 | 2022  1992-2022 : les 30 ans de la revue",
+ "source": "https://journals.openedition.org/cinelatino/9365",
+ "doi": "https://doi.org/10.4000/cinelatino.9365",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Genre / femmes"
+ ],
+ "relevance": 42,
+ "summary": "Les rencontres Cinémas d’Amérique latine de Toulouse n’ont que quatre ans quand naît la revue Cinémas d’Amérique latine avec un numéro zéro en 1992, “avec un certain volontarisme et beaucoup d’improvisation”, comme le dit son éditorial. Paulo Antonio Paranaguá, journaliste, historien et critique brésilien, en est l’initiateur et le rédacteur en chef pendant trois ans, avant que l’ARCALT, l’association qui organise le festival, n’en assume l’entière responsabilité. Aujourd’hui, elle a rajeuni...",
+ "keywords": "",
+ "id": "yannopoulos-2022-1992-2022-les-30-ans-de-cinemas-damerique-l",
+ "cover": "covers/yannopoulos-2022-1992-2022-les-30-ans-de-cinemas-damerique-l.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "1992-2022 : Les 30 ans de Cinémas d’Amérique latine, revue unique en son genre. Bref panorama diachronique d’un militantisme solidaire et généreux",
+   "file": "001.html",
+   "words": 5655
+  }
+ ],
+ "wordCount": 5655,
+ "fingerprint": "1992-2022-les-30-ans-de-cinemas-damerique-latine-revue-unique-en-son-genre-bref-panorama-diachronique-dun-militantisme-solidaire-et-genereux|jacques-danton-marie-francoise-govin-esther-saint-dizier-alexis-yannopoulos",
+ "contentHash": "735250f693026e05fd9edaa321cd11a3801094ac",
+ "qa": {
+  "sourceWords": 5655,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

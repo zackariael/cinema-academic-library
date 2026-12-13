@@ -1,0 +1,46 @@
+{
+ "title": "La plateforme YouTube, un nouveau vecteur de circulation des films marocains ?. L’expérience de Cinémaghrébia",
+ "author": "Abdelfettah Benchenna",
+ "year": 2018,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Les Cahiers d’Outre-Mer. Revue de géographie de Bordeaux — Les Cahiers d’Outre-Mer, 277 | 2018  Industries culturelles dans les Suds à l'heure de l'internet",
+ "source": "https://journals.openedition.org/com/8752",
+ "doi": "https://doi.org/10.4000/com.8752",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma marocain"
+ ],
+ "relevance": 54,
+ "summary": "En partant de l’expérience d’une chaîne YouTube, Cinémaghrébia, consacrée au cinéma marocain, l’objectif de cette contribution est d’essayer de montrer qu’en l’absence d’une stratégie qui prend en compte le cycle de vie du film dans un contexte de mutations technologiques, se développent de nouvelles formes de circulation du film marocain, initiées par de nouveaux entrants, auxquelles les responsables de la filière prêtent peu d’intérêt. Ces nouvelles offres rencontrent des publics et permettent parfois à ces productions d’avoir une nouvelle visibilité voire de générer de la valeur pour les ayants droit. Il s’agit d’identifier les mutations en cours liées aux nouvelles formes de circulation du film tant au niveau de stratégies d’acteurs concernés par la filière (État, les ayants droit, les distributeurs, les diffuseurs, etc.) qu’au niveau des publics (nouvelles formes de consommation du film).",
+ "keywords": "Cinémaghrébia; film marocain; économie du cinéma; politique cinématographique; pratiques spectatorielles; Moroccan film; cinema economy; film policy; audience practice",
+ "id": "benchenna-2018-la-plateforme-youtube-un-nouveau-vecteur-de-c",
+ "cover": "covers/benchenna-2018-la-plateforme-youtube-un-nouveau-vecteur-de-c.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "La plateforme YouTube, un nouveau vecteur de circulation des films marocains ?. L’expérience de Cinémaghrébia (1/2)",
+   "file": "001.html",
+   "words": 8969
+  },
+  {
+   "n": 2,
+   "title": "La plateforme YouTube, un nouveau vecteur de circulation des films marocains ?. L’expérience de Cinémaghrébia (2/2)",
+   "file": "002.html",
+   "words": 2017
+  }
+ ],
+ "wordCount": 10986,
+ "fingerprint": "la-plateforme-youtube-un-nouveau-vecteur-de-circulation-des-films-marocains-lexperience-de-cinemaghrebia|abdelfettah-benchenna",
+ "contentHash": "8e5d54e0ca5c2d4a7dc676634f650d267824e79b",
+ "qa": {
+  "sourceWords": 10986,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

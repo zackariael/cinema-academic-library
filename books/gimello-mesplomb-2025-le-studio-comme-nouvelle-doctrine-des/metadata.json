@@ -1,0 +1,46 @@
+{
+ "title": "Le studio comme nouvelle doctrine des Industries Culturelles et Créatives ? Une analyse du dispositif « La grande fabrique de l’image » (France 2030)",
+ "author": "Frédéric Gimello-Mesplomb",
+ "year": 2025,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Mise au point. Cahiers de l’association française des enseignants et chercheurs en cinéma et audiovisuel — Mise au point, 21 | 2025  Modèles & enjeux des studios de tournage, de production et post-production à l’ère du numérique",
+ "source": "https://journals.openedition.org/map/8669",
+ "doi": "https://doi.org/10.4000/154xf",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Théorie / analyse filmique"
+ ],
+ "relevance": 48,
+ "summary": "Lancé dans le cadre du plan France 2030, l’appel à projets « La grande fabrique de l’image » (GFI) inscrit, avec le PEPR ICCARE, dans la Stratégie nationale d’accélération des Industries Culturelles et Créatives (ICC), vise à transformer l’écosystème audiovisuel français en déplaçant le centre de gravité de sa politique culturelle : du soutien traditionnel aux œuvres vers une politique industrielle des infrastructures. Ce basculement du modèle de l’auteur vers celui du « cluster » peut être vu comme le symptôme d’un mouvement de fond lié à la sérialisation de la production, corolaire de la montée en puissance de la SVoD au niveau mondial. Ce plan ambitionnant un « bond en avant industriel » dans le domaine audiovisuel, avec le doublement des capacités d’accueil de tournages des studios français, marque une rupture doctrinale qui contraint le CNC à intégrer à son action une logique industrielle qui ne lui est pas naturelle. Cet article analyse dans une perspective communicationnelle ces mutations, et leurs tensions, en s’appuyant sur l’histoire des industries techniques, la théorie des clusters et une analyse critique des documents officiels de la stratégie nationale pour les ICC (rapports parlementaires, évaluation des besoins, rapports de la Cour des comptes, bilans du CNC). Il montre que la GFI orchestre un tournant stratégique : le passage d’une politique de soutien traditionnellement centrée sur les œuvres et les auteurs vers une politique industrielle, processus que nous qualifions dans cet article de « studiorisation » car il déplace progressivement l’infrastructure du studio au cœur du dispositif de création de valeur. Ce virage s’avère pourtant paradoxal : en promouvant la qualité technique comme pilier de la compétitivité, il renoue avec l’imaginaire du cinéma de la « Qualité française » des années 1930-1950, tout en entrant en tension avec l’héritage de la politique des auteurs qui irrigue, depuis 1959, la doctrine de répartition des aides publiques au cin",
+ "keywords": "studio de cinéma; politique culturelle; cluster; Industries Culturelles et Créatives (ICC); qualité française; cultural policy; creative clusters; film studios; Cultural and Creative Industries (CCIs)",
+ "id": "gimello-mesplomb-2025-le-studio-comme-nouvelle-doctrine-des",
+ "cover": "covers/gimello-mesplomb-2025-le-studio-comme-nouvelle-doctrine-des.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Le studio comme nouvelle doctrine des Industries Culturelles et Créatives ? Une analyse du dispositif « La grande fabrique de l’image » (France 2030) (1/2)",
+   "file": "001.html",
+   "words": 8855
+  },
+  {
+   "n": 2,
+   "title": "Le studio comme nouvelle doctrine des Industries Culturelles et Créatives ? Une analyse du dispositif « La grande fabrique de l’image » (France 2030) (2/2)",
+   "file": "002.html",
+   "words": 3814
+  }
+ ],
+ "wordCount": 12669,
+ "fingerprint": "le-studio-comme-nouvelle-doctrine-des-industries-culturelles-et-creatives-une-analyse-du-dispositif-la-grande-fabrique-de-limage-france-2030|frederic-gimello-mesplomb",
+ "contentHash": "9168e059b0fe350c28734a4a76d772b7fb7a915e",
+ "qa": {
+  "sourceWords": 12669,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

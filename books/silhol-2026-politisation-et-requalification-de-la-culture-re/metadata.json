@@ -1,0 +1,41 @@
+{
+ "title": "Politisation et requalification de la « culture religieuse » : une sociologie des controverses pédagogiques sur l’instruction religieuse en Italie (1974-1984)",
+ "author": "Guillaume Silhol",
+ "year": 2026,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Recherches en éducation — Recherches en éducation, 61 | 2026  L’école, la religion et la sécularisation : perspectives confessionnelles et laïques",
+ "source": "https://journals.openedition.org/ree/13983",
+ "doi": "https://doi.org/10.4000/15i1g",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Censure / controverses",
+  "Sociologie"
+ ],
+ "relevance": 48,
+ "summary": "Analyser les controverses pédagogiques comme des processus sociaux nécessite de considérer tant les effets directs que les alternatives non réalisées, leurs contextes institutionnels et politiques. Le cas d’étude des controverses sur l’instruction religieuse catholique dans les écoles publiques en Italie, entre 1974 et 1984, illustre comment des collectifs et des experts déploient des projets de réforme, les confrontent et obtiennent des alliés politiques. L’échec de ces projets variés de modernisation, de déconfessionnalisation et d’abolition de l’instruction religieuse obligatoire, montre la place centrale des actions collectives de traduction de ces projets dans le champ politique, et le poids des phases de valorisation de l’expertise pédagogique face à la concurrence du droit des cultes. La « culture religieuse », officialisée par la révision du Concordat entre la République italienne et le Saint-Siège en 1984, symbolise à la fois la justification du maintien du statu quo catholique et des effets de ces conflits.",
+ "keywords": "politiques de l’éducation; religion et éducation; Italie; education policies; religion and education; Italy",
+ "id": "silhol-2026-politisation-et-requalification-de-la-culture-re",
+ "cover": "covers/silhol-2026-politisation-et-requalification-de-la-culture-re.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Politisation et requalification de la « culture religieuse » : une sociologie des controverses pédagogiques sur l’instruction religieuse en Italie (1974-1984)",
+   "file": "001.html",
+   "words": 8940
+  }
+ ],
+ "wordCount": 8940,
+ "fingerprint": "politisation-et-requalification-de-la-culture-religieuse-une-sociologie-des-controverses-pedagogiques-sur-linstruction-religieuse-en-italie-1974-1984|guillaume-silhol",
+ "contentHash": "cb70a0ebde270894b8a11789c5db65a19eedbb5c",
+ "qa": {
+  "sourceWords": 8940,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

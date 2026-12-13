@@ -1,0 +1,40 @@
+{
+ "title": "Des effets délétères de la division scientifique du travail sur l’évolution de la sociologie",
+ "author": "Bernard Lahire",
+ "year": 2012,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "SociologieS — SociologieS, Débats",
+ "source": "https://journals.openedition.org/sociologies/3799",
+ "doi": "https://doi.org/10.4000/sociologies.3799",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Sociologie"
+ ],
+ "relevance": 54,
+ "summary": "Les sciences humaines et sociales contemporaines vivent un double processus de dispersion de leurs travaux : un découpage disciplinaire, qui fait que certaines disciplines s’occupent prioritairement de dimensions spécifiques du monde social (l’économie, la politique, le droit, l’éducation, la vie psychique, la langue, l’art, la religion, etc.) et un découpage sous-disciplinaire, qui prend la forme d’une hyper-spécialisation (e.g. sociologie urbaine, sociologie de l’éducation, sociologie des sciences, sociologie de la culture, sociologie de l’art, sociologie politique, sociologie des religions, etc.). De telles différenciations sont liées à un mouvement de professionnalisation des disciplines scientifiques dont les aspects positifs sont certains : les chercheurs y ont gagné en précision, en rigueur, en délimitation de leur propos et de leur corpus empirique, en qualité des preuves apportées aussi. Mais lorsque les chercheurs ne lisent et ne connaissent que les travaux des autres chercheurs relevant de la même sous-spécialité au sein de leur discipline, le risque est aussi très grand d’appauvrir considérablement la connaissance produite.",
+ "keywords": "division du travail scientifique; cloisonnement disciplinaire; spécialisation; scientificité; specialization; disciplinary separation; division of scientific work; scientificity",
+ "id": "lahire-2012-des-effets-deleteres-de-la-division-scientifique",
+ "cover": "covers/lahire-2012-des-effets-deleteres-de-la-division-scientifique.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Des effets délétères de la division scientifique du travail sur l’évolution de la sociologie",
+   "file": "001.html",
+   "words": 6828
+  }
+ ],
+ "wordCount": 6828,
+ "fingerprint": "des-effets-deleteres-de-la-division-scientifique-du-travail-sur-levolution-de-la-sociologie|bernard-lahire",
+ "contentHash": "9553d3e81ac12ca3e127a9981c7a1ad24f92c297",
+ "qa": {
+  "sourceWords": 6828,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

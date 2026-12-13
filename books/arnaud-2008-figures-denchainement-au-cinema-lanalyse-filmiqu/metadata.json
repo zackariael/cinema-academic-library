@@ -1,0 +1,40 @@
+{
+ "title": "Figures d’enchaînement au cinéma . L’analyse filmique au beau milieu des appareils",
+ "author": "Diane Arnaud",
+ "year": 2008,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Appareil — Appareil, 1 | 2008  Le milieu des appareils",
+ "source": "https://journals.openedition.org/appareil/64",
+ "doi": "https://doi.org/10.4000/appareil.64",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Théorie / analyse filmique"
+ ],
+ "relevance": 48,
+ "summary": "En tant qu’analyste filmique et chercheuse en esthétique du cinéma dit contemporain, j’essaie de comprendre le rapport entre le monde, la fiction et le spectateur, pour parler communément. Et je me pose donc souvent la question dans mes recherches : « Qui pense le cinéma depuis vingt ans ? » Les éléments de réponse seront communiqués ici de manière forcément fragmentaire, en partant de Deleuze, Rancière et Déotte, pour nous amener à préciser la relation entre les figures d’enchaînement filmiq...",
+ "keywords": "",
+ "id": "arnaud-2008-figures-denchainement-au-cinema-lanalyse-filmiqu",
+ "cover": "covers/arnaud-2008-figures-denchainement-au-cinema-lanalyse-filmiqu.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Figures d’enchaînement au cinéma . L’analyse filmique au beau milieu des appareils",
+   "file": "001.html",
+   "words": 4345
+  }
+ ],
+ "wordCount": 4345,
+ "fingerprint": "figures-denchainement-au-cinema-lanalyse-filmique-au-beau-milieu-des-appareils|diane-arnaud",
+ "contentHash": "5dc12414bbad46ee3bec5d03bf3eb4f2fb49f33c",
+ "qa": {
+  "sourceWords": 4345,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

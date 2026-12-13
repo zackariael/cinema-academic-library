@@ -1,0 +1,40 @@
+{
+ "title": "Frédéric Hervé, La censure du cinéma en France à la Libération. Paris, Association pour le développement de l'histoire économique, 2001.",
+ "author": "Jean-Jacques Meusy",
+ "year": 2003,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 40 | 2003  Varia",
+ "source": "https://journals.openedition.org/1895/3592",
+ "doi": "https://doi.org/10.4000/1895.3592",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Censure / controverses"
+ ],
+ "relevance": 42,
+ "summary": "La forme la plus connue de la censure française est celle qu'a exercée une commission nationale, placée sous une autorité ministérielle, qui émettait son avis sur les films qui lui étaient soumis. C'est cette censure que Frédéric Hervé s'est proposé d'étudier dans la période 1945-1950, sur la base des dossiers du Centre national de la cinématographie. Il faut rappeler que d'autres formes de censure, non moins efficaces mais plus discrètes, ont existé. La censure pouvait en effet s'exercer en ...",
+ "keywords": "",
+ "id": "meusy-2003-frederic-herve-la-censure-du-cinema-en-france-a-l",
+ "cover": "covers/meusy-2003-frederic-herve-la-censure-du-cinema-en-france-a-l.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Frédéric Hervé, La censure du cinéma en France à la Libération. Paris, Association pour le développement de l'histoire économique, 2001.",
+   "file": "001.html",
+   "words": 2259
+  }
+ ],
+ "wordCount": 2259,
+ "fingerprint": "frederic-herve-la-censure-du-cinema-en-france-a-la-liberation-paris-association-pour-le-developpement-de-l-histoire-economique-2001|jean-jacques-meusy",
+ "contentHash": "5e2539132f41d9b7685de47fea981b469a27f1c6",
+ "qa": {
+  "sourceWords": 2259,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

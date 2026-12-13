@@ -1,0 +1,40 @@
+{
+ "title": "Mujer y madre en el cine centroamericano actual",
+ "author": "María Lourdes Cortés Pacheco",
+ "year": 2014,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Cinémas d’Amérique latine — Cinémas d’Amérique latine, 22 | 2014  Femmes de cinéma",
+ "source": "https://journals.openedition.org/cinelatino/895",
+ "doi": "https://doi.org/10.4000/cinelatino.895",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 12,
+ "summary": "En este artículo se aborda el tema de la mujer, en sus diferentes estereotipos de madre y “puta”, en los largometrajes realizados por cineastas centroamericanas.",
+ "keywords": "cinéma; femme; Amérique centrale; mère; pédophilie; migrations; drogues; cine; mujer; Centroamérica; madre; abuso infantil; migración; drogas",
+ "id": "cortes-pacheco-2014-mujer-y-madre-en-el-cine-centroamericano",
+ "cover": "covers/cortes-pacheco-2014-mujer-y-madre-en-el-cine-centroamericano.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Mujer y madre en el cine centroamericano actual",
+   "file": "001.html",
+   "words": 3995
+  }
+ ],
+ "wordCount": 3995,
+ "fingerprint": "mujer-y-madre-en-el-cine-centroamericano-actual|maria-lourdes-cortes-pacheco",
+ "contentHash": "2130530e0d426dc83976ffe942c76aeed1d0e456",
+ "qa": {
+  "sourceWords": 3995,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

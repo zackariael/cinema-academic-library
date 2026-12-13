@@ -1,0 +1,46 @@
+{
+ "title": "The Representation of the Illegal Migrant in Contemporary Cinema: Border Scenarios and Effects",
+ "author": "Fabrice Schurmans",
+ "year": 2015,
+ "lang": "en",
+ "type": "article",
+ "publisher": "RCCS Annual Review. A selection from the Portuguese journal Revista Crítica de Ciências Sociais — RCCS Annual Review, 7 | 2015  Issue no. 7",
+ "source": "https://journals.openedition.org/rccsar/622",
+ "doi": "https://doi.org/10.4000/rccsar.622",
+ "license": "CC BY 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "subjects": [
+  "Transnational / migrations"
+ ],
+ "relevance": 54,
+ "summary": "This paper analyzes a corpus of films that represent various journeys of illegal migrants. It focuses specifically on the role of the illegal migrant on the border, understood as both a place and a metaphor. After critically examining the notion of border, it explores the recurring characters in this particular kind of film: the illegal migrant who experiences the border, the Western man-in-crisis who is regenerated through contact with the Other, the immigration officer whose own stance toward the suffering of illegal migrants is questioned.",
+ "keywords": "border relations; border representation; cinema; illegal migrant",
+ "id": "schurmans-2015-the-representation-of-the-illegal-migrant-in",
+ "cover": "covers/schurmans-2015-the-representation-of-the-illegal-migrant-in.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "The Representation of the Illegal Migrant in Contemporary Cinema: Border Scenarios and Effects (1/2)",
+   "file": "001.html",
+   "words": 8943
+  },
+  {
+   "n": 2,
+   "title": "The Representation of the Illegal Migrant in Contemporary Cinema: Border Scenarios and Effects (2/2)",
+   "file": "002.html",
+   "words": 162
+  }
+ ],
+ "wordCount": 9105,
+ "fingerprint": "the-representation-of-the-illegal-migrant-in-contemporary-cinema-border-scenarios-and-effects|fabrice-schurmans",
+ "contentHash": "c5ee96f911feaf2f6ea74dc25e3da641387e0780",
+ "qa": {
+  "sourceWords": 9105,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

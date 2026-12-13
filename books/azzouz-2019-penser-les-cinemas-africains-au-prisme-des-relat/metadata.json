@@ -1,0 +1,40 @@
+{
+ "title": "Penser les cinémas africains au prisme des relations internationales et des politiques publiques de la culture",
+ "author": "Abdallah Azzouz",
+ "year": 2019,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 88 | 2019  Varia",
+ "source": "https://journals.openedition.org/1895/7447",
+ "doi": "https://doi.org/10.4000/1895.7447",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma africain"
+ ],
+ "relevance": 54,
+ "summary": "Produire des films. Afriques et Moyen Orient, l’ouvrage collectif dirigé par Claude Forest, professeur en économie et sociologie du cinéma à l’université de Strasbourg, se compose de dix-huit contributions ainsi qu’un chapitre rassemblant six entretiens semi-directifs réalisés avec des producteurs de contenu audiovisuel et cinématographique en Afrique, au Moyen-Orient et en Europe. Cet ouvrage réunissant chercheurs et professionnels est le fruit du colloque international et des journées de re...",
+ "keywords": "",
+ "id": "azzouz-2019-penser-les-cinemas-africains-au-prisme-des-relat",
+ "cover": "covers/azzouz-2019-penser-les-cinemas-africains-au-prisme-des-relat.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Penser les cinémas africains au prisme des relations internationales et des politiques publiques de la culture",
+   "file": "001.html",
+   "words": 2781
+  }
+ ],
+ "wordCount": 2781,
+ "fingerprint": "penser-les-cinemas-africains-au-prisme-des-relations-internationales-et-des-politiques-publiques-de-la-culture|abdallah-azzouz",
+ "contentHash": "392de097d2417e3e8e74c4159fa88b262a16fa9d",
+ "qa": {
+  "sourceWords": 2781,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

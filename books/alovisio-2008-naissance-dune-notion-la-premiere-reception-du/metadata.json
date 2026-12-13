@@ -1,0 +1,46 @@
+{
+ "title": "Naissance d’une notion. La première réception du film d’art français en Italie",
+ "author": "Silvio Alovisio",
+ "year": 2008,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 56 | 2008  Le film d'Art & les films d'art en Europe (1908-1911)",
+ "source": "https://journals.openedition.org/1895/4072",
+ "doi": "https://doi.org/10.4000/1895.4072",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Réception / publics"
+ ],
+ "relevance": 48,
+ "summary": "L’auteur propose une première exploration des discours relatifs au film d’art français dans la presse cinématographique italienne entre 1908 et 1912. Non seulement la réception des premiers films d’art français en Italie influence le développement de nouvelles stratégies de promotion des produits de l’industrie cinématographique, mais elle contribue aussi à l’émergence d’un discours critique jusqu’alors superficiel, en plaçant au centre la question de l’acteur. Le film d’art français offre en outre au cinéma italien un modèle culturel et de production. Derrière les éloges adressés par la presse italienne au Film d’Art ou à la SCAGL se profile un projet de légitimation esthétique du nouveau médium et de consolidation de son public sur une base interclassiste. Dans ce projet, l’expérience française, pour avoir réussi à obtenir une reconnaissance sociale sur le plan du travail intellectuel, de l’intermédialité, du droit d’auteur ou de l’intégration de différentes couches de public, représente une source d’émulation et d’inspiration décisive.",
+ "keywords": "",
+ "id": "alovisio-2008-naissance-dune-notion-la-premiere-reception-du",
+ "cover": "covers/alovisio-2008-naissance-dune-notion-la-premiere-reception-du.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Naissance d’une notion. La première réception du film d’art français en Italie (1/2)",
+   "file": "001.html",
+   "words": 8985
+  },
+  {
+   "n": 2,
+   "title": "Naissance d’une notion. La première réception du film d’art français en Italie (2/2)",
+   "file": "002.html",
+   "words": 832
+  }
+ ],
+ "wordCount": 9817,
+ "fingerprint": "naissance-dune-notion-la-premiere-reception-du-film-dart-francais-en-italie|silvio-alovisio",
+ "contentHash": "4b6b67babf23de446b3548f2b038dd702e1ebdb9",
+ "qa": {
+  "sourceWords": 9817,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

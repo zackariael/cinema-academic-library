@@ -1,0 +1,46 @@
+{
+ "title": "Le cinéma : une mémoire culturelle",
+ "author": "Christophe Gauthier",
+ "year": 2007,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 52 | 2007  Varia",
+ "source": "https://journals.openedition.org/1895/1012",
+ "doi": "https://doi.org/10.4000/1895.1012",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 54,
+ "summary": "Partant du constat que fait Robert Mandrou en 1958 dans les Annales du retard accumulé par les historiens et les sociologues dans l’appréhension d’un art « qui est plus qu’un art », le cinéma, l’article reprend son classement des discours historiques dont le cinéma a fait l’objet. Outre l’illusoire « histoire » que s’imaginent faire les critiques, il y a une histoire encyclopédique (embryonnaire), et une histoire techniciste. Or ces trois modèles de l’histoire du cinéma, avec leurs insuffisances, demeurent aujourd’hui dominants. Pourtant, en 1978, le Congrès de la FIAF à Brighton inaugure la prise en compte des conditions de diffusion et de réception des films « des premiers temps ». Plus encore, à la fin des années 1970, apparaissent en France des études consacrées à la réception et au public. Il est alors non seulement question de films, mais de salles, d’exploitants, de distributeurs, d’experts et de médiateurs enfin (critiques et cinéphiles) ; le cinéma devient le spectacle cinématographique, il est envisagé comme un fait culturel.",
+ "keywords": "",
+ "id": "gauthier-2007-le-cinema-une-memoire-culturelle",
+ "cover": "covers/gauthier-2007-le-cinema-une-memoire-culturelle.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Le cinéma : une mémoire culturelle (1/2)",
+   "file": "001.html",
+   "words": 8956
+  },
+  {
+   "n": 2,
+   "title": "Le cinéma : une mémoire culturelle (2/2)",
+   "file": "002.html",
+   "words": 641
+  }
+ ],
+ "wordCount": 9597,
+ "fingerprint": "le-cinema-une-memoire-culturelle|christophe-gauthier",
+ "contentHash": "da30d26beb250a8b65429825b4ea3d10b0832934",
+ "qa": {
+  "sourceWords": 9597,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

@@ -1,0 +1,41 @@
+{
+ "title": "Festivals de cinéma dans le monde arabe",
+ "author": "Jean-Michel Frodon",
+ "year": 2013,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Revue des mondes musulmans et de la Méditerranée — Revue des mondes musulmans et de la Méditerranée, 134 | 2013  Cinémas arabes du XXIe siècle. Nouveaux territoires, nouveaux enjeux",
+ "source": "https://journals.openedition.org/remmm/8184",
+ "doi": "https://doi.org/10.4000/remmm.8184",
+ "license": "CC BY-NC-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+ "subjects": [
+  "Cinéma arabe",
+  "Festivals"
+ ],
+ "relevance": 60,
+ "summary": "Alors que les deux grands festivals « historiques » du monde arabe, Carthage (JCC) et Le Caire, sont entrés en décadence, on assiste depuis le début des années 2000 à une véritable explosion du phénomène festivalier dans le monde arabe. Le pays le plus en pointe est le Maroc, quoique de manière contrastée, avec une manifestation de prestige à Marrakech, et une nuée de petites manifestations. Dans les émirats du Golfe, la multiplication des festivals traduit une stratégie de communication plutôt qu’une volonté de développement culturel. Cette stratégie est fragilisée par la concurrence que se livrent les différents acteurs. Dans les autres pays arabes, on trouve une grande variété de situations sous le signe de la dispersion. Pourtant, l’accumulation de festivals (une centaine dans la région) finit par avoir des effets d’ensemble, au-delà des buts, moyens et limites de chacun d’eux. Le phénomène festivalier, bien qu’inscrit dans des agendas locaux ou nationaux, génère de manière plus vaste des réseaux générationnels, financiers, de procédures d’expertise, de processus d’interrelation, géographiques mais aussi entre le cinéma et les autres arts ou médias.",
+ "keywords": "Maroc; Festival; manifestation; réseau; politique publique; prestige; communication; Émirats; stratégie culturelle; Morocco; UAE; event; network; public policy; cultural strategy",
+ "id": "frodon-2013-festivals-de-cinema-dans-le-monde-arabe",
+ "cover": "covers/frodon-2013-festivals-de-cinema-dans-le-monde-arabe.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Festivals de cinéma dans le monde arabe",
+   "file": "001.html",
+   "words": 4738
+  }
+ ],
+ "wordCount": 4738,
+ "fingerprint": "festivals-de-cinema-dans-le-monde-arabe|jean-michel-frodon",
+ "contentHash": "85fc17202a548a2394b6d91f173bbb29c4843397",
+ "qa": {
+  "sourceWords": 4738,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

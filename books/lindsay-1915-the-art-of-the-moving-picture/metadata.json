@@ -1,0 +1,203 @@
+{
+ "title": "The Art of the Moving Picture",
+ "author": "Vachel Lindsay",
+ "year": 1915,
+ "lang": "en",
+ "type": "book",
+ "license": "Public domain (Project Gutenberg)",
+ "source": "https://www.gutenberg.org/ebooks/13029",
+ "publisher": "Project Gutenberg",
+ "subjects": [
+  "Théorie / analyse filmique",
+  "Classiques"
+ ],
+ "relevance": 45,
+ "summary": "Classic early film theory text, public domain.",
+ "id": "lindsay-1915-the-art-of-the-moving-picture",
+ "cover": "covers/lindsay-1915-the-art-of-the-moving-picture.jpg",
+ "coverGenerated": false,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "The Art of the Moving Picture",
+   "file": "001.html",
+   "words": 14
+  },
+  {
+   "n": 2,
+   "title": "THE ART OF THE MOVING PICTURE",
+   "file": "002.html",
+   "words": 82
+  },
+  {
+   "n": 3,
+   "title": "By VACHEL LINDSAY",
+   "file": "003.html",
+   "words": 47
+  },
+  {
+   "n": 4,
+   "title": "Dedicated",
+   "file": "004.html",
+   "words": 239
+  },
+  {
+   "n": 5,
+   "title": "A WORD FROM THE DIRECTOR OF THE DENVER ART ASSOCIATION",
+   "file": "005.html",
+   "words": 1008
+  },
+  {
+   "n": 6,
+   "title": "BOOK I—THE GENERAL PHOTOPLAY SITUATION IN AMERICA, JANUARY 1, 1922",
+   "file": "006.html",
+   "words": 5723
+  },
+  {
+   "n": 7,
+   "title": "BOOK II—THE UNCHALLENGED OUTLINE OF PHOTOPLAY CRITICAL METHOD",
+   "file": "007.html",
+   "words": 9
+  },
+  {
+   "n": 8,
+   "title": "CHAPTER I — THE POINT OF VIEW",
+   "file": "008.html",
+   "words": 1233
+  },
+  {
+   "n": 9,
+   "title": "CHAPTER II — THE PHOTOPLAY OF ACTION",
+   "file": "009.html",
+   "words": 1847
+  },
+  {
+   "n": 10,
+   "title": "CHAPTER III — THE INTIMATE PHOTOPLAY",
+   "file": "010.html",
+   "words": 2667
+  },
+  {
+   "n": 11,
+   "title": "CHAPTER IV — THE MOTION PICTURE OF FAIRY SPLENDOR",
+   "file": "011.html",
+   "words": 1607
+  },
+  {
+   "n": 12,
+   "title": "CHAPTER V — THE PICTURE OF CROWD SPLENDOR",
+   "file": "012.html",
+   "words": 2418
+  },
+  {
+   "n": 13,
+   "title": "CHAPTER VI — PATRIOTIC SPLENDOR",
+   "file": "013.html",
+   "words": 3241
+  },
+  {
+   "n": 14,
+   "title": "CHAPTER VII — RELIGIOUS SPLENDOR",
+   "file": "014.html",
+   "words": 2134
+  },
+  {
+   "n": 15,
+   "title": "CHAPTER VIII — SCULPTURE-IN-MOTION",
+   "file": "015.html",
+   "words": 3702
+  },
+  {
+   "n": 16,
+   "title": "CHAPTER IX — PAINTING-IN-MOTION",
+   "file": "016.html",
+   "words": 3159
+  },
+  {
+   "n": 17,
+   "title": "CHAPTER X — FURNITURE, TRAPPINGS, AND INVENTIONS IN MOTION",
+   "file": "017.html",
+   "words": 4108
+  },
+  {
+   "n": 18,
+   "title": "CHAPTER XI — ARCHITECTURE-IN-MOTION",
+   "file": "018.html",
+   "words": 3467
+  },
+  {
+   "n": 19,
+   "title": "CHAPTER XII — THIRTY DIFFERENCES BETWEEN THE PHOTOPLAYS AND THE STAGE",
+   "file": "019.html",
+   "words": 3980
+  },
+  {
+   "n": 20,
+   "title": "CHAPTER XIII — HIEROGLYPHICS",
+   "file": "020.html",
+   "words": 3662
+  },
+  {
+   "n": 21,
+   "title": "BOOK III. MORE PERSONAL SPECULATIONS AND AFTERTHOUGHTS NOT BROUGHT FORWARD SO DOGMATICALLY",
+   "file": "021.html",
+   "words": 12
+  },
+  {
+   "n": 22,
+   "title": "CHAPTER XIV — THE ORCHESTRA, CONVERSATION, AND THE CENSORSHIP",
+   "file": "022.html",
+   "words": 3674
+  },
+  {
+   "n": 23,
+   "title": "CHAPTER XV — THE SUBSTITUTE FOR THE SALOON",
+   "file": "023.html",
+   "words": 2057
+  },
+  {
+   "n": 24,
+   "title": "CHAPTER XVI — CALIFORNIA AND AMERICA",
+   "file": "024.html",
+   "words": 1451
+  },
+  {
+   "n": 25,
+   "title": "CHAPTER XVII — PROGRESS AND ENDOWMENT",
+   "file": "025.html",
+   "words": 3743
+  },
+  {
+   "n": 26,
+   "title": "CHAPTER XVIII — ARCHITECTS AS CRUSADERS",
+   "file": "026.html",
+   "words": 1595
+  },
+  {
+   "n": 27,
+   "title": "CHAPTER XIX — ON COMING FORTH BY DAY",
+   "file": "027.html",
+   "words": 1732
+  },
+  {
+   "n": 28,
+   "title": "CHAPTER XX — THE PROPHET-WIZARD",
+   "file": "028.html",
+   "words": 3166
+  },
+  {
+   "n": 29,
+   "title": "CHAPTER XXI — THE ACCEPTABLE YEAR OF THE LORD",
+   "file": "029.html",
+   "words": 2504
+  }
+ ],
+ "wordCount": 64281,
+ "fingerprint": "the-art-of-the-moving-picture|vachel-lindsay",
+ "contentHash": "dba976697595bf6f0ca02f57a80df8566a5c26e2",
+ "qa": {
+  "sourceWords": 64281,
+  "keptRatio": 1.0,
+  "log": []
+ }
+}

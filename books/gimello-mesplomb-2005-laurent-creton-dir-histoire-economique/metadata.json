@@ -1,0 +1,40 @@
+{
+ "title": "Laurent Creton, dir., Histoire économique du cinéma français. Production et financement 1940-1959. Paris, CNRS Éd., coll. Cinéma et audiovisuel, 2004, 346 p.",
+ "author": "Frédéric Gimello-Mesplomb",
+ "year": 2005,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Questions de communication — Questions de communication, 7 | 2005  Espaces politiques au féminin",
+ "source": "https://journals.openedition.org/questionsdecommunication/4941",
+ "doi": "https://doi.org/10.4000/questionsdecommunication.4941",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 72,
+ "summary": "Après la parution, ces dernières années, d’une série d’ouvrages qui ont questionné l’économie du cinéma (voir la note de Kristian Feigelson – sur l’ouvrage de Laurent Creton, Économie du cinéma. Perspectives stratégiques, Paris, CNRS éd., 2001 – Questions de Communication, 3, pp. 272-274), l’économie de l’exploitation (Claude Forest, Économies contemporaines du cinéma en Europe, Paris, CNRS Éd., 2001), ou les relations qu’entretiennent le cinéma et l’argent (Laurent Creton, dir., Le cinéma et...",
+ "keywords": "",
+ "id": "gimello-mesplomb-2005-laurent-creton-dir-histoire-economique",
+ "cover": "covers/gimello-mesplomb-2005-laurent-creton-dir-histoire-economique.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Laurent Creton, dir., Histoire économique du cinéma français. Production et financement 1940-1959. Paris, CNRS Éd., coll. Cinéma et audiovisuel, 2004, 346 p.",
+   "file": "001.html",
+   "words": 1661
+  }
+ ],
+ "wordCount": 1661,
+ "fingerprint": "laurent-creton-dir-histoire-economique-du-cinema-francais-production-et-financement-1940-1959-paris-cnrs-ed-coll-cinema-et-audiovisuel-2004-346-p|frederic-gimello-mesplomb",
+ "contentHash": "072bf4e2e590805015530301a7edec511ba7c6de",
+ "qa": {
+  "sourceWords": 1661,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

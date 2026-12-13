@@ -1,0 +1,46 @@
+{
+ "title": "Décolonisations et cinéma. Les étudiants africains en cinéma à Paris et Moscou (années 1940-1960)",
+ "author": "Gabrielle Chomentowski",
+ "year": 2021,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Diasporas. Circulations, migrations, histoire — Diasporas, 37 | 2021  Les étudiantes et les étudiants africains et la fabrique d'un monde postcolonial : mobilités et transferts (1950-2020)",
+ "source": "https://journals.openedition.org/diasporas/5999",
+ "doi": "https://doi.org/10.4000/diasporas.5999",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma africain"
+ ],
+ "relevance": 66,
+ "summary": "Cet article explore le parcours d’étudiants africains qui intègrent deux des plus grandes écoles de cinéma au monde au lendemain de la Seconde Guerre mondiale, l’Institut des hautes études cinématographiques (IDHEC) à Paris et l’Institut du cinéma (VGIK) à Moscou. Revenant sur le contexte politique qui a rendu possibles ces mobilités étudiantes, nous interrogerons les conditions d’études et de vie de ces jeunes Africains dans les années 1950 et 1960, d’abord en France, puis en Union soviétique, pour finalement mettre en lumière les différences et les points communs de leurs expériences.",
+ "keywords": "IDHEC; VGIK; école de cinéma; décolonisations; guerre froide; film school; decolonisation; Cold War; France; Afrique; Union soviétique; Guinée; Sénégal; Mali",
+ "id": "chomentowski-2021-decolonisations-et-cinema-les-etudiants-af",
+ "cover": "covers/chomentowski-2021-decolonisations-et-cinema-les-etudiants-af.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Décolonisations et cinéma. Les étudiants africains en cinéma à Paris et Moscou (années 1940-1960) (1/2)",
+   "file": "001.html",
+   "words": 8978
+  },
+  {
+   "n": 2,
+   "title": "Décolonisations et cinéma. Les étudiants africains en cinéma à Paris et Moscou (années 1940-1960) (2/2)",
+   "file": "002.html",
+   "words": 2471
+  }
+ ],
+ "wordCount": 11449,
+ "fingerprint": "decolonisations-et-cinema-les-etudiants-africains-en-cinema-a-paris-et-moscou-annees-1940-1960|gabrielle-chomentowski",
+ "contentHash": "1bb1c3903ea822b970b629ebe33e23b7f40c700c",
+ "qa": {
+  "sourceWords": 11449,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

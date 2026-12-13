@@ -1,0 +1,46 @@
+{
+ "title": "De la sémiologie à la sémio-pragmatique, du texte aux espaces mentaux de communication. Entretien avec Roger Odin, réalisé par Julien Péquignot",
+ "author": "Roger Odin; Julien Péquignot",
+ "year": 2017,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Communiquer. Revue de communication sociale et publique — Communiquer, 20 | 2017  L’hégémonie à l’ère du tout numérique",
+ "source": "https://journals.openedition.org/communiquer/2296",
+ "doi": "https://doi.org/10.4000/communiquer.2296",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Théorie / analyse filmique"
+ ],
+ "relevance": 54,
+ "summary": "Ayant participé à la fondation des études cinématographiques en France, élève d’Algirdas Julien Greimas et de Christian Metz, Roger Odin développe depuis de nombreuses années un modèle heuristique original, la sémio-pragmatique, qui prône dans le cadre théorique le contre-pied de l’expérience spectatorielle doxique afin d’en mieux saisir les fonctionnements et les enjeux. L’entretien interroge les fondements épistémologiques et institutionnels de cette théorie ainsi que certaines problématiques qui en découlent.",
+ "keywords": "communication; Roger Odin; sémio-pragmatique; cinéma; audiovisuel; semio-pragmatic; movies; audiovisual",
+ "id": "pequignot-2017-de-la-semiologie-a-la-semio-pragmatique-du-te",
+ "cover": "covers/pequignot-2017-de-la-semiologie-a-la-semio-pragmatique-du-te.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "De la sémiologie à la sémio-pragmatique, du texte aux espaces mentaux de communication. Entretien avec Roger Odin, réalisé par Julien Péquignot (1/2)",
+   "file": "001.html",
+   "words": 8924
+  },
+  {
+   "n": 2,
+   "title": "De la sémiologie à la sémio-pragmatique, du texte aux espaces mentaux de communication. Entretien avec Roger Odin, réalisé par Julien Péquignot (2/2)",
+   "file": "002.html",
+   "words": 3263
+  }
+ ],
+ "wordCount": 12187,
+ "fingerprint": "de-la-semiologie-a-la-semio-pragmatique-du-texte-aux-espaces-mentaux-de-communication-entretien-avec-roger-odin-realise-par-julien-pequignot|roger-odin-julien-pequignot",
+ "contentHash": "a3714e6c493a08c32400946e74d4b1a854157639",
+ "qa": {
+  "sourceWords": 12187,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

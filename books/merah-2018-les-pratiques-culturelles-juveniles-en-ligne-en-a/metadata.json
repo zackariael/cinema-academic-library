@@ -1,0 +1,46 @@
+{
+ "title": "Les pratiques culturelles juvéniles en ligne en Algérie. L’identité culturelle numérique entre distinction et pluralité",
+ "author": "Farid Ladjouzi; Aïssa Merah",
+ "year": 2018,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Communication. Information médias théories pratiques — Communication, vol. 35/2 | 2018  Vol. 35/2",
+ "source": "https://journals.openedition.org/communication/8373",
+ "doi": "https://doi.org/10.4000/communication.8373",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma maghrébin"
+ ],
+ "relevance": 48,
+ "summary": "Le présent texte interroge un aspect des pratiques culturelles juvéniles et la culture numérique en Algérie. L’objectif est de vérifier si les jeunes usagers disposant d’une culture numérique et de compétences techniques élargissent leurs champs de pratiques culturelles en alternant entre culture savante légitime et culture populaire, et conséquemment acquièrent des identités culturelles multiples. L’auteur a réalisé une enquête qualitative auprès de 20 adultes âgés de 18 à 30 ans, selon le mode d’échantillonnage ciblé et séquentiel, recrutés parmi les jeunes universitaires usagers des produits et services culturels présents de manière régulière sur Facebook.",
+ "keywords": "jeunes; Algérie; Facebook; pratiques culturelles; culture numérique; Algeria; youth; cultural practives; digital culture; Argelia; prácticas culturales; juventud; cultura digital",
+ "id": "merah-2018-les-pratiques-culturelles-juveniles-en-ligne-en-a",
+ "cover": "covers/merah-2018-les-pratiques-culturelles-juveniles-en-ligne-en-a.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Les pratiques culturelles juvéniles en ligne en Algérie. L’identité culturelle numérique entre distinction et pluralité (1/2)",
+   "file": "001.html",
+   "words": 8979
+  },
+  {
+   "n": 2,
+   "title": "Les pratiques culturelles juvéniles en ligne en Algérie. L’identité culturelle numérique entre distinction et pluralité (2/2)",
+   "file": "002.html",
+   "words": 589
+  }
+ ],
+ "wordCount": 9568,
+ "fingerprint": "les-pratiques-culturelles-juveniles-en-ligne-en-algerie-lidentite-culturelle-numerique-entre-distinction-et-pluralite|farid-ladjouzi-aissa-merah",
+ "contentHash": "4b6a970811850ca9247d5cbd3fb9170942c2f9ff",
+ "qa": {
+  "sourceWords": 9568,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

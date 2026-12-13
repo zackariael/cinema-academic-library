@@ -1,0 +1,46 @@
+{
+ "title": "Les revues françaises de cinéma face à la guerre d’Algérie",
+ "author": "Sébastien Denis",
+ "year": 2004,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 42 | 2004  Varia",
+ "source": "https://journals.openedition.org/1895/277",
+ "doi": "https://doi.org/10.4000/1895.277",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma maghrébin"
+ ],
+ "relevance": 48,
+ "summary": "Les revues françaises de cinéma et les magazines corporatifs algériens édités durant la guerre d’Algérie (1954-1962) rendent compte de points de vue très différents sur le conflit. Dans le contexte du développement de la cinéphilie et des « querelles de chapelles », les critiques de gauche prennent position sur le conflit et ses représentations -parfois de manière allégorique-, tandis que la presse de droite refuse le débat idéologique pour rester sur des considérations uniquement esthétiques. La guerre n’apparaît d’ailleurs dans la plupart des revues que vers la fin du conflit, accompagnant ainsi un mouvement intellectuel plus large pour ou contre cette guerre coloniale dont le général de Gaulle a décidé l’issue depuis septembre 1959. Les journaux corporatifs d’Algérie témoignent justement, pour leur part, des angoisses des « pieds-noirs » face à l’abandon progressif de l’Algérie par les institutions françaises, ainsi que des répercussions de la guerre sur l’économie locale du cinéma.",
+ "keywords": "",
+ "id": "denis-2004-les-revues-francaises-de-cinema-face-a-la-guerre",
+ "cover": "covers/denis-2004-les-revues-francaises-de-cinema-face-a-la-guerre.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Les revues françaises de cinéma face à la guerre d’Algérie (1/2)",
+   "file": "001.html",
+   "words": 7991
+  },
+  {
+   "n": 2,
+   "title": "Les revues françaises de cinéma face à la guerre d’Algérie (2/2)",
+   "file": "002.html",
+   "words": 2494
+  }
+ ],
+ "wordCount": 10485,
+ "fingerprint": "les-revues-francaises-de-cinema-face-a-la-guerre-dalgerie|sebastien-denis",
+ "contentHash": "94154d3bd8ec951f308f309924920f6a9ddd2fe6",
+ "qa": {
+  "sourceWords": 10485,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

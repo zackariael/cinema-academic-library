@@ -1,0 +1,40 @@
+{
+ "title": "Jean-Marc Leveratto, Cinéma, spaghettis, classe ouvrière et immigration",
+ "author": "Barbara Laborde",
+ "year": 2011,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Questions de communication — Questions de communication, 19 | 2011  Annoncer la mort",
+ "source": "https://journals.openedition.org/questionsdecommunication/2769",
+ "doi": "https://doi.org/10.4000/questionsdecommunication.2769",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Transnational / migrations"
+ ],
+ "relevance": 54,
+ "summary": "Dans son dernier livre, Cinéma, spaghettis, classe ouvrière et immigration, Jean-Marc Leveratto propose une étude stimulante du cinéma comme vecteur de civilisation, d’intégration sociale et de construction d’une identité personnelle. Loin de la vision d’une cinéphilie « savante », il est question des techniques du corps, de la façon dont cinéma, festival, école et cuisine contribuent à faire du spectacle cinématographique ce que Marcel Mauss appelait un « fait social total ». L’expérience pe...",
+ "keywords": "",
+ "id": "laborde-2011-jean-marc-leveratto-cinema-spaghettis-classe-ou",
+ "cover": "covers/laborde-2011-jean-marc-leveratto-cinema-spaghettis-classe-ou.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Jean-Marc Leveratto, Cinéma, spaghettis, classe ouvrière et immigration",
+   "file": "001.html",
+   "words": 1544
+  }
+ ],
+ "wordCount": 1544,
+ "fingerprint": "jean-marc-leveratto-cinema-spaghettis-classe-ouvriere-et-immigration|barbara-laborde",
+ "contentHash": "eb961e2cbcdf2c7d0f9f417664984eb1e8aa4acb",
+ "qa": {
+  "sourceWords": 1544,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

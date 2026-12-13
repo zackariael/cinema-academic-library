@@ -1,0 +1,40 @@
+{
+ "title": "Les Archives numériques du cinéma algérien : une plateforme alternative pour la valorisation d’archives. Entretien avec Nabil Djedouani, mené par Rym Khene",
+ "author": "Nabil Djedouani",
+ "year": 2020,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Continents manuscrits. Génétique des textes littéraires – Afrique, Caraïbe, diaspora — Continents manuscrits, 14 | 2020  Photographie algérienne&#8239: de la genèse à la représentation",
+ "source": "https://journals.openedition.org/coma/5381",
+ "doi": "https://doi.org/10.4000/coma.5381",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma maghrébin"
+ ],
+ "relevance": 42,
+ "summary": "Dans cet entretien mené le 21 octobre 2019 à Paris, Nabil Djedouani, chercheur indépendant et fondateur des Archives numériques du cinéma algérien, partage son expérience et son approche autour de la valorisation du patrimoine cinématographique algérien. Si sa recherche ne relève pas directement de la photographie, il nous a semblé important pour ce numéro, de mettre en regard des pratiques d’archive alternatives. Les Archives numériques du cinéma algérien est une plateforme numérique hébergé...",
+ "keywords": "Algérie; archives numériques; archives visuelles; cinéma; digital archive; visual archive",
+ "id": "djedouani-2020-les-archives-numeriques-du-cinema-algerien-un",
+ "cover": "covers/djedouani-2020-les-archives-numeriques-du-cinema-algerien-un.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Les Archives numériques du cinéma algérien : une plateforme alternative pour la valorisation d’archives. Entretien avec Nabil Djedouani, mené par Rym Khene",
+   "file": "001.html",
+   "words": 3731
+  }
+ ],
+ "wordCount": 3731,
+ "fingerprint": "les-archives-numeriques-du-cinema-algerien-une-plateforme-alternative-pour-la-valorisation-darchives-entretien-avec-nabil-djedouani-mene-par-rym-khene|nabil-djedouani",
+ "contentHash": "f16a14c5abb4fb4e80df5a51863078bf5c8f3ef2",
+ "qa": {
+  "sourceWords": 3731,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

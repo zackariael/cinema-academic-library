@@ -1,0 +1,40 @@
+{
+ "title": "Le plaisir artistique à l’époque d’Internet. Un regard anthropologique sur l’industrie culturelle, 1",
+ "author": "Laurent Jullier; Jean-Marc Leveratto",
+ "year": 2018,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Revue française des sciences de l’information et de la communication — Revue française des sciences de l’information et de la communication, 15 | 2019  Information scientifique et diffusion des savoirs : entre fragmentations et intermédiaires",
+ "source": "https://journals.openedition.org/rfsic/5082",
+ "doi": "https://doi.org/10.4000/rfsic.5082",
+ "license": "CC BY-NC-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 48,
+ "summary": "En tant qu’instrument de catégorisation savante de la conduite des individus pendant leurs loisirs, le terme d’industrie culturelle instaure d’emblée une vision asymétrique des personnes et des choses observées. Il entraîne, en effet, la différenciation et la mise en tension de deux formes de qualifications culturelles concurrentes de la conduite esthétique, selon qu’on l’étudie à l’intérieur ou à l’extérieur de l’industrie culturelle. Son caractère standardisé et répétitif disqualifie la distraction produite industriellement mais valorise les individus capables de la domestiquer à des fins personnelles. La singularité de l’objet artistique rencontré à l’extérieur de l’industrie culturelle qualifie intellectuellement les individus qu’il touche, mais les assujettit aux institutions culturelles dominantes. Adopter un point de vue anthropologique, en revenir à l’expérience de l’industrie culturelle, et à la manière dont les individus éprouvent personnellement et réfléchissent au cas par cas l’action des objets qu’ils consomment permet de remettre en cause cette vision asymétrique, dans laquelle art et industrie, amateur et consommateur, s’excluent réciproquement et constituent des univers sociaux différents. L’objectif de cet article est de proposer une définition du terme d’industrie culturelle différente, en compréhension et en extension, de son usage courant en France dans les études sur la consommation culturelle comme dans le discours des artistes et dans les conversations entre amateurs. Il s’agit d’élaborer un outil de description, capable de rendre compte de la dynamique du processus d’industrialisation de la culture qui affecte aujourd’hui toutes les techniques artistiques, et des différentes formes d’investissement individuel et collectif dont il est le produit.",
+ "keywords": "",
+ "id": "leveratto-2018-le-plaisir-artistique-a-lepoque-dinternet-un",
+ "cover": "covers/leveratto-2018-le-plaisir-artistique-a-lepoque-dinternet-un.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Le plaisir artistique à l’époque d’Internet. Un regard anthropologique sur l’industrie culturelle, 1",
+   "file": "001.html",
+   "words": 8873
+  }
+ ],
+ "wordCount": 8873,
+ "fingerprint": "le-plaisir-artistique-a-lepoque-dinternet-un-regard-anthropologique-sur-lindustrie-culturelle-1|laurent-jullier-jean-marc-leveratto",
+ "contentHash": "7314928a16fb247eaf541e8c9db7f1d8768ef4fe",
+ "qa": {
+  "sourceWords": 8873,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

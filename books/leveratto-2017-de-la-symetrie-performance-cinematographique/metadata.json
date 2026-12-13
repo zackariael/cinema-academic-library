@@ -1,0 +1,46 @@
+{
+ "title": "De la symétrie. Performance cinématographique et expérience du genre à l’aune des hommes-objets du cinéma américain",
+ "author": "Laurent Jullier; Jean-Marc Leveratto",
+ "year": 2017,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Genre en séries. Cinéma, télévision, médias — Genre en séries, 5 | 2017  Masculinités imag(in)les 2",
+ "source": "https://journals.openedition.org/ges/767",
+ "doi": "https://doi.org/10.4000/ges.767",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Genre / femmes"
+ ],
+ "relevance": 84,
+ "summary": "L’exploration de l’histoire du spectacle cinématographique sous l’angle de l’homme-objet – du plaisir érotique que peut procurer le physique d’un acteur à tout spectateur, qu’il soit homme ou femme – est d’un grand intérêt méthodologique et épistémologique pour les études cinématographiques. L’homme-objet permet de réintroduire une symétrie, non seulement entre le pouvoir du réalisateur et celui spectateur, mais aussi entre les genres (gender), déstabilisant une vision scientifique du cinéma privilégiant le point de vue du cinéphile cultivé et masculin. Il démontre la validité et la nécessité d’une anthropologie symétrique, au sens de Bruno Latour, du spectacle cinématographique, attentive à redonner à l’expérience du spectateur en situation sa fonction dans la détermination du sens du film, au lieu de la déduire du seul examen du texte cinématographique.",
+ "keywords": "genre; homme-objet; histoire du cinéma; anthropologie symétrique; agentivité; plaisir; gender; man as a sex object; cinema history; symmetric anthropology; agency; pleasure",
+ "id": "leveratto-2017-de-la-symetrie-performance-cinematographique",
+ "cover": "covers/leveratto-2017-de-la-symetrie-performance-cinematographique.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "De la symétrie. Performance cinématographique et expérience du genre à l’aune des hommes-objets du cinéma américain (1/2)",
+   "file": "001.html",
+   "words": 8798
+  },
+  {
+   "n": 2,
+   "title": "De la symétrie. Performance cinématographique et expérience du genre à l’aune des hommes-objets du cinéma américain (2/2)",
+   "file": "002.html",
+   "words": 2524
+  }
+ ],
+ "wordCount": 11322,
+ "fingerprint": "de-la-symetrie-performance-cinematographique-et-experience-du-genre-a-laune-des-hommes-objets-du-cinema-americain|laurent-jullier-jean-marc-leveratto",
+ "contentHash": "5a8ab60cc92bf70137ca09973fdd999fb1ab83fb",
+ "qa": {
+  "sourceWords": 11322,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

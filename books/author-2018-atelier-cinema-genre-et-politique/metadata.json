@@ -1,0 +1,40 @@
+{
+ "title": "Atelier “Cinéma genre et politique”",
+ "author": "no author",
+ "year": 2018,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Cinémas d’Amérique latine — Cinémas d’Amérique latine, 26 | 2018  30 ans de Rencontres",
+ "source": "https://journals.openedition.org/cinelatino/5426",
+ "doi": "https://doi.org/10.4000/cinelatino.5426",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Genre / femmes"
+ ],
+ "relevance": 42,
+ "summary": "En 2017, les invités sont les réalisateurs colombiens Luis Ospina et Óscar Campo dont plusieurs de leurs films ont été programmés dans le FOCUS 2017 de Cinélatino, “Calliwood : hier, aujourd’hui et demain” Luis Ospina commence par parler de ses premières œuvres, à partir d’une séquence de Agarrando pueblo (1977) Luis Ospina: Le film répond à deux facteurs : en Colombie, pendant les années 1970, un des premiers soutiens au cinéma existants a été l’obligation de passer un court-métrage avant c...",
+ "keywords": "",
+ "id": "author-2018-atelier-cinema-genre-et-politique",
+ "cover": "covers/author-2018-atelier-cinema-genre-et-politique.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Atelier “Cinéma genre et politique”",
+   "file": "001.html",
+   "words": 3841
+  }
+ ],
+ "wordCount": 3841,
+ "fingerprint": "atelier-cinema-genre-et-politique|no-author",
+ "contentHash": "4efdc006df236e4a6257f39819393764c9713972",
+ "qa": {
+  "sourceWords": 3841,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

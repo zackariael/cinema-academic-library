@@ -1,0 +1,47 @@
+{
+ "title": "Lacan spectateur : un point aveugle entre cinéma et psychanalyse",
+ "author": "Omar Hachemi",
+ "year": 2017,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 83 | 2017  Varia",
+ "source": "https://journals.openedition.org/1895/5642",
+ "doi": "https://doi.org/10.4000/1895.5642",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Réception / publics",
+  "Théorie / analyse filmique"
+ ],
+ "relevance": 48,
+ "summary": "Si l’importance de la psychanalyse lacanienne pour la théorie du cinéma au cours des années 1970 n’est plus à démontrer, la question du rôle qu’a pu jouer le cinéma dans le développement de la théorie lacanienne reste entière. Or, les allusions cinématographiques au fil des séminaires de Lacan, lorsqu’elles sont envisagées diachroniquement, participent d’une forte cohérence théorique autour des concepts de « réel » et « d’objet a ». Que ce soit en référence au « rictus de jouissance » de Dalio dans la Règle du jeu ou à « l’œil inerte » de la bête marine dans la scène finale de la Dolce Vita (la Douceur de vivre), Lacan cherche à mettre en évidence, par ces fulgurantes allusions filmiques, la présence d’un point aveugle qui, dans le système symbolique du film, fait rupture. Si bien que le cinéma se révèle particulièrement enclin à rendre compte du caractère disruptif de « l’objet a ». Le présent article vise à démontrer que les références au cinéma chez Lacan tendent non seulement à faire système, mais qu’elles permettent surtout d’éclairer, dans une perspective historique, les glissements précoces des concepts lacaniens vers la théorie cinématographique.",
+ "keywords": "",
+ "id": "hachemi-2017-lacan-spectateur-un-point-aveugle-entre-cinema",
+ "cover": "covers/hachemi-2017-lacan-spectateur-un-point-aveugle-entre-cinema.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Lacan spectateur : un point aveugle entre cinéma et psychanalyse (1/2)",
+   "file": "001.html",
+   "words": 8949
+  },
+  {
+   "n": 2,
+   "title": "Lacan spectateur : un point aveugle entre cinéma et psychanalyse (2/2)",
+   "file": "002.html",
+   "words": 4702
+  }
+ ],
+ "wordCount": 13651,
+ "fingerprint": "lacan-spectateur-un-point-aveugle-entre-cinema-et-psychanalyse|omar-hachemi",
+ "contentHash": "e34c41b20bfe7ecfb6afa85fa3b408ba46ad08f3",
+ "qa": {
+  "sourceWords": 13651,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

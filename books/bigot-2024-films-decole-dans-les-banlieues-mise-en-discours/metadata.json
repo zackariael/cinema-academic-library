@@ -1,0 +1,46 @@
+{
+ "title": "Films d’école dans les banlieues : mise en discours, en dialogue et en image de contextes en tension",
+ "author": "Violaine Bigot",
+ "year": 2024,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Pratiques. Linguistique, littérature, didactique — Pratiques, 203-204 | 2024  Des genres et des contextes",
+ "source": "https://journals.openedition.org/pratiques/16034",
+ "doi": "https://doi.org/10.4000/12ye7",
+ "license": "CC BY-NC-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 42,
+ "summary": "Le film d’école est un genre cinématographique certes instable mais bien identifié par la critique et les études cinématographiques. Parmi les films qui relèvent de ce genre, une production de films significative prend la banlieue comme contexte. À partir de l’étude de quatre films français et des discours d’escorte qui ont accompagné leur sortie (en salle et en DVD), nous nous demanderons dans quelle mesure le contexte de la banlieue permet d’identifier un sous-genre du film d’école. Nous verrons quelles formes d’hybridation avec le genre « film de cité » on y observe et quel miroir ces films tendent à la société, sur son institution scolaire et sur ces zones péri-urbaines, multiculturelles et socio-économiquement fragiles, que sont certaines banlieues de grandes villes françaises.",
+ "keywords": "genres cinématographiques; film d’école; hybridation; discours d’escorte; film genre; banlieues; school moovies; hybridization",
+ "id": "bigot-2024-films-decole-dans-les-banlieues-mise-en-discours",
+ "cover": "covers/bigot-2024-films-decole-dans-les-banlieues-mise-en-discours.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Films d’école dans les banlieues : mise en discours, en dialogue et en image de contextes en tension (1/2)",
+   "file": "001.html",
+   "words": 8986
+  },
+  {
+   "n": 2,
+   "title": "Films d’école dans les banlieues : mise en discours, en dialogue et en image de contextes en tension (2/2)",
+   "file": "002.html",
+   "words": 2617
+  }
+ ],
+ "wordCount": 11603,
+ "fingerprint": "films-decole-dans-les-banlieues-mise-en-discours-en-dialogue-et-en-image-de-contextes-en-tension|violaine-bigot",
+ "contentHash": "ccc7e5c8bafce15986725e5f0420765e5741b55a",
+ "qa": {
+  "sourceWords": 11603,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

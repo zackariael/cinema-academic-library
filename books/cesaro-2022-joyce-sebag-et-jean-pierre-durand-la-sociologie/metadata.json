@@ -1,0 +1,40 @@
+{
+ "title": "Joyce Sebag et Jean-Pierre Durand, La Sociologie filmique. Paris, CNRS Éditions, 2020, 256 pages",
+ "author": "Pascal Cesaro",
+ "year": 2022,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Images du travail, travail des images — Images du travail, travail des images, 12 | 2022  Images, travail et syndicalisme",
+ "source": "https://journals.openedition.org/itti/2596",
+ "doi": "https://doi.org/10.4000/itti.2596",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Sociologie"
+ ],
+ "relevance": 48,
+ "summary": "Cet ouvrage propose de rendre compte d’une pensée sociologique par l’image. L’enjeu principal est de montrer que la recherche en sciences sociales avec et par le film documentaire engage autrement la production de connaissance, avec comme souci de donner aux sociologues-réalisateurs les clefs de la fabrication d’une « sociologie avec les techniques et les principes du cinéma pour réaliser des documentaires sociologiques » (p. 29). Image 1 : Couverture de l’ouvrage Les auteurs s’appuient sur ...",
+ "keywords": "",
+ "id": "cesaro-2022-joyce-sebag-et-jean-pierre-durand-la-sociologie",
+ "cover": "covers/cesaro-2022-joyce-sebag-et-jean-pierre-durand-la-sociologie.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Joyce Sebag et Jean-Pierre Durand, La Sociologie filmique. Paris, CNRS Éditions, 2020, 256 pages",
+   "file": "001.html",
+   "words": 2322
+  }
+ ],
+ "wordCount": 2322,
+ "fingerprint": "joyce-sebag-et-jean-pierre-durand-la-sociologie-filmique-paris-cnrs-editions-2020-256-pages|pascal-cesaro",
+ "contentHash": "321220dcfbd5e54028692faa803cf83682bc6861",
+ "qa": {
+  "sourceWords": 2322,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

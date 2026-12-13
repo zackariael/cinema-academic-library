@@ -1,0 +1,40 @@
+{
+ "title": "Olivier Mœschler, Le Cinéma suisse, une politique culturelle en action : l’État, les professionnels, les publics. Lausanne, Presses polytechniques et universitaires romandes, collection « le savoir suisse",
+ "author": "Frédéric Gimello-Mesplomb",
+ "year": 2012,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 67 | 2012  Varia",
+ "source": "https://journals.openedition.org/1895/4547",
+ "doi": "https://doi.org/10.4000/1895.4547",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Réception / publics"
+ ],
+ "relevance": 78,
+ "summary": "Les Presses polytechniques et universitaires romandes nous ont récemment livré, dans leur collection « Le savoir Suisse », un étonnant petit livre de 140 pages, en format poche, et à l’écriture dense : le Cinéma suisse, une politique culturelle en action : l’Etat, les professionnels, les publics. Son auteur, Olivier Mœschler, sociologue de la culture, auteur d’une thèse sur la genèse de la politique du cinéma en Suisse et sa réorientation vers le cinéma d’auteur (Université de Lausanne, 2008)...",
+ "keywords": "",
+ "id": "gimello-mesplomb-2012-olivier-mschler-le-cinema-suisse-une-p",
+ "cover": "covers/gimello-mesplomb-2012-olivier-mschler-le-cinema-suisse-une-p.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Olivier Mœschler, Le Cinéma suisse, une politique culturelle en action : l’État, les professionnels, les publics. Lausanne, Presses polytechniques et universitaires romandes, collection « le savoir su",
+   "file": "001.html",
+   "words": 2562
+  }
+ ],
+ "wordCount": 2562,
+ "fingerprint": "olivier-mschler-le-cinema-suisse-une-politique-culturelle-en-action-letat-les-professionnels-les-publics-lausanne-presses-polytechniques-et-universitaires-romandes-collection-le-savoir-suisse|frederic-gimello-mesplomb",
+ "contentHash": "0dd8159bd6c0fd85846c70ac34d03c7ccf7ef671",
+ "qa": {
+  "sourceWords": 2562,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

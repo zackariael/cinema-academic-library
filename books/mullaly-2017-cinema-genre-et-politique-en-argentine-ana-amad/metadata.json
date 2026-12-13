@@ -1,0 +1,40 @@
+{
+ "title": "Cinéma, genre et politique en Argentine : Ana Amado et ses sœurs",
+ "author": "Laurence H. Mullaly",
+ "year": 2017,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Amerika. Mémoires, identités, territoires — Amerika, 16 | 2017  Les féminismes en Amérique latine et dans les Caraïbes (XXe-XXIe s) : identités et enjeux",
+ "source": "https://journals.openedition.org/amerika/8147",
+ "doi": "https://doi.org/10.4000/amerika.8147",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Genre / femmes"
+ ],
+ "relevance": 42,
+ "summary": "Parmi les universitaires argentines qui ont fait l’expérience du militantisme et de la répression, puis de l’exil et du retour, Ana Amado, décédée en novembre 2016, est une des figures intellectuelles dont le féminisme a toujours nourri les pratiques. Son positionnement critique en tant que spécialiste du cinéma argentin participe de la lutte contre une dépolitisation programmée par la plupart des pouvoirs en place depuis la fin de la dictature. Ses publications témoignent de son intérêt pour les interventions artistiques d’une « nouvelle » génération qui convoque autrement l’histoire, la politique et les identités au sein du champ socioculturel argentin.",
+ "keywords": "genre; féminisme; cinéma argentin; contre archives; gender; feminism; Argentinian cinema; counter archives; Argentine",
+ "id": "mullaly-2017-cinema-genre-et-politique-en-argentine-ana-amad",
+ "cover": "covers/mullaly-2017-cinema-genre-et-politique-en-argentine-ana-amad.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Cinéma, genre et politique en Argentine : Ana Amado et ses sœurs",
+   "file": "001.html",
+   "words": 6471
+  }
+ ],
+ "wordCount": 6471,
+ "fingerprint": "cinema-genre-et-politique-en-argentine-ana-amado-et-ses-surs|laurence-h-mullaly",
+ "contentHash": "5ac36d791aaf7944af008821baeefbe8f86b0ca1",
+ "qa": {
+  "sourceWords": 6471,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

@@ -1,0 +1,41 @@
+{
+ "title": "La « mise en scène » des banlieues dans le récit des migrations : une analyse du cinéma italien de l’après-guerre à aujourd’hui",
+ "author": "Rossella Viola",
+ "year": 2017,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Itinéraires. Littérature, textes, cultures — Itinéraires, 2016-3 | 2017  « Banlieues » : entre imaginaires et expériences",
+ "source": "https://journals.openedition.org/itineraires/3562",
+ "doi": "https://doi.org/10.4000/itineraires.3562",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Transnational / migrations",
+  "Théorie / analyse filmique"
+ ],
+ "relevance": 66,
+ "summary": "L’objet de cet article est d’analyser, dans le cadre de la relation entre cinéma et migrations, le récit et la mise en scène cinématographique du contexte urbain, et plus particulièrement péri-urbain, dans les films sur l’immigration. Nous enquêtons donc sur l’élément spatial, à savoir les lieux dans lesquels sont tournés ces films, interprétés comme territoires physiques et symboliques, à travers une lecture comparative des films sur l’émigration italienne (intérieure et extérieure) et de ceux sur l’immigration étrangère en Italie. Il s’agit par conséquent de comprendre l’influence que l’espace urbain, socio-symbolique, du lieu d’exil exerce sur le processus migratoire. Quels sont les lieux possibles pour les migrants ? Au moyen de cet examen nous observons, d’un côté, l’interaction inévitable entre le comportement humain et les grands contextes urbains, où la périphérie devient le décor privilégié de nombreuses histoires de migration, surtout comme espace de première implantation ; de l’autre, le changement dans la représentation du rapport des migrants avec l’espace urbain, surtout périphérique, qui d’environnement dégradé devient lieu de vie et d’aménagement possible de l’existence humaine.",
+ "keywords": "cinéma; migration; environnement urbain; frontière; univers périphérique; urban environment; border; peripheral universe",
+ "id": "viola-2017-la-mise-en-scene-des-banlieues-dans-le-recit-des",
+ "cover": "covers/viola-2017-la-mise-en-scene-des-banlieues-dans-le-recit-des.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "La « mise en scène » des banlieues dans le récit des migrations : une analyse du cinéma italien de l’après-guerre à aujourd’hui",
+   "file": "001.html",
+   "words": 6441
+  }
+ ],
+ "wordCount": 6441,
+ "fingerprint": "la-mise-en-scene-des-banlieues-dans-le-recit-des-migrations-une-analyse-du-cinema-italien-de-lapres-guerre-a-aujourdhui|rossella-viola",
+ "contentHash": "b6ff2807a61cb1fedad0464d6c7f23c26b460ff5",
+ "qa": {
+  "sourceWords": 6441,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

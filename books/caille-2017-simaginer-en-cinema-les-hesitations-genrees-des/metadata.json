@@ -1,0 +1,46 @@
+{
+ "title": "S’imaginer en cinéma. Les hésitations genrées des cinéastes amateurs en Tunisie",
+ "author": "Patricia Caillé",
+ "year": 2017,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Genre en séries. Cinéma, télévision, médias — Genre en séries, 5 | 2017  Masculinités imag(in)les 2",
+ "source": "https://journals.openedition.org/ges/900",
+ "doi": "https://doi.org/10.4000/ges.900",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma maghrébin"
+ ],
+ "relevance": 60,
+ "summary": "Après une évocation de l’histoire du cinéma amateur en Tunisie, son enjeu politique, son organisation et ses valeurs, nous évoquons la place et les différentes trajectoires des femmes dans la Fédération des Cinéastes Amateurs (FTCA). À travers une enquête de terrain menée sur deux ans, nous analysons les dimensions genrées des interactions sur les tournages, du rapport au cinéma amateur et des films réalisés. Malgré une adhésion aux valeurs de la FTCA partagée par les cinéastes hommes et femmes, cette recherche fait apparaître des rapports asymétriques qui rendent la position des cinéastes amateures plus fragile, le fait d’une posture militante hégémonique qui fédère les énergies sans que les femmes ne se sentent jamais la légitimité de revendiquer une perspective de femmes dans les films qu’elles réalisent.",
+ "keywords": "genre; cinéma amateur; FTCA; femmes cinéastes amateurs; gender; amateur movies; amateur women filmmakers",
+ "id": "caille-2017-simaginer-en-cinema-les-hesitations-genrees-des",
+ "cover": "covers/caille-2017-simaginer-en-cinema-les-hesitations-genrees-des.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "S’imaginer en cinéma. Les hésitations genrées des cinéastes amateurs en Tunisie (1/2)",
+   "file": "001.html",
+   "words": 8988
+  },
+  {
+   "n": 2,
+   "title": "S’imaginer en cinéma. Les hésitations genrées des cinéastes amateurs en Tunisie (2/2)",
+   "file": "002.html",
+   "words": 807
+  }
+ ],
+ "wordCount": 9795,
+ "fingerprint": "simaginer-en-cinema-les-hesitations-genrees-des-cineastes-amateurs-en-tunisie|patricia-caille",
+ "contentHash": "29ffbfc1fbdeebd9ba5e6610c67ba55cf6e00514",
+ "qa": {
+  "sourceWords": 9795,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

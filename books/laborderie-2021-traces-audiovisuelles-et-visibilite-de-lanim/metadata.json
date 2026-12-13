@@ -1,0 +1,40 @@
+{
+ "title": "Traces audiovisuelles et visibilité de l’animation socioculturelle. les ciné-clubs de la Ligue de l’enseignement (Haute-Garonne et Tarn, 1960-1995)",
+ "author": "Pascal Laborderie",
+ "year": 2021,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Questions de communication — Questions de communication, 39 | 2021  Mise en (in)visibilité des groupes professionnels",
+ "source": "https://journals.openedition.org/questionsdecommunication/25394",
+ "doi": "https://doi.org/10.4000/questionsdecommunication.25394",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 48,
+ "summary": "La profession d’animateur socioculturel et de loisirs qui, à l’origine, correspond à une vocation et un bénévolat, apparaît comme un véritable métier à partir des années 1960, puis se professionnalise fortement à partir du début des années 1980. Une enquête menée sur les ciné-clubs et les stages de formation cinématographique organisés par la Ligue de l’enseignement en Midi-Pyrénées de 1960 au milieu des années 1990 met au jour des sources iconographiques archivées à la Cinémathèque de Toulouse, qui témoignent de la manière dont une profession méconnue et en marge des modèles culturels dominants (le cinéma commercial, la cinéphilie élitiste, le cinéma d’Art et Essai) élabore ses propres moyens de communication, afin de donner de la visibilité non seulement à ses compétences spécifiques, mais aussi à son engagement. Ainsi les affiches et films produits durant les stages de formation cinématographique mettent-t-ils en exergue les valeurs de l’éducation populaire laïque.",
+ "keywords": "cinéma; médiation culturelle; affiche; animation socioculturelle; éducation populaire; profession de l’engagement; sociocultural Animation; Popular Education; Cultural Mediation; Poster; Commitment Profession",
+ "id": "laborderie-2021-traces-audiovisuelles-et-visibilite-de-lanim",
+ "cover": "covers/laborderie-2021-traces-audiovisuelles-et-visibilite-de-lanim.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Traces audiovisuelles et visibilité de l’animation socioculturelle. les ciné-clubs de la Ligue de l’enseignement (Haute-Garonne et Tarn, 1960-1995)",
+   "file": "001.html",
+   "words": 6296
+  }
+ ],
+ "wordCount": 6296,
+ "fingerprint": "traces-audiovisuelles-et-visibilite-de-lanimation-socioculturelle-les-cine-clubs-de-la-ligue-de-lenseignement-haute-garonne-et-tarn-1960-1995|pascal-laborderie",
+ "contentHash": "d4eb49bda0c0397dd89a1d54d3db956a55e2218d",
+ "qa": {
+  "sourceWords": 6296,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

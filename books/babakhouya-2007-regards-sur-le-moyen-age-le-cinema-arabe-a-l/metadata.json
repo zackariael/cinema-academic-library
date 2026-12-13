@@ -1,0 +1,40 @@
+{
+ "title": "Regards sur le Moyen Âge : le cinéma arabe à la recherche d’al-Andalus : Le Destin, de Youssef Chahine",
+ "author": "Abdelmajid Babakhouya",
+ "year": 2007,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Babel. Littératures plurielles — Babel, 15 | 2007  Le Moyen Âge mis en scène : perspectives contemporaines",
+ "source": "https://journals.openedition.org/babel/806",
+ "doi": "https://doi.org/10.4000/babel.806",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma arabe"
+ ],
+ "relevance": 42,
+ "summary": "À travers son film Le Destin (1997) et le portrait d'Averroès (ibn Rushd), grand juge, philosophe et conseiller du calife al-Mansur, le réalisateur égyptien Youssef Chahine (1926-2008), évoque l'Andalousie du XIIe siècle et plus particulièrement la ville de Cordoue, capitale des Almohades et lieu d'affrontements entre extrémistes musulmans et savants soucieux de la diffusion des connaissances. Le recours au Moyen Âge est, pour le réalisateur, un moyen de «mieux saisir la complexité du présent ».",
+ "keywords": "cinéma égyptien; Al-Andalus; Almohades; fanatisme; intégrisme; tolérance; religion et pouvoir",
+ "id": "babakhouya-2007-regards-sur-le-moyen-age-le-cinema-arabe-a-l",
+ "cover": "covers/babakhouya-2007-regards-sur-le-moyen-age-le-cinema-arabe-a-l.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Regards sur le Moyen Âge : le cinéma arabe à la recherche d’al-Andalus : Le Destin, de Youssef Chahine",
+   "file": "001.html",
+   "words": 7144
+  }
+ ],
+ "wordCount": 7144,
+ "fingerprint": "regards-sur-le-moyen-age-le-cinema-arabe-a-la-recherche-dal-andalus-le-destin-de-youssef-chahine|abdelmajid-babakhouya",
+ "contentHash": "2870bd086e46a744d56309e7a718148813fed9b2",
+ "qa": {
+  "sourceWords": 7144,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

@@ -1,0 +1,46 @@
+{
+ "title": "« L'État de tous les spectateurs ». Penser les publics dans les réformes khrouchtchéviennes de l’exploitation cinématographique soviétique (1953-1968)",
+ "author": "Irina Tcherneva",
+ "year": 2012,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Conserveries mémorielles. Revue transdisciplinaire — Conserveries mémorielles, # 12 | 2012  Publics de cinéma. Pour une histoire des pratiques sociales",
+ "source": "https://journals.openedition.org/cm/1168",
+ "doi": "",
+ "license": "CC BY-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nd/4.0/",
+ "subjects": [
+  "Réception / publics"
+ ],
+ "relevance": 66,
+ "summary": "Au début des années 1950, le monde du cinéma est un des domaines où se déploient les projets réformateurs du gouvernement soviétique : développement économique de la production et de la distribution; modernisation et remise à niveau des conditions de projection. La formule n'est plus tabou, l'administration cinématographique l'affirme publiquement : « Le cinéma est aussi un commerce ». Les mesures réformatrices se voient ainsi justifiées par la dénonciation, par les spectateurs, de l'inefficacité esthétique et économique du cinéma de la fin de l'époque stalinienne. Les plans financiers des salles de cinéma étant fondés sur un nombre absolu de spectateurs et de séances organisées, l'administration cherche à définir la figure du spectateur soviétique au regard des publics occidentaux. Les méthodes de mobilisation des spectateurs, qui datent des années 1920, sont également reprises afin d'identifier la demande. La tentative de rétablir un lien entre la diffusion et la production révèle une mauvaise connaissance des préférences des spectateurs, des résistances structurelles de l'institution cinématographique, et la persistance des valeurs quant au rôle social qu'est censé jouer le cinéma en URSS.",
+ "keywords": "service cinématographique; consommateur; visionnement public; commande sociale et commande d'État.; cinema services; consumer; public preview; state and public commission; Russie; Lettonie; URSS; 1953-1968",
+ "id": "tcherneva-2012-l-etat-de-tous-les-spectateurs-penser-les-pub",
+ "cover": "covers/tcherneva-2012-l-etat-de-tous-les-spectateurs-penser-les-pub.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "« L'État de tous les spectateurs ». Penser les publics dans les réformes khrouchtchéviennes de l’exploitation cinématographique soviétique (1953-1968) (1/2)",
+   "file": "001.html",
+   "words": 8996
+  },
+  {
+   "n": 2,
+   "title": "« L'État de tous les spectateurs ». Penser les publics dans les réformes khrouchtchéviennes de l’exploitation cinématographique soviétique (1953-1968) (2/2)",
+   "file": "002.html",
+   "words": 1831
+  }
+ ],
+ "wordCount": 10827,
+ "fingerprint": "l-etat-de-tous-les-spectateurs-penser-les-publics-dans-les-reformes-khrouchtcheviennes-de-lexploitation-cinematographique-sovietique-1953-1968|irina-tcherneva",
+ "contentHash": "c0c24aaddd4ec8053af53a65f33a9d170527a1e9",
+ "qa": {
+  "sourceWords": 10827,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

@@ -1,0 +1,46 @@
+{
+ "title": "Le détonateur de la culture cinématographique allemande d’après-guerre : les rencontres cinématographiques franco-allemandes (1946-1953)",
+ "author": "Thomas Tode",
+ "year": 2010,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 60 | 2010  Varia",
+ "source": "https://journals.openedition.org/1895/3871",
+ "doi": "https://doi.org/10.4000/1895.3871",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 42,
+ "summary": "Cet article traite de quatre importantes rencontres cinématographiques qui eurent lieu à Titisee, Schluchsee, Bacharach et Lindau, en Allemagne, immédiatement après la Deuxième Guerre mondiale, à l’initiative des autorités françaises d’Occupation. Ces manifestations, marquées par l’esprit de la Résistance, notamment animées par André Bazin et Chris Marker, exercèrent un rôle décisif dans le mouvement cinématographique allemand d’après-guerre, en particulier le mouvement des ciné-clubs, la création de revues de cinéma et de nouveaux festivals en Allemagne de l’ouest.",
+ "keywords": "",
+ "id": "tode-2010-le-detonateur-de-la-culture-cinematographique-alle",
+ "cover": "covers/tode-2010-le-detonateur-de-la-culture-cinematographique-alle.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Le détonateur de la culture cinématographique allemande d’après-guerre : les rencontres cinématographiques franco-allemandes (1946-1953) (1/2)",
+   "file": "001.html",
+   "words": 8983
+  },
+  {
+   "n": 2,
+   "title": "Le détonateur de la culture cinématographique allemande d’après-guerre : les rencontres cinématographiques franco-allemandes (1946-1953) (2/2)",
+   "file": "002.html",
+   "words": 431
+  }
+ ],
+ "wordCount": 9414,
+ "fingerprint": "le-detonateur-de-la-culture-cinematographique-allemande-dapres-guerre-les-rencontres-cinematographiques-franco-allemandes-1946-1953|thomas-tode",
+ "contentHash": "35cb403f229930b24404921eb4125dcdcaf8506f",
+ "qa": {
+  "sourceWords": 9414,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

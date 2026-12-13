@@ -1,0 +1,40 @@
+{
+ "title": "Sheri Chinen Biesen, Film Censorship. Regulating America’s Screen",
+ "author": "Frédéric Cavé",
+ "year": 2018,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 86 | 2018  Varia",
+ "source": "https://journals.openedition.org/1895/7253",
+ "doi": "https://doi.org/10.4000/1895.7253",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 42,
+ "summary": "L’histoire de l’auto-régulation hollywoodienne est-elle soluble dans un court ouvrage de vulgarisation ? La question lancinante hante la lecture de ce livre modeste, parfois étrange, peu enclin à renouveler les études déjà nombreuses consacrées à ce sujet mais disposant, au gré du texte, quelques intuitions pertinentes quant à la manière de façonner une nouvelle histoire de cet objet insolite (à la fois texte, institution, mode de production, garde-fou politique et religieux, moyen d’expansio...",
+ "keywords": "",
+ "id": "cave-2018-sheri-chinen-biesen-film-censorship-regulating-ame",
+ "cover": "covers/cave-2018-sheri-chinen-biesen-film-censorship-regulating-ame.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Sheri Chinen Biesen, Film Censorship. Regulating America’s Screen",
+   "file": "001.html",
+   "words": 2574
+  }
+ ],
+ "wordCount": 2574,
+ "fingerprint": "sheri-chinen-biesen-film-censorship-regulating-americas-screen|frederic-cave",
+ "contentHash": "976fc85caee6c4bde4447acbc48df9f72c672440",
+ "qa": {
+  "sourceWords": 2574,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

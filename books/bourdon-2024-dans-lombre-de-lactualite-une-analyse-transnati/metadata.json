@@ -1,0 +1,42 @@
+{
+ "title": "Dans l’ombre de l’actualité ? Une analyse transnationale de la critique de films israéliens et palestiniens",
+ "author": "Sandrine Boudana; Jérôme Bourdon",
+ "year": 2024,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Questions de communication — Questions de communication, 45 | 2024  Journalisme culturel en mutation",
+ "source": "https://journals.openedition.org/questionsdecommunication/35093",
+ "doi": "https://doi.org/10.4000/11wx7",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Critique",
+  "Transnational / migrations",
+  "Théorie / analyse filmique"
+ ],
+ "relevance": 60,
+ "summary": "Résumé : Renouvelant les travaux sur les rapports entre critique de cinéma et politique, cet article définit la politisation comme une intertextualité entre les critiques de films parues dans la presse et la couverture d’un conflit israélo-palestinien très débattue. Dans une perspective transnationale, il compare 400 critiques professionnelles françaises, anglaises, américaines et israéliennes de dix films israéliens et palestiniens dans la période 2000-2014, alors que ce cinéma connaît un remarquable succès international. Fondé sur une analyse quantitative du contenu et une analyse qualitative du discours, il confirme que l’actualité du conflit affecte la critique cinématographique, avec des inflexions différentes dans chacun des quatre pays, en fonction de la perspective politique nationale dominante sur Israël-Palestine, la tradition journalistique – entre rhétorique américaine de la neutralité et journalisme français plus personnel –, la perception du cinéma sur un spectre qui va d’une forme d’art légitime à un divertissement commercial. Selon ces trois perspectives, l’emprise de la culture nationale sur la critique l’emporte sur les écarts politiques qui pourraient séparer les publications de presse dans chacun des pays.",
+ "keywords": "conflit israélo-palestinien; journalisme culturel; critique de film; cinéma israélien; cinéma palestinien; culture journalistique.; Israeli-Palestinian conflict; cultural journalism; film reviews; Israeli cinema; Palestinian cinema; national journalistic culture.",
+ "id": "bourdon-2024-dans-lombre-de-lactualite-une-analyse-transnati",
+ "cover": "covers/bourdon-2024-dans-lombre-de-lactualite-une-analyse-transnati.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Dans l’ombre de l’actualité ? Une analyse transnationale de la critique de films israéliens et palestiniens",
+   "file": "001.html",
+   "words": 8842
+  }
+ ],
+ "wordCount": 8842,
+ "fingerprint": "dans-lombre-de-lactualite-une-analyse-transnationale-de-la-critique-de-films-israeliens-et-palestiniens|sandrine-boudana-jerome-bourdon",
+ "contentHash": "9486c87cf8d7ff0fb6fdebc8eadf1a90e80b8602",
+ "qa": {
+  "sourceWords": 8842,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

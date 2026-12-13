@@ -1,0 +1,46 @@
+{
+ "title": "Introduction. Le Pacifique au cinéma : représentations et réappropriations",
+ "author": "Jessica De Largy Healy; Eric Wittersheim",
+ "year": 2019,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Journal de la Société des Océanistes — Journal de la Société des Océanistes, 148 | 2019  Filmer (dans) le Pacifique",
+ "source": "https://journals.openedition.org/jso/10678",
+ "doi": "https://doi.org/10.4000/jso.10678",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 48,
+ "summary": "Le Pacifique occupe une place singulière dans l’histoire du cinéma mondial, dans des genres aussi variés que le film à grand spectacle hollywoodien, le documentaire ethnographique ou la création océanienne contemporaine. Cependant, les études consacrées au film océanien sont rares, en particulier dans la recherche francophone. Des pellicules perforées des premiers cinématographes jusqu’aux médias numériques les plus récents, les images filmées du Pacifique suscitent pourtant une variété de qu...",
+ "keywords": "",
+ "id": "wittersheim-2019-introduction-le-pacifique-au-cinema-represe",
+ "cover": "covers/wittersheim-2019-introduction-le-pacifique-au-cinema-represe.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Introduction. Le Pacifique au cinéma : représentations et réappropriations (1/2)",
+   "file": "001.html",
+   "words": 8978
+  },
+  {
+   "n": 2,
+   "title": "Introduction. Le Pacifique au cinéma : représentations et réappropriations (2/2)",
+   "file": "002.html",
+   "words": 5722
+  }
+ ],
+ "wordCount": 14700,
+ "fingerprint": "introduction-le-pacifique-au-cinema-representations-et-reappropriations|jessica-de-largy-healy-eric-wittersheim",
+ "contentHash": "ce9f8c5563eb189db7bc20c948c4378af2445a20",
+ "qa": {
+  "sourceWords": 14700,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

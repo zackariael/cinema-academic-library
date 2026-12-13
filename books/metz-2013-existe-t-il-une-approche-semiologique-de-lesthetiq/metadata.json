@@ -1,0 +1,40 @@
+{
+ "title": "Existe-t-il une approche sémiologique de l’esthétique ?",
+ "author": "Martin Lefebvre; Christian Metz",
+ "year": 2013,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 70 | 2013  varia",
+ "source": "https://journals.openedition.org/1895/4737",
+ "doi": "https://doi.org/10.4000/1895.4737",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Théorie / analyse filmique"
+ ],
+ "relevance": 48,
+ "summary": "Le 3 mai 1971, le sémiologue Christian Metz prononce une conférence au CRDP de Bordeaux lors d’un stage ICAV. C’est l’une de ses rares interventions à prendre directement pour objet des problèmes esthétiques envisagés ici au travers des relations entre sémiologie et esthétique. L’une et l’autre se fondent sur des projets totalement contradictoires qui rendent difficile, voire presque impossible, leur arrimage : la sémiologie est une science qui porte sur des objets (textes et codes) et vise l’universalité et l’objectivité ; l’esthétique ne concerne que le sujet du jugement de valeur et ne peut donc être une science. Elle vise à imposer des normes de goût. Or « former un goût, c’est mutiler le goût ». La sémiologie est d’autant plus étrangère à cette entreprise que sa propre visée est de « démonter » les codes du fait même qu’elle les étudie. Le texte manuscrit préparatoire à cette conférence, retrouvé dans les archives de Metz, est publié ici pour la première fois.",
+ "keywords": "",
+ "id": "metz-2013-existe-t-il-une-approche-semiologique-de-lesthetiq",
+ "cover": "covers/metz-2013-existe-t-il-une-approche-semiologique-de-lesthetiq.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Existe-t-il une approche sémiologique de l’esthétique ?",
+   "file": "001.html",
+   "words": 4844
+  }
+ ],
+ "wordCount": 4844,
+ "fingerprint": "existe-t-il-une-approche-semiologique-de-lesthetique|martin-lefebvre-christian-metz",
+ "contentHash": "4ca45caf38168131725152fde67c942c9cb46129",
+ "qa": {
+  "sourceWords": 4844,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

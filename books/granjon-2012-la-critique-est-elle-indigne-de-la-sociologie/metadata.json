@@ -1,0 +1,38 @@
+{
+ "title": "La critique est-elle indigne de la sociologie ?",
+ "author": "Fabien Granjon",
+ "year": 2012,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Sociologie — Sociologie, N°1, vol. 3 | 2012",
+ "source": "https://journals.openedition.org/sociologie/1176",
+ "doi": "https://doi.org/10.3917/socio.031.0075",
+ "license": "All rights reserved",
+ "licenseUrl": "",
+ "subjects": [
+  "Critique",
+  "Sociologie"
+ ],
+ "relevance": 42,
+ "summary": "L’approche critique n’a pas toujours bonne presse et les lieux du culte sociologique se prêtent parfois à son encontre au jeu des anathèmes et des excommunications. Ce qui la rend la plus dérangeante, c’est certainement son inscription dans une culture du dévoilement, de la résistance et du changement social. Cette solidarité de principe avec le progrès social entendu comme une lutte contre les dominations visant l’émancipation se couple par ailleurs à d’autres formes d’exigence, notamment celle de démystifier le principe de neutralité axiologique. La nécessité de la critique se fonde également sur un principe empirico-théorique tenant le chercheur à égale distance des affres de l’empirisme sans concepts et du théoricisme qui fait l’économie de l’administration de la preuve. C’est aussi celle du refus de l’hyperspécialisation et de la lutte contre la dispersion des sciences sociales et humaines. L’ambition de cet article n’est pas d’établir un catalogue systématique des nécessités et des vertus de la critique, mais d’en discuter quelques-uns de ses aspects parmi les plus importants, et notamment ceux envisagés par certains chercheurs comme susceptibles de justifier la proscription de la critique du champ des sciences sociales. Par-delà le picaresque académique, les liturgies et le gai savoir qui accompagnent les pathologies sociales de l’homo academicus aux prises avec la démarche critique, nous souhaiterions ainsi revenir sur ses principaux attendus et en défendre l’heuristique à la fois scientifique et sociale.",
+ "keywords": "Politique; Critique; Engagement; Epistémologie; Domination; Politics; Epistemology",
+ "id": "granjon-2012-la-critique-est-elle-indigne-de-la-sociologie",
+ "mode": "live",
+ "cover": "covers/granjon-2012-la-critique-est-elle-indigne-de-la-sociologie.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "La critique est-elle indigne de la sociologie ?",
+   "url": "https://journals.openedition.org/sociologie/1176",
+   "words": 9407
+  }
+ ],
+ "wordCount": 9407,
+ "fingerprint": "la-critique-est-elle-indigne-de-la-sociologie|fabien-granjon",
+ "qa": {
+  "verified": "2026-12-13",
+  "chaptersWithText": 1,
+  "log": []
+ }
+}

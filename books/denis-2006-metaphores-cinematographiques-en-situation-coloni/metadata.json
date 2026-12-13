@@ -1,0 +1,42 @@
+{
+ "title": "Métaphores cinématographiques en situation coloniale. Le cas de la censure française en Algérie (1945-1962)",
+ "author": "Sébastien Denis",
+ "year": 2006,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 48 | 2006  Varia",
+ "source": "https://journals.openedition.org/1895/338",
+ "doi": "https://doi.org/10.4000/1895.338",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma maghrébin",
+  "Postcolonial",
+  "Censure / controverses"
+ ],
+ "relevance": 60,
+ "summary": "La censure cinématographique en Algérie entre 1945 et 1962 a donné lieu à une lecture orientée des films de genre (notamment américains, avec les westerns, films de guerre et films d’aventures) dans l’optique particulière de la colonisation française en Algérie. La situation politique tendue, puis la guerre à partir de 1954, ont rendu nécessaires, aux yeux des censeurs civils et militaires, l’interdiction totale ou la coupure de plans ou de séquences rappelant de manière trop évidente les inégalités sociales coloniales, la position des « Européens d’Algérie », la torture mise en oeuvre par l’armée pour lutter contre le Front de libération nationale, ou encore la « rébellion » de la population algérienne. La censure du cinéma permet donc de lire en creux les injustices et les drames générés par la colonisation française.",
+ "keywords": "",
+ "id": "denis-2006-metaphores-cinematographiques-en-situation-coloni",
+ "cover": "covers/denis-2006-metaphores-cinematographiques-en-situation-coloni.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Métaphores cinématographiques en situation coloniale. Le cas de la censure française en Algérie (1945-1962)",
+   "file": "001.html",
+   "words": 8199
+  }
+ ],
+ "wordCount": 8199,
+ "fingerprint": "metaphores-cinematographiques-en-situation-coloniale-le-cas-de-la-censure-francaise-en-algerie-1945-1962|sebastien-denis",
+ "contentHash": "1f004cbf249165b9f181c750e9bd0a4aa2f57c0b",
+ "qa": {
+  "sourceWords": 8199,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

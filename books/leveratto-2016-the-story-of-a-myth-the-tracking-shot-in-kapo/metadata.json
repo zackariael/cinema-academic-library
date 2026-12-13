@@ -1,0 +1,46 @@
+{
+ "title": "The Story of a Myth : The “Tracking Shot in Kapò” or the Making of French Film Ideology",
+ "author": "Laurent Jullier; Jean-Marc Leveratto",
+ "year": 2016,
+ "lang": "en",
+ "type": "article",
+ "publisher": "Mise au point. Cahiers de l’association française des enseignants et chercheurs en cinéma et audiovisuel — Mise au point, 8 | 2016  Chapelles et querelles des théories du cinéma",
+ "source": "https://journals.openedition.org/map/2069",
+ "doi": "https://doi.org/10.4000/map.2069",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 66,
+ "summary": "Le « travelling de Kapo », formule critique de Jacques Rivette devenue un mythe de la cinéphilie orthodoxe sous l’impulsion de Serge Daney et bien d’autres intellectuels, est avant tout un lieu commun mobilisé pour légitimer un « certain regard » sur les films. L’article examine les origines du succès de ce mythe et ce qu’il révèle de la doxa en matière de consommation cinématographique, avant d’aborder le problème qu’il soulève (celui de la justesse du geste artistique) sous un autre angle, plus ouvert aux « cadres de l’expérience » (Goffman).",
+ "keywords": "visual studies; cinéphilie; critique de film; Serge Daney; Jacques Rivette; Shoah; interprétation; cinephilia; film criticism",
+ "id": "leveratto-2016-the-story-of-a-myth-the-tracking-shot-in-kapo",
+ "cover": "covers/leveratto-2016-the-story-of-a-myth-the-tracking-shot-in-kapo.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "The Story of a Myth : The “Tracking Shot in Kapò” or the Making of French Film Ideology (1/2)",
+   "file": "001.html",
+   "words": 8968
+  },
+  {
+   "n": 2,
+   "title": "The Story of a Myth : The “Tracking Shot in Kapò” or the Making of French Film Ideology (2/2)",
+   "file": "002.html",
+   "words": 2011
+  }
+ ],
+ "wordCount": 10979,
+ "fingerprint": "the-story-of-a-myth-the-tracking-shot-in-kapo-or-the-making-of-french-film-ideology|laurent-jullier-jean-marc-leveratto",
+ "contentHash": "52aa676308a489243b5cfc906e50dd6b0c41bf94",
+ "qa": {
+  "sourceWords": 10979,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

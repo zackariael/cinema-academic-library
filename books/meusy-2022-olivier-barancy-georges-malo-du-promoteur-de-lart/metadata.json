@@ -1,0 +1,40 @@
+{
+ "title": "Olivier Barancy, Georges Malo. Du promoteur de l’Art nouveau à l’architecte des premières salles de cinéma",
+ "author": "Jean-Jacques Meusy",
+ "year": 2022,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 96 | 2022  Salles - foires - cafés - Dufayel - Truffaut face à ses lectures",
+ "source": "https://journals.openedition.org/1895/9568",
+ "doi": "https://doi.org/10.4000/12y89",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 42,
+ "summary": "Il fut un temps, pas si lointain d’ailleurs, où les salles de cinéma ne rencontraient qu’un très faible intérêt de la part des historiens du cinéma. Le sujet était laissé aux historiens amateurs, souvent mus par la nostalgie consécutive aux grandes vagues de fermetures. A fortiori, le nom des architectes n’était guère évoqué hors des cercles professionnels concernés, sauf cas d’architectures tout à fait exceptionnelles. Heureusement la situation s’est largement améliorée depuis et, si des his...",
+ "keywords": "",
+ "id": "meusy-2022-olivier-barancy-georges-malo-du-promoteur-de-lart",
+ "cover": "covers/meusy-2022-olivier-barancy-georges-malo-du-promoteur-de-lart.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Olivier Barancy, Georges Malo. Du promoteur de l’Art nouveau à l’architecte des premières salles de cinéma",
+   "file": "001.html",
+   "words": 1858
+  }
+ ],
+ "wordCount": 1858,
+ "fingerprint": "olivier-barancy-georges-malo-du-promoteur-de-lart-nouveau-a-larchitecte-des-premieres-salles-de-cinema|jean-jacques-meusy",
+ "contentHash": "729d43d29771574e6b20378af76672f70762600d",
+ "qa": {
+  "sourceWords": 1858,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

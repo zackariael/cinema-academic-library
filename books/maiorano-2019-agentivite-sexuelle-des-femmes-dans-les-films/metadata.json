@@ -1,0 +1,47 @@
+{
+ "title": "Agentivité sexuelle des femmes dans les films pornographiques critiques réalisés par des femmes",
+ "author": "Julie Lavigne; Myriam Le Blanc Elie; Sabrina Maiorano",
+ "year": 2019,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "GLAD!. Revue sur le langage, le genre, les sexualités — GLAD!, 06 | 2019  Varia",
+ "source": "https://journals.openedition.org/glad/1476",
+ "doi": "https://doi.org/10.4000/glad.1476",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Critique",
+  "Genre / femmes"
+ ],
+ "relevance": 60,
+ "summary": "Dans les débuts de la commercialisation de pornographie hardcore, la pornographie hétérosexuelle met en scène une sexualité généralement non simulée où le plaisir des femmes est secondaire par rapport à celui de l’homme. En réaction à cette production, s’est développée une pornographie féministe qui place au centre de ses réalisations la sexualité des femmes cis ou des personnes trans, qu’elles soient hétérosexuelles, lesbiennes, bisexuelles, fluides, pansexuelles ou queer. Nous avons analysé un corpus de 38 films pornographiques féministes afin de dégager les scripts sexuels mis en scène. Cet article cible la question de l’agentivité sexuelle des femmes, opérationnalisée en trois marqueurs : l’expression du consentement, l’expression des préférences sexuelles et la remise en question du script hétérosexuel traditionnel. L’analyse des films composant notre corpus nous permet de confirmer la présence accrue de représentations de femmes agentives sexuellement.",
+ "keywords": "pornographies féministes; agentivité sexuelle; théorie des scripts sexuels; représentation de la sexualité; feminist pornographies; sexual agency; sexual script theory; sexual representation; Recherches",
+ "id": "maiorano-2019-agentivite-sexuelle-des-femmes-dans-les-films",
+ "cover": "covers/maiorano-2019-agentivite-sexuelle-des-femmes-dans-les-films.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Agentivité sexuelle des femmes dans les films pornographiques critiques réalisés par des femmes (1/2)",
+   "file": "001.html",
+   "words": 8953
+  },
+  {
+   "n": 2,
+   "title": "Agentivité sexuelle des femmes dans les films pornographiques critiques réalisés par des femmes (2/2)",
+   "file": "002.html",
+   "words": 2477
+  }
+ ],
+ "wordCount": 11430,
+ "fingerprint": "agentivite-sexuelle-des-femmes-dans-les-films-pornographiques-critiques-realises-par-des-femmes|julie-lavigne-myriam-le-blanc-elie-sabrina-maiorano",
+ "contentHash": "f980a24eb2d8fab8f7bb2ea0488852be4e07ed7d",
+ "qa": {
+  "sourceWords": 11430,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

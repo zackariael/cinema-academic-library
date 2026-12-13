@@ -1,0 +1,41 @@
+{
+ "title": "Les cinémas arabes en tournée et en tournage festivalier",
+ "author": "Gemma Ventura-Mustienes",
+ "year": 2013,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Revue des mondes musulmans et de la Méditerranée — Revue des mondes musulmans et de la Méditerranée, 134 | 2013  Cinémas arabes du XXIe siècle. Nouveaux territoires, nouveaux enjeux",
+ "source": "https://journals.openedition.org/remmm/8201",
+ "doi": "https://doi.org/10.4000/remmm.8201",
+ "license": "CC BY-NC-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+ "subjects": [
+  "Cinéma arabe",
+  "Festivals"
+ ],
+ "relevance": 60,
+ "summary": "Au cours des deux dernières décennies, les festivals de cinéma arabe se sont multipliés partout dans le monde, à l'intérieur et à l'extérieur des frontières du monde arabe. Leurs fonctions et leurs actions sont complexes. D'un côté, ils cherchent à diffuser le cinéma arabe, à faire connaître les sociétés qu'il dépeint et où il est créé. De l'autre, ils agissent sur l'imaginaire des sociétés réceptrices mais aussi, en retour, sur les créations cinématographiques elles-mêmes. Afin d’illustrer ce sujet, l'étude se fonde sur un échantillon de festivals sélectionnés en fonction de leur longévité et de leur situation géographique. Tous les festivals mentionnés ont donc existé pendant au moins cinq ans ou ont lieu depuis 2009 sur les cinq continents. La mission et le format de la première édition de ces festivals ont servi de base à cette analyse, ce qui permet d'établir un lien entre ces événements cinématographiques et les contextes politiques, sociaux et culturels dans lesquels ils s'inscrivent.",
+ "keywords": "société civile; festival de cinéma; cinéma arabe; diplomatie culturelle; construction de l’imaginaire; civil society; film festival; Arab cinema; cultural diplomacy; imaginary construction",
+ "id": "ventura-mustienes-2013-les-cinemas-arabes-en-tournee-et-en-t",
+ "cover": "covers/ventura-mustienes-2013-les-cinemas-arabes-en-tournee-et-en-t.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Les cinémas arabes en tournée et en tournage festivalier",
+   "file": "001.html",
+   "words": 4905
+  }
+ ],
+ "wordCount": 4905,
+ "fingerprint": "les-cinemas-arabes-en-tournee-et-en-tournage-festivalier|gemma-ventura-mustienes",
+ "contentHash": "27a400c4d8b1f3a2c5115e3c2698861027bee386",
+ "qa": {
+  "sourceWords": 4905,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

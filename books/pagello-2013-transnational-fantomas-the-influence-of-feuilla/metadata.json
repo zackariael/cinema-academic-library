@@ -1,0 +1,46 @@
+{
+ "title": "Transnational Fantômas: The Influence of Feuillade’s Series on International Cinema during the 1910s",
+ "author": "Federico Pagello",
+ "year": 2013,
+ "lang": "en",
+ "type": "article",
+ "publisher": "Belphégor. Littérature populaire et culture médiatique — Belphégor, 11-1 | 2013  Fantômas dans le siècle",
+ "source": "https://journals.openedition.org/belphegor/125",
+ "doi": "https://doi.org/10.4000/belphegor.125",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Transnational / migrations"
+ ],
+ "relevance": 48,
+ "summary": "This paper analyzes the international distribution of Louis Feuillade’s adaptations of Fantômas novels and their large influence on foreign cinemas. It emphases the global success of Feuillade’s films, as well as the unevenness characterising their reception and assimilation by non-French cultural industries. A highly controversial character and a key player in the relationship between cinema and literature during the crucial years when the feature and serial films boosted and legitimized the film industry, Fantômas is without any doubt an exemplary case study of the transnational and transmediatic circulation of popular fiction.",
+ "keywords": "Fantômas; Raffles; Lupin; Zigomar; Za la Mort; Ultus; transnational circulation; crime fiction; silent cinema; la secta de los misteriosos; Feuillade Louis; Ghione Emilio; Trauberg Leonid; Eisenstein Sergei",
+ "id": "pagello-2013-transnational-fantomas-the-influence-of-feuilla",
+ "cover": "covers/pagello-2013-transnational-fantomas-the-influence-of-feuilla.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Transnational Fantômas: The Influence of Feuillade’s Series on International Cinema during the 1910s (1/2)",
+   "file": "001.html",
+   "words": 8945
+  },
+  {
+   "n": 2,
+   "title": "Transnational Fantômas: The Influence of Feuillade’s Series on International Cinema during the 1910s (2/2)",
+   "file": "002.html",
+   "words": 1760
+  }
+ ],
+ "wordCount": 10705,
+ "fingerprint": "transnational-fantomas-the-influence-of-feuillades-series-on-international-cinema-during-the-1910s|federico-pagello",
+ "contentHash": "a319cbbfed675d54acf4e0cae7a911258573c808",
+ "qa": {
+  "sourceWords": 10705,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

@@ -1,0 +1,40 @@
+{
+ "title": "« ImpersoNations » : cinéma national, imaginaires historiques et nouveau cinéma européen",
+ "author": "Thomas Elsaesser",
+ "year": 2013,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Mise au point. Cahiers de l’association française des enseignants et chercheurs en cinéma et audiovisuel — Mise au point, 5 | 2013  Le cinéma européen et les langues",
+ "source": "https://journals.openedition.org/map/1315",
+ "doi": "https://doi.org/10.4000/map.1315",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 60,
+ "summary": "La question du capital culturel propre à la diversité linguistique de l’Europe reste entière. Quels sont les avantages et les inconvénients de cet éventail de langues dans le cinéma ? Les films, quand ils franchissent les frontières, sont souvent doublés. Or, comme un bon jeu d’acteur représente une symbiose très particulière entre le corps, la gestuelle, la voix et l’intonation, les amateurs de cinéma ne peuvent se passer des films tournés dans leur propre langue. A l’instar du son, qui revêt une importance toujours plus grande lorsqu’on regarde un film, la langue, l’accent, le grain et le timbre de la voix « complètent » l’image et s’avèrent indispensables pour la comprendre. Ce texte vise à examiner la tension paradoxale entre « une frontière infranchissable » et « un complément indispensable », dans un contexte historique et conceptuel plus large.Il interroge comment forger une nouvelle analyse du patrimoine cinématographique européen récent en soulevant la question d’un cinéma « post-national ».",
+ "keywords": "cinéma européen; cinéma post-national; médias; nation; constructivisme; european cinema; post-national cinema; media; constructivism",
+ "id": "elsaesser-2013-impersonations-cinema-national-imaginaires-hi",
+ "cover": "covers/elsaesser-2013-impersonations-cinema-national-imaginaires-hi.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "« ImpersoNations » : cinéma national, imaginaires historiques et nouveau cinéma européen",
+   "file": "001.html",
+   "words": 8387
+  }
+ ],
+ "wordCount": 8387,
+ "fingerprint": "impersonations-cinema-national-imaginaires-historiques-et-nouveau-cinema-europeen|thomas-elsaesser",
+ "contentHash": "8b4c242cc70972650f09c255afc2628c7eedca0a",
+ "qa": {
+  "sourceWords": 8387,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

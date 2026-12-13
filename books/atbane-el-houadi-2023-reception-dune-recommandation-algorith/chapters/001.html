@@ -1,0 +1,829 @@
+<div lang="fr" class="cal-chapter">
+<h1>Réception d’une recommandation algorithmique basée sur les dispositifs de réalisation des films documentaires</h1>
+<div class="text wResizable">
+<h1 class="texte"><a href="#tocfrom1n1" id="tocto1n1">Introduction</a></h1>
+<div class="textandnotes">
+<ul class="sidenotes">
+<li><span class="num">1</span> Il est bien entendu possible de suivre la carrière de quelques cinéastes confirmés mais la grande m <a href="#ftn1">(...)</a></li>
+</ul>
+<p class="texte"><small>[§1] </small>Le développement massif des plateformes de vidéo à la demande lors de la dernière décennie conduit à une surabondance d’offres légales de films sur Internet. Que ce soit sur des plateformes généralistes (Netflix, Prime Vidéo, MyCanal, UniversCiné, etc.) ou spécialisées (Mubi, Dafilms, Les Yeux Doc, Spicee, Tënk, etc.), le public qui apprécie le cinéma documentaire peut consulter des catalogues composés de plusieurs milliers de titres. Or, contrairement au cinéma de fiction, pour faire face à cet hyperchoix, le spectateur ne peut pas s’appuyer sur des repères socio-sémiotiques tels que la notoriété du réalisateur<a class="footnotecall" href="#ftn1" id="bodyftn1">1</a>, le casting des comédiens, ou la classification par genres cinématographiques (Delaporte, 2019).</p>
+</div>
+<div class="textandnotes">
+<ul class="sidenotes">
+<li><span class="num">2</span> Le programme AlgoDoc (Algorithme de recommandation de films Documentaires) a été financé par la rég <a href="#ftn2">(...)</a></li>
+<li><span class="num">3</span> Tënk diffuse depuis 2016 des documentaires d’auteurs marginalisés par la production télévisée forte <a href="#ftn3">(...)</a></li>
+<li><span class="num">4</span> La notion d’appropriation est considérée ici comme une pratique sociale engageant « des processus c <a href="#ftn4">(...)</a></li>
+</ul>
+<p class="texte"><small>[§2] </small>Dans ce contexte, le programme de recherche AlgoDoc<a class="footnotecall" href="#ftn2" id="bodyftn2">2</a> a pour objectif de concevoir une preuve de concept qui vise à montrer qu’il est possible de recommander autrement le cinéma documentaire. Afin de proposer une alternative aux recommandations algorithmiques fondées principalement sur une classification thématique, le réalisateur ou la période de production, un jeu de métadonnées inédit a été élaboré pour caractériser les multiples agencements possibles du dispositif de réalisation documentaire. Cet article présente l’analyse de la réception de cette preuve de concept avec les utilisateurs finaux de la plateforme Tënk<a class="footnotecall" href="#ftn3" id="bodyftn3">3</a>. Notre problématique consiste à interroger les différentes manières dont un panel d’abonnés cinéphiles de la plateforme s’approprie<a class="footnotecall" href="#ftn4" id="bodyftn4">4</a> les recommandations algorithmiques basées sur un dispositif de réalisation similaire. Les recommandations font-elles sens pour ce public initié au documentaire de création ? Les liens de proximité entre les films sont-ils compris et jugés cohérents pour ce groupe d’abonnés cinéphiles ?</p>
+</div>
+<p class="texte"><small>[§3] </small>Pour répondre à ces questionnements, notre démarche s’inscrit dans le sillage d’une « recherche-projet en design » (Findeli, 2015). Il s’agit d’adopter une méthodologie de conception <em>exploratoire, itérative et réflexive</em> focalisée sur la résolution de problème (Gentès, 2017 ; Zacklad, 2017). Suivant ce raisonnement, notre approche interdisciplinaire en sciences de l’information et de la communication convoque trois courants de recherche. Premièrement, des travaux qui théorisent le cinéma documentaire sous un prisme sémio-pragmatique et communicationnel (Nichols, 2010 [2001] ; Niney, 2009 ; Caillet, 2014 ; Odin, 2011 ; Lioult, 2019 [2004]). Deuxièmement, des recherches qui interrogent l’évolution historique des pratiques cinéphiles sur Internet (Jullier et Leveratto, 2010 ; Allard, 2000 ; Gimello-Mesplomb, 2015 ; Taillibert, 2020). Et troisièmement, des études qui analysent les modes de recommandations algorithmiques mis en œuvre par les acteurs des industries culturelles pour valoriser leurs catalogues (Ménard, 2014 ; Cardon, 2015 ; Vayre, 2017 ; Delcroix, 2018 ; Drumont, Countant <em>et al.</em>, 2018 ; Beuscart, Couavoux <em>et al.</em>, 2019 ; Farchy et Denis, 2020).</p>
+<p class="texte"><small>[§4] </small>Dans un premier temps, l’article expose la méthodologie mise en œuvre pour concevoir cette recommandation algorithmique. Dans un deuxième temps, l’analyse focalise sur la manière dont la proposition de films est collectivement interprétée par un panel de 11 abonnés cinéphiles de Tënk. Dans un troisième temps, les dynamiques d’appropriation individuelles sont explicitées afin de dégager différentes postures interprétatives. Pour conclure, les apports et limites de cette recommandation sont discutés afin d’ébaucher des pistes de réflexion sur la médiation algorithmique du cinéma documentaire.</p>
+<h1 class="texte"><a href="#tocfrom1n2" id="tocto1n2">Présentation de la méthodologie expérimentale</a></h1>
+<h2 class="texte"><a href="#tocfrom2n1" id="tocto2n1">Processus de conception de la preuve de concept</a></h2>
+<p class="texte"><small>[§5] </small>La méthodologie adoptée pour concevoir cette recommandation algorithmique basée sur le dispositif de réalisation se décompose en quatre grandes étapes.</p>
+<ol class="texte">
+<li>
+<div class="textandnotes">
+<ul class="sidenotes">
+<li><span class="num">5</span> Les <em>personæ</em> se définissent comme<em> </em>« des archétypes d’utilisateurs créés à partir de données réelles  <a href="#ftn5">(...)</a></li>
+</ul>
+<p class="texte">En amont de l’expérimentation, une analyse des besoins des abonnés de Tënk a permis de construire une série <em>personae</em><a class="footnotecall" href="#ftn5" id="bodyftn5">5</a>. Ce diagnostic des usages de la plateforme conduit à l’idée que les utilisateurs cinéphiles de Tënk s’intéressent davantage au dispositif de réalisation (les partis pris de mise en scène) qu’à la thématique abordée par les films (leur sujet). Ce constat constitue le postulat initial de cette étude.</p>
+</div>
+</li>
+<li>
+<div class="textandnotes">
+<ul class="sidenotes">
+<li><span class="num">6</span> La construction de ce modèle théorique est discutée dans une publication antérieure (Gantier, Givoi <a href="#ftn6">(...)</a></li>
+</ul>
+<p class="texte">Le concept de « dispositif de réalisation » a ensuite été formalisé pour construire une nouvelle catégorisation du cinéma documentaire. Ce concept se définit comme un agencement complexe de différents éléments qui conditionnent la <em>praxis</em> du cinéaste. Le dispositif de réalisation s’avère particulièrement heuristique pour caractériser la pratique documentaire, c’est-à-dire « la stratégie de tournage, l’agencement, ou encore le protocole du film, qui structure sa mise en scène et qui concourt à la production d’un certain effet » (Caillet, 2014, p. 15). Afin de catégoriser la grande variété des dispositifs de réalisation, un modèle théorique a permis d’identifier les multiples interactions possibles entre 6 entités : la personne filmant, la personne filmée, la situation filmée, les matériaux filmiques, le texte filmique et le public<a class="footnotecall" href="#ftn6" id="bodyftn6">6</a>.</p>
+</div>
+</li>
+<li>
+<div class="textandnotes">
+<ul class="sidenotes">
+<li><span class="num">7</span> Michèle Hudon (2012) définit un thésaurus comme un langage documentaire dont le vocabulaire contrôl <a href="#ftn7">(...)</a></li>
+<li><span class="num">8</span> L’ensemble du corpus indexé est détaillé dans le rapport technique de programme AlgoDoc (Gantier, K <a href="#ftn8">(...)</a></li>
+</ul>
+<p class="texte">Sur la base de ce modèle théorique, un thésaurus<a class="footnotecall" href="#ftn7" id="bodyftn7">7</a> a été structuré afin de pouvoir indexer les différentes caractéristiques du dispositif de réalisation documentaire. Un corpus de 331 films documentaires (représentatifs du catalogue de Tënk) a ensuite été indexé par une documentaliste audiovisuelle pendant 12 mois. Chaque film a fait l’objet d’une indexation détaillée, au moyen de dix descripteurs, validés par un panel d’experts du domaine<a class="footnotecall" href="#ftn8" id="bodyftn8">8</a>. En résumé, notre approche algorithmique est centrée sur la description sémantique des différents dispositifs de réalisation et se distingue totalement des démarches focalisées sur les traces de navigation des utilisateurs (Kembellec, Chartron <em>et al.</em>, 2014).</p>
+</div>
+</li>
+<li>
+<div class="textandnotes">
+<ul class="sidenotes">
+<li><span class="num">9</span> Voir Gantier, Givois <em>et al.</em> (2020) pour les choix des différentes variables et pondérations adoptée <a href="#ftn9">(...)</a></li>
+</ul>
+<p class="texte">Le jeu de métadonnées a été ingéré dans l’algorithme fourni par la société Spideo de manière à calculer la distance vectorielle entre chaque film<a class="footnotecall" href="#ftn9" id="bodyftn9">9</a>. Pour conclure, l’objectif de cette preuve de concept est de guider vers de nouvelles catégories d’usage, afin d’introduire de nouvelles fonctionnalités ou variables à des systèmes algorithmiques préexistants (Roth et Poiroux, 2022).</p>
+</div>
+</li>
+</ol>
+<h2 class="texte"><a href="#tocfrom2n2" id="tocto2n2">Analyse de la réception avec les utilisateurs finaux</a></h2>
+<div class="textandnotes">
+<ul class="sidenotes">
+<li><span class="num">10</span> Pour l’évolution du concept de communauté interprétative dont la genèse revient à Stanley Fish se r <a href="#ftn10">(...)</a></li>
+</ul>
+<p class="texte"><small>[§6] </small>En 2022, la direction de Tënk revendique environ 20 000 utilisateurs dont le cœur de cible est constitué d’une communauté cinéphile qui partage un goût commun pour le documentaire d’auteur. L’hypothèse défendue dans cette étude est que ce public spécialisé constitue une communauté interprétative<a class="footnotecall" href="#ftn10" id="bodyftn10">10</a>. Selon Jean-Pierre Esquenazi « participer à une communauté d’interprétation signifie maîtriser différents ensembles de catégories permettant de classer et d’appréhender un type d’œuvre donné. Les membres d’une même communauté d’interprétation disposent d’une même perspective sur l’œuvre, ce qui ne garantit pas qu’ils la comprendront de la même façon mais qu’ils invoqueront des critères analogues pour justifier le sens qu’ils lui attribuent. » (2007, p. 77). Afin de construire un échantillon représentatif de cette population, 282 abonnés ont été contactés par e-mail avec le critère commun que chaque participant ait visionné au minimum 40 documentaires sur Tënk. En février 2022, 11 entretiens directifs (5 hommes et 6 femmes) d’une durée de 90 minutes ont été menés et enregistrés en visioconférence.</p>
+</div>
+<p class="titreillustration"><strong>Tableau 1.</strong> Caractéristiques du panel d’abonnés cinéphiles de Tënk.</p>
+<div class="textandnotes">
+<ul class="sidenotes">
+<li><span class="num">11</span> Le panel a été anonymisé avec des prénoms de substitution.</li>
+<li><span class="num">12</span> Données déclaratives recueillies par questionnaire lors du recrutement du panel.</li>
+<li><span class="num">13</span> Données extraits du CMS Kinow qui considère qu’un film a été vu lorsque 50 % de sa durée a été lu.</li>
+<li><span class="num">14</span> Donnée neutralisée car l’abonné bénéficie d’un abonnement collectif.</li>
+</ul>
+<table class="texte" dir="ltr" id="Table1">
+<tr>
+<td>
+<p class="texte">N° abonné</p>
+</td>
+<td>
+<p class="texte"><strong>Prénom</strong><sup><a class="footnotecall" href="#ftn11" id="bodyftn11">11</a></sup></p>
+</td>
+<td>
+<p class="texte"><strong>Âge</strong></p>
+</td>
+<td>
+<p class="texte"><strong>Profession</strong></p>
+</td>
+<td>
+<p class="texte"><strong>Date d’abonnement</strong></p>
+</td>
+<td>
+<p class="texte"><strong>Films vus du corpus</strong><sup><a class="footnotecall" href="#ftn12" id="bodyftn12">12</a></sup></p>
+</td>
+<td>
+<p class="texte"><strong>Films vus sur Tënk</strong><sup><a class="footnotecall" href="#ftn13" id="bodyftn13">13</a></sup></p>
+</td>
+</tr>
+<tr>
+<td>
+<p class="texte">A1</p>
+</td>
+<td>
+<p class="texte">David</p>
+</td>
+<td>
+<p class="texte">58</p>
+</td>
+<td>
+<p class="texte">Chercheur en mathématiques</p>
+</td>
+<td>
+<p class="texte">30 avril 2020</p>
+</td>
+<td>
+<p class="texte">331</p>
+</td>
+<td>
+<p class="texte">269</p>
+</td>
+</tr>
+<tr>
+<td>
+<p class="texte">A2</p>
+</td>
+<td>
+<p class="texte">Aline</p>
+</td>
+<td>
+<p class="texte">42</p>
+</td>
+<td>
+<p class="texte">Éducatrice spécialisée</p>
+</td>
+<td>
+<p class="texte">10 février 2020</p>
+</td>
+<td>
+<p class="texte">128</p>
+</td>
+<td>
+<p class="texte">174</p>
+</td>
+</tr>
+<tr>
+<td>
+<p class="texte">A3</p>
+</td>
+<td>
+<p class="texte">Hélène</p>
+</td>
+<td>
+<p class="texte">63</p>
+</td>
+<td>
+<p class="texte">Oléologue</p>
+</td>
+<td>
+<p class="texte">7 janvier 2019</p>
+</td>
+<td>
+<p class="texte">51</p>
+</td>
+<td>
+<p class="texte">43</p>
+</td>
+</tr>
+<tr>
+<td>
+<p class="texte">A4</p>
+</td>
+<td>
+<p class="texte">Joséphine</p>
+</td>
+<td>
+<p class="texte">33</p>
+</td>
+<td>
+<p class="texte">Étudiante en cinéma et programmatrice en festival</p>
+</td>
+<td>
+<p class="texte">19 juin 2017</p>
+</td>
+<td>
+<p class="texte">86</p>
+</td>
+<td>
+<p class="texte">270</p>
+</td>
+</tr>
+<tr>
+<td>
+<p class="texte">A5</p>
+</td>
+<td>
+<p class="texte">Marianne</p>
+</td>
+<td>
+<p class="texte">68</p>
+</td>
+<td>
+<p class="texte">Institutrice et éducatrice retraitée</p>
+</td>
+<td>
+<p class="texte">7 juillet 2017</p>
+</td>
+<td>
+<p class="texte">63</p>
+</td>
+<td>
+<p class="texte">260</p>
+</td>
+</tr>
+<tr>
+<td>
+<p class="texte">A6</p>
+</td>
+<td>
+<p class="texte">Nadia</p>
+</td>
+<td>
+<p class="texte">28</p>
+</td>
+<td>
+<p class="texte">Comédienne de théâtre</p>
+</td>
+<td>
+<p class="texte">7 janvier 2020</p>
+</td>
+<td>
+<p class="texte">47</p>
+</td>
+<td>
+<p class="texte">86</p>
+</td>
+</tr>
+<tr>
+<td>
+<p class="texte">A7</p>
+</td>
+<td>
+<p class="texte">Adeline</p>
+</td>
+<td>
+<p class="texte">39</p>
+</td>
+<td>
+<p class="texte">Productrice d’olives et réalisatrice</p>
+</td>
+<td>
+<p class="texte">11 décembre 2017</p>
+</td>
+<td>
+<p class="texte">61</p>
+</td>
+<td>
+<p class="texte">286</p>
+</td>
+</tr>
+<tr>
+<td>
+<p class="texte">A8</p>
+</td>
+<td>
+<p class="texte">Alain</p>
+</td>
+<td>
+<p class="texte">83</p>
+</td>
+<td>
+<p class="texte">Directeur retraité de centre médico-psycho-pédagogique</p>
+</td>
+<td>
+<p class="texte">1er novembre 2018</p>
+</td>
+<td>
+<p class="texte">91</p>
+</td>
+<td>
+<p class="texte">156</p>
+</td>
+</tr>
+<tr>
+<td>
+<p class="texte">A9</p>
+</td>
+<td>
+<p class="texte">Vincent</p>
+</td>
+<td>
+<p class="texte">62</p>
+</td>
+<td>
+<p class="texte">Comédien et metteur en scène de spectacle vivant</p>
+</td>
+<td>
+<p class="texte">2 janvier 2018</p>
+</td>
+<td>
+<p class="texte">74</p>
+</td>
+<td>
+<p class="texte">249</p>
+</td>
+</tr>
+<tr>
+<td>
+<p class="texte">A10</p>
+</td>
+<td>
+<p class="texte">Éric</p>
+</td>
+<td>
+<p class="texte">44</p>
+</td>
+<td>
+<p class="texte">Professeur-documentaliste</p>
+</td>
+<td>
+<p class="texte">9 novembre 2017</p>
+</td>
+<td>
+<p class="texte">31</p>
+</td>
+<td>
+<p class="texte">/<a class="footnotecall" href="#ftn14" id="bodyftn14">14</a></p>
+</td>
+</tr>
+<tr>
+<td>
+<p class="texte">A11</p>
+</td>
+<td>
+<p class="texte">Benjamin</p>
+</td>
+<td>
+<p class="texte">26</p>
+</td>
+<td>
+<p class="texte">Assistant-monteur</p>
+</td>
+<td>
+<p class="texte">23 février 2019</p>
+</td>
+<td>
+<p class="texte">27</p>
+</td>
+<td>
+<p class="texte">102</p>
+</td>
+</tr>
+</table>
+</div>
+<p class="texte"><small>[§7] </small>L’ensemble du panel partage une fréquence de visionnage importante sur Tënk. La valeur moyenne de consultation (pendant la durée variable de leur abonnement) est de 189 documentaires et la valeur médiane de 211 films. Par ailleurs, 6 abonnés sur 11 témoignent d’une fréquentation de festivals spécialisés tels que les États généraux du film documentaire (Lussas), le Mois du documentaire (France) ou encore le Cinéma du réel (Paris). Cette pratique culturelle favorise l’acquisition d’un vocabulaire idiomatique pour parler des différentes démarches cinématographiques qui composent le champ de la création documentaire. 5 abonnés sur 11 ont également participé à la fabrication d’un film ou à la construction d’une programmation dans le cadre d’une projection publique. Il s’agit par conséquent d’un public d’initiés dotés d’une littératie médiatique importante et pour certains d’un savoir-faire de praticien.</p>
+<h2 class="texte"><a href="#tocfrom2n3" id="tocto2n3">Simulation d’un scénario d’usage</a></h2>
+<p class="texte"><small>[§8] </small>Le protocole expérimental propose de simuler une séquence de visionnage de films documentaires diffusés par Tënk. Le point de départ consiste à demander à l’abonné de choisir un film qu’il a vu et particulièrement apprécié pour la qualité de son dispositif de réalisation. Sur la base de ce film de référence (<em>input</em>), les quatre documentaires du corpus dont le dispositif est le plus proche sont recommandés à l’abonné (<em>output</em>). À ces quatre œuvres, un film « contrôle », qui ne possède aucun lien avec le film de référence, est ajouté manuellement par l’équipe de chercheurs. Chaque membre du panel dispose ainsi d’une liste de 5 documentaires classés par ordre alphabétique avec un résumé et un lien Viméo pour visionner les documentaires à l’endroit de son choix pendant un délai d’une semaine.</p>
+<div class="textandnotes">
+<ul class="sidenotes">
+<li><span class="num">15</span> L’ensemble des films sont documentés dans la base de données du portail film-documentaire.fr.</li>
+</ul>
+<p class="titreillustration"><strong>Tableau 2.</strong> Recommandation personnalisée fabriquée pour l’expérimentation<a class="footnotecall" href="#ftn15" id="bodyftn15">15</a></p>
+</div>
+<table class="texte" dir="ltr" id="Table2">
+<tr>
+<td>
+<p class="texte">Abonné</p>
+</td>
+<td>
+<p class="texte"><strong>Film choisi <br/>par l’abonné (</strong><em><strong>Input</strong></em><strong>)</strong></p>
+</td>
+<td>
+<p class="texte"><strong>Films recommandés par l’algorithme (</strong><em><strong>Output</strong></em><strong>)</strong></p>
+</td>
+<td>
+<p class="texte"><strong>Film introduit manuellement (contrôle)</strong></p>
+</td>
+</tr>
+<tr>
+<td>
+<p class="texte">David</p>
+</td>
+<td>
+<p class="texte"><em>– Chris the Swiss </em>(Kofmel, 2018)</p>
+</td>
+<td>
+<p class="texte"><em><span lang="en">– Carré 35 </span></em><span lang="en">(Caravaca, 2017)</span></p>
+<p class="texte"><em><span lang="en">– Countdown</span></em><span lang="en"> (Stonys, 2004)</span></p>
+<p class="texte"><em><span lang="en">– Klara Heydebreck…</span></em><span lang="en"> </span>(Fechner, 1969)</p>
+<p class="texte"><em>– Maguy Marin…</em> (Mambouch, 2018)</p>
+</td>
+<td>
+<p class="texte"><em>– Terrestres</em> (Rajotte, 2020)</p>
+</td>
+</tr>
+<tr>
+<td>
+<p class="texte">Aline</p>
+</td>
+<td>
+<p class="texte"><em>– Dernières nouvelles… </em>(Bertuccelli, 2016)</p>
+</td>
+<td>
+<p class="texte"><em>– Avec un intérêt… </em>(Reidemeister, 1983)</p>
+<p class="texte"><em>– C’est pour de faux</em> (Maire, 2019)</p>
+<p class="texte"><em>– Le Plein pays</em> (Boutet, 2009)</p>
+<p class="texte"><em>– Scheme Birds</em> (Hallin, Fiske, 2019)</p>
+</td>
+<td>
+<p class="texte"><em>– Bab Sebta </em>(Maroufi 2019)</p>
+</td>
+</tr>
+<tr>
+<td>
+<p class="texte">Hélène</p>
+</td>
+<td>
+<p class="texte"><em>– StepAcross… </em>(Humbert et Penzel, 1990)</p>
+</td>
+<td>
+<p class="texte"><em>– Appel à l’anxiété… </em>(Klodawsky, 2013)</p>
+<p class="texte"><em>– Et la vie</em> (Gheerbrant, 1990)</p>
+<p class="texte"><em>– Fremd</em> (Fassbender, 2011)</p>
+<p class="texte"><em>– Gigi… </em>(Dervaux et Abdellaoui, 1996)</p>
+</td>
+<td>
+<p class="texte"><em>– Our city</em> (Tarantino 2015)</p>
+</td>
+</tr>
+<tr>
+<td>
+<p class="texte">Joséphine</p>
+</td>
+<td>
+<p class="texte"><em>– La Ronde</em> (Perrin, 2018)</p>
+</td>
+<td>
+<p class="texte"><em>– Nuit sur Kepler…</em> (Voit, 2019)</p>
+<p class="texte"><em>– Libre</em> (Toesca, 2018)</p>
+<p class="texte"><em>– Pedra… </em>(Parente etVarenne, 2019)</p>
+<p class="texte"><em>– La Ravine</em> (Verneret, 2018)</p>
+</td>
+<td>
+<p class="texte"><em>– Voisins</em> (McLaren, 1952)</p>
+</td>
+</tr>
+<tr>
+<td>
+<p class="texte">Marianne</p>
+</td>
+<td>
+<p class="texte"><em>– Terrestres </em>(Rajotte, 2020)</p>
+</td>
+<td>
+<p class="texte"><em>– Il pianeta azzurro</em> (Piavoli, 1982)</p>
+<p class="texte"><em>– Les Hommes</em> (Michel, 2006)</p>
+<p class="texte"><em><span lang="en">– Lightning Dance</span></em><span lang="en"> (Bengolea, 2018)</span></p>
+<p class="texte"><em><span lang="en">– Normal</span></em><span lang="en"> (Tulli, 2019)</span></p>
+</td>
+<td>
+<p class="texte"><em>– Voisins</em> (McLaren, 1952)</p>
+</td>
+</tr>
+<tr>
+<td>
+<p class="texte">Nadia</p>
+</td>
+<td>
+<p class="texte"><em>– Lift</em> (Isaacs, 2001)</p>
+</td>
+<td>
+<p class="texte"><em>– Secteur 545</em> (Creton, 2004)</p>
+<p class="texte"><em>– Oumoun</em> (Ghammam, 2017)</p>
+<p class="texte"><em>– Le Village</em> (Simon, 2019)</p>
+<p class="texte"><em>– Les Glaneurs… </em>(Varda, 2002)</p>
+</td>
+<td>
+<p class="texte"><em>– The Dam</em> (Koniarz, 2018)</p>
+</td>
+</tr>
+<tr>
+<td>
+<p class="texte">Adeline</p>
+</td>
+<td>
+<p class="texte"><em>– Les Arbres… </em>(Colombo et De Luca, 2015)</p>
+</td>
+<td>
+<p class="texte"><em><span lang="en">– Wild relatives</span></em><span lang="en"> (Manna, 2017, 65 min)</span></p>
+<p class="texte"><em><span lang="en">– L’Esprit… </span></em>(Manchematin et Steyer, 2018)</p>
+<p class="texte"><em>– Ur-Musig</em> (Schläpfer, 1993)</p>
+<p class="texte"><em>– Les Poussières</em> (Franju, 1954)</p>
+</td>
+<td>
+<p class="texte"><em>– Machini</em> (Tétshim, 2019)</p>
+</td>
+</tr>
+<tr>
+<td>
+<p class="texte">Alain</p>
+</td>
+<td>
+<p class="texte"><em>– Le Village</em>, ép. 1 (Simon, 2019)</p>
+</td>
+<td>
+<p class="texte"><em>– L’Assemblée</em> (Otero, 2017)</p>
+<p class="texte"><em>– Cette télévision… </em>(Otero, 1997)</p>
+<p class="texte"><em><span lang="en">– Absolut Warhola</span></em><span lang="en"> (Mucha, 2001)</span></p>
+<p class="texte"><em><span lang="en">– Wolves at the border</span></em><span lang="en"> (Páv, 2020)</span></p>
+</td>
+<td>
+<p class="texte"><em>– Allegro… </em>(Froment, 2017)</p>
+</td>
+</tr>
+<tr>
+<td>
+<p class="texte">Vincent</p>
+</td>
+<td>
+<p class="texte"><em>– L’Île aux fleurs </em>(Furtado, 1989)</p>
+</td>
+<td>
+<p class="texte"><em><span lang="en">– After Work</span></em><span lang="en"> (Pinget, 2020)</span></p>
+<p class="texte"><em><span lang="en">– Art TOTAL</span></em><span lang="en"> (Excoffier, Pacotte, 2000)</span></p>
+<p class="texte"><em>– Contretemps</em> (Pollet, 1988)</p>
+<p class="texte"><em>– Le Temps des bouffons</em> (Falardeau, 1985)</p>
+</td>
+<td>
+<p class="texte"><em>– My Father’s Tools</em> (Condo, 2016)</p>
+</td>
+</tr>
+<tr>
+<td>
+<p class="texte">Éric</p>
+</td>
+<td>
+<p class="texte"><em>– Nostalgie… </em>(Guzman, 2010)</p>
+</td>
+<td>
+<p class="texte"><em>– L’Ordre</em> (Pollet 1973, 42 minutes)</p>
+<p class="texte"><em>– Le Temps des bouffons</em> (Falardeau, 1985)</p>
+<p class="texte"><em><span lang="en">– No Olvidar</span></em><span lang="en"> (Agüero, 1982)</span></p>
+<p class="texte"><em><span lang="en">– Nuit debout</span></em><span lang="en"> (Makengo, 2019)</span></p>
+</td>
+<td>
+<p class="texte"><em>– À travers Jann</em> (Juge, 2019)</p>
+</td>
+</tr>
+<tr>
+<td>
+<p class="texte">Benjamin</p>
+</td>
+<td>
+<p class="texte"><em>– Nijuman no Borei… </em>(Périot, 2007)</p>
+</td>
+<td>
+<p class="texte"><em>– El Cementerio… </em>(Yero, 2018)</p>
+<p class="texte"><em>– Ligne noire</em> (Olexa et Scalisi, 2017)</p>
+<p class="texte"><em>– Paraiso</em> (Guerrero, 2006)</p>
+<p class="texte"><em>– Petite Mort</em> (Bieber, 2016)</p>
+</td>
+<td>
+<p class="texte"><em>– Urząd… </em>(Kieślowski, 1966)</p>
+</td>
+</tr>
+</table>
+<p class="texte"><small>[§9] </small>Le recueil des données a consisté à examiner, de manière systématique, l’ensemble des liens formés par ces recommandations personnalisées. Pour l’ensemble du panel, 44 films sont recommandés par l’algorithme auxquels s’ajoutent 11 films contrôles. La première partie du guide d’entretien cherche à expliciter les raisons qui ont conduit les abonnés à choisir un dispositif de réalisation plutôt qu’un autre parmi les 331 films qui composent le corpus. La deuxième partie se focalise sur les 5 recommandations proposées afin de faire émerger si ces liens entre les films sont perçus comme <em>cohérents </em>ou <em>incohérents</em>. Notre problématique vise à interroger la <em>proximité, l’écart ou la distorsion</em> du dispositif documentaire choisi par l’abonné avec ceux des 5 films recommandés. L’évaluation se focalise ainsi sur le processus de <em>construction de sens</em> en suivant l’axe de pertinence du dispositif. Il s’agit d’expliciter <em>la demande faite au film</em> par l’abonné cinéphile, c’est-à-dire <em>l’inférence</em> que celui-ci établit avec les différentes caractéristiques du documentaire. En résumé, l’approche compréhensive adoptée se focalise sur les <em>logiques interprétatives</em> qui caractérisent les <em>appropriations individuelles</em> de cette recommandation inédite.</p>
+<h1 class="texte"><a href="#tocfrom1n3" id="tocto1n3">Réception collective de la recommandation</a></h1>
+<h2 class="texte"><a href="#tocfrom2n4" id="tocto2n4">Une défiance de principe face aux algorithmes</a></h2>
+<p class="texte"><small>[§10] </small>Le premier constat général que l’on peut dresser dans la réception de cette recommandation est qu’elle se heurte à un présupposé partagé par bon nombre d’abonnés de Tënk qui considère que toute recommandation algorithmique entraîne, <em>de facto</em>, un enfermement dans une « bulle de filtre ». Dans ce positionnement volontiers critique vis-à-vis d’une recommandation automatisée, la disqualification de la démarche tend à s’affirmer au détriment de toute considération pour le résultat obtenu. Cette posture s’apparente souvent à un positionnement de principe contre ce qui est perçu comme une forme d’aliénation de la liberté humaine à une machine. C’est probablement oublier un peu vite que la recommandation humaine peine tout autant à faire consensus, qu’elle soit issue des critiques cinématographiques, ou qu’elle provienne de communautés d’amateurs via des sites collaboratifs ou les réseaux sociaux (Ménard, 2014). Ce scepticisme sur les algorithmes fait également écho à une crainte, omniprésente ces dernières années dans l’espace public, sur l’usage mercantile des données personnelles. Or, ces critiques ciblent principalement des approches qui construisent des profils utilisateurs sur leurs traces d’usage contrairement à cette expérimentation qui s’appuie sur un autre paradigme. En effet, l’approche sémantique centrée sur l’œuvre cinématographique tente de décrire les spécificités du dispositif documentaire visionné par l’abonné sans exploiter son historique de consultation. Contrairement aux plateformes qui orientent la consultation vers une liste de lecture personnalisée jouée en flot continu, notre approche garantit une complète maîtrise à l’usager. Celui-ci reste anonyme et conserve l’entière liberté d’exploiter ou non les propositions qui lui sont faites. En dépit de cette loyauté vis à vis de l’abonné de Tënk qui s’inscrit dans les valeurs de la plateforme, le principe même de pouvoir guider l’abonné en fonction d’un dispositif plutôt qu’un autre rend septique une frange d’abonnés.</p>
+<blockquote>
+<p class="citation">Le principe même de recommander, à partir de ce que j’ai vu, c’est une très mauvaise idée parce que le documentaire, par essence, c’est ouvrir des portes sur le monde. […] À mon avis, un film n’est pas bon parce qu’il a un procédé cinématographique plutôt qu’un autre, un cadre formel. C’est comme si on disait que je voudrais un film où il y a beaucoup de jaune. Oui, c’est possible, il y aura beaucoup de jaune, mais ce n’est pas ça qui va le rendre bon<span lang="fr">. </span>(A1, David, 58 ans, chercheur en mathématiques).</p>
+</blockquote>
+<h2 class="texte"><a href="#tocfrom2n5" id="tocto2n5">Convergence entre l’indexation du dispositif et son interprétation par les abonnés</a></h2>
+<p class="texte"><small>[§11] </small>Le deuxième constat général qu’il est possible d’établir est que les termes utilisés par les abonnés (en langage naturel) recoupent en grande partie les concepts formulés (en vocabulaire contrôlé) pour indexer le corpus de films. À titre d’exemple, Nadia définit le dispositif de <em>Lift </em>(Isaacs, 2001) de la manière suivante :</p>
+<blockquote>
+<p class="citation">La caméra est posée dans l’ascenseur avec le réalisateur derrière. J’ai un peu l’impression qu’il est là toute la journée, qu’il y a des gens qui appellent l’ascenseur, qui rentrent dedans. J’ai vraiment l’impression d’y être, d’assister au début d’une relation assez intime<span lang="fr"> </span>[<em>…</em>]. Le dispositif est limpide, les choix de mise en scène sont très assumés. Le fait que ce soit quelque chose de répétitif permet d’en être très conscient<span lang="fr">. </span>(A6, Nadia, 28 ans, comédienne de théâtre).</p>
+</blockquote>
+<p class="texte"><small>[§12] </small>Cette caractérisation du dispositif rejoint l’indexation où une série de 10 descripteurs ont été choisis comme le détaille le tableau suivant.</p>
+<p class="titreillustration"><strong>Tableau 3.</strong> Corrélation entre l’indexation et l’interprétation du dispositif de <em>Lift</em> (Isaacs, 2001).</p>
+<table class="texte" dir="ltr" id="Table3">
+<tr>
+<td>
+<p class="texte"><strong>Descripteurs choisis lors de l’indexation par la documentaliste</strong></p>
+</td>
+<td>
+<p class="texte"><strong>Définition du descripteur dans le thésaurus (vocabulaire contrôlé)</strong></p>
+</td>
+<td>
+<p class="texte"><strong>Description du dispositif par l’abonné lors de l’entretien (langage naturel)</strong></p>
+</td>
+</tr>
+<tr>
+<td>
+<p class="texte"><strong>1) Filmant en performance</strong></p>
+</td>
+<td>
+<p class="texte">La personne filmant met en scène ses propres actions dans le but de provoquer une situation.</p>
+</td>
+<td>
+<p class="texte">« Il s’incruste à un endroit où il ne devrait pas être. »</p>
+</td>
+</tr>
+<tr>
+<td>
+<p class="texte"><strong>2) Huis clos</strong></p>
+</td>
+<td>
+<p class="texte">Le film est composé de plans tournés dans un seul et même lieu fermé.</p>
+</td>
+<td>
+<p class="texte">« La caméra est posée dans l’ascenseur [<em>…</em>] toute la journée. »</p>
+</td>
+</tr>
+<tr>
+<td>
+<p class="texte"><strong>3) Cohérence formelle</strong></p>
+</td>
+<td>
+<p class="texte">Les plans qui composent le film sont liés par des similarités formelles (répétition d’un motif).</p>
+</td>
+<td>
+<p class="texte">« C’est un dispositif qui me fait penser à la caméra cachée. »</p>
+</td>
+</tr>
+<tr>
+<td>
+<p class="texte"><strong>4) Protagoniste multiple</strong></p>
+</td>
+<td>
+<p class="texte">Le film compte plusieurs protagonistes qui ne forment pas un groupe en dehors du film.</p>
+</td>
+<td>
+<p class="texte">« Il y a des gens qui appellent l’ascenseur [<em>…</em>] de classes sociales et de nationalités différentes. »</p>
+</td>
+</tr>
+<tr>
+<td>
+<p class="texte"><strong>5) Regard caméra du filmé</strong></p>
+</td>
+<td>
+<p class="texte">La personne filmée regarde la caméra et, à travers elle, la personne filmant autant que le public.</p>
+</td>
+<td>
+<p class="texte">« Il y a aussi une triangulation avec la caméra parce qu’il y a des regards qui vont vers elle. »</p>
+</td>
+</tr>
+<tr>
+<td>
+<p class="texte"><strong>6) Filmant off</strong></p>
+</td>
+<td>
+<p class="texte">La personne filmant manifeste sa présence physique hors du champ de la caméra sur le lieu et le temps du tournage.</p>
+</td>
+<td>
+<p class="texte">« On entend le réalisateur leur parler. »</p>
+</td>
+</tr>
+<tr>
+<td>
+<p class="texte"><strong>7) Filmant complice</strong></p>
+</td>
+<td>
+<p class="texte">La personne filmant entretient une relation de complicité avec les personnes filmées.</p>
+</td>
+<td>
+<p class="texte">« J’ai vraiment l’impression d’y être, d’assister au début d’une relation assez intime. »</p>
+</td>
+</tr>
+<tr>
+<td>
+<p class="texte"><strong>8) Dialogue filmant-filmé</strong></p>
+</td>
+<td>
+<p class="texte">La personne filmant et la personne filmée dialoguent ensemble.</p>
+</td>
+<td>
+<p class="texte">« Il y a des interactions avec les habitants de l’immeuble. »</p>
+</td>
+</tr>
+<tr>
+<td>
+<p class="texte"><strong>9) Filmant opérateur</strong></p>
+</td>
+<td>
+<p class="texte">La personne filmant tourne elle-même des images du film.</p>
+</td>
+<td>
+<p class="texte">« Le réalisateur est un interlocuteur direct des personnages. »</p>
+</td>
+</tr>
+<tr>
+<td>
+<p class="texte"><strong>10) Caméra portée</strong></p>
+</td>
+<td>
+<p class="texte">Un dispositif de prise de vue utilise la caméra comme un prolongement du corps.</p>
+</td>
+<td>
+<p class="texte">« La caméra est posée [<em>…</em>] avec le réalisateur derrière »</p>
+</td>
+</tr>
+</table>
+<p class="texte"><small>[§13] </small>Dans cet exemple emblématique, l’abonnée relève chacun des aspects indexés, en insistant sur certains d’entre eux mais en passant plus rapidement sur d’autres. Le même type de correspondance pourrait être relevé par les autres membres du panel. Si des éléments de l’indexation sont parfois passés sous silence, chacun évoque au moins la moitié des traits saillants relevés lors de l’indexation.</p>
+<p class="texte"><small>[§14] </small>Par ailleurs, la majorité du panel identifie que le film contrôle (qui ne possède aucun descripteur commun avec le film choisi) est très différent des autres documentaires recommandés comme le souligne par exemple David :</p>
+<blockquote>
+<p class="citation">Ce film est définitivement le plus éloigné des autres. Je ne sais pas si vous l’avez fait exprès mais je me suis dit peut-être qu’ils ont pris un film appartenant à une tout autre famille pour voir si j’allais réagir ? (A1, David, 58 ans, chercheur en mathématiques)</p>
+</blockquote>
+<p class="texte"><small>[§15] </small>En bilan de cette première partie, nous constatons qu’il existe une convergence interprétative entre le travail humain d’indexation des dispositifs (effectuée en amont de la recommandation) et son interprétation par le panel d’abonnés cinéphiles (réalisée en aval de la recommandation). De plus, une lecture macroscopique des résultats indique qu’une majorité des recommandations proposées sont signifiantes pour les abonnés cinéphiles de Tënk. En effet, sur 44 films recommandés au panel, 28 liens sont jugés en <em>cohérence</em> avec le dispositif du film initial (soit 63 % des recommandations). Si ces résultats montrent que la recommandation fait globalement sens pour le panel, il semble désormais nécessaire de focaliser l’analyse à l’échelle individuelle. Ceci afin de s’intéresser aux différents modes d’appropriation spécifiques pour chaque abonné.</p>
+<h1 class="texte"><a href="#tocfrom1n4" id="tocto1n4">Appropriation individuelle de la recommandation</a></h1>
+<h2 class="texte"><a href="#tocfrom2n6" id="tocto2n6">Modes de lecture mobilisés par les abonnés</a></h2>
+<div class="textandnotes">
+<ul class="sidenotes">
+<li><span class="num">16</span> Selon Roger Odin, « l’analyse sémio-pragmatique démonte l’illusion immanentiste qui laisse croire q <a href="#ftn16">(...)</a></li>
+</ul>
+<p class="texte"><small>[§16] </small>En filiation avec l’approche sémio-pragmatique développée par Roger Odin (2011)<a class="footnotecall" href="#ftn16" id="bodyftn16">16</a>, l’analyse des entretiens met en exergue différents « modes de lecture » mobilisés par les abonnés cinéphiles pour justifier d’un goût pour une certaine démarche documentaire. À partir du paradigme du dispositif de réalisation présenté précédemment, les abonnés focalisent leur attention sur différentes compétences communicationnelles. L’expérimentation formelle, la relation du filmant à la personne filmée, la dimension performative de la mise en scène ou encore les qualités littéraires du commentaire, constituent autant de points de fixation possibles du regard de l’abonné. L’analyse suivante expose quatre déclinaisons de ces différentes postures interprétatives. Celles-ci ne sont pas exclusives les unes des autres et ne prétendent nullement à l’exhaustivité.</p>
+</div>
+<p class="texte"><small>[§17] </small>Premièrement, pour certains abonnés, le dispositif peut être interprété sur un « mode de lecture esthétique » (Odin, 2011) qui s’incarne à travers des éléments visuels et sonores dotés de qualités plastiques et sensorielles. Les similarités formelles entre les films peuvent alors justifier, à leurs yeux, une cohérence de la recommandation. C’est le cas de Benjamin, particulièrement intéressé par les formes expérimentales du cinéma documentaire. Celui-ci choisit un film sur ce critère et attend des recommandations qu’elles s’inscrivent dans cette veine.</p>
+<blockquote>
+<p class="citation">Ce qui me plaît dans le documentaire de création, c’est quand ça peut aller vers du film expérimental, dans une forme qui s’affranchit des limites imposées par la narration de fiction<span lang="fr"> </span>[<em>…</em>] Ce qui rapproche ces films, c’est leur liberté formelle. J’aime surtout cette forme d’animation qui n’est pas du tout illustrative. (A11, Benjamin, 26 ans, assistant-monteur)</p>
+</blockquote>
+<p class="texte"><small>[§18] </small>Ce mode de lecture esthétique peut bien entendu s’hybrider avec d’autres critères d’appréciations. C’est le cas par exemple de Vincent qui déclare son admiration pour un court métrage qui associe créativité formelle et discours politique.</p>
+<blockquote>
+<p class="citation">Ce film, c’est tout ce que j’aime : concision, ironie, efficacité, humour et intelligence au service d’une dénonciation en règle de l’absurdité et de l’inhumanité d’un système économique et social que nous subissons encore aujourd’hui. Le tout dans une forme extrêmement libre et pensée artistiquement. Il y a une vraie créativité. Ça ne ressemble à rien d’autre. C’est une espèce d’ovni au service de quelque chose de très important que je partage. (A9, Vincent, 62 ans, comédien et metteur en scène).</p>
+</blockquote>
+<p class="texte"><small>[§19] </small>Deuxièmement, le mode de lecture adopté peut se cristalliser sur les <em>interactions sociales</em> entre la personne filmant et la personne filmée. Plusieurs abonnés portent ainsi une attention particulière à l’implication physique du cinéaste ou à la relation intime instaurée avec les personnes filmées. Vu sous ce prisme, les films qui conservent les marques d’une relation empathique entre le cinéaste et son sujet sont particulièrement appréciés.</p>
+<blockquote>
+<p class="citation">Pour moi, filmer c’est accepter que l’autre laisse une trace en soi. Mais ce n’est pas souvent assumé et moi j’aime ce genre de posture-là [<em>…</em>]. À un moment, on voit carrément la réalisatrice qui se pose à côté du lit et qui vient taper l’épaule [du personnage principal]. Ces moments sont des pépites où ce n’est pas l’œil objectif de la caméra. (A2, Aline, 42 ans, éducatrice spécialisée).</p>
+</blockquote>
+<p class="texte"><small>[§20] </small>Troisièmement, l’intérêt pour la place de la personne filmant peut conduire certains participants à apprécier des démarches cinématographiques où l’implication du cinéaste est visible à l’écran. Il s’agit généralement de films où le réalisateur fait partie intégrante de la diégèse et se met en scène dans le réel de manière performative.</p>
+<blockquote>
+<p class="citation">Le réalisateur de <em>Secteur 545</em> (Creton, 2004) se met dans une situation où il aide les exploitants qui ont des vaches à gérer la traite et la production laitière en Normandie. Tu vois l’entretien d’embauche dès le début, donc tu te dis qu’il a filmé dès son arrivée dans le métier. Après coup, tu comprends qu’il a fait pas mal de mise en scène, qu’il est également acteur. (A6, Nadia, 28 ans, comédienne de théâtre).</p>
+</blockquote>
+<p class="texte"><small>[§21] </small>Quatrièmement, un autre critère d’appréciation permettant de manifester son intérêt pour le dispositif peut s’exprimer à travers la <em>qualité littéraire du commentaire</em>. Adeline perçoit par exemple l’écriture de la voix <em>off</em> du film <em>Les Arbres qui marchent</em> (Colombo et De Luca, 2015) comme une « colonne vertébrale » qui relie le monde des arbres avec celui des hommes qui travaillent le bois. L’articulation d’une écriture littéraire avec des personnages qui manipulent de manière charnelle la matière première fait advenir une dimension spirituelle qui révèle « un esprit du bois ». Suivant le même critère d’appréciation, Éric voue une admiration pour l’écriture cinématographique de Patricio Guzman. Dans son documentaire <em>Nostalgie de la lumière</em> (2010), le cinéaste parvient à réunir, dans un même espace désertique, l’observation du ciel et l’enquête des familles pour retrouver les corps des victimes disparues au Chili sous la dictature de Pinochet.</p>
+<blockquote>
+<p class="citation">La voix off de Guzman est très bien écrite. Elle permet de relier des choses très éloignées [<em>…</em>] Comme spectateur, cela nous amène à penser des questions existentielles sur notre statut d’êtres vivants dans le cosmos et sur le sens politique qu’on peut donner aux choses. Le film nous donne de l’espace pour avoir cette réflexion et nous laisse libre de divaguer sur ces questions. (A10, Éric, 44 ans, professeur-documentaliste).</p>
+</blockquote>
+<h2 class="texte"><a href="#tocfrom2n7" id="tocto2n7">Intrication du dispositif de réalisation et de la thématique du film</a></h2>
+<p class="texte"><small>[§22] </small>L’appétence pour la thématique abordée reste un élément déterminant dans le choix d’un film apprécié pour la qualité de son dispositif de réalisation. En effet, le sujet du film se trouve fréquemment intriqué avec le dispositif lorsque les abonnés jugent de la cohérence de la recommandation. Plusieurs abonnés révèlent ainsi une relation intime avec certains thèmes lorsqu’ils s’efforcent de décoder les différentes caractéristiques de la mise en scène adoptée par le réalisateur.</p>
+<blockquote>
+<p class="citation">Le documentaire <em>Dernières nouvelles du cosmos</em> (Bertuccelli, 2016) m’a vraiment marqué. C’est comme si, tout d’un coup, il avait touché un <em>punctum</em>, un petit truc à l’intérieur de moi sur mon rapport à la folie. Mon père était éducateur spécialisé auprès de personnes handicapées. C’est des personnes que j’ai pu côtoyer et il y a quelque chose qui m’a toujours fasciné. Je me suis souvent posé la question de savoir si ce n’était pas nous les fous. (A2, Aline, 42 ans, éducatrice-spécialisée).</p>
+</blockquote>
+<p class="texte"><small>[§23] </small>Il va de soi que le parcours biographique des abonnés, leur historicité, conditionne la relation intime qu’ils entretiennent, de manière plus ou moins consciente, à certaines thématiques. Alain déclare par exemple qu’il a adoré la série intitulée <em>Le Village</em> (Simon, 2019) pour les convictions humanistes et politiques des protagonistes qui rejoignent son parcours professionnel dans le secteur médico-social ainsi que ses convictions en qualité d’ancien élu municipal à la culture d’une commune d’Île-de-France. Il apprécie particulièrement la manière dont le spectateur est placé en immersion, au plus près de l’action et des interactions sociales entre les différents personnages.</p>
+<blockquote>
+<p class="citation">Le film se passe dans ce village où il y a une vie paysanne, une vie agricole, des récoltes, et il y a en même temps une autre activité [autour du cinéma documentaire] mais les deux ne se méprisent pas. [<em>…</em>] Je suis tellement en accord avec ce qui se dit qu’après, la forme disparaît un peu pour moi, elle devient invisible, ce qui est quand même une sacrée qualité. (A8, Alain, 83 ans, directeur-retraité de CMPP).</p>
+</blockquote>
+<p class="texte"><small>[§24] </small>La frontière entre dispositif de réalisation et thématique est encore plus ténue lorsque les dispositifs des documentaires s’avèrent minimalistes. Il s’agit notamment de film qui relève du « cinéma direct » où « la forme est bien là, en creux, et elle est signifiante, mais l’affirmation du geste artistique y est moins saillante que dans les documentaires dits “à dispositifs” » (Zéau, 2020, p. 11). La relative transparence du dispositif ne signifie pas pour autant l’absence de construction dans la représentation du réel mais Les situations observées font plus facilement ressortir la dimension thématique ou le sujet abordé par le cinéaste.</p>
+<h2 class="texte"><a href="#tocfrom2n8" id="tocto2n8">Influence contextuelle de l’interprétation individuelle</a></h2>
+<p class="texte"><small>[§25] </small>L’interprétation du dispositif se trouve également influencée très fréquemment par la manière dont la recommandation est perçue émotionnellement. Ainsi, les abonnés identifient une cohérence plus aisément lorsque le film proposé leur plaît particulièrement, et ceci quelles que soient les spécificités du dispositif. À l’inverse, un film qui enclenche une déception pousse le plus souvent les abonnés à décrire cette recommandation comme incohérente. C’est notamment le cas lorsque le film initial est choisi avec une grande exigence. Marianne s’avère par exemple particulièrement déstabilisée par certaines recommandations qui ne correspondent pas au niveau d’excellence qu’elle attend sur le plan esthétique.</p>
+<blockquote>
+<p class="citation">Pour <em>Fremd</em>, la qualité technique du tournage est vraiment médiocre. On n’a pas de plan magnifique. [<em>…</em>] Ça fait comme si quelqu’un était parti avec sa caméra avec un sujet qui lui tenait à cœur. Ce n’est pas un film qui me marque. (A5, Marianne, 68 ans, Institutrice-éducatrice retraitée).</p>
+</blockquote>
+<p class="texte"><small>[§26] </small>Cette déception de l’abonnée peut être encore plus marquée si certaines caractéristiques du film recommandé vont jusqu’à rebuter l’abonnée, au point d’effacer, à ses yeux, toute autre forme de proximité possible entre les dispositifs. C’est ce que déclare par exemple Joséphine à propos de <em>Libre </em>(Toesca, 2018) :</p>
+<blockquote>
+<p class="citation">Je trouve qu’on filme les migrants presque comme un troupeau, c’est-à-dire qu’on ne leur donne pas la parole. […] Le réalisateur a un regard complètement condescendant. Ce n’est pas du tout le cas du film de Blaise Perrin, qui est à la même hauteur que ses personnages. Alors oui, on est dans le même thème, c’est deux personnes qui sont dans des situations de détresse et on filme quelqu’un qui les aide. Mais le lien s’arrête au sujet et en termes de forme, il n’y a pour moi aucun lien entre ces films. (A4, Joséphine, 33 ans, étudiante-programmatrice en cinéma).</p>
+</blockquote>
+<p class="texte"><small>[§27] </small>Joséphine, mentionne également à plusieurs reprises ses grandes difficultés de concentration qui lui font quasi systématiquement abandonner le visionnage des films qu’elle entame, cela d’autant plus vite qu’elle détecte un indice sur un dispositif qui lui déplaît. Dès que ses attendus esthétiques en termes de dispositif sont déçus, elle devient hermétique à l’ensemble du documentaire, le considérant comme une recommandation incohérente.</p>
+<blockquote>
+<p class="citation">Je regarde tout, dans le sens où je lance la lecture de tous les films. Et il y en a certains où au bout de 3 minutes, je vois que ça ne va pas du tout, ça ne me plaît pas. […] Vraiment c’est très rare que je regarde un film sur Tënk jusqu’au bout. (A4, Joséphine, 33 ans, étudiante-programmatrice en cinéma).</p>
+</blockquote>
+<div class="textandnotes">
+<ul class="sidenotes">
+<li><span class="num">17</span> Selon le modèle sémio-pragmatique de Roger Odin, le contexte pour se définir comme « un faisceau de <a href="#ftn17">(...)</a></li>
+</ul>
+<p class="texte"><small>[§28] </small>En bilan de cette deuxième partie, il semble bien que chaque abonné mobilise une série de compétences communicationnelles pour apprécier le degré de similarité entre les différents dispositifs de réalisation proposés. Dans la continuité des travaux sémio-pragmatiques de Roger Odin (2011), ce processus de construction de sens s’appuie sur différents modes de lecture (esthétique, interactionnel, performatif, etc.). L’inférence faite au film par l’abonné se focalise ainsi sur l’une ou l’autre des dimensions qui constitue le dispositif de réalisation (Gantier, <em>et al.</em>, 2023, à paraître). Dit autrement, le spectateur cinéphile, en fonction de son historicité et d’un contexte donné<a class="footnotecall" href="#ftn17" id="bodyftn17">17</a>, pose son regard, avec plus ou moins d’acuité, sur différents éléments du dispositif : la posture de la personne filmant, l’interaction entre filmant-filmé, l’intérêt du cinéaste pour la situation filmée, la manipulation voire la transformation des matériaux filmiques, les modes d’adresse au public, etc.</p>
+</div>
+<h1 class="texte"><a href="#tocfrom1n5" id="tocto1n5">Conclusion</a></h1>
+<p class="texte"><small>[§29] </small>L’analyse de la réception d’une recommandation algorithmique (basée sur la similarité des dispositifs de réalisation) par des utilisateurs de la plateforme Tënk permet de dresser une série d’enseignements sur la médiation instrumentée du cinéma documentaire. De manière générale, une majorité des recommandations proposées dans le cadre de cette expérimentation fait sens pour une grande partie des abonnés cinéphiles. Ainsi, sur 44 documentaires recommandés, 28 sont jugés cohérents par le panel, soit 63 % des recommandations.</p>
+<p class="texte"><small>[§30] </small>Quatre variables intriquées dans un processus info-communicationnel complexe semblent conditionner l’appropriation de cette recommandation. Premièrement, la spécificité du dispositif documentaire choisi par l’abonné parmi les 331 films du corpus. Deuxièmement, le travail d’indexation qui détermine 10 descripteurs parmi 292 concepts proposés dans le thésaurus créé dans le cadre de cette étude. Troisièmement, la mise en calcul du jeu de donné qui établit une distance vectorielle entre les films. Quatrièmement, le processus interprétatif de l’abonné qui s’inscrit dans un faisceau de contraintes sociales et contextuelles au sein d’une communauté interprétative.</p>
+<p class="texte"><small>[§31] </small>Si les résultats de cette preuve de concept sont globalement encourageants pour parvenir à guider le spectateur de films documentaires autrement que par les classifications thématiques existantes à ce jour, une série d’obstacles restent encore à franchir. Tout d’abord, l’appropriation se heurte au scepticisme que ce public témoigne vis-à-vis des algorithmes perçus comme une « boîte noire » qui nuirait, <em>de facto</em>, à la diversité culturelle. Ensuite, il serait limitatif de vouloir faire complètement abstraction de la thématique abordée qui reste indubitablement présente dans l’appréciation du spectateur. Enfin, même adressée à un public d’initié, la recommandation semble souvent trop complexe à appréhender pour être perçue de manière immédiate. Le dispositif fait appel à une multitude de variables qui semblent plus ou moins perceptibles en fonction de l’échelle adoptée. Les entretiens soulignent ainsi le besoin d’expliciter cette recommandation, en amont par l’équipe éditoriale de la plateforme, pour être perçues et acceptés, en aval par le public.</p>
+<p class="texte"><small>[§32] </small>En outre, cette expérimentation met en exergue les caractéristiques d’une pratique cinéphile bien particulière. Il s’agit, au sens où l’entend Laurent Jullier (2021), d’une communauté qui use d’un paradigme commun pour produire un jugement normatif, c’est-à-dire qui s’accordent sur la hiérarchisation de critères qui déterminent la qualité d’un bon documentaire, sans pour autant nécessairement aimer les mêmes films. Ces critères participent à construire un <em>paradigme cinéphile</em> spécifique au champ du documentaire de création. Celui-ci constitue « un mode d’accès au film, une façon particulière d’en extraire du sens […] qui a pour conséquence de privilégier certains critères d’appréciation et d’en exclure d’autres. C’est un “certain regard”, un choix particulier d’attentes et de demandes qu’accompagne volontiers un vocabulaire adapté. La plupart des spectateurs en maîtrisent plusieurs, qu’ils utilisent implicitement en fonction du genre et du style du film, de leur humeur et de la situation » (Jullier, 2021, p. 207). De manière opératoire, le paradigme du dispositif de réalisation documentaire permet à cette communauté interprétative d’identifier les différents pôles qui constituent l’espace hétérogène du catalogue de Tënk. Sur le plan symbolique, il permet d’établir une série de marqueurs sémiotiques et de repères cognitifs pour positionner le film dans la variété des pratiques documentaires. En effet, chaque film diffusé sur Tënk développe un mode de représentation du réel singulier en fonction de la culture et de la pratique socio-professionnelle de son auteur (journalisme, arts contemporain, anthropologie, pédagogie, histoire, photographie, fiction, théâtre…) (Caillet et Pouillaude, 2017).</p>
+<p class="texte"><small>[§33] </small>En termes de perspectives de recherche, d’autres scénarios d’usage que celui des abonnés cinéphiles de Tënk pourraient être imaginés. Cette approche centrée sur l’indexation du dispositif des œuvres documentaires pourrait par exemple s’adresser à des programmateurs de festival pour les aider à élaborer une programmation originale et non thématique, ou encore à des formateurs qui encadrent des résidences d’écriture afin d’accompagner des auteurs-réalisateurs à développer un projet de film. Dès lors, l’enjeu ne serait plus de proposer une recommandation qui irait de soi, mais davantage de permettre à ce public d’initié de naviguer, de manière supervisée, dans de vastes catalogues de plusieurs milliers de titres catégorisés selon une description détaillée de leurs dispositifs de réalisation.</p>
+</div>
+<h3>Bibliographie</h3>
+<div class="text">
+<p class="bibliographie"><span>Allard</span> Laurence, « Cinéphiles, à vos claviers ! Réception, public et cinéma », <em>Réseaux,</em> 2000, vol. 18, n<sup>o</sup> 99, p. 131-168, DOI : 10.3406/reso.2000.2198.</p>
+<p class="bibliographie"><span>Beuscart</span> Jean-Samuel, <span>Coavoux</span> Samuel, <span>Maillard</span> Sisley, « Les algorithmes de recommandation musicale et l’autonomie de l’auditeur », <em>Réseaux</em>, 2019, vol. 213, n<sup>o</sup> 1, p. 17-47, DOI : 10.3917/res.213.0017.</p>
+<p class="bibliographie"><span>Caillet</span> Aline, <em>Dispositifs critiques. Le documentaire, du cinéma aux arts visuels</em>, Rennes, Presse Universitaires de Rennes, 2014, 146 p.</p>
+<p class="bibliographie"><span>Caillet</span> Aline et <span>Pouillaude</span> Frédéric,<a href="https://www.zotero.org/google-docs/?ZWRf9J"> </a><em>Un art documentaire : enjeux esthétiques, </em><em>politiques et éthiques, </em>Rennes, Presse Universitaires de Rennes, 2017, 307 p.</p>
+<p class="bibliographie"><span>Cardon</span> Dominique, <em>À quoi rêvent les algorithmes. Nos vies à l’heure des big data</em>. Seuil, Paris, 2015, 312 p.</p>
+<p class="bibliographie"><span>Delaporte</span> Chloé, « La médiation générique des contenus cinématographiques sur les plateformes de vidéo à la demande », <em>Réseaux</em>, 2019, n<sup>o</sup> 217, p. 151-184, DOI : 10.3917/res.217.0151.</p>
+<p class="bibliographie"><span>Delcroix</span> Geoffrey, « Les données et les algorithmes, nouvelles muses de la prescription culturelle ? », dans Chapelain Brigitte et Ducas Sylvie, <em>Prescription culturelle : avatars et médiamorphoses,</em> Villeurbanne, Presses de l’Enssib, 2018, 354 p.</p>
+<p class="bibliographie"><span>Drumont</span> Gabrielle Silva Mota, <span>Countant</span> Alexandre et <span>Millerand</span> Florence, « La production de l’usager par les algorithmes de Netflix », <em>Les Enjeux de l’information et de la </em>communication, 2018, vol. 19, n° 2, p. 29-44, DOI : 10.3917/enic.025.0029.</p>
+<p class="bibliographie"><span>Esquenazi</span> Jean-Pierre, <em>Sociologie des œuvres. De la production à l’interprétation</em>, Paris, Armand Colin, 2007.</p>
+<p class="bibliographie"><span>Farchy</span> Joëlle et <span>Denis</span> Juliette, <em>La culture des données : Intelligence artificielle et algorithmes dans les industries culturelles</em>, Paris, Presses des Mines, 2020, 266 p.</p>
+<p class="bibliographie"><span>Findeli</span> Alain, « La recherche-projet en design et la question de la question de recherche : essai de clarification conceptuelle », <em>Sciences du Design</em>, 2015, n<sup>o</sup> 1, p. 45-57.</p>
+<p class="bibliographie"><span>Gantier</span> Samuel, « Construction de pratiques cinéphiles sur une plateforme de vidéo à la demande : enjeu du design des personae », <em>Les Enjeux de l’information et de la communication</em>, 2020, vol. 21, n<sup>o</sup> 1, p. 53-73, [En ligne] Disponible à l’adresse : <a href="https://lesenjeux.univ-grenoble-alpes.fr/2020/varia/04-construction-de-pratiques-cinephiles-sur-une-plateforme-de-video-a-la-demande-enjeu-du-design-des-personae/">https://lesenjeux.univ-grenoble-alpes.fr/2020/varia/04-construction-de-pratiques-cinephiles-sur-une-plateforme-de-video-a-la-demande-enjeu-du-design-des-personae/</a> (consulté le 16 juin 2022).</p>
+<p class="bibliographie"><span>Gantier</span> Samuel, <span>Givois</span> Ève et <span>Kergosien</span> Éric., « Recommander autrement les films documentaires ? Design d’une preuve de concept basée sur l’indexation des dispositifs de réalisation », <em>RIHM</em>, 2020, vol. 21, n<sup>o</sup> 2, p. 1-26. [En ligne] Disponible à l’adresse : <a href="http://europia.org/RIHM/V21N2/1-RIHM21(2)-Gantier.pdf/">http://europia.org/RIHM/V21N2/1-RIHM21(2)-Gantier.pdf/</a> (consulté le 16 juin 2022).</p>
+<p class="bibliographie"><span>Gantier</span> Samuel, <span>Kergosien</span> Éric, <span>Jacquemin</span> Bernard, <span>Givois</span> Ève et <span>Atbane</span>-<span>El Houadi</span><strong> </strong>Bouchra, <em>Rapport technique du programme AlgoDoc#2 (Algorithme de recommandation multi-facette de films documentaires)</em>, Laboratoires LARSH/GERiiCO, Valenciennes / Lille, 2022, [En ligne] Disponible à l’adresse : <a href="https://hal.archives-ouvertes.fr/hal-03616629">https://hal.archives-ouvertes.fr/hal-03616629</a> (consulté le 30 mars 2022).</p>
+<p class="bibliographie"><span>Gantier</span> Samuel, <span>Givois</span> Ève et <span>Jacquemin</span> Bernard, « Cartographier le dispositif des films documentaire », <em>Mise au point</em>, n<sup>o</sup> 17, 2023 (à paraître).</p>
+<p class="bibliographie"><span lang="en">Gentes</span><span lang="en">, Annie, </span><em><span lang="en">The In-Discipline of Design: Bridging the Gap Between Humanities and Engineering</span></em><span lang="en">, Springer, Boston, 2017.</span></p>
+<p class="bibliographie"><span>Gimello-Mesplomb</span> Frédéric, « Cinéphilie » dans<em> Publictionnaire, Dictionnaire encyclopédique et critique des publics</em>, 2015 [en ligne], Disponible à l’adresse : <a href="http://publictionnaire.huma-num.fr/notice/cinephilie/">http://publictionnaire.huma-num.fr/notice/cinephilie/</a> (consulté le 24 mars 2022).</p>
+<p class="bibliographie"><span>Givois</span> Ève, <span>Bolka-Tabary</span> Laure, <span>Kergosien</span> Éric, <span>Gantier</span> Samuel et <span>Atbane-El Houadi</span><strong> </strong>Bouchra, « Élaboration itérative d’un thésaurus pour indexer le cinéma documentaire à partir des procédés filmiques », <em>I2D</em>, 2021, vol. 2, n<sup>o</sup> 2, p. 122-150, DOI :<a href="https://doi.org/10.3917/i2d.212.0122"> </a><a href="https://doi.org/10.3917/i2d.212.0122">10.3917/i2d.212.0122</a>.</p>
+<p class="bibliographie"><span>Hudon</span> Michèle, « Thésaurus documentaire », <em>Documents numériques Gestion de contenu</em>, Paris, Techniques de l’ingénieur, 2012.</p>
+<p class="bibliographie"><span>Jouët</span> Josiane, « Usages » dans LEGAVRE Jean-Baptiste et RIEFFEL Rémy (sous la dir. de),<em> Les 100 mots des sciences de l’information et de la communication</em>, Paris, Presses Universitaires de France, 2017, 128 p.</p>
+<p class="bibliographie"><span>Kembellec</span> Gérald, <span>Chartron</span> Ghislaine et <span>Saleh</span> Imad, <em>Les Moteurs et systèmes de recommandation</em>, Londres, ISTE Editions, 2014, 227 p.</p>
+<p class="bibliographie"><span>Jullier</span> Laurent, <em>Qu’est-ce qu’un bon film ?</em> Paris, Armand Colin, 2021, 237 p.</p>
+<p class="bibliographie"><span>Jullier</span> Laurent et <span>Leveratto</span> Jean-Marc, <em>Cinéphiles et cinéphilies. Une histoire de la qualité cinématographique</em>, Paris, Armand Colin, 2010, 224 p.</p>
+<p class="bibliographie"><span>Lesaunier</span> Marie-Eva, <em>Les conditions de production du documentaire de création en France. Enjeux d’une mobilisation professionnelle</em>, thèse de doctorat en sciences de l’information et de la communication, sous la direction de Valérie Devillard, Paris 2 Panthéon-Assas, soutenue le 29 octobre 2021, [En ligne] Disponible à l’adresse : <a href="http://www.theses.fr/s128575">http://www.theses.fr/s128575</a> (consulté le 3 mars 2022).</p>
+<p class="bibliographie"><span>Lioult</span> Jean-Luc, <em>À l’enseigne du réel : penser le documentaire,</em> Aix-Marseille, Presses Universitaire de Provence, 2019 [2004], 184 p.</p>
+<p class="bibliographie"><span>Magdelaine-Andrianjafitrimo</span> Valérie et <span>Idelson</span> Bernard, « Communauté interprétative » <em>Publictionnaire. Dictionnaire encyclopédique et critique des publics</em>, 2023 [en ligne], Disponible à l’adresse : <a href="http://publictionnaire.huma-num.fr/notice/communaute-interpretative">http://publictionnaire.huma-num.fr/notice/communaute-interpretative</a> (consulté le 8 février 2023).</p>
+<p class="bibliographie"><span>Ménard</span> Marc, « Systèmes de recommandation de biens culturels », <em>Les Cahiers du numérique</em>, 2014, vol. 10, n<sup>o</sup> 1, p. 69-94, DOI : 10.3166/lcn.10.1.69‐94.</p>
+<p class="bibliographie"><span lang="en">Nichols</span><span lang="en"> Bill, </span><em><span lang="en">Introduction to Documentary</span></em><span lang="en">, Bloomington, Indiana University Press, 2010 [2001], 368 p.</span></p>
+<p class="bibliographie"><span>Niney</span> François, <em>Le Documentaire et ses faux-semblants</em>, Paris, Klincksieck, 2009, 208 p.</p>
+<p class="bibliographie"><span>Odin</span> Roger, <em>Les Espaces de communication : introduction à la sémio-pragmatique</em>, Grenoble, Presses Universitaires de Grenoble, 2011, 159 p.</p>
+<p class="bibliographie"><span>Roth</span> Camille et <span>Poiroux</span> Jérémie., « L’écriture guidée du code », <em>Reset</em>, 2022, n° 22, p. 1-22, DOI : 10.4000/reset.3429.</p>
+<p class="bibliographie"><span>Taillibert</span> Christel, <em>Vidéo à la demande : une nouvelle médiation ? Réflexions autour des plateformes cinéphiles française</em>, Paris, L’Harmattan, 2020, 446 p.</p>
+<p class="bibliographie"><span>Vayre</span> Jean-Sébastien, « Une histoire de machines à recommander des biens de consommation : de l’Internet documentaire à l’Internet des données », <em>Études de communication,</em> 2017, n° 49, p. 89-106, DOI : 10.4000/edc.7178.</p>
+<p class="bibliographie"><span>Zacklad</span> Manuel, « Design, conception, création vers une théorie interdisciplinaire du design ». Wikicréation, 2017, [En ligne] Disponible à l’adresse : <a href="https://wikicreation.fr/interdisciplinarite-et-creation/">https://wikicreation.fr/interdisciplinarite-et-creation/</a> (consulté le 08/02/2021).</p>
+<p class="bibliographie"><span>Zèau</span> Caroline, <em>Le cinéma direct : un art de la mise en scène</em>, Lausanne, l’Âge de l’Homme, 2020, 254 p.</p>
+</div>
+<h3 class="notes-title">Notes</h3><div class="note">
+<p class="notesbaspage"><a class="FootnoteSymbol" href="#bodyftn1" id="ftn1">1</a> Il est bien entendu possible de suivre la carrière de quelques cinéastes confirmés mais la grande majorité de la création documentaire contemporaine est composée d’œuvres de réalisateurs peu médiatisés hors des festivals spécialisés.</p>
+<p class="notesbaspage"><a class="FootnoteSymbol" href="#bodyftn2" id="ftn2">2</a> Le programme AlgoDoc (Algorithme de recommandation de films Documentaires) a été financé par la région Hauts-de-France dans le cadre du dispositif Start Airr avec le soutien de la Meshs Hauts-de-France. Il s’appuie sur un consortium recherche-industrie composé des laboratoires LARSH de l’Université Polytechnique Hauts-de-France ; du laboratoire GERiiCO de l’Université de Lille ; de la société Spideo qui met à disposition son moteur algorithmique ; et de la plateforme Tënk qui propose un catalogue de 2 200 films et une base de données de 20 000 abonnés.</p>
+<p class="notesbaspage"><a class="FootnoteSymbol" href="#bodyftn3" id="ftn3">3</a> Tënk diffuse depuis 2016 des documentaires d’auteurs marginalisés par la production télévisée fortement standardisée ces vingt dernières années (Lesaunier, 2021).</p>
+<p class="notesbaspage"><a class="FootnoteSymbol" href="#bodyftn4" id="ftn4">4</a> La notion d’appropriation est considérée ici comme une pratique sociale engageant « des processus cognitifs, subjectifs et culturels qui permettent de rendre “sien” un objet et met en jeu des phénomènes d’identité » (Jouët, 2017).</p>
+<p class="notesbaspage"><a class="FootnoteSymbol" href="#bodyftn5" id="ftn5">5</a> Les <em>personæ</em> se définissent comme<em> </em>« des archétypes d’utilisateurs créés à partir de données réelles recueillies pendant la phase d’exploration. Ils sont utilisés dans le processus de conception pour représenter et décrire les buts, besoins, freins et caractéristiques de différents groupes d’utilisateurs. » (Lallemand et Gronier, 2016, p. 194). Se reporter à Gantier (2020) pour la présentation détaillée de la construction des <em>personae</em> de Tënk.</p>
+<p class="notesbaspage"><a class="FootnoteSymbol" href="#bodyftn6" id="ftn6">6</a> La construction de ce modèle théorique est discutée dans une publication antérieure (Gantier, Givois et al., 2023, à paraître).</p>
+<p class="notesbaspage"><a class="FootnoteSymbol" href="#bodyftn7" id="ftn7">7</a> Michèle Hudon (2012) définit un thésaurus comme un langage documentaire dont le vocabulaire contrôlé est constitué d’un ensemble de concepts permettant de caractériser un domaine de connaissances. Se reporter à Givois, Bolka-Tabary et al (2021) pour la présentation méthodologique de la construction du thésaurus. Celui-ci est disponible en accès libre sur la plateforme OpenTheso : <a href="https://opentheso.huma-num.fr/opentheso/?idt=th272">https://opentheso.huma-num.fr/opentheso/?idt=th272</a> (consulté le 07/04/2023).</p>
+<p class="notesbaspage"><a class="FootnoteSymbol" href="#bodyftn8" id="ftn8">8</a> L’ensemble du corpus indexé est détaillé dans le rapport technique de programme AlgoDoc (Gantier, Kergosien <em>et al.</em>, 2022).</p>
+<p class="notesbaspage"><a class="FootnoteSymbol" href="#bodyftn9" id="ftn9">9</a> Voir Gantier, Givois <em>et al.</em> (2020) pour les choix des différentes variables et pondérations adoptées dans la computation algorithmique.</p>
+<p class="notesbaspage"><a class="FootnoteSymbol" href="#bodyftn10" id="ftn10">10</a> Pour l’évolution du concept de communauté interprétative dont la genèse revient à Stanley Fish se reporter à Magdelaine-Andrianjafitrimo et Idelson (2023).</p>
+<p class="notesbaspage"><a class="FootnoteSymbol" href="#bodyftn11" id="ftn11">11</a> Le panel a été anonymisé avec des prénoms de substitution.</p>
+<p class="notesbaspage"><a class="FootnoteSymbol" href="#bodyftn12" id="ftn12">12</a> Données déclaratives recueillies par questionnaire lors du recrutement du panel.</p>
+<p class="notesbaspage"><a class="FootnoteSymbol" href="#bodyftn13" id="ftn13">13</a> Données extraits du CMS Kinow qui considère qu’un film a été vu lorsque 50 % de sa durée a été lu.</p>
+<p class="notesbaspage"><a class="FootnoteSymbol" href="#bodyftn14" id="ftn14">14</a> Donnée neutralisée car l’abonné bénéficie d’un abonnement collectif.</p>
+<p class="notesbaspage"><a class="FootnoteSymbol" href="#bodyftn15" id="ftn15">15</a> L’ensemble des films sont documentés dans la base de données du portail film-documentaire.fr.</p>
+<p class="notesbaspage"><a class="FootnoteSymbol" href="#bodyftn16" id="ftn16">16</a> Selon Roger Odin, « l’analyse sémio-pragmatique démonte l’illusion immanentiste qui laisse croire qu’il y a <em>un</em> seul texte et une seule lecture. […] Toute lecture est un palimpseste de lectures (2011, p. 140).</p>
+<p class="notesbaspage"><a class="FootnoteSymbol" href="#bodyftn17" id="ftn17">17</a> Selon le modèle sémio-pragmatique de Roger Odin, le contexte pour se définir comme « un faisceau de contraintes » qui conditionne différents modes de construction de sens se déployant selon différents espaces de communication (Odin, 2011).</p></div>
+<p class="credit"><small>Réception d’une recommandation algorithmique basée sur les dispositifs de réalisation des films documentaires — Samuel Gantier; Eve Givois; Bernard Jacquemin; Bouchra Atbane-El Houadi (2023). Licence : CC BY-NC-SA 4.0. Section 1/1.</small></p>
+</div>

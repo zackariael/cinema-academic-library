@@ -1,0 +1,40 @@
+{
+ "title": "Armando Robles Godoy y los inicios de la crítica cinematográfica moderna en el Perú",
+ "author": "Emilio Bustamante",
+ "year": 2019,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Cinémas d’Amérique latine — Cinémas d’Amérique latine, 27 | 2019  La Flor / Écrire sur le cinéma / Renouveau du cinéma cubain",
+ "source": "https://journals.openedition.org/cinelatino/5528",
+ "doi": "https://doi.org/10.4000/cinelatino.5528",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 30,
+ "summary": "El cineasta peruano Armando Robles Godoy ejerció la crítica cinematográfica entre 1961 y 1963 en el diario La Prensa. Sus artículos constituyen el inicio de la crítica cinematográfica moderna en el Perú.",
+ "keywords": "Robles Godoy (Armando); critique de cinéma; critique journalistique; cinéma péruvien; cinéma latino-américain; cinéma moderne; cine latinoamericano; crítica cinematográfica; crítica periodística; cine peruano; cine moderno",
+ "id": "bustamante-2019-armando-robles-godoy-y-los-inicios-de-la-cri",
+ "cover": "covers/bustamante-2019-armando-robles-godoy-y-los-inicios-de-la-cri.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Armando Robles Godoy y los inicios de la crítica cinematográfica moderna en el Perú",
+   "file": "001.html",
+   "words": 3318
+  }
+ ],
+ "wordCount": 3318,
+ "fingerprint": "armando-robles-godoy-y-los-inicios-de-la-critica-cinematografica-moderna-en-el-peru|emilio-bustamante",
+ "contentHash": "03a350ca9f5d0cbb5317c38134d50764b1401be5",
+ "qa": {
+  "sourceWords": 3318,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

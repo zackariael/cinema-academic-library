@@ -1,0 +1,40 @@
+{
+ "title": "Clap de fin ? La mutation des publics du cinéma au temps du numérique",
+ "author": "Philippe Chantepie",
+ "year": 2022,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Théorème — Théorème, 34 | 2022  Crise, quelle crise ?",
+ "source": "https://journals.openedition.org/theoreme/633",
+ "doi": "https://doi.org/10.4000/11t0l",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Réception / publics"
+ ],
+ "relevance": 48,
+ "summary": "Il s’agit d’analyser, en France, la mutation des publics opérée parallèlement à la transformation industrielle du secteur cinématographique qui s’est effectuée comme une transition tranquille. Celle des publics, plus lente en ce qui concerne la fréquentation du cinéma, est moins visible et peut-être plus importante : derrière une recomposition des âges des publics (baisse de la fréquentation des jeunes et hausse des plus âgés), s’est joué un effet générationnel qui interroge sur le renouvellement des publics à long terme . Cette révolution, peu mise au jour et peu commentée, forme une crise potentielle qui s’est accélérée avec les nouveaux modes de consommation et la fragmentation de l’espace-temps de consommation du cinéma. Elle place le cinéma dans un « bain numérique » hyperconcurrentiel où le risque de désaffection peut s’amplifier sauf à modifier la composition de l’offre.",
+ "keywords": "",
+ "id": "chantepie-2022-clap-de-fin-la-mutation-des-publics-du-cinema",
+ "cover": "covers/chantepie-2022-clap-de-fin-la-mutation-des-publics-du-cinema.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Clap de fin ? La mutation des publics du cinéma au temps du numérique",
+   "file": "001.html",
+   "words": 4900
+  }
+ ],
+ "wordCount": 4900,
+ "fingerprint": "clap-de-fin-la-mutation-des-publics-du-cinema-au-temps-du-numerique|philippe-chantepie",
+ "contentHash": "3d4e1c73a1e48411852f491c0c20261ec3c6d7d5",
+ "qa": {
+  "sourceWords": 4900,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

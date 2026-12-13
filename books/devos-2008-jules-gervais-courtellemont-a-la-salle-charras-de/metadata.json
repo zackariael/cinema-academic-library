@@ -1,0 +1,40 @@
+{
+ "title": "Jules Gervais-Courtellemont à la Salle Charras. De la photographie au cinématographe",
+ "author": "Emmanuelle Devos",
+ "year": 2008,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "1895. Mille huit cent quatre-vingt-quinze. Revue de l'association française de recherche sur l'histoire du cinéma — 1895. Mille huit cent quatre-vingt-quinze, 56 | 2008  Le film d'Art & les films d'art en Europe (1908-1911)",
+ "source": "https://journals.openedition.org/1895/4053",
+ "doi": "https://doi.org/10.4000/1895.4053",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "subjects": [
+  "Cinéma"
+ ],
+ "relevance": 42,
+ "summary": "Jules Gervais-Courtellemont à la salle Charras. De la photographie au cinématographe. Explorateur photographe, Jules Gervais-Courtellemont (1863-1931) développe le principe de la projection conférence pour diffuser les autochromes qu’il rapporte de ses voyages à travers le bassin méditerranéen. C’est ainsi que dès 1908 il s’associe avec les frères Laffitte et propose Salle Charras des représentations quotidiennes de ses Visions d’Orient… Quelle fut son implication dans l’entreprise menée par les Laffitte ? Quel impact eut la diffusion de ses autochromes programmées aux côtés des réalisations du Film d’Art ? Tels sont les questionnements abordés par ce texte.",
+ "keywords": "",
+ "id": "devos-2008-jules-gervais-courtellemont-a-la-salle-charras-de",
+ "cover": "covers/devos-2008-jules-gervais-courtellemont-a-la-salle-charras-de.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Jules Gervais-Courtellemont à la Salle Charras. De la photographie au cinématographe",
+   "file": "001.html",
+   "words": 3964
+  }
+ ],
+ "wordCount": 3964,
+ "fingerprint": "jules-gervais-courtellemont-a-la-salle-charras-de-la-photographie-au-cinematographe|emmanuelle-devos",
+ "contentHash": "a0e0d8370157e7aaeb1671c770567dd517cccc15",
+ "qa": {
+  "sourceWords": 3964,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}

@@ -1,0 +1,40 @@
+{
+ "title": "Télévision et espace public sous De Gaulle",
+ "author": "Jean-Pierre Esquenazi",
+ "year": 2002,
+ "lang": "fr",
+ "type": "article",
+ "publisher": "Cahiers d’histoire. Revue d’histoire critique — Cahiers d’histoire. Revue d’histoire critique, 86 | 2002  Démocratie, pouvoirs et propagande en France au XXe siècle",
+ "source": "https://journals.openedition.org/chrhc/1702",
+ "doi": "https://doi.org/10.4000/chrhc.1702",
+ "license": "CC BY-NC-ND 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "subjects": [
+  "Réception / publics"
+ ],
+ "relevance": 42,
+ "summary": "Le général De Gaulle a inventé, pour son usage exclusif, un espace public monopolistique : l’ORTF est devenue le propagateur de ses décisions. Mais toute monopolisation doit en démocratie justifier ses prétentions à l’universel : les premières émissions politiques, et peut-être les plus riches, de la télévision française, en ont résulté.",
+ "keywords": "discours; De Gaulle; télévision; monopole; opinion publique; France; XXe siècle",
+ "id": "esquenazi-2002-television-et-espace-public-sous-de-gaulle",
+ "cover": "covers/esquenazi-2002-television-et-espace-public-sous-de-gaulle.jpg",
+ "coverGenerated": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Télévision et espace public sous De Gaulle",
+   "file": "001.html",
+   "words": 6106
+  }
+ ],
+ "wordCount": 6106,
+ "fingerprint": "television-et-espace-public-sous-de-gaulle|jean-pierre-esquenazi",
+ "contentHash": "d90e07a5ee9e87a73e8a436ac5b36b4feebcc270",
+ "qa": {
+  "sourceWords": 6106,
+  "keptRatio": 1.0,
+  "log": [
+   "No official cover found: generated a typographic cover."
+  ]
+ },
+ "mode": "hosted"
+}
